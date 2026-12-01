@@ -162,6 +162,6 @@ I do not say that rewards are given as mere rewards of merit, but this I do assu
 > In works which perfect saints above,  
 > And holy angels cannot do,  
 
-with all my might I labored to excel, and now I enter into the bliss of Him who helped and strengthened me, who revealed His grace in me, and counted me worthy to put me into some part of the ministry of His church."
+With all my might I labored to excel, and now I enter into the bliss of Him who helped and strengthened me, who revealed His grace in me, and counted me worthy to put me into some part of the ministry of His church."
 
 God bless you, dear friends, and make you earnest to tell others those things He has made known unto you, for our Lord Jesus Christ's sake. Amen.
