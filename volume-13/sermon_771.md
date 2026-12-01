@@ -159,7 +159,7 @@ Turn over and over in your mind the great transaction on the Cross. I have somet
 > True belief and true repentance,  
 > Every Grace that brings us near,  
 
-so that you, too, may say with us, "We see Jesus."
+So that you, too, may say with us, "We see Jesus."
 
 What is there in this world which is worth looking at in comparison with Him? All else is like the mirage of the desert which appears but to fade away, deluding the weary traveler with hopes of rest and refreshment, and leaving him sick at heart because all has passed as the baseless fabric of a dream, leaving not a wreck behind. Can you gain anything by watching the bubbles on the stream of time? Will they shake your death thirst and cool your brow in the article of death? Is there anything of healing in the uplifted images of earthly gold, honor, wisdom, and power? You have tried them, well, how do they answer?
 
