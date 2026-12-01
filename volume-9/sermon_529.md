@@ -75,7 +75,7 @@ The birds always sing in her branches, and the storks make their nests in due se
 > Our faith is in the Lord alone,  
 > Our rock and refuge is His Throne,  
 
-so that we can say with Habakkuk, "Though the fig tree shall not blossom," and so on, "yet will I rejoice in the Lord." Let our faith be vigorous and unstaggering, let us be planted up there where God has put us, on the rocky side of Lebanon, in the midst of all kinds of difficulties and dangers, yet our leaf shall be always green and we shall not know when drought comes.
+So that we can say with Habakkuk, "Though the fig tree shall not blossom," and so on, "yet will I rejoice in the Lord." Let our faith be vigorous and unstaggering, let us be planted up there where God has put us, on the rocky side of Lebanon, in the midst of all kinds of difficulties and dangers, yet our leaf shall be always green and we shall not know when drought comes.
 
 Observe the grandeur and size of these trees. I have found upon reference to Mr. Thompson's work, "The Land and the Book," that several of the trees measure forty-one feet in girth, so that they are real giants of the forest. Think of it and admire: never watered by man, never cared for by him, depending upon God and upon God alone, and yet they have grown to the height of one hundred feet and forty feet in girth! Ah, and what magnificent Christians those are who come to rest upon God alone. You think, perhaps, that they, having so little supply from second causes, would be feeble!
 
