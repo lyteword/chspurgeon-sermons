@@ -48,7 +48,7 @@ Let us remember, too, that whensoever we prize ourselves highly we are sure to e
 > The more thy glories strike mine eyes  
 > The humbler I shall be,  
 
-is a rule without exception.
+Is a rule without exception.
 
 Besides, if you and I have gloried in what we possess we have undervalued our fellow Christians, and that is a great sin. They are very dear to Jesus, and he accounts even their deaths precious. "Take heed that ye despise not one of these little ones that believe in me"; but if we over-estimate ourselves the natural consequence is that we under-estimate others. Have I ever thought, "I am a rich man; and these poor people, though good Christians, are nobodies compared to me: I am of far more consequence to the church?" Have I conceived, because I have a measure of talent, that those holy men and women who cannot speak for Christ are of no great account? Or have I, because I happened to be an old, experienced Christian, snuffed out the young ones, and said, "They are only a pack of boys and girls?" Is this the way to speak of those who were bought with the blood of Christ, and are members of Christ's body? It will not do for us to despise the meanest saint. I believe there are many who are now pushed into the background and shoved into any hole and corner whom Christ looks upon with special delight, and will place first when he comes. Verily I say unto you, "There are first that shall be last, and there are last that shall be first."
 
