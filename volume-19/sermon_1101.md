@@ -40,7 +40,7 @@ Now, this was an extraordinary means of Grace, seldom used now. In this the dist
 > In sleep they fearful precipices tread  
 > Or, shipwrecked, labor to some distant shore,  
 
-so others have in their slumbers shivered at the gates of Hell, or even been tossed upon its fiery waves, and the thoughts consequent upon such dreams have, by God's Grace, occasionally been rendered permanently useful, though I fear it is not often so.
+So others have in their slumbers shivered at the gates of Hell, or even been tossed upon its fiery waves, and the thoughts consequent upon such dreams have, by God's Grace, occasionally been rendered permanently useful, though I fear it is not often so.
 
 In the days of Elihu, however, dreams were much more frequently the way in which God spoke, for there were few messengers from God to interpret His mind, no openly declared Gospel and few assemblies for instruction by hearing the Word. And what is more, there was then no written Word of God. In those early times they had no Inspired books at all, so that, lacking the Bible and lacking the frequent ministrations of God's servants, the Lord was pleased to supply their deficiencies by speaking to men in the visions of the night. I say again, we must not expect the Lord to return to the general use of so feeble an agency now that He employs others which are far more effectual. It is much more profitable for you to have the Word in your houses which you can read at all times and to have God's ministers to proclaim clearly the Gospel of Jesus than it would be to be dependent upon visions of the night!
 
