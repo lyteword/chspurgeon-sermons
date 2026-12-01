@@ -14,7 +14,7 @@ Let us take the first part. Here is a most glorious promise. I will read it agai
 > There is a happy land  
 > Far, far away,  
 
-where toil and labor are unknown. Beyond yon blue welkin there is a city fair and bright, its walls are jasper, and its light is brighter than the sun. There "the weary are at rest, and the wicked cease from troubling." Immortal spirits are yonder, who never wipe sweat from their brow, for "they sow not, neither do they reap;" they have not to toil and labor.
+Where toil and labor are unknown. Beyond yon blue welkin there is a city fair and bright, its walls are jasper, and its light is brighter than the sun. There "the weary are at rest, and the wicked cease from troubling." Immortal spirits are yonder, who never wipe sweat from their brow, for "they sow not, neither do they reap;" they have not to toil and labor.
 
 > There, on a green and flowery mount,  
 > Their weary souls shall sit;  
