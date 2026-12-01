@@ -52,7 +52,7 @@ There would be very little room for faith's holy adherence to the bare Word of G
 > Faith, mighty faith, the promise sees,  
 > And looks to that alone,  
 
-which she could hardly do, if she could look upon the visible Person of a present Savior. Happy day will it be for us when faith enjoys the full fruition of her hopes in the triumphant advent of her Lord! But His absence, alone, can train and educate her to the needed point of spiritual refinement.
+Which she could hardly do, if she could look upon the visible Person of a present Savior. Happy day will it be for us when faith enjoys the full fruition of her hopes in the triumphant advent of her Lord! But His absence, alone, can train and educate her to the needed point of spiritual refinement.
 
 Furthermore, the Presence of Jesus Christ on earth would materially affect the character of God's great battle against error and sin. Suppose that Christ were to destroy the preachers of error by miracle. Suppose that persecuting monarchs had their arms dried up, or that all men who would oppose Christ were suddenly devoured by fire. Why then it would be more a battle between physical greatness and moral evil, than a warfare in which only spiritual force is employed on the side of right. But now that Christ has gone, the fight is all between Spirit and spirit, between God the Holy Spirit and Satan, between Truth and error. It is between the earnestness of believing men and the infatuation of unbelieving men. Now the fight is fair.
 
