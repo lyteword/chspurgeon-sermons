@@ -140,7 +140,7 @@ I will even suppose that the cornerstone is being removed. What then? What can t
 > Hid with Christ in God  
 > Beyond the reach of harm,  
 
-so that if the worst comes, he can still fold his arms and say, "It is written, 'I will never leave and never forsake you,' and so long as I have bread to eat and raiment to put on, so long will I bless the name of the Lord Most High from the rising of the sun to the going down of the same."
+So that if the worst comes, he can still fold his arms and say, "It is written, 'I will never leave and never forsake you,' and so long as I have bread to eat and raiment to put on, so long will I bless the name of the Lord Most High from the rising of the sun to the going down of the same."
 
 Now, dear Friends, prove this if it should happen to you. Do not do as the worldling does, who puts his hand to his fevered brow and says, "I am a ruined man!" You cannot be a ruined man. Do not say, "I have lost my all!" You cannot lose your all; your all is Christ, and Christ is not to be lost. Just accept the blow. Kiss the rod. Touch the hand that smites, and say, "Blessed be You, my Father, for it is the Lord."
 

@@ -47,7 +47,7 @@ It is difficult to judge anything rightly while, perhaps, the wife is dying, the
 > See every day new straits attend,  
 > And wonder where the scene shall end,  
 
-is it a fit time to judge of God? Ought we not at such seasons, like Aaron, to hold our peace because the word we shall speak is sure to be unwise? Had we not better bid carnal reason hold its decision and wait for better times to come? "No chastisement for the present can seem joyous but grievous."
+Is it a fit time to judge of God? Ought we not at such seasons, like Aaron, to hold our peace because the word we shall speak is sure to be unwise? Had we not better bid carnal reason hold its decision and wait for better times to come? "No chastisement for the present can seem joyous but grievous."
 
 This brings me to observe that since carnal reason only sees the seeming of the thing, and sees even that in the pale light of the present, therefore, Brothers and Sisters, affliction never seems to be joyous. If affliction seemed to be joyous, would it be a chastisement at all? I ask you, would it not be a most ridiculous thing if a father should so chasten a child that the child came down stairs laughing and smiling and rejoicing at the flogging? Joyous? Instead of being at all serviceable, would it not be utterly useless? What good could a chastisement have done if it were not felt? No smart? Then surely no benefit! It is the blueness of the wound, says Solomon, which makes the heart better.
 

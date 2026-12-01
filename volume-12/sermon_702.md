@@ -52,7 +52,7 @@ Oh, Brothers and Sisters, by the love which:
 > Saw you ruined in the Fall,  
 > Yet loved you notwithstanding all,  
 
-by the love which gave up its honor and its glory, and took upon itself the form of a servant for your sakes, by the love which sweat great drops of blood in the garden, by the love which emptied out its heart that you might be redeemed from ruin, I pray you, hear Jesus saying to you, "Follow Me"! And do follow Him, follow Him in active, industrious, persevering consecration.
+By the love which gave up its honor and its glory, and took upon itself the form of a servant for your sakes, by the love which sweat great drops of blood in the garden, by the love which emptied out its heart that you might be redeemed from ruin, I pray you, hear Jesus saying to you, "Follow Me"! And do follow Him, follow Him in active, industrious, persevering consecration.
 
 And from this day forth, if you have up to now been but a sleeping partner in the great Christian firm. If you have been content to ride upon the Gospel chariot instead of drawing it or adding an impulse to its wheels, may you say, "My Lord, fill me with the zeal which possessed You. Kindle in me the same spirit of service which burned so brightly in Yourself. And as You did call Peter, and Andrew, and James, and John, so call me, and say, 'Follow Me.'"
 

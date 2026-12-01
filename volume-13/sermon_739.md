@@ -78,7 +78,7 @@ Search the ground of your hope, I pray you, and be not satisfied unless your fai
 > Rock of Ages, cleft for me,  
 > Let me hide myself in You,  
 
-and I think very little of them. It is their boast that no hymns will suit them but those which are full of assurance and conscious enjoyment. I admire their confidence, if it is the fruit of the Spirit. But I fear, in many cases, it is the offspring of proud, unhumbled self-conceit. I know that in shaking times, when I am sorely vexed with bodily pain and mental distractions, I am glad enough to say:
+And I think very little of them. It is their boast that no hymns will suit them but those which are full of assurance and conscious enjoyment. I admire their confidence, if it is the fruit of the Spirit. But I fear, in many cases, it is the offspring of proud, unhumbled self-conceit. I know that in shaking times, when I am sorely vexed with bodily pain and mental distractions, I am glad enough to say:
 
 > Let me hide myself in You!  
 > Let the water and the blood,  

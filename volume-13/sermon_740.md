@@ -60,7 +60,7 @@ O sweet Spirit of the Son of Man lingering still on earth! "Father, forgive them
 > Foremost of the sons of light,  
 > Midst the bright ones doubly bright,  
 
-passed away from earth with just those very words upon their lips! Surely this is a work of the Holy Spirit, indeed! We can scarcely forgive those who offend us but a little. We find it not altogether easy to live at peace with all men, but to die at peace with them and to die at peace with our murderers, what shall I say of it? Surely this is what the world cannot understand, a celestial, a Divine virtue, which must be implanted in human hearts by God Himself!
+Passed away from earth with just those very words upon their lips! Surely this is a work of the Holy Spirit, indeed! We can scarcely forgive those who offend us but a little. We find it not altogether easy to live at peace with all men, but to die at peace with them and to die at peace with our murderers, what shall I say of it? Surely this is what the world cannot understand, a celestial, a Divine virtue, which must be implanted in human hearts by God Himself!
 
 Note, once more, the power of the Spirit was seen in enabling Stephen, at such a juncture when the stones were rattling about his ears and his body was bruised and mangled by them, to pray one of the most prevalent prayers that ever went up to Heaven! The prayer we have just mentioned did not die in the air outside Jerusalem's gate, it passed through the gate of pearl, it reached the heart of God and it obtained an answer! See that eager, impetuous, young man yonder, about thirty years of age? The clothes of the witnesses are laid down at his feet!
 

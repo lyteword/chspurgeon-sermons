@@ -62,7 +62,7 @@ Here, too, is satisfaction for all your fears. Do they pursue you today like a p
 > There's pardon for transgressions past;  
 > It matters not how black their cast,  
 
-there are also peace, and joy, and safety for all the years and for all the eternity to come in the same Christ Jesus who has put away your sin. Oh, I wish, young Man, I wish young Woman, that you would put your trust in Jesus now, for in Him there is an answer to this prayer: "O satisfy us early with Your mercy."
+There are also peace, and joy, and safety for all the years and for all the eternity to come in the same Christ Jesus who has put away your sin. Oh, I wish, young Man, I wish young Woman, that you would put your trust in Jesus now, for in Him there is an answer to this prayer: "O satisfy us early with Your mercy."
 
 Furthermore, anxiously would I press this matter of a youthful faith upon you, because you have a dissatisfaction even now. Do I not speak the truth? When looking into the bright eyes of the gayest among you, I venture to say that you are not perfectly satisfied. You feel that something is lacking. My Lad, your boyish games cannot quite satisfy you. There is a something in you more noble than toys and games can gratify. Young Man, your pursuits of business furnish you with some considerable interest and amusement, but still there is an aching void, you know there is, and although pleasure promises to fill it, you have begun already to discover that you have a thirst which is not to be quenched with water, and a hunger which is not to he satisfied with bread. You know it is so.
 

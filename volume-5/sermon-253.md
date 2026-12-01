@@ -51,7 +51,7 @@ Our astonishment increases every hour when we think of his love to us, for there
 > When thousands make a wretched choice,  
 > And rather starve than come?  
 
-and our only answer is:
+And our only answer is:
 
 > 'Twas the same love that spread the feast,  
 > That sweetly forced us in;  

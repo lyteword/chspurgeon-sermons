@@ -33,7 +33,7 @@ In the name of everything that is free we will have our turn! And every now and 
 
 I do not think this blind man was at all talkative. The brevity of his replies seems to indicate that he was a cautious speaker, but they drove him to it. He was like the stag at bay. He must fight, however gently disposed. And I think there is scarcely a Christian man or woman that has been able to go all the way to heaven and yet quietly hide himself and run from bush to bush, creeping into glory. Christianity and cowardice? What a contradiction in terms! I think there must have been times when you have felt inclined to say to yourself, "Well now, cost what it may. I may become an outcast in society, I may be ridiculed by the rough and I may lose respect among the polite, but for Jesus Christ and for His truth I must bear witness." Then has it come true of you, "He is of age; ask him: he shall speak for himself."
 
-We pass on to another remark. It is always well to be prepared to speak for Yourself. This man was evidently ready to do so. When his parents said, "Ask him: he shall speak for himself," I think there was a little twinkle in the father's eye as he spoke. Meaning to say, "You will catch a Tartar. He can speak for himself. We have known him a good many years while he has been blind and he has always had a pretty sharp reply for anybody that thought him a fool! If you imagine, now, that you will get much out of him by way of food for your mirth or fun, you are mightily mistaken. He will be more likely to spoil you than you to spoil him."
+We pass on to another remark. It is always well to be prepared to speak for yourself. This man was evidently ready to do so. When his parents said, "Ask him: he shall speak for himself," I think there was a little twinkle in the father's eye as he spoke. Meaning to say, "You will catch a Tartar. He can speak for himself. We have known him a good many years while he has been blind and he has always had a pretty sharp reply for anybody that thought him a fool! If you imagine, now, that you will get much out of him by way of food for your mirth or fun, you are mightily mistaken. He will be more likely to spoil you than you to spoil him."
 
 And as they handed him over to the inquisitors, though they were unkind, I suppose they did not feel that he was a tender chicken that needed much of their care. They seemed to say, "He is of age, he has come to years of maturity; ask him. Only ask him. He will speak for himself, we guarantee you." And so, indeed, he did! Now I want to have a band of Christian people here much of that sort, who, when asked anything about their holy faith can so answer that they are not likely to be often the butts of ridicule and scorn because they shall prove more than a match for their adversaries! But how, you will ask, are we to be prepared to speak for ourselves?
 
@@ -57,18 +57,20 @@ This man born blind whose eyes were opened was prepared to meet the Pharisees an
 
 If your gratitude to Him is always at its full heat, I am not afraid but whenever you are taunted, whenever, at any time, you are put to the test, you will be faithful to your friend and able to say with a sound conscience:
 
-> I'm not ashamed to own my Lord, Or to defend His cause  
-> Maintain the honor of His Word, The glory of His Cross.  
+> I'm not ashamed to own my Lord,  
+> Or to defend His cause,  
+> Maintain the honor of His Word,  
+> The glory of His Cross.  
 
-Every saved man and woman should willingly speak for Himself about Christ. I have said that you will be driven to it. I have also bid you to be prepared for it when you are driven to it. But now I have to urge that you ought willingly to do it. Are we not all debtors to Christ if, indeed, He has saved us? How can we acknowledge that debt if we are ashamed of Him? His testimony is: "He that believes and is baptized, shall be saved." Does the baptism save us? No, verily, but he that believes is bound to be baptized that he may thus confess His Lord! Baptism is the answer of a good conscience towards God. It is the disciple's grateful response to his Master's gracious call. You know how it is put: "He that with his heart believes, and with his mouth makes confession of Him, shall be saved."
+Every saved man and woman should willingly speak for himself about Christ. I have said that you will be driven to it. I have also bid you to be prepared for it when you are driven to it. But now I have to urge that you ought willingly to do it. Are we not all debtors to Christ if, indeed, He has saved us? How can we acknowledge that debt if we are ashamed of Him? His testimony is: "He that believes and is baptized, shall be saved." Does the baptism save us? No, verily, but he that believes is bound to be baptized that he may thus confess His Lord! Baptism is the answer of a good conscience towards God. It is the disciple's grateful response to his Master's gracious call. You know how it is put: "He that with his heart believes, and with his mouth makes confession of Him, shall be saved."
 
 I may not lawfully forbear to confess if I inwardly believe. Why should I? If I owe so much to Him shall I, can I, think of not confessing Him? I am sure if there were a commandment issued that we were not to acknowledge our Lord, that we were to tell no man, that we must hide the secret from kinsfolk, friends and neighbors, to me it would be most distressing. But He does bid us acknowledge Him and bear our testimony to Him. We hail the command! We account it most seemly and fitting, and we cheerfully obey it. Is it not so? How ought we each, willingly, to speak up for Christ because we, each one of us, know most about what He has done for us! No one here knows all that He has done for me. I think I hear you say, "'Tis true, but then you do not know what He did for us."
 
 No, no. We are over head and ears debtors to Him. Oh, what mercy He has shown to some of us! If the world could know our state before conversion it might almost make our hair stand upon end to read the story of our lives. How the grace of God has changed us! O what a change! What a change! Should ravens become doves and lions become lambs, your pretentious scholars might expound or mystify the phenomenon in a word or two of Greek terminology. But this conversion comes across us every day! And scientific men are silent, while scoffers meet it only to make mouths at it. The change is infinitely greater than when dry bones are raised and clothed with flesh! When stones begin to melt and run into streams, it is nothing in point of marvel to the regeneration we have experienced!
 
-We must talk about it! We know more about it than others and we are bound to be the honest narrators of the wondrous narrative. The more individual testimonies are borne to Christ, the more weight there is in the accumulated force of the great aggregate! If I, in the mass, bear witness for Christ in the name of you all, saying, "The Lord has done great things for us whereof we are glad," I hope there is some honor to Christ and some influence to take effect. But if 10, 20, 30, 50 were to rise one after the other and say, "The Lord has done great things for me," and each one were to tell his own tale, how much more conviction would be worked!
+We must talk about it! We know more about it than others and we are bound to be the honest narrators of the wondrous narrative. The more individual testimonies are borne to Christ, the more weight there is in the accumulated force of the great aggregate! If I, in the mass, bear witness for Christ in the name of you all, saying, "The Lord has done great things for us whereof we are glad," I hope there is some honor to Christ and some influence to take effect. But if ten, twenty, thirty, fifty were to rise one after the other and say, "The Lord has done great things for me," and each one were to tell his own tale, how much more conviction would be worked!
 
-I have heard of a lawyer in the United States who attended a testimonial meeting among his neighbors. He was a skeptic, if not a thorough unbeliever, when he entered the place. He sat with his pencil and paper and took notes of the statements of his neighbors. When he, afterwards, reviewed the evidence, he said to himself, "Now, if I had these 12 or 13 persons in the witness box on my side, I should feel quite sure of carrying my case. I live among them. They are not the most learned people I ever met with, but they are very honest, trustworthy people. They are plain spoken and though each one has told his tale, they all come to the same point and all bear witness to one fact, that there is such a thing as the grace of God, and that it does change the heart. Well," he said, "I am bound to believe it after all this testimony."
+I have heard of a lawyer in the United States who attended a testimonial meeting among his neighbors. He was a skeptic, if not a thorough unbeliever, when he entered the place. He sat with his pencil and paper and took notes of the statements of his neighbors. When he, afterwards, reviewed the evidence, he said to himself, "Now, if I had these twelve or thirteen persons in the witness box on my side, I should feel quite sure of carrying my case. I live among them. They are not the most learned people I ever met with, but they are very honest, trustworthy people. They are plain spoken and though each one has told his tale, they all come to the same point and all bear witness to one fact, that there is such a thing as the grace of God, and that it does change the heart. Well," he said, "I am bound to believe it after all this testimony."
 
 And he did believe, by God's grace, and he became a Christian! Of this I am certain, that if Christian people were more often to tell their testimony to the power of Jesus Christ in their hearts, the cumulated witness would tell on many a thoughtless mind and multitudes would come to believe in Jesus! The Holy Spirit delights to acknowledge and bless such true stories as you can tell! Do I hear one and another of you say, "They can do without my story?" No, my friend, I would answer we cannot dispense with your evidence because the diversities of their experience are as numerous as the individuals converted, although there is unity in the operation of the Holy Spirit.
 
@@ -88,7 +90,7 @@ We had one among us whose rank entitled her to move in an upper sphere of "socie
 
 Thus have I tried to show you, dear friends, that each one has a witness to bear, a privilege to be prized no less than a duty to be discharged, because a gift you have received qualifies you for a service you are asked to render. Suppose that the soldier, when he marched to battle were to say, "I need not load my gun. I need not fire in the day of battle, seeing that on the right and on the left there are good marksmen picking off the enemy." Yes, but when you are in full musketry fire your bullet has got its billet and the billet for your bullet is not the billet for any other bullet! Therefore let it go, let it go! We must all fire, brothers and sisters! Not some, but all must fire and our charge must be this, "One thing I know, whereas I was blind, now I see. Therefore do I bear witness to my Lord. Let who will, deny it, He has opened my eyes."
 
-Lastly, as every christian, being of age, has to speak for Himself, we mean to do it.
+Lastly, as every Christian, being of age, has to speak for himself, we mean to do it.
 
 We mean to do it. For my own part, I mean to do so. That which I believe to be true I have spoken to you from my youth up. I have offended a good many at times. I shall offend a good many more, I hope, because that is not a matter I have ever taken into consideration. Is this true? Is it a necessary truth? Is it essential that it be spoken plainly and published widely? Away it goes like a hand grenade flung into the midst of the crowd! May every minister of Christ, and I trust the rightness of the thing will be more and more recognized, take courage to speak for his Master! Speak out, never with bated breath, but in the name of Him that sent him, in the name of God, with a courage that befits his commission!
 
@@ -98,23 +100,30 @@ No, it is not to seek precedence in public assemblies, but to exert influence in
 
 Do not pretend to believe if you are afraid of betraying your profession, but if you receive the gospel and believe it as the Revelation of God, never blush to admit it, but be brave to avow it at all times and in all places. "Well," says one, "I am so retiring." I know you are, brother. Come, then, drop a little of your modesty and distinguish yourself a little more for your manliness. Have I not, sometimes, told you of the soldier who was retiring in the day of battle, but they shot him for a coward? It will not do to be retiring when duty shall urge, or where danger shall summon you to the front. I have heard of a man with the face of a lion and the heart of a deer. Beware of a too retiring disposition. Disreputable things are sometimes disguised in polite words and so diffidence may be dastardly and caution may be cowardly.
 
-Be valiant for your Lord and Master! Play not the traitor's part by your silence as you would scorn to do it by your speech: "Ashamed of Jesus?! That dear friend
+Be valiant for your Lord and Master! Play not the traitor's part by your silence as you would scorn to do it by your speech:
 
-On whom my hopes of heaven depend!
+> Ashamed of Jesus?! That dear friend  
+> On whom my hopes of heaven depend!  
+> No! When I blush, be this my shame,  
+> That I no more revere His name.  
 
-No! When I blush, be this my shame,
-
-That I no more revere His name." Break the ice, then, and speak to somebody about this blessed message before you go to rest. Will you resolve to do so? Take care that you defer not till your heart grows cool and the words you purpose freeze on your lips. No, but do it and the thing will grow upon you. Presently you will greet the opportunity as much as you now shrink from the necessity. It will bless your life. I think it is Horatius Bonar who says:
+Break the ice, then, and speak to somebody about this blessed message before you go to rest. Will you resolve to do so? Take care that you defer not till your heart grows cool and the words you purpose freeze on your lips. No, but do it and the thing will grow upon you. Presently you will greet the opportunity as much as you now shrink from the necessity. It will bless your life. I think it is Horatius Bonar who says:
 
 > He lives long who lives well!  
 > All else is being flung away.  
 > He lives longest who can tell  
 > Of true things truly done each day.  
 > Be what you seem. Live your creed.  
-> Hold up to earth the torch divine! Be what you pray to be made. Let the great Master's steps be yours. Fill up each hour with what will last. Buy up the moments as they go.  
-> The life above, when this is past, Is the ripe fruit of life below.  
+> Hold up to earth the torch divine!  
+> Be what you pray to be made.  
+> Let the great Master's steps be yours.  
+> Fill up each hour with what will last.  
+> Buy up the moments as they go.  
+> The life above, when this is past,  
+> Is the ripe fruit of life below.  
 > Waste not your being! Give to Him  
-> Who freely gave it, freely give. Else is that being but a dream,  
+> Who freely gave it, freely give.  
+> Else is that being but a dream,  
 > 'Tis but to be and not to live.  
 
 Dear friends, some of you who are believers in Christ have never yet confessed Him! I hope that you will resolve from this night to declare yourselves His disciples and become His faithful followers. You are of age. "Yes," says one, "I am of rather full age, for I am over fifty." Others of you are older than that and though you are believers in Christ you have never confessed Him! It will not do, brothers and sisters. It will not do. It will not do to die with. It does not do to think of now. When He comes, happy shall they be that were not ashamed of Him! But when He comes in His glory with all His holy angels. Trembling shall take hold on those that thought and said they loved Him but never dared to bear reproach for His name's sake or to suffer shame for the gospel! I hope these reflections will make you very uneasy, and constrain you to say, "Please God, I will join a Christian church before this week is over." If you are a believer in Christ, I charge you not to trifle with the voice of conscience, but to pay your vows to the Most High!

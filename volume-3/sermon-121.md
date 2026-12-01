@@ -18,12 +18,12 @@ He claims a high dignity above us, and he has a history to come which will be gr
 > Ye chosen seed of Israel's race,  
 > A remnant weak and small,  
 
-ye may indeed,
+Ye may indeed,
 
 > Hail him who saves you by his grace,  
 > And crown him Lord of all;  
 
-your church shall never die, and your race shall never become extinct. The Lord hath said it. "The race of Abraham shall endure for ever, and his seed as many generations."
+Your church shall never die, and your race shall never become extinct. The Lord hath said it. "The race of Abraham shall endure for ever, and his seed as many generations."
 
 But why is it that the Jewish race is preserved? We have our answer in the text: "The holy seed is the substance thereof." There is something within a tree mysterious, hidden, and unknown, which preserves life in it when every thing outward tends to kill it. So in the Jewish race there is a secret element which keeps it alive. We know what it is: it is the "remnant according to the election of grace;" in the worst of ages there has never been a day so black but there was a Hebrew found to hold the lamp of God. There has always been found a Jew who loved Jesus; and though the race now despise the great Redeemer, yet there are not a few of the Hebrew race who still love Jesus, the Saviour of the uncircumcised, and bow before him. It is these few, this holy seed, that are the substance of the nation; and for their sake, through their prayers, because of God's love to them, he still says of Israel to all nations, "Touch not these mine anointed, do my prophets no harm. These are the descendants of Abraham, my friend. I have sworn, and will not repent; I will show kindness unto them for their father's sake, and for the sake of the remnant I have chosen."
 
@@ -61,7 +61,7 @@ But a wintry state came, and your joy all departed, and you stood like a bare tr
 > Mountains when in darkness hidden,  
 > Are as real as in day,  
 
-said one; and truly the faith of the Christian, when shrouded by doubts and fears, is just as much there as when he rejoiceth devoutly in the display of it.
+Said one; and truly the faith of the Christian, when shrouded by doubts and fears, is just as much there as when he rejoiceth devoutly in the display of it.
 
 It is a common error of young converts that they attempt to live by their experience, instead of tracing their life up to its precious source. I have known persons rejoicing in the fullest assurance one day, and sinking into the deepest despondency the next. The Lord will sometimes strip you of the leaves of evidence to teach you to live by faith, as John Kent says:
 

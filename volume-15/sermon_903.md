@@ -76,7 +76,7 @@ There are some who have strength and resolution enough by fits and starts, but t
 > My heart can neither fly nor go  
 > To reach celestial joys,  
 
-then,
+Then,
 
 > Come, Holy Spirit, heavenly dove,  
 > With all Your power Divine.  

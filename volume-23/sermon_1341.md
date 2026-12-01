@@ -31,7 +31,7 @@ We have opened our mouth to the Lord, next, because as we believe in Jesus Chris
 > High Heaven that heard the solemn vow,  
 > That vow, renewed, has often heard,  
 
-and shall hear it again! We profess that nothing that we have is ours, but our goods, our time, our talents and ourselves are all marked with the broad arrow of the King! We are the perpetual heritage of the Lord, to be His forever, and never to serve self again, or the world, or the flesh, or any except Jesus.
+And shall hear it again! We profess that nothing that we have is ours, but our goods, our time, our talents and ourselves are all marked with the broad arrow of the King! We are the perpetual heritage of the Lord, to be His forever, and never to serve self again, or the world, or the flesh, or any except Jesus.
 
 We have, also, cast in our lot with His people. We belong to their fraternity, heart and soul. We are not ashamed of them, either. It is some years ago with some of us since we came forward and asked to have our names enrolled with the despised people of God. We opened our mouth to the Lord that we would take part and lot with His people. That if they were abused we would take a share of the abuse. That if they had sorrows we would help to bear their burdens and if they had joys we only hoped that we might be worthy to enjoy the crumbs of their table! We craved to be numbered with the citizens of that noble city, the New Jerusalem, and we requested to share the portion of Zion's blessed but tried inhabitants, whether they held a fast or a festival, suffered siege or enjoyed triumph.
 

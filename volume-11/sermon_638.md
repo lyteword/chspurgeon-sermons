@@ -98,7 +98,7 @@ I would God that those who are so positive of their election would condescend, s
 > 'Tis a point I long to know,  
 > Oft it causes anxious thought  
 
-is the experience of every child of God, more or less, and that there are seasons when that is the best hymn which a man can sing.
+Is the experience of every child of God, more or less, and that there are seasons when that is the best hymn which a man can sing.
 
 It is seldom that I doubt my interest in Christ Jesus, but it is very often that I ask myself, "Is this confidence well-grounded?" And if I were afraid to question myself, if I were afraid to go back to the foundation and search myself thoroughly, if I always went on blindly confident and never examined myself whether I were in the faith, I think that would be an omen of being given up to a strong delusion to believe a lie! I have labored in your presence to preach up the privilege of strong faith. I have urged you to strive after full assurance of faith, but never let these lips say a word or a syllable against that holy carefulness which makes a broad distinction between presumption and assurance!
 

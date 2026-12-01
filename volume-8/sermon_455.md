@@ -180,6 +180,6 @@ Some persons dislike instantaneous conversions. Let them read the Bible and see 
 > The moment a sinner believes  
 > And trusts in a crucified God,  
 
-he is saved, it is all done! The work is finished and there is no need that anything else should be done. The robe of righteousness has been completed. There is not a stitch to be added to it.
+He is saved, it is all done! The work is finished and there is no need that anything else should be done. The robe of righteousness has been completed. There is not a stitch to be added to it.
 
 Sinner, this is the glory of the Gospel. Trust Jesus and you are saved and saved forever, beyond the reach of destruction. May God meet with some soul here tonight, and especially may He now stir up you, His people, to grow in Divine Grace and in the knowledge of our Lord and Savior Jesus Christ. Amen and Amen.

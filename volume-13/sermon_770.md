@@ -32,7 +32,7 @@ Secondly, water is also life-preserving. In the wilderness, where there is no wa
 > Water, water everywhere,  
 > But not a drop to drink,  
 
-the mariner, though he may seek to satisfy himself with the brine around him, feels that it will be death sooner or later to him unless he can get some pure, clear, refreshing drops of water to drink.
+The mariner, though he may seek to satisfy himself with the brine around him, feels that it will be death sooner or later to him unless he can get some pure, clear, refreshing drops of water to drink.
 
 Drop, you heavens in pity, or let some friendly boat see the castaways. Such is the Grace of God to the soul of man. The whole world over there is nothing that can save a soul apart from the Grace of God. Your good works can no more save you than the salt sea can give the sailor drink. Ceremonies can no more fill your heart with peace, and give it life, than the hot sand of the wilderness can quench the thirst of the weary traveler. God must lead you to the river of Eternal Life flowing out of the Rock that was struck!
 

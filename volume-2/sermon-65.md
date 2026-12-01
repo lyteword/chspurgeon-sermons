@@ -33,12 +33,12 @@ I will seek thee in business, that there I may adorn the doctrine of God my Savi
 > Bone of my bone, flesh of my flesh,  
 > My kinsman near allied by blood,  
 
-though now my soul stands perfect in thee, and
+Though now my soul stands perfect in thee, and
 
 > Not a shadow of a spot  
 > Can on my soul be found,  
 
-yet still I will seek thee, seek to honor thee, seek to kiss those blessed feet that bled for me, seek to worship that dear "man who once on Calvary died," and put crowns of eternal unfading honor upon his blessed, thorn-crowned, but now exalted brow.
+Yet still I will seek thee, seek to honor thee, seek to kiss those blessed feet that bled for me, seek to worship that dear "man who once on Calvary died," and put crowns of eternal unfading honor upon his blessed, thorn-crowned, but now exalted brow.
 
 Then bring the Christian to the last period of life, to the brink of death. Set him on those hoary rocks that skirt the edge of Jordan; let him sit there, looking down at the dark stream rolling rapidly below, not afraid to wade it, but rather wishing to die that he may be with Jesus. Ask the old man what he is doing, and he will answer, "Seeking the Lord." But I thought thou hadst found him many a year, old man? "So I have, but when I found him I sought him more; and I am seeking him now, seeking him that I may be complete in him, at his appearing; that I may be like him when I shall see him as he is. I have sought to understand more of his love to me, and now I do not know it all. I know as much as mortal can know; I am living in the land of Beulah. See this bunch of spices; angel hands have brought it to me, a present from my King; here are tokens of his love, his mercy, and his grace. And dost not see yonder the golden light of the celestial city? and didst not hear just now the sweet singing of the angels?" "Nay, nay," saith the young man, "I hear them not." "But," the old man replies, "I am on the edge of Jordan, and my ears are open, whereas thine are dull, still I am doing what I have done all my life-long, seeking the Lord, and till this pulse shall cease its perpetual beating, I will still seek him, that dying, I may clasp him in my arms, the antidote of death."
 
@@ -72,7 +72,7 @@ Then we may take it in a temporal sense. Young lions may mean deep cunning schem
 > Give me on earth what seems thee best,  
 > 'Till death and heaven reveal the rest,  
 
-do not lack any good thing.
+Do not lack any good thing.
 
 Again, by "young lions," we may understand "rich men," men who have abundance. We have known persons who have ridden in fine carriages and dwelt in noble mansions, brought to the depths of poverty. Every now and then we hear of men, almost millionares, who are turned out into the very streets. Kings have walked our soil without their crowns, and nobles even now are living on our charity. Daughters of men in high positions have to work as menials, and long sometimes to be allowed to do that. The rich sometimes "lack, and suffer hunger;" but "they that wait on the Lord," poor as they may be, "do not lack any good thing."
 

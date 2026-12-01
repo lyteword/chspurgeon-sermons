@@ -26,7 +26,7 @@ So would the Church. She would deny herself and take up the cross of high-pressu
 > I love my God with zeal so great,  
 > That I would give him all  
 
-he would say to himself, 'I was at the theater on Saturday night and saw a farce, but if I need a screaming one I must come here on a Sunday.'"
+He would say to himself, 'I was at the theater on Saturday night and saw a farce, but if I need a screaming one I must come here on a Sunday.'"
 
 Indeed, I thought the remark to be sadly true. When I see how much there is of available strength both in worldly substance, in mental vigor and in other forms in the Church which is never used, I dare hardly say that any Church now upon earth really labors for Christ. A little of your spare strength is given to Jesus and then you think you have done well. He is put off with odds and ends, the cheese parings and the potato peelings of the Church! I ask you, does He get much more? What are the gifts of most? Do they give as much as would keep the lowest menial in their kitchens? It was not so in early times. Then men were Christians all over and altogether, and served Christ first, Christ last, Christ midst, and Christ without end! But now it is enough if we gloss over life with a little varnish of holy talk and pious profession.
 

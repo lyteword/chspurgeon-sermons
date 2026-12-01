@@ -75,7 +75,7 @@ We may well cry to him to bid his chariots hasten and bring the joyous season! H
 > From beds of dust and silent clay,  
 > To realms of everlasting day;  
 
-and thou,
+And thou,
 
 > Far from a world of grief and sin  
 > With God eternally shut in,  

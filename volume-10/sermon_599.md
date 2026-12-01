@@ -177,7 +177,7 @@ Suppose the Believer sins after coming? "If any man sin we have an Advocate with
 > Once in Christ, in Christ forever,  
 > Nothing from His love can sever,  
 
-and that doctrine this text teaches most expressly: "him that comes to Me I will never, never cast out." He will never suffer one who has once been grasped in His hands to be wrested from them! No member of Christ's body can ever be cut off, or else Christ would be mutilated. No sheep of His flock shall ever be torn by the lion; He will rend the lion and, as David did, He will take the lamb out of the jaws of the lion and out of the paws of the bear. "I give unto My sheep," says He, "eternal life. And they shall never perish, neither shall any man pluck them out of My hands."
+And that doctrine this text teaches most expressly: "him that comes to Me I will never, never cast out." He will never suffer one who has once been grasped in His hands to be wrested from them! No member of Christ's body can ever be cut off, or else Christ would be mutilated. No sheep of His flock shall ever be torn by the lion; He will rend the lion and, as David did, He will take the lamb out of the jaws of the lion and out of the paws of the bear. "I give unto My sheep," says He, "eternal life. And they shall never perish, neither shall any man pluck them out of My hands."
 
 What do you say to this, Sinner? Is not this a precious mercy, that if you come to Christ you do not come to One who will treat you well a month or two and then send you packing about your business, but will receive you and make you His child and you shall abide forever, no longer receiving the spirit of bondage again to fear, but the spirit of adoption whereby you shall cry, Abba, Father? Oh, the Grace of this passage! Would I had an angel's tongue to set it forth!
 
@@ -193,7 +193,7 @@ But, dear Friends, we must not put it in that way, or at least, only for the sak
 > Venture on Him, venture wholly,  
 > Let no other trust intrude,  
 
-but there is no venture in the case; it is an absolute certainty. Merchants will often speculate at a high figure. But there is no speculation here. We drink the medicine which the physician gives us in the hope that it may cure, but this will cure: here is water that will quench your thirst! Here is a balm that will heal your wounds: "him that comes" He will receive; "He will in no wise cast out."
+But there is no venture in the case; it is an absolute certainty. Merchants will often speculate at a high figure. But there is no speculation here. We drink the medicine which the physician gives us in the hope that it may cure, but this will cure: here is water that will quench your thirst! Here is a balm that will heal your wounds: "him that comes" He will receive; "He will in no wise cast out."
 
 What a hammer that word "no wise" is with which to smash your fears to pieces. "Perhaps," says one, "He will reject me because I do not repent enough": "in no wise." "Perhaps He will reject me because I have been so long coming": "in no wise." "But He will reject me because I do not pray aright": "in no wise." You cannot mention any shape or form of a fear which this does not slay upon the spot: "I will in no wise cast out." I say again, I wish I had an angel's tongue to put the liberality of this before you. The devil, I know, will be suggesting twenty reasons why you should not come; let this one reason why you should come be enough to answer all of his: that Jesus says, "I will in no wise cast out him that comes."
 

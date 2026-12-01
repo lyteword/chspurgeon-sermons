@@ -18,7 +18,7 @@ We are made partakers of Christ, beloved, when first of all by faith in him we p
 > Covered is my unrighteousness,  
 > From condemnation I am free.  
 
-that I am a partaker of the meritorious sacrifice of the great High Priest, who, having once offered one sacrifice for ever, now sits down, his work being done, at the right hand of God. What a privilege is this!
+That I am a partaker of the meritorious sacrifice of the great High Priest, who, having once offered one sacrifice for ever, now sits down, his work being done, at the right hand of God. What a privilege is this!
 
 Moreover, we are partakers of Christ, inasmuch as his righteousness also becomes ours by imputation. We are not only freed from sin through his atonement, but we are rendered acceptable to God through his obedience as our responsible surety. We are 'accepted in the beloved,' we are justified through his righteousness. God seeth not us marred in the likeness of the first Adam who sinned, but he seeth us in Christ, the second Adam, remade, redeemed, restored, arrayed in garments of glory and beauty, with the Savior's vesture on, as holy as the Holy One. He seeth 'no sin in Jacob nor iniquity in Israel.' When Jacob learns to trust in the Messiah, and Israel hides behind his representative, the Lord our Righteousness, Jacob ceases to wrestle, for he prevails, and Israel stands in honor, for he is a prince with God. Blessed, thrice blessed, are they who are partakers of Christ in his righteousness.
 

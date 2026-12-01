@@ -63,7 +63,7 @@ For, oh, if we lose Him, we have lost all, even if all else remained. But if all
 > The dearest idol I have known,  
 > Whatever that idol be,  
 
-though it is a golden idol, though it be myself, whatever that idol is:
+Though it is a golden idol, though it be myself, whatever that idol is:
 
 > Help me to tear it from its throne,  
 > And worship only You.  

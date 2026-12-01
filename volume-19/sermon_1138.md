@@ -9,7 +9,7 @@ It is a notion of the Rabbis that this Psalm was sung by Adam in Paradise. There
 > Almighty, shine this universal frame.  
 > Thus wondrous fair, Yourself how wondrous then!  
 
-he might with equal fitness have made him say, "It is a good thing to give thanks unto the Lord, and to sing praises unto Your name, O Most High: to show forth Your loving kindness in the morning, and Your faithfulness every night; for You, Lord, have made me glad through Your work: I will triumph in the works of Your hands."
+He might with equal fitness have made him say, "It is a good thing to give thanks unto the Lord, and to sing praises unto Your name, O Most High: to show forth Your loving kindness in the morning, and Your faithfulness every night; for You, Lord, have made me glad through Your work: I will triumph in the works of Your hands."
 
 The Jews have, for a long while, used this Psalm in the synagogue worship on their Sabbath and very suitable it is for our Sunday, not so much in appearance, for there is little or no allusion to any Sabbatic rest in it, but because on that day, above all others, our thoughts should be lifted up from all earthly things to God Himself. The Psalm tunes the mind to adoration and so prepares it for Sunday worship. It supplies us with a noble subject for meditation, the Lord, the Lord alone, lifting us up even above His works into a contemplation of Himself and His mercies toward us. Oh, that always on Sunday, when we come together, we might assemble in the spirit of praise, feeling that it is good to give thanks unto the name of the Most High, and would God that always when we were assembled we could say, "You, Lord, have made me glad through Your work: I will triumph in the works of Your hands."
 
@@ -88,7 +88,7 @@ Many other people's lives would be quite as wonderful as his if they could be wr
 > Jesus sought you when a stranger  
 > Wandering from the fold of God,  
 
-how His Grace brought you to Himself and so into eternal life. And then, Brethren, sing of the loving kindness of God to yourselves since your new birth. Remember the mercies of God! Do not bury them in the grave of ingratitude. Let them glisten in the light of gratitude! I am sure that you will find this a blessed morning portion, it will sweeten all the day.
+How His Grace brought you to Himself and so into eternal life. And then, Brethren, sing of the loving kindness of God to yourselves since your new birth. Remember the mercies of God! Do not bury them in the grave of ingratitude. Let them glisten in the light of gratitude! I am sure that you will find this a blessed morning portion, it will sweeten all the day.
 
 The Psalmist would have you begin the day with it, because you will need all the day to complete it! Indeed, you will need all the days of life and all eternity! And I am half of Addison's mind, though the expression is somewhat hyperbolical:
 
@@ -125,7 +125,7 @@ I believe there is nothing more stilted or untruthful, as a general rule, than a
 > a yellow primrose is to him,  
 > And it is nothing more,  
 
-so we, for lack of thought, let great mercies go by us. They are trivial to us, and nothing more. Oh, let us change our ways and think more of what God has done, and then we shall utter a song concerning His faithfulness every night!
+So we, for lack of thought, let great mercies go by us. They are trivial to us, and nothing more. Oh, let us change our ways and think more of what God has done, and then we shall utter a song concerning His faithfulness every night!
 
 Do you notice, in the text, that word, "every." It does not say, "to show forth His loving kindness every morning," though it means that. But concerning the nights it is very distinct. "And His faithfulness every night." It is a cold night. Did He not promise winter? And now it has come, the cold only proves His faithfulness. It is a dark night, but then it is a part of His Covenant that there should be nights as well as days. Supposing that there were no nights and no winters, where were the Covenant which God made with the earth? But every change of temperature in the beautiful changes of the year, and every variation of light and shade only illustrate the faithfulness of God!
 

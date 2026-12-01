@@ -85,7 +85,7 @@ We have heard complaints sometimes made of our theology, that there is too much 
 > His dying crimson, like a robe,  
 > Spreads over His body on the Tree,  
 
-in the presence of that blood-red mantle, we have felt the next lines to be no imagination, but a sober fact:
+In the presence of that blood-red mantle, we have felt the next lines to be no imagination, but a sober fact:
 
 > Then am I dead to all the globe,  
 > And all the globe is dead to me.  

@@ -91,7 +91,7 @@ If he feels that our destruction can be more readily achieved by sweets than by 
 > More the treacherous calm I dread  
 > Than tempests rolling overhead,  
 
-said Toplady. And much in the same spirit said a Puritan Divine of old, "There is no temptation so hard to bear as not being tempted at all."
+Said Toplady. And much in the same spirit said a Puritan Divine of old, "There is no temptation so hard to bear as not being tempted at all."
 
 Indeed, it is a stern temptation to be left at ease. When we think we have no occasion for our sword we begin to unbuckle it from our side. We strip off our armor piece by piece and then it is that we become most exposed to the attack of our enemies. Satan will be glad enough, no doubt, to see your faith weakened, but his aim is to destroy that faith so that you may not believe in God to the saving of your soul. He will be pleased enough if he can throw mire into the eyes of your hope so that you can no more look to the goodly land that is beyond Jordan. But he will never be satisfied till he puts those eyes out altogether and sends you, like Samson, to grind at the mill.
 

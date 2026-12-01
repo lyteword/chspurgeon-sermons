@@ -70,7 +70,7 @@ I pause once more; for I hear some timid soul say: "But, sir, I am afraid I am n
 > Nothing in my hands I bring,  
 > Simply to the cross I cling.  
 
-you may be as sure you are God's elect as you are sure of your own existence; for this is the infallible proof of election: a sense of need and a thirst after Christ.
+You may be as sure you are God's elect as you are sure of your own existence; for this is the infallible proof of election: a sense of need and a thirst after Christ.
 
 And now I have just to conclude by noticing the blessed effects of the Saviour's death. On this I shall be very brief.
 

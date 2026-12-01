@@ -114,7 +114,7 @@ We cannot sing of ourselves. We must sing of the finished work of a precious Sav
 > Jesus, Your blood and righteousness  
 > My beauty are, my glorious dress  
 
-and that verse was sung slowly and solemnly:
+And that verse was sung slowly and solemnly:
 
 > When from the dust of death I rise,  
 > To take my mansion in the skies,  

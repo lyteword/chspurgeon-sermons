@@ -45,7 +45,7 @@ But chiefly we should understand this to refer to justification. "They shall wal
 > A matchless robe which far exceeds  
 > What earthly princes wear;  
 
-that they have been washed and make whiter than snow, and purified and made more cleanly than wool.
+That they have been washed and make whiter than snow, and purified and made more cleanly than wool.
 
 Again, it refers to joy and gladness: for white robes were holiday dresses among the Jews. They that have not defiled their garments, shall have their faces always bright; they shall understand what Solomon meant when he said, "Go thy way, eat thy bread with joy, and drink thy wine with a merry heart. Let thy garments be always white, for God hath accepted thy works." He who is accepted of God shall wear white garments, being received by the Father, garments of joy and gladness. Whence so many doubts, so much distress, and misery, and mourning? It is because the church has defiled her garments; they do not here below walk in white, because they are not worthy.
 

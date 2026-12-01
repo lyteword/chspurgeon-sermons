@@ -82,7 +82,7 @@ He has gotten Himself away into His chamber, to see what you will do when He has
 > Now will I tear it from its throne,  
 > And worship only You,  
 
-you shall soon have back your Master, and with Him all the dews of His Spirit; and your soul shall blossom again, and the fruits of joy and holiness shall be brought forth. Need I argue longer? Is not every Christian ready to take up the sacrificial knife and slay his transgressions?
+You shall soon have back your Master, and with Him all the dews of His Spirit; and your soul shall blossom again, and the fruits of joy and holiness shall be brought forth. Need I argue longer? Is not every Christian ready to take up the sacrificial knife and slay his transgressions?
 
 Secondly, let me remind you that the text is a very thorough going one. "Take the prophets of Baal; let not one of them escape." Let me give some arguments for this thoroughness. I fear there is good need why I should argue for the thoroughness of the slaughter of sin because human nature makes desperate attempts to rescue at least one sin. It would save a few of the better sort. I have heard men very eloquent against drunkenness, very, and I would not have them less so. But they have not had a word to say against Sabbath-breaking, or against unbelief, hardness of heart, pride, or self-righteousness. They would kill the adder and spare the viper!
 

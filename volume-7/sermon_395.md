@@ -28,7 +28,7 @@ You will now observe that there is a most precious doctrine unfolded in this tit
 > Jesus, thy perfect righteousness  
 > My beauty is, my glorious dress;  
 
-and we will day when all things shall be tried by fire, for we feel confident that
+And we will day when all things shall be tried by fire, for we feel confident that
 
 > Bold shall we stand in that great day,  
 > For who aught to our charge shall lay,  

@@ -66,7 +66,7 @@ We shall begin chiding ourselves and saying, "Why haven't we done more for His d
 > We know the arm on which we lean,  
 > The name in which we trust,  
 
-and we will bless that name! I am sure if we were to live in recollection of our conversion, we should have our zeal kindled for the conversion of others. Ah, you get altogether away from your first standing-point, some of you! You used to be willing to run anywhere to talk of Jesus and if you had half a hope of impressing anyone, you had no fear about speaking of Him.
+And we will bless that name! I am sure if we were to live in recollection of our conversion, we should have our zeal kindled for the conversion of others. Ah, you get altogether away from your first standing-point, some of you! You used to be willing to run anywhere to talk of Jesus and if you had half a hope of impressing anyone, you had no fear about speaking of Him.
 
 Now, perhaps, you have become so familiar with the Gospel that, though it ought to have more charms, through the hardness of your heart it has fewer charms with you than it had. Oh, be ashamed and be confounded about it! And get back, get back, to your first love and you will feel the first zeal come again! I sometimes wonder what old churches would do if it were not for new converts. The new converts put fresh blood into the veins of the Church. The Church would die of sheer imbecility were it not that great sinners come in with their great love! They do what Simon would not do, they not only wash the Savior's feet and perform the common acts of piety, but they begin to anoint His head with an extraordinary zeal. And they set the Church an example of doing great things, and in this way keep us somewhat alive.
 

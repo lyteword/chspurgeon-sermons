@@ -77,7 +77,7 @@ We have up to now taken every word, but we must now take the next two or three. 
 > When God's right arm is bared for war,  
 > And thunder clouds His stormy cry,  
 
-even then, when He smites with His fist, His people shall be well protected within the palms of His hands.
+Even then, when He smites with His fist, His people shall be well protected within the palms of His hands.
 
 The most tender part shall be made the place of the inscription, that to which He is most likely to look. That which His fingers of wisdom enclose, that by which He works His mighty wonders shall be the unceasing remembrance, pledging Him never to forget His chosen. Do notice, it does not say, "I have inscribed you upon the palm of one hand," but "I have inscribed you upon the palms of My hands." There are two memorials. His saints shall never be forgotten, for the inscription is put there upon the palm of this hand, the right hand of blessing, and upon the palm of that hand, the left hand of justice. I see Him with His right hand beckon me, "Come you blessed," and He sees me in His hand.
 

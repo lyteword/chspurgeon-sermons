@@ -1,7 +1,7 @@
 # Sermon 1489 | The Plague of the Heart
 
 > Whatever prayer and supplication is made by anyone, or by all Your people Israel, which shall know every man the plague of his own heart, and spread forth his hands toward this house: then hear in Heaven, Your dwelling place, and pardon, and do, and give to every man according to his ways, whose heart You know; (for You, even You only, know the hearts of all the children of men) that they may fear You all the days that they live in the land which You gave unto our fathers.  
-> 1Kings 8:38-40  
+> 1 Kings 8:38-40  
 
 (When the regular congregation unanimously left their seats to be occupied by strangers, who crowded the building to its utmost capacity).
 
@@ -13,16 +13,17 @@ The people especially looked toward the Temple in prayer in times of national ca
 
 That is my subject tonight. The Lord will hear whatever prayer and supplication is made by any man in reference to his own personal affliction if his heart is turned towards God's own temple. But what is that temple? And where is it? There are now no material temples beneath the whole Heaven unless the bodies of Believers may be so called, and no one thinks of looking to them. No, "The Most High dwells not in temples made with hands." No one place is more sacred than another:
 
-"Where'er we seek Him, He is found, And every place is hallowed ground."
+> Where'er we seek Him, He is found,  
+> And every place is hallowed ground.  
 
 There remains one Temple, however, and that is the body of the Lord Jesus Christ. He is Temple, Altar and Sacrifice! And if you would look the right way in prayer and if you desire your prayers to be answered, you must look to Him by the eye of faith.
 
 Look! There He sits at the right hand of God! Having finished the one Sacrifice and made Atonement for sin forever, there He sits; Priest, Altar, Offering, Temple, and every true supplicant must enter into the holiest by His blood, "by a new and living way, which He has consecrated for us, through the veil, that is to say, His flesh." Whoever beneath the wide heavens is conscious of the plague of his own heart or has anything that plagues him or anything that troubles him, he may turn his eyes towards Christ, the true Temple, with a certainty that God will hear his prayer and answer his request and send him deliverance. "We have an Altar," and that Altar is our Lord's own blessed Person! We have but one and we tremble for those who set up another, and to that One we look with confident hope, being assured that the Sacrifice once offered there has made our peace with God and procured acceptance for our supplications;
 
-> We build no altar; You have died   
-> We deck no priestly shrine.   
-> What need have we of creature-aid?   
-> The power to save is Thine.   
+> We build no altar; You have died  
+> We deck no priestly shrine.  
+> What need have we of creature-aid?  
+> The power to save is Thine.  
 
 But now I must come nearer to the point in hand. The text speaks of "every man which shall know the plague of his own heart." I am going to talk to you about that knowledge and the plague with which it deals. These are home affairs that we shall speak of tonight; not matters beyond our line and unpractical, but our own personal concerns. "Every man the plague of his own heart." A great many men think they know the plague of other people's hearts and there is a great deal of talk in the world about this family, that person and the other. I pray you let the scandals of the hour alone and think of your own evils. This night let each man consider his own home affairs and not other people's business. He would be a bad farmer who plowed other people's lands and left his own untilled. He would be a poor gardener who used his hoe on other men's weeds and not on his own.
 
@@ -34,8 +35,18 @@ Now, a diseased heart is something terrible. Often we see it reported that a man
 
 Nothing can be right with the immortal nature till the heart is cured of the plague which came upon it through the Fall. The worst point about the plague of the heart is the fact that if it is not removed, it will ultimately bring death upon the soul. Plague in the heart is mortal and I would be much surprised if I have not in this great congregation some who have a present pain, a present disease of the heart and who will; unless God, in His Grace, leads them to adopt the cure we shall set before them tonight; perish through this deadly plague! O that while I am speaking to you, the Holy Spirit may lead many a sin-sick soul to breathe out some such desire as that expressed by John Newton when he wrote;
 
-> Physician of my sin-sick soul, To You I bring my case.   
-> My raging malady control, And heal me by Your Grace. Pity the anguish I endure, See how I mourn and pine! For never can I hope a cure From any hand but Thine. Lord, I am sick, regard my cry, And set my spirit free! Say, can You let a sinner die, Who longs to live for Thee?   
+> Physician of my sin-sick soul,  
+> To You I bring my case.  
+> My raging malady control,  
+> And heal me by Your Grace.  
+> Pity the anguish I endure,  
+> See how I mourn and pine!  
+> For never can I hope a cure  
+> From any hand but Thine.  
+> Lord, I am sick, regard my cry,  
+> And set my spirit free!  
+> Say, can You let a sinner die,  
+> Who longs to live for Thee?  
 
 To come to close quarters. Our first point will be forms of this plague. The next will be mode of treatment and the third will be, help to be expected.
 
@@ -71,7 +82,12 @@ Scores of people would like us to be just as delicate as that upon the subject o
 
 Do you call yourself a Christian and are you afraid to die? Oh, if God had made you such a man as you ought to be, you would not dread to die, for death is a mere undressing to the true Believer; an undressing which leads to his being arrayed in Glory! Death to the saint is the gate of endless joy and shall he dread to enter there? To such as are in Christ who have looked to the one Temple, to the one Sacrifice, to the one Priest, to the one Altar, the fear of death is gone! Within them God has worked such a work and for them Christ has prepared such a Heaven that without apprehension they may look through the gates of pearl and often clap their hands for very joy as they sing:
 
-"See that Glory how resplendent! Brighter far than fancy paints! There in majesty transcendent, Jesus reigns, the King of saints! Spread my wings, my soul, and fly Straight to yonder world of joy!"
+> See that Glory how resplendent!  
+> Brighter far than fancy paints!  
+> There in majesty transcendent,  
+> Jesus reigns, the King of saints!  
+> Spread my wings, my soul, and fly  
+> Straight to yonder world of joy!  
 
 So elevated is the joyous experience of the true Believer that death to him would be unmingled gain! He knows it to be so and, therefore, at times he is even in haste to be gone! Have I, in any of these descriptions, picked you out, tonight, my dear Friend? Have you a heart-plague like any of these? Or is it some other form of the great spiritual pestilence? I cannot tarry to describe it, for now I want to speak upon the mode of treatment. May the Holy Spirit help you to feel the plague and accept the remedy upon the spot!
 
@@ -79,9 +95,7 @@ You desire to get rid of this heart-plague; effectually rid of it; let us consid
 
 I do not think it needs a prophet to foretell that this tradesman will soon be in his creditors' hands with very small assets. By such avoidance of knowing his position, he will be ruined as sure as doomsday. And whenever a man dares not look into the state of his soul and dreads a half-an-hour alone, he may conclude that there is something rotten in the state of Denmark; something far, far gone with regard to his soul's estate. He need not question that, I think. But let us not be so unwise, for the first mode of treatment we prescribe tonight, in order to the remedy, is that every man should know the plague of his own heart, that is to say, he should endeavor to get a true and accurate knowledge of his spiritual condition as in the sight of God.
 
-What is this sin that troubles you? Honestly look at it. What is this fear that haunts you? Do you know what it is? I would advise you to write it down and see it in black and white. What is this tendency to sin that enslaves you? What is this wretched indecision? Get a diagnosis of the disease and be sure it is a correct one. Look your own case through and through. It very much helps towards salvation when a man knows something of his need of it, and he will be very much
-
-helped to a sense of his need if he will impartially examine his own state. If I might ask such a thing; I fear it would not be granted, but I am sure good would come of it if I could get it; I ask that every person, tonight, on his going home, would sit down in his chamber, look into the state of his heart before God and then write on a piece of paper one of two words;"saved," or, "lost."
+What is this sin that troubles you? Honestly look at it. What is this fear that haunts you? Do you know what it is? I would advise you to write it down and see it in black and white. What is this tendency to sin that enslaves you? What is this wretched indecision? Get a diagnosis of the disease and be sure it is a correct one. Look your own case through and through. It very much helps towards salvation when a man knows something of his need of it, and he will be very much helped to a sense of his need if he will impartially examine his own state. If I might ask such a thing; I fear it would not be granted, but I am sure good would come of it if I could get it; I ask that every person, tonight, on his going home, would sit down in his chamber, look into the state of his heart before God and then write on a piece of paper one of two words: "saved," or, "lost."
 
 My Friend, do not write that word, "saved," unless you can honestly and sincerely say, "I have looked to the Savior and He has saved me." But suppose you are forced, in honesty to your conscience, to write down the word, "lost," as your true description? It will be both wise and useful to do so. I have known this to be done in cases in which, before the morning light, that piece of paper has been burned and another word has been written in its place, even the bright consoling word, "Saved!" Only foolish people object to enquiry as to their state; do not be one of them. Write down the condition of your soul! Take stock and make sure. Write down, "impenitent," if you are so! Put it before you in black and white. Write, "unbelieving," if you are so. It cannot hurt you to know the truth, and it may be of lasting benefit to you. We prescribe that to begin with.
 
@@ -111,17 +125,18 @@ A limping reconciliation is half a feud. But when God forgives, He means it, and
 
 The accuser of the Brethren, being expert at the business, soon supplied him with a further length of charges till there seemed to be no end to it. Martin waited till no more were forthcoming and then he cried, "Have you any more?" "Were not these enough?" "Yes, that they are. But," said Martin Luther, "write at the bottom of the whole account, 'The blood of Jesus Christ cleanses us from all sin!'" Brothers and Sisters, this was a receipt in full, stamped in such a manner that even Satan could not question the correctness of it! However many or however few; all our sins are gone when the atoning blood comes in!
 
-I have an ugly thing in my study. It is a piece of iron with a sharp point to it at the top and the bottom is formed of a rounded piece of wood. It is not an ornamental object, especially as it holds impaled upon it a fine selection of bills which are inclined to go yellow and dusty. Bills are horrible things, but though I have a lot of them, they never horrify me in the least, for though they are very many and some of them are for large amounts, yet there is not one of them but what has Her Majesty's head in the corner with the name of the creditor to whom I have paid it. I have no fear of these records either day or night! In fact, it is a comfort to keep them, now that they are discharged! When I look at the old bills, I
+I have an ugly thing in my study. It is a piece of iron with a sharp point to it at the top and the bottom is formed of a rounded piece of wood. It is not an ornamental object, especially as it holds impaled upon it a fine selection of bills which are inclined to go yellow and dusty. Bills are horrible things, but though I have a lot of them, they never horrify me in the least, for though they are very many and some of them are for large amounts, yet there is not one of them but what has Her Majesty's head in the corner with the name of the creditor to whom I have paid it. I have no fear of these records either day or night! In fact, it is a comfort to keep them, now that they are discharged! When I look at the old bills, I think of my old sins, pierced through by my Lord and kept in my penitent memory as a witness to the value of His blood which has set me free from sin's tremendous debt!
 
-think of my old sins, pierced through by my Lord and kept in my penitent memory as a witness to the value of His blood which has set me free from sin's tremendous debt!
+Here is the receipt for them all: "The blood of Jesus Christ His Son cleanses us from all sin." Some of you, I dare say, can look, tonight, at many of your transgressions. Are the bills all receipted? Are your sins all blotted out? Then you can bless the name of the Lord that the plague of your heart is gone! You are not afraid to live or afraid to die, for perfect pardon, irreversible pardon, pardon which makes a sweep of all transgression and sinks it as in a bottomless sea, from which it never can be washed up forever; pardon, perfect pardon is yours in Christ Jesus! How sweetly this now rings out! Is there any music of silver bell that can equal it? Pardon! Pardon!
 
-Here is the receipt for them all;"The blood of Jesus Christ His Son cleanses us from all sin." Some of you, I dare say, can look, tonight, at many of your transgressions. Are the bills all receipted? Are your sins all blotted out? Then you can bless the name of the Lord that the plague of your heart is gone! You are not afraid to live or afraid to die, for perfect pardon, irreversible pardon, pardon which makes a sweep of all transgression and sinks it as in a bottomless sea, from which it never can be washed up forever; pardon, perfect pardon is yours in Christ Jesus! How sweetly this now rings out! Is there any music of silver bell that can equal it? Pardon! Pardon!
-
-"Earth has a joy unknown in Heaven! The new-born peace of sins forgiven! Tears of such pure and deep delight, You angels! Never dimmed your sight."
+> Earth has a joy unknown in Heaven!  
+> The new-born peace of sins forgiven!  
+> Tears of such pure and deep delight,  
+> You angels! Never dimmed your sight.  
 
 The freeness, fullness, perpetuity and completeness of pardon is its greatest joy! Our Lord does nothing by halves, but plunges the whole of our guilt into the sea of His own blood where it is drowned forever and, being justified by faith, from now on we have peace with God through Jesus Christ our Lord. That is the first help we will mention and who shall say that it is not a grand one?
 
-Did you notice in my text two little words, which follows pardon,"and do?" Now, when the Lord forgives a man's sins, He then begins to do for him many wonderful things. For instance, that hardness of the heart He melts down; that uneasiness He quiets; that tendency to sin He destroys by imparting a new tendency; a tendency to holiness. The Lord can make the old sinner to become a baby in Grace so that he shall be just as if he were born again; no, he shall be born again! An old man who had lived a vicious life, sat down in his cottage a sad remnant of humanity, a worn-out waster of life, and when his little grandchild came with curly locks and clambered up his knee, he patted his cheeks, and murmured to himself, "O God, if I could be a little child again and begin anew!"
+Did you notice in my text two little words, which follows pardon, "and do?" Now, when the Lord forgives a man's sins, He then begins to do for him many wonderful things. For instance, that hardness of the heart He melts down; that uneasiness He quiets; that tendency to sin He destroys by imparting a new tendency; a tendency to holiness. The Lord can make the old sinner to become a baby in Grace so that he shall be just as if he were born again; no, he shall be born again! An old man who had lived a vicious life, sat down in his cottage a sad remnant of humanity, a worn-out waster of life, and when his little grandchild came with curly locks and clambered up his knee, he patted his cheeks, and murmured to himself, "O God, if I could be a little child again and begin anew!"
 
 That wish of many shall be fulfilled to all who look to Jesus! "Except you be converted and become as little children, you shall in no wise enter into the kingdom of Heaven." "You must be born again." The mercy is that you may be born again! New life shall enter old hearts, or old hearts shall be made new and filled with eternal life which forever has the dew of its youth! Turning your eyes to the great Sacrifice, Altar, Temple, Priest, even Jesus Christ, and crying to Him the prayer of faith, His Spirit will come upon you and, working miracles upon you, will make you a new creature in Christ Jesus! Old things shall pass away and all things shall become new.
 

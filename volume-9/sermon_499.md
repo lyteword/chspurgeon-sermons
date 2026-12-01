@@ -30,7 +30,7 @@ Just let me picture it. I have caught the idea from Mr. Bonar, though I fear I c
 > These are thy glorious works, Parent of good,  
 > Almighty,  
 
-but the slime of the serpent is on them all:
+But the slime of the serpent is on them all:
 
 > Keep me, O, keep me King of kings,  
 > Beneath the shadow of thy wings.  

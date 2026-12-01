@@ -63,14 +63,14 @@ We have, in our time, heard great talk about discovering pure, unsophisticated t
 > The poor Indian, whose untutored mind  
 > Sees God in clouds, and hears Him in the wind,  
 
-but they have found him cunning as a fox and cruel as a wolf. Though Pope tells us that the true God is:
+But they have found him cunning as a fox and cruel as a wolf. Though Pope tells us that the true God is:
 
 > Father all in every age,  
 > In every clime adored,  
 > By saint, by savage, and by sage,  
 > Jehovah, Jove, or Lord,  
 
-yet we find neither sages nor savages so worshipping unless the gospel has instructed them! No, the savage nations have been found so morally sick that their customs have shocked humanity and men have turned from them with horror! Alas, poor human nature, even apart from the many evil inventions of civilization, your disease is terrible!
+Yet we find neither sages nor savages so worshipping unless the gospel has instructed them! No, the savage nations have been found so morally sick that their customs have shocked humanity and men have turned from them with horror! Alas, poor human nature, even apart from the many evil inventions of civilization, your disease is terrible!
 
 Neither have nations been delivered from the dread malady of sin by refinement and culture. They tell us a great deal about the wonderful perfection of the ancient Greeks and, certainly, they did understand how to draw the human form. And for delineating physical grace and beauty, we cannot rival their sculptors. But when we come to look at the Greek moral form, how graceless and uncomely! The ordinary morals of a Greek were too horrible to be described. When Paul felt it absolutely necessary to speak of them, he was obliged to write that terrible first chapter of Romans, which no man can read without a blush, or close without a sigh that such an indictment was so sadly just.
 

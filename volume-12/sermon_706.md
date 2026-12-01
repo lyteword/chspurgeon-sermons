@@ -95,7 +95,7 @@ Hasn't Christ done much for you? Do you profess to have been bought with His blo
 > I love my God with zeal so great  
 > That I could give Him all  
 
-and are you doing nothing? Some of you drink in the Doctrines of Grace, but if they are, indeed, true to you, show the Grace of the doctrines by spending and being spent in the Master's cause! These, then, are the needs of harvest.
+And are you doing nothing? Some of you drink in the Doctrines of Grace, but if they are, indeed, true to you, show the Grace of the doctrines by spending and being spent in the Master's cause! These, then, are the needs of harvest.
 
 And now, lastly, the fears of harvest. The farmer sometimes fears that through lack of laborers he may be obliged to leave the wheat out in the field till it is considerably damaged. After a certain time the wheat spears out and there is a loss sustained. Birds, also, will feast upon it, and the farmer's gains are going. My dear friends and fellow reapers, this great city is the field that is white for the harvest! And every hour in which men are not saved there are capabilities of usefulness that are falling out and Satan is running away with opportunities for good!
 
