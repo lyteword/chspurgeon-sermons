@@ -94,7 +94,7 @@ Oh, dear Friends, there are many trials we talk about, and think we could bear! 
 > The flag that braved a thousand years  
 > The battle and the breeze,  
 
-but the battle and the breeze are very different things from what the song would make them out to be, and we had better, I think, while we are free from the trial, unanimously pray this prayer: "Lead us not into temptation."
+But the battle and the breeze are very different things from what the song would make them out to be, and we had better, I think, while we are free from the trial, unanimously pray this prayer: "Lead us not into temptation."
 
 I want you to notice that word "us," for selfishness will dictate you to pray this prayer for yourselves. But we are more than two thousand strong, a great army for God united in Church fellowship. And you know there are many young added to the Church, though a large proportion of the aged also come, more, perhaps, than in any other congregation. Remember our young members, our young men and women, who are very greatly exposed. I charge you, elders of the Church. I charge you, seniors in the faith. I charge you, mothers in Israel, that you offer this prayer today and every day:
 
