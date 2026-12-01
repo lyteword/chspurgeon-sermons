@@ -80,7 +80,7 @@ Courage then, courage then, fellow Pilgrim! The road was not smoothed for Paul a
 > They wrestled hard as we do now  
 > With sins and doubts and fears,  
 
-but they have gained the victory at last, and even so shall we! So much then, for the cloak which was left at Troas with Carpus.
+But they have gained the victory at last, and even so shall we! So much then, for the cloak which was left at Troas with Carpus.
 
 We will look at his books. We do not know what the books were, and we can only form some guess as to what the parchments were. Paul had a few books which were left, perhaps wrapped up in the cloak, and Timothy was to be careful to bring them. Even an Apostle must read. Some of our very ultra-Calvinistic Brothers and Sisters think that a minister who reads books and studies his sermon must be a very deplorable specimen of a preacher. A man who comes up into the pulpit, professes to take his text on the spot and talks any quantity of nonsense is the idol of many.
 
