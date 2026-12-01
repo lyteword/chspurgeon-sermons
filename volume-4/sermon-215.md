@@ -49,7 +49,7 @@ Many people want to know their election before they look to Christ. Beloved you 
 > Nothing in my hands I bring,  
 > Simply to thy cross I cling,  
 
-and you shall know your election. The assurance of the Holy Spirit shall be given to you, so that you shall be able to say, "I know whom I have believed, and I am persuaded that he is able to keep that which I have committed to him." Now do notice this. Christ was at the everlasting council: he can tell you whether you were chosen or not, but you cannot find that out anyhow else. You go and put your trust in him, and I know what the answer will be. His answer will be: "I have loved thee with an everlasting love, therefore in lovingkindness have I drawn thee." There will be no doubt about his having chosen you, when you shall feel no doubt about having chosen him.
+And you shall know your election. The assurance of the Holy Spirit shall be given to you, so that you shall be able to say, "I know whom I have believed, and I am persuaded that he is able to keep that which I have committed to him." Now do notice this. Christ was at the everlasting council: he can tell you whether you were chosen or not, but you cannot find that out anyhow else. You go and put your trust in him, and I know what the answer will be. His answer will be: "I have loved thee with an everlasting love, therefore in lovingkindness have I drawn thee." There will be no doubt about his having chosen you, when you shall feel no doubt about having chosen him.
 
 So much for the second point. Christ is the Counsellor. He is the angel of the council, because he tells out God's secrets to us. "The secret of the Lord is with them that fear him, and he will show them his covenant."
 
