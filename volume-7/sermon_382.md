@@ -38,7 +38,7 @@ And, I take it, when you wrote out the list, the infant child had a place as wel
 > While like a penitent I stand,  
 > And there confess my sin,  
 
-you need not be afraid but that among the blood-bought you shall share your lot! "Ah, my Soul, will you be there?" Pass the question now through this vast throng, and let each soul put itself into the balances with this as the test-weight: "What do you think of Christ? Is He your only help? Do you find cleansing in His blood, healing in His wounds, life in His death, Heaven in His pains?" If so, you shall be found when the Lord registers the people, and of you it shall be said, "That man was born there."
+You need not be afraid but that among the blood-bought you shall share your lot! "Ah, my Soul, will you be there?" Pass the question now through this vast throng, and let each soul put itself into the balances with this as the test-weight: "What do you think of Christ? Is He your only help? Do you find cleansing in His blood, healing in His wounds, life in His death, Heaven in His pains?" If so, you shall be found when the Lord registers the people, and of you it shall be said, "That man was born there."
 
 I shall now turn your attention to the next point of the subject, briefly. Who is to make out the census paper?
 
