@@ -38,7 +38,7 @@ However, the religion of Jesus teaches me that I am always to worship. Family pr
 > Wherever I seek Him He is found,  
 > And every place is hallowed ground,  
 
-that the Lord will bless and accept me and press me to His heart as His own dear child wherever I am, for in my Father's house are many mansions and God's grace is not here or there, but everywhere that the true heart seeks it. I need you all to feel this because somehow or other the Church does not appear to have learned it.
+That the Lord will bless and accept me and press me to His heart as His own dear child wherever I am, for in my Father's house are many mansions and God's grace is not here or there, but everywhere that the true heart seeks it. I need you all to feel this because somehow or other the Church does not appear to have learned it.
 
 God was with the Covenanters amidst their glens as gloriously as ever He manifested Himself in cathedrals! God has been as earnestly sought and as verily found in humble cottages where two or three have met to pray as ever He has been in the largest tabernacle! The sailor's service read on the sea has been as acceptable to God as worship on land and the gatherings of humble Romans in the catacombs, or of the hunted fathers in the secluded dells of our counties were as much the gatherings of the true church of God as any well-appointed assemblies can be in these peaceable times!
 
