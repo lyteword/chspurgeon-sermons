@@ -3,39 +3,36 @@
 > Verily, verily, I say unto you, that you shall weep and lament, but the world shall rejoice: and you shall be sorrowful, but your sorrow shall be turned into joy. A woman, when she is in travail, has sorrow, because her hour is come: but as soon as she is delivered of the child, she remembers no more the anguish, for joy that a man is born into the world. And you now, therefore, have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man will take from you.  
 > John 16:20-22  
 
-We were singing, just now a hymn in which the first verse started a difficult question: "'It is finished.' Shall we raise
+We were singing, just now a hymn in which the first verse started a difficult question:
 
-Songs of sorrow, or of praise?
+> 'It is finished.' Shall we raise  
+> Songs of sorrow, or of praise?  
+> Mourn to see the Savior die,  
+> Or proclaim His victory?  
 
-Mourn to see the Savior die,
+The case is very well argued in the second and third verses:
 
-Or proclaim His victory?" The case is very well argued in the second and third verses: "If of Calvary we tell,
+> If of Calvary we tell,  
+> How can songs of triumph swell?  
+> If of man redeemed from woe,  
+> How shall notes of mourning flow?  
+> Ours the guilt which pierced His side,  
+> Ours the sin for which He died;  
+> But the blood which flowed that day  
+> Washed our sin and guilt away.  
 
-How can songs of triumph swell?
+The conclusion at which we arrived in the concluding verse seems to me to be the right one:
 
-If of man redeemed from woe,
+> Lamb of God! Your death has given  
+> Pardon, peace and hope of heaven:  
+> 'It is finished.' Let us raise  
+> Songs of thankfulness and praise!  
 
-How shall notes of mourning flow?
-
-Ours the guilt which pierced His side,
-
-Ours the sin for which He died;
-
-But the blood which flowed that day
-
-Washed our sin and guilt away." The conclusion at which we arrived in the concluding verse seems to me to be the right one: "Lamb of God! Your death has given
-
-Pardon, peace and hope of heaven:
-
-'It is finished.'Let us raise
-
-Songs of thankfulness and praise!" The chief thought connected with the Redeemer's death should be that of grateful praise! That our Lord Jesus Christ died upon the cross is a very natural cause for sorrow and well may they who pierced Him, and we are all among the number, look unto Him and mourn for their sin and be in bitterness for Him as one that is in bitterness for his firstborn.
+The chief thought connected with the Redeemer's death should be that of grateful praise! That our Lord Jesus Christ died upon the cross is a very natural cause for sorrow and well may they who pierced Him, and we are all among the number, look unto Him and mourn for their sin and be in bitterness for Him as one that is in bitterness for his firstborn.
 
 Before we know that we are pardoned, our grief may well be exceedingly heavy, for till sin is put away we stand guilty of the Savior's blood! While our souls are only conscious of our guilty share in the Redeemer's blood, we may well stand aghast at the sight of the accursed tree, but the case is altered when, by faith, we discern the glorious fruit of our Lord's sufferings and know that on the cross He saved us and triumphed in the deed. The feeling of sorrow at the sight of the crucified Savior is one to be cultivated up to a certain point, especially if we take care to avoid mere sentiment and turn our grief into repentance, then it is "godly sorrow" which works after a godly sort, and it is likely to create in us an intense horror of sin and a strong determination to purge ourselves from all fellowship with the works of darkness.
 
-We do not, therefore, condemn those who frequently preach upon the sufferings of our Lord with the view of exciting emotions of grief in the hearts of their hearers, for such emotions have a softening and sanctifying influence if attended by faith and directed by sound wisdom. There is, however, a middle path in everything, and this needs to be followed, for we believe that such preaching may be carried too far. It is most remarkable and instructive that the
-
-Apostles do not appear in their sermons or Epistles to have spoken of the death of our Lord with any kind of regret. The Gospels mention their distress during the actual occurrence of the Crucifixion, but after the resurrection and especially after Pentecost, we hear of no such grief. If I confine myself to the sayings and writings of the apostles, I can scarcely find a passage from which I could preach a sermon upon sorrow on account of the death of Jesus.
+We do not, therefore, condemn those who frequently preach upon the sufferings of our Lord with the view of exciting emotions of grief in the hearts of their hearers, for such emotions have a softening and sanctifying influence if attended by faith and directed by sound wisdom. There is, however, a middle path in everything, and this needs to be followed, for we believe that such preaching may be carried too far. It is most remarkable and instructive that the apostles do not appear in their sermons or Epistles to have spoken of the death of our Lord with any kind of regret. The Gospels mention their distress during the actual occurrence of the Crucifixion, but after the resurrection and especially after Pentecost, we hear of no such grief. If I confine myself to the sayings and writings of the apostles, I can scarcely find a passage from which I could preach a sermon upon sorrow on account of the death of Jesus.
 
 On the contrary, there are many expressions which treat of the Crucifixion in the spirit of exulting joy. Remember the well-known exclamation of Paul: "God forbid that I should glory, save in the cross of our Lord Jesus Christ." He had, no doubt, as vivid an idea of the agonies of our Lord as any of us have ever attained and yet, instead of saying, "God forbid that I should cease to weep at the sight of my crucified Master," he declares that he glories in His cross. The death of Jesus was to him a thing to rejoice in and even to glory in! He kept no black fasts to commemorate the world's redemption! Note well the exalted key in which he speaks of our Lord's death in the Epistle to the Colossians: "Blotting out the handwriting of ordinances that was against us, which was contrary to us, and took it out of the way, nailing it to His cross; and having spoiled principalities and powers, He made a show of them openly, triumphing over them in it."
 
@@ -91,7 +88,12 @@ And there is this to add to it, that the grand end which His death was meant to 
 
 A second purpose was the salvation of His chosen and that salvation is secured. When He died and rose again the salvation of all that were in Him was placed beyond all hazard. He has redeemed us unto God by His blood by an effectual redemption. None shall be enslaved who were by Him redeemed; none shall be left in sin or cast into hell whose names are engraved on the palms of His hands. He has gone into glory, carrying their names upon His heart and He stands pleading there for them and, therefore, He is able to save them to the uttermost. "I will," He says, "that they whom You have given Me be with Me where I am, that they may behold My glory," and that effectual plea secures their being with Him and like He when the end shall be.
 
-The grand objective, however, of His death was the glory of God and, truly, God is glorified in the death of His Son beyond anything that was known before or since! Here the very heart of God is laid open to the inspection of all believing eyes. His justice and His love, His stern severity which will not pass by sin without atonement and His boundless love that gives His best, His darling from His bosom, that He may bleed and die in our place: "Here depths of wisdom shine, Which angels cannot trace The highest rank of cherubim Still lost in wonder gaze."
+The grand objective, however, of His death was the glory of God and, truly, God is glorified in the death of His Son beyond anything that was known before or since! Here the very heart of God is laid open to the inspection of all believing eyes. His justice and His love, His stern severity which will not pass by sin without atonement and His boundless love that gives His best, His darling from His bosom, that He may bleed and die in our place:
+
+> Here depths of wisdom shine,  
+> Which angels cannot trace  
+> The highest rank of cherubim  
+> Still lost in wonder gaze.  
 
 Yes, O Christ of God, "it is finished." You have done all You intended to do! The whole of Your design is achieved, not one purpose has failed, nor even one part of it fallen through, and, therefore, shall we not rejoice? The child is born, shall we not be glad? The travail would have been a subject for great grief had the mother died, or had the child perished in the birth, but now that all is over and all is well, why should we remember any more the anguish?
 
@@ -105,7 +107,7 @@ Beloved, Pentecost comes to us because Jesus went away from us! The gifts of the
 
 His kingdoms, shapeless as it looks to carnal eyes, like a stone cut out of a mountain without hands, will, nevertheless, break all the kingdoms of this world to shivers in due time and fill the whole earth! His kingdom will grow and extend, till, from a handful of corn upon the top of the mountains its fruit shall so increase that it shall shake like Lebanon! It is a kingdom which shall comprehend all ranks and conditions of men, men of all colors, of all lands and nations, encircling all even as the ocean surrounds many lands. The unsuffering kingdom of the suffering shepherd, inaugurated by His death, established by His resurrection, extended by the Pentecostal descent of the Holy Spirit and secured by the eternal covenant is hastening on. Every winged hour brings it nearer to its perfect manifestation. Yes, the kingdom comes! The kingdom whose foundation was laid in the blood of its King at Calvary!
 
-Happy are they who are helping it on, for when the Lord shall be revealed, they, also, shall be manifested with Him. The Chief among 10,000 and the 10,000 who were with Him shall stand side by side in the day of victory, even as they stood side by side in the hour of strife. Then, indeed, our sorrow shall be turned into joy! There we must leave the subject, only noticing this one fact, that that joy is right hearty joy. "Your hearts shall rejoice," said the Savior. Ours is no superficial mirth, but heart-deep bliss! That joy is also abiding joy. "Your joy no man takes from you." No, nor devil, either! Nor time nor eternity can rob us of it. At the foot of the cross there wells up a flashing, sparkling fountain of joy which can never be dried up, but must flow on forever! In summer and in winter shall it be and none shall be able to keep us back from the living flood, but we shall drink to the full forever and ever!
+Happy are they who are helping it on, for when the Lord shall be revealed, they, also, shall be manifested with Him. The Chief among ten thousand and the ten thousand who were with Him shall stand side by side in the day of victory, even as they stood side by side in the hour of strife. Then, indeed, our sorrow shall be turned into joy! There we must leave the subject, only noticing this one fact, that that joy is right hearty joy. "Your hearts shall rejoice," said the Savior. Ours is no superficial mirth, but heart-deep bliss! That joy is also abiding joy. "Your joy no man takes from you." No, nor devil, either! Nor time nor eternity can rob us of it. At the foot of the cross there wells up a flashing, sparkling fountain of joy which can never be dried up, but must flow on forever! In summer and in winter shall it be and none shall be able to keep us back from the living flood, but we shall drink to the full forever and ever!
 
 And, now, my last point is the general principle involved in this one particular instance. The general principle is this, that in connection with Christ you must expect to have sorrow. "You shall weep and lament, but the world shall rejoice." But whatever sorrow you feel in connection with Jesus, there is this consolation, the pangs are all birth-pangs, they are all the necessary preliminaries of an ever-increasing, abounding joy! Brothers and sisters, since you have come to know Christ, you have felt a smarter grief on account of sin. Let it continue with you, for it is working holiness in you and holiness is happiness.
 
