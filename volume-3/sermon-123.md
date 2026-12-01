@@ -75,4 +75,4 @@ And now, to conclude. There are some of you with whom this text has nothing to d
 > Nothing in my hands I bring,  
 > Simply to thy cross I cling;  
 
-if any of you, abjuring your self-righteousness, can now come to Christ and take him to be your all in all; you are called, you are elect. "Make your calling and election sure," and go on your way rejoicing! May God bless you; and to Father, Son, and Holy Spirit, be glory for evermore! Amen.
+If any of you, abjuring your self-righteousness, can now come to Christ and take him to be your all in all; you are called, you are elect. "Make your calling and election sure," and go on your way rejoicing! May God bless you; and to Father, Son, and Holy Spirit, be glory for evermore! Amen.
