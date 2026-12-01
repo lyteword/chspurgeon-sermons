@@ -35,17 +35,16 @@ Every now and then, dear brothers and sisters, we shall find it necessary to say
 
 Now they must revive old memories. "Go up to Bethel and dwell there. And make there an altar unto God, that appeared unto you when you fled from the face of Esau, your brother." A revival of old memories is often most useful to us, especially to revive the memory of our conversion. The memory of the love of our espousals, when we went after the Lord into the wilderness and were quite satisfied to be denied and disowned of all, so long as we might but dwell near to Him, that memory is right good for us! It is well to recall that hallowed hour when we, for the first time, set up a family altar and with our dear ones bowed before the Lord! Then we felt that the separated place was a very sweet one and we were most glad to get right away from the world and to live with Christ and in Christ and for Christ and like Christ.
 
-We cannot help blushing as we remember those early days. We did not think that we should have fallen so far short of our ideal. Let the recollection of Bethel, then, come over us to make us remember the loving kindness of the Lord and mourn over our own spiritual declensions. Are you singing: "What peaceful hours I once enjoyed,
+We cannot help blushing as we remember those early days. We did not think that we should have fallen so far short of our ideal. Let the recollection of Bethel, then, come over us to make us remember the loving kindness of the Lord and mourn over our own spiritual declensions. Are you singing:
 
-How sweet their memory still,
-
-But they have left an aching void
-
-The world can never fill"?
+> What peaceful hours I once enjoyed,  
+> How sweet their memory still,  
+> But they have left an aching void  
+> The world can never fill?  
 
 Then you must come back to your first hours of communion. Where you lost your joy you will find it, for it remains where you left it! If you have neglected your prayer closet. If you have ceased from the searching of the Word of God. If you have departed from a close walking with Christ and if you and your families have fallen into a very low state, so that strangers who look in would hardly know whether yours is a godly house or not, if it is so, then go back mourning and sighing to Bethel and pray that the old feelings may be revived in you. God grant they may!
 
-And may you, in addition, be led to cry, "How could I have departed so much from the living God? How could I have played the fool and gadded about so much when I might have rested still, in peace, if I had lived near to God?" This, then, was the work which was to be done by Jacob. He had to, first, make a decided move and, secondly, to revive old memories! Have you any call to the same course of action? If so, see you do it. But now, again, Jacob must keep an old vow. I do not quite remember how many years old that vow was, but I suppose some 30 or so. Yet he had not kept it. He was much younger when he knelt and said, "If You will be with me," and so on, "then this place shall be God's house."
+And may you, in addition, be led to cry, "How could I have departed so much from the living God? How could I have played the fool and gadded about so much when I might have rested still, in peace, if I had lived near to God?" This, then, was the work which was to be done by Jacob. He had to, first, make a decided move and, secondly, to revive old memories! Have you any call to the same course of action? If so, see you do it. But now, again, Jacob must keep an old vow. I do not quite remember how many years old that vow was, but I suppose some thirty or so. Yet he had not kept it. He was much younger when he knelt and said, "If You will be with me," and so on, "then this place shall be God's house."
 
 He has forgotten that vow, or at least he has not fulfilled it all these years. Be very slow to make vows, brothers and sisters. Very slow. They should be but very seldom made because all that you can do for God you are bound to do as it is, and a vow is often a superfluity of superstition. But if the vow is made, let it not wait beyond its time and complain to your God. An old and forgotten vow will rot and breed most solemn discomfort to your heart. At first it will gnaw at your conscience. And if your conscience, at last, grows hardened to it, others of your powers will suffer the same petrifying process. Moreover, a forgotten vow will bring chastisement on you and perhaps the rod will fall upon your family.
 
@@ -53,7 +52,12 @@ The connection between Jacob's not going to Bethel and the mischief that happene
 
 Now, dear friend, it may be that part of the business you and I have to do in order to set our families right is to remember something we said we would do years ago but which we have not done. We have had the ability for a long while, but the willingness has not been with us. Let us now bestir ourselves and clear our consciences in the matter. God alone knows of it. Let not this secret thing lie festering in our hearts and grieving the Holy Spirit! I speak, I believe, very closely home to some of my hearers. Perhaps the message is sufficiently distinct and I had better say no more. Let your own hearts remember your neglected promises.
 
-It appeared to Jacob, next, that if he was to fulfill his vow, it was necessary to reform his whole house, for he could not serve the Lord and worship other gods. He said to all that were with him, to his sons first and then to his hired servants and the rest, "Put away the strange gods that are among you." Yes, it must come to that! If I am to get back to my old position with God I must break my idols: "The dearest idol I have known, Whatever that idol be, Help me to tear it from its throne, And worship only Thee."
+It appeared to Jacob, next, that if he was to fulfill his vow, it was necessary to reform his whole house, for he could not serve the Lord and worship other gods. He said to all that were with him, to his sons first and then to his hired servants and the rest, "Put away the strange gods that are among you." Yes, it must come to that! If I am to get back to my old position with God I must break my idols:
+
+> The dearest idol I have known,  
+> Whatever that idol be,  
+> Help me to tear it from its throne,  
+> And worship only Thee.  
 
 The idols of the family. The acts and deeds of the young folk which would grieve God, the doings of the elder ones which are inconsistent with a profession of faith in Jesus, the ill tempers that have been indulged, the divisions of heart which have come up in the family. All that is sinful and unlovely must go, if we are to get right again. There must be a general breaking and burying of idols, or we cannot worship the God of Bethel!
 
