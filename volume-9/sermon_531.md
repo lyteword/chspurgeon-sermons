@@ -10,7 +10,7 @@ We sing, and sing rightly too:
 > My soul, no more attempt to draw  
 > Thy life and comfort from the law,  
 
-for from the law death cometh and not life, misery and not comfort. "To convince and to condemn is all the law can do." O, when will all professors, and especially all professed ministers of Christ, learn the difference between the law and the gospel? Most of them make a mingle-mangle, and serve out deadly potions to the people, often containing but one ounce of gospel to a pound of law, whereas, but even a grain of law is enough to spoil the whole thing. It must be gospel, and gospel only. "If it be of grace, it is not of works, otherwise grace is no more grace; and if it be of works, then it is not of grace, otherwise work is no more work."
+For from the law death cometh and not life, misery and not comfort. "To convince and to condemn is all the law can do." O, when will all professors, and especially all professed ministers of Christ, learn the difference between the law and the gospel? Most of them make a mingle-mangle, and serve out deadly potions to the people, often containing but one ounce of gospel to a pound of law, whereas, but even a grain of law is enough to spoil the whole thing. It must be gospel, and gospel only. "If it be of grace, it is not of works, otherwise grace is no more grace; and if it be of works, then it is not of grace, otherwise work is no more work."
 
 The Christian then, turning his attention to the one command of the gospel, is very anxious to know first, what is the matter of the believing here intended; and secondly, what is the sinner's warrant for so believing in Christ; nor will he fail to consider the mandate of the gospel.
 
