@@ -50,7 +50,7 @@ But once more, bring me hither the man; man shall I call him? Bring me the beast
 > Love, so amazing, so divine,  
 > Demands my life, my soul, my all,  
 
-and gratitude to God, for this rich mercy constrains us, compels us to walk in the fear of God, and to love and serve him all our lives.
+And gratitude to God, for this rich mercy constrains us, compels us to walk in the fear of God, and to love and serve him all our lives.
 
 Now, two lessons, and then I will send you away.
 
