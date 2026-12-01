@@ -94,7 +94,7 @@ I learn from the text that in Christ Jesus you have a combination of contrasted 
 > From His head, His hands, His feet,  
 > Sorrow and love bow mingled down,  
 
-but I see Him white as the lily as He ascends on high in His perfect righteousness clothed in His white robe of victory to receive gifts for men. Our Beloved is a mingling of all perfections to make up one Perfection, and of all manner of sweetness to compose one complete Sweetness. Earth's choicest charms commingled feebly picture His abounding preciousness. He is the "lily of the valleys."
+But I see Him white as the lily as He ascends on high in His perfect righteousness clothed in His white robe of victory to receive gifts for men. Our Beloved is a mingling of all perfections to make up one Perfection, and of all manner of sweetness to compose one complete Sweetness. Earth's choicest charms commingled feebly picture His abounding preciousness. He is the "lily of the valleys."
 
 Does He intend, by that, to hint to us that He is a lily in His lowest estate, a lily of the valley? The carpenter's Son, living in poverty, wearing the common garb of the poor, is He the lily of the valleys? Yes, He is a lily to you and to me, poor dwellers in the lowlands. Up yonder He is a lily on the hilltops where all celestial eyes admire Him. Down here, in these valleys of fears and cares, He is a lily, still, as fair as in Heaven. Our eyes can see His beauty, can see His beauty now, a lily to us this very day! Though we have not seen the King in His beauty, yet I say unto you that Solomon in all his glory was not arrayed like Jesus Christ in our eyes, as we see Him by faith in a glass darkly.
 
