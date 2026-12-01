@@ -96,7 +96,7 @@ Observe, it is a love which longs for communion and enjoys it. He says, "What ca
 > Teach me some melodious sonnet  
 > Sung by flaming tongues above,  
 
-has often been our cry. We are right enough in thinking that we can never express ourselves till we get to Heaven. How does John Berridge put it in that singular hymn? I do not know if I can recall it on the spur of the moment. Yes, here it is:
+Has often been our cry. We are right enough in thinking that we can never express ourselves till we get to Heaven. How does John Berridge put it in that singular hymn? I do not know if I can recall it on the spur of the moment. Yes, here it is:
 
 > Then my tongue would fain express  
 > All His love and loveliness.  
