@@ -32,7 +32,7 @@ I suppose that if we speak of planting a post or planting a pillar, we hardly us
 > That little spot enclosed by Grace  
 > Out of the world's wild wilderness  
 
-is not intended to be occupied by dead trees! If there is such in it He will come and say, "Cut it down! Why does it cumber the ground?" It is a living tree that He desires to have there.
+Is not intended to be occupied by dead trees! If there is such in it He will come and say, "Cut it down! Why does it cumber the ground?" It is a living tree that He desires to have there.
 
 Beloved, are you conscious of an inner life? Does there beat within you another pulse, the pulse of strong desire and love to God, besides that which betokens natural life? Is there within you the heaving of another breath than that which keeps body and soul together? Is there the breath of prayer that keeps the soul and God together and so keeps the man in spiritual life? Are you quickened? Have you had breathed into your nostrils the breath of the Life of God? Is there within you the incorruptible Seed which lives and abides forever? God's people are a living people and if we do not know the life of God we do not know God at all! There must be a life in us. And then, to complete the figure, it seems to me that the fact of our being planted implies that we, ourselves, have taken hold of the soil where we have been placed. A tree that is rightly planted, so as to flourish, begins to send out its roots, to drink in moisture, to select from the earth around it those portions which are fit food for vegetable life.
 
