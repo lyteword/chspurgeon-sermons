@@ -78,7 +78,7 @@ To change the note a moment, while this should be the subject of joyous anticipa
 > O Lord of Hosts the waves divide,  
 > And land us all in Heaven,  
 
-but patience must have her perfect work. I would not wish to die while there is more work to do or more souls to win, more jewels to place in the Redeemer's crown, more glory to be given to His name, and more service to be rendered to His Church.
+But patience must have her perfect work. I would not wish to die while there is more work to do or more souls to win, more jewels to place in the Redeemer's crown, more glory to be given to His name, and more service to be rendered to His Church.
 
 When George Whitfield lay sick and wanted to die, his Negro nurse had prayed for him and at last said, "No Massa Whitfield there is no dying for you! There's many a poor Negro yet to be brought to Christ and you must live." And live he did. You know when Melancthon lay very sick, Martin Luther said he should not die. And when his prayers began to work a cure, Melancthon said, "Let me die Luther, let me die, leave off your prayers." Luther replied, "No, man, I want you. God's cause wants you, and you shall not die yet." And when Melancthon refused to eat or to take the necessary medicine because he hoped to be soon with Christ, Luther threatened him with excommunication if he did not then and there do as he was bid.
 
