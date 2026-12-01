@@ -40,7 +40,7 @@ But I know you say, "My doubt is not of his general mercy, nor of his power to f
 > His worth, if all the nations knew,  
 > Sure the whole world would love him too;  
 
-and I am sure it is quite true if I read it another way:
+And I am sure it is quite true if I read it another way:
 
 > His worth, if all the nations knew,  
 > Sure the whole world would trust him too.  
