@@ -13,9 +13,7 @@ If we are able to receive an earthly gift, it will then be a good thing to us an
 
 Rest assured that God's bounty will keep pace with your true capacity and, "verily you shall be fed." The same principle holds good with regard to the bestowal of saving Grace. In a congregation, the Gospel is as the pot of oil and those who receive from it are needy souls, desirous of the Grace of God. Of these we have always too few in our assemblies. Many are the vessels of oil, filled to the brim and fastened down, the full Pharisee, the self-satisfied professor and the proud worldling are such, for these the miracle of Grace has no multiplying power for they are ready to overflow even now. A full Christ is for empty sinners and for empty sinners only! As long as there is a really empty soul in a congregation, the Word of God will go forth as a blessing, but no longer.
 
-It is not our emptiness, but our fullness which can hinder the outgoings of Free Grace. While there is one soul conscious of sin and eager for pardon, Grace will flow. Yes, while there is one heart weary of indifference and anxious to be wounded, Grace will flow. "I feel," says one, "exceedingly unfit to be saved." You are evidently empty and there is room in you for the oil of Grace. "Alas," cries a second, "I feel nothing at all! Even my own unfitness does not distress
-
-me." This only shows how utterly empty you are and in you, also, the oil will find space for its flow. "Ah." sighs a third, "I have become skeptical! Unbelief has made me hard as the nether millstone." In you, also, there is large storage for Grace.
+It is not our emptiness, but our fullness which can hinder the outgoings of Free Grace. While there is one soul conscious of sin and eager for pardon, Grace will flow. Yes, while there is one heart weary of indifference and anxious to be wounded, Grace will flow. "I feel," says one, "exceedingly unfit to be saved." You are evidently empty and there is room in you for the oil of Grace. "Alas," cries a second, "I feel nothing at all! Even my own unfitness does not distress me." This only shows how utterly empty you are and in you, also, the oil will find space for its flow. "Ah," sighs a third, "I have become skeptical! Unbelief has made me hard as the nether millstone." In you, also, there is large storage for Grace.
 
 Only be willing to receive! Stand like the oil jar with opened mouth, waiting for the oil to pour forth from the miraculous pot. If the Lord has made you willing to receive, He will not be long before He has given you Grace upon Grace. O that we could meet with more emptied souls! Why should the Lord's wonders be cut short for lack of persons who need to have them worked upon them? Are there no needy souls about? Have all men waxed rich, or is it a vain presumption which possesses so many hearts?
 
@@ -29,7 +27,10 @@ Pride also has a horrible power to stop the Divinely given oil. When on our knee
 
 Of this one thing let us be sure, there is an abundance of Grace to be had as long as we hunger and thirst after it, and never shall a single willing heart be forced to cry, "The oil is ceased," so long as it has an empty vessel to bring. The same Truth of God will be proved in reference to the purposes of Grace in the world. The fullness of Divine Grace will be equal to every demand upon it till the end of time. Men will never be saved apart from the Atonement of our Lord Jesus, but never will that ransom price be found insufficient to redeem the souls that trust in the Redeemer:
 
-"Dear dying Lamb, Your precious blood Shall never lose its power, Till all the ransomed Church of God Is saved to sin no more."
+> Dear dying Lamb, Your precious blood  
+> Shall never lose its power,  
+> Till all the ransomed Church of God  
+> Is saved to sin no more.  
 
 Neither will His intercession lose any of its prevalence for those who come to God by Him. To the last hour of time it shall never be said that a single sinner has sought His face in vain, or that an empty vessel has at last been found which Jesus cannot fill!
 
