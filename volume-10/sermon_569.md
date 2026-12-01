@@ -50,7 +50,7 @@ Why, I do not know, dear Friends, that there is any necessity for us to be alway
 > Read their title clear,  
 > To mansions in the sky,  
 
-and rejoice with joy unspeakable and full of glory!
+And rejoice with joy unspeakable and full of glory!
 
 Then you see another class of people who are just the same as to their knowledge. They do not understand the deep things of God. They are content to know that which saves the soul from ruin and the remedy which is provided in Christ, but they do not know, and perhaps do not care to know, the doctrine of God's electing love. They never dive into the doctrine of God's immutable faithfulness to His chosen people. They let the deep things of God lie still for strong men, but they, themselves, are content to be babes.
 
