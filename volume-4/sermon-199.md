@@ -63,7 +63,7 @@ But see another man. He is a long way off, and he says, "Sir, I am afraid to com
 
 > Gentle Jesus, meek and mild,  
 
-and
+And
 
 > Oh! that will be joyful, when we meet to part no more.  
 
