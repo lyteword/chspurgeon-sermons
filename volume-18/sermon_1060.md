@@ -74,7 +74,7 @@ It is ours to point to Him and to bear our witness: will you accept our testimon
 > While like a penitent I stand,  
 > And there confess my sin  
 
-it is indeed well with you both for time and eternity. Be of good cheer; your sins, which are many, are forgiven you! Go your way, you are accepted in the Beloved! Your iniquities are blotted out like a cloud; not one of them shall be mentioned against you any more forever! O blessed Spirit of God, out of Your great mercy grant that many and many a heart may lay hold upon the Lord Jesus at this hour!
+It is indeed well with you both for time and eternity. Be of good cheer; your sins, which are many, are forgiven you! Go your way, you are accepted in the Beloved! Your iniquities are blotted out like a cloud; not one of them shall be mentioned against you any more forever! O blessed Spirit of God, out of Your great mercy grant that many and many a heart may lay hold upon the Lord Jesus at this hour!
 
 But now we must pass on to a second point. "Behold the Lamb of God," that is, let us contemplate Jesus under that character. Let us meditate upon Him for a few minutes and then let us constantly fix our thoughts upon Him. Jesus Christ, as the atoning Sacrifice, ought to be the principal Object of every Believer's thoughts. There are other subjects in the world which we must think of, for we are yet in the body; but this one Subject ought to engross our souls, and, as the birds fly to their nests, so ought we, whenever our minds are let loose, to fly back to Jesus Christ.
 
