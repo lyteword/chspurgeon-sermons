@@ -13,8 +13,13 @@ Godliness has the profit of this life and the next and, therefore, godly men are
 
 And now, coming to the faithful saying before us, it may not strike you at first, but scholarly men have observed that the eleventh, twelfth and thirteenth verses assume the form of a hymn. The Hebrew hymns were written in parallelisms, not, of course, in rhymes, and these three verses are thought to have been one of the oldest of Christian hymns:
 
-> It is a faithful saying: For if we are dead with Him,   
-> We shall also live with Him: If we suffer, we shall also reign with Him: If we deny Him, He also will deny us: If we believe not, yet He abides faithful: He cannot deny Himself.   
+> It is a faithful saying:  
+> For if we are dead with Him,  
+> We shall also live with Him:  
+> If we suffer, we shall also reign with Him:  
+> If we deny Him, He also will deny us:  
+> If we believe not, yet He abides faithful:  
+> He cannot deny Himself.  
 
 This is a miniature Psalm, one of those Psalms and hymns and spiritual songs with which the saints of God were known to edify one another. I am sure this last part of this brief hymn is well worthy to be regarded as a faithful saying among ourselves. Brethren, we may often mention it. We may frequently quote it. We may roll it under our tongue as a sweet morsel. We may pass it from one to another as a classic saying of Christian wisdom: "If we believe not, yet He abides faithful: He cannot deny Himself."
 
@@ -30,9 +35,7 @@ They are advanced men and far ahead of the old school of Divines. Some of us thi
 
 The Gospel of Jesus Christ was meant to be the most plain Truth that ever shone upon the sons of men. It was meant to be legible in its own light by the young, the unlearned and the simple. But the advanced thinkers took the Gospel and twisted it, colored it, adorned it and bedaubed it till by the time it came through their various processes you would not have known it to be the same thing at all! And, in fact, Paul said that it was not the same thing, for he called it, "another gospel," and then he corrected himself and said it was not another. "But there are some," he said, "that trouble you."
 
-However, we need not care because of these wise men, for if they believe not, but becloud the Gospel, yet God abides
-
-faithful!
+However, we need not care because of these wise men, for if they believe not, but becloud the Gospel, yet God abides faithful!
 
 If over there in the groves where Socrates and Plato gathered disciples by their philosophy; if over there, I say, there should not be found a single philosopher who believes in God, so much the worse for the philosophers! It does not affect the Gospel or our faith in it, if they believe not, He abides faithful! If Paul at the Areopagus gets no sympathy except from two or three and, in fact, they have only asked him there to "hear what this babbler says" and though they all, as they go home, say that Paul is beside himself and mad, and a setter forth of strange gods, yet Paul is right and the Lord abides faithful! Yes, and I venture to enlarge this thought a little more. If the rulers do not believe and if the philosophical minds do not believe, and if, in addition to this, public opinion, so called, rejects it, yet the Gospel is still the same eternal Truth of God.
 
@@ -42,12 +45,14 @@ The greatest majority in the world is a minority of one when that man is on God'
 
 I want to ask your thoughtful attention to one consideration here. Have you not often heard it said that ministers ought to be abreast of the times; that theology should be always toned and varied so as to suit the advanced thought of the wonderful period in which we live? And as this is a time when infidelity appears to be in the very air, we are told that we ought to sympathize with it very earnestly and heartily, for it is a form of struggling for the Light which we ought to encourage. Now, this is another sort of talk from what I hear from the Apostle Paul. He has no sympathy with it! He put his foot on it. "Let God be true and every man a liar," that is the style in which he speaks! As to going in to study the philosophies in order to tune the Gospel to their note, he says, "I determined not to know anything among you save Jesus Christ and Him crucified."
 
-When he finds that this style of doctrine does not please the Jew and that it is a stumbling block to him and that it does not please the Greek, but makes him sneer and call it foolishness, does the Apostle, therefore, say, "Come here, dear Jewish Friend. I have a way of putting this which will show you that I do not quite mean what you thought I did. I used the word, "Cross," in a certain sense not at all objectionable to Judaism?" Does he gently whisper, "Come to me, my learned Greek Friend and I will show you that your philosophers and I mean the same thing?" Not a bit! No, he stands fast and firm to Christ crucified and salvation by His blood, as, by God's Grace, I trust we are resolved to do. Though we believe not, that is, though the whole world believe not, yet God's Gospel is not to be altered to suit human whims and fancies, but in all its forms, in all its Divine authority, unpaved, uncut, worked out as a whole, it is still to be proclaimed, for, "He abides faithful: He cannot deny Himself."
+When he finds that this style of doctrine does not please the Jew and that it is a stumbling block to him and that it does not please the Greek, but makes him sneer and call it foolishness, does the Apostle, therefore, say, "Come here, dear Jewish Friend. I have a way of putting this which will show you that I do not quite mean what you thought I did. I used the word, 'Cross,' in a certain sense not at all objectionable to Judaism?" Does he gently whisper, "Come to me, my learned Greek Friend and I will show you that your philosophers and I mean the same thing?" Not a bit! No, he stands fast and firm to Christ crucified and salvation by His blood, as, by God's Grace, I trust we are resolved to do. Though we believe not, that is, though the whole world believe not, yet God's Gospel is not to be altered to suit human whims and fancies, but in all its forms, in all its Divine authority, unpaved, uncut, worked out as a whole, it is still to be proclaimed, for, "He abides faithful: He cannot deny Himself."
 
 Now, having spoken of our text as referring to the world in general, it is, perhaps, a more sorrowful business to look at it as referring to the visible Church in particular. The Apostle says, "Though we believe not," and surely he must mean the visible Church of God. And does the Church of God ever fall into such a state that we may say of it, "It believes not?" Yes, the visible Church has many and many a time fearfully turned aside. Go back for a type of it to the wilderness. The children of Israel were brought up out of Egypt with a high hand and an outstretched arm. They were fed in the wilderness with angels' food and made to drink of water from the Rock, but they were continually doubting their God:
 
-> Now they believe His word   
-> While rocks with rivers flow. But soon with sin they grieve the Lord, And judgments lay them low.   
+> Now they believe His word  
+> While rocks with rivers flow.  
+> But soon with sin they grieve the Lord,  
+> And judgments lay them low.  
 
 And what happened? Did God depart from His purpose to give the land that flowed with milk and honey to the seed of Abraham? Did He break up the Covenant and grow weary of it? No, Abraham's seed inherited the land and they dwelt therein, every man under his own vine and fig tree. Though the visible people of God rejected Him full often, so that for their unbelief they died in the wilderness, yet He remained faithful. He did not, He could not deny Himself. Well, now, it comes to pass, sometimes, according to this type, that the visible Church of God apostatizes from the Truth of God. The Doctrines of Grace, the Truths of the Gospel are obscured, beclouded, scarcely preached, preached with gaudy words or hid behind ceremonies and rites and all sorts of things.
 
@@ -69,7 +74,7 @@ Suffer no teachers, however great they may be, to lead you to doubt, for God abi
 
 They cannot affect the imperial throne of our immortal Lord! He is still "the blessed and only Potentate" and so He must be, let them say what they will! And as Christ remains the same Savior, so we have the same Gospel. They have improved upon it, they tell us! Well, well, I feel so satisfied with the Gospel as I get it from Paul and the Inspired Apostles that I would rather not have this improved gospel if they will allow me to keep to the old original. But so it is, like babies pleased with new toys, they cry their "modern thought" and culture and advanced ideas! He that has once tasted the old wines does not desire the new, because he says, "The old is better."
 
-Our Savior and His Gospel abide the same! The Gospel of Paul, the Gospel of Augustine, the Gospel of Calvin, the Gospel of Whitefield, the Gospel of any succession offaithful men you like to mention suffices us. He abides faithful! And as the Gospel is the same, so does Christ remain faithful to His engagements to His Father. He has promised to keep those whom the Father gave Him and He will keep them even to the end. And when the sheep shall pass again under the hands of Him that counts them, He will say, "Of all whom You gave me I have lost none." "He abides faithful." To sinners all over the world He says that if they come to Him, He will not cast them out and He is faithful to that. He graciously promises that "whoever calls upon the name of the Lord shall be saved." And He will be faithful to that.
+Our Savior and His Gospel abide the same! The Gospel of Paul, the Gospel of Augustine, the Gospel of Calvin, the Gospel of Whitefield, the Gospel of any succession of faithful men you like to mention suffices us. He abides faithful! And as the Gospel is the same, so does Christ remain faithful to His engagements to His Father. He has promised to keep those whom the Father gave Him and He will keep them even to the end. And when the sheep shall pass again under the hands of Him that counts them, He will say, "Of all whom You gave me I have lost none." "He abides faithful." To sinners all over the world He says that if they come to Him, He will not cast them out and He is faithful to that. He graciously promises that "whoever calls upon the name of the Lord shall be saved." And He will be faithful to that.
 
 He is also faithful to His saints. He has promised to preserve them to His eternal kingdom and Glory and He will preserve them. He says, "I give unto My sheep eternal life and they shall never perish, neither shall any pluck them out of My hands," and He has held them in His loving grasp and He will hold them even to the end! And all this, though all the unbelief in the world should rise against Him! He will stand to every Word He has spoken and carry out every promise He has declared, though all should distrust and deny. "Yes and amen in Christ Jesus" are all the promises, henceforth and forever, and we shall find it so.
 
@@ -85,7 +90,8 @@ Jesus is the salvation of Israel. If a sinner wants to know where salvation lies
 
 He Himself is the Sacrifice. Well did the poet say:
 
-"Dear dying Lamb, Your precious blood Shall never lose its power."
+> Dear dying Lamb, Your precious blood  
+> Shall never lose its power.  
 
 Because it is His blood, it must be unchanged in efficacy. He cleanses away our sins by Himself. His blood is His life and He always lives. And since He always lives, He is "able to save to the uttermost them that come unto God by Him." Blessed be His name, the atoning Sacrifice has not, even in the smallest degree, lost its efficacy! It is just as mighty as when it washed the dying thief from the foulness of Hell into the purity of Heaven and carried him from the gallows to a throne! Oh, how blessed must its power be to have cleansed so foul a wretch and to have placed him with the Master Himself in Paradise the same day! The Atonement cannot change, for that would involve that Jesus had denied Himself.
 
@@ -101,13 +107,19 @@ Now, I have heard of persons who have been physicians who were ill, or weary and
 
 He is watching for you. I tell you again that He cannot reject you, that would be to alter His whole Character and "un-Christ" Himself! To spurn a coming sinner would un-Jesus Him and make Him to be somebody else, and not Himself any longer. "He cannot deny Himself." Go and try Him! Go and try Him. I wish some trembling soul would, at this moment, go and cast Himself upon Christ and then report to us the result. Come, poor quivering Seekers, sing in your heart, unbelieving as you are, that hymn of ours:
 
-"I can but perish if I go, I am resolved to try! For if I stay away, I know I must forever die."
+> I can but perish if I go,  
+> I am resolved to try!  
+> For if I stay away, I know  
+> I must forever die.  
 
 Oh, but if you were to perish at His feet, you would be the first that ever did so out of all those who have ever come to Him! And that first man has never been seen yet! Go and try my Lord and see for yourselves.
 
 Well now, you Christian people, I want you to come, also. If you believe your Lord, He will be faithful to you. Suppose it is a time of trouble with you? He will be faithful to you; go and cast your burden upon Him. Suppose at this time you are much exercised with spiritual distress? Go to the Lord as you did at first, as poor, guilty, rebellious sinners, and cast yourself upon Him and you will find Him faithful. "He cannot deny Himself." If my Lord were not kind to me tonight when I go to Him with my burdens, I should think that I had knocked at the wrong door because the Lord has been so good and so faithful to me up to now that it would take my breath away if I found Him changed! Oh, how good, how exceedingly good is my Lord! Did not we sing just now:
 
-"He by my side has always stood: His loving kindness, oh, how good!" I could sing that with all my heart and I hope many of you could earnestly join with me. You have a dear mother, or a fond wife, or a choice friend and none of them has ever spoken anything but kindness to you, if, therefore, in some dark hour you were to go to them and, instead of showing sympathy, they gave you sharp words and you could evidently see that they did not love you, how surprised you would be! So should I be if I were to meet anything but love from my dear Lord after all these years of tenderness! There is no fear of it, for "He cannot deny Himself."
+> He by my side has always stood:  
+> His loving kindness, oh, how good!  
+
+I could sing that with all my heart and I hope many of you could earnestly join with me. You have a dear mother, or a fond wife, or a choice friend and none of them has ever spoken anything but kindness to you, if, therefore, in some dark hour you were to go to them and, instead of showing sympathy, they gave you sharp words and you could evidently see that they did not love you, how surprised you would be! So should I be if I were to meet anything but love from my dear Lord after all these years of tenderness! There is no fear of it, for "He cannot deny Himself."
 
 So I finish by saying that we shall find it so in connection with the things of His kingdom and the concerns of His Truth. There is a great uproar just now about the God of Providence and they call me, I know not by what names, for speaking the Truth for my Master. Well, what comes of it? Shall we, therefore, be afraid? No! If we believe, we shall find Him faithful. He will not deny Himself. Is the good old cause really in danger from skepticism and superstition? Speaking after the manner of men, it may seem so, but it never really is so. Even if it were tottering, we must not put our hand upon the Ark of the Lord to steady it.
 
@@ -116,15 +128,3 @@ God's cause is always safe! I do not know whether we may live to see it, but as 
 But there was a poor monk who had not, himself, seen the Light of God but for a short time, who nailed his theses on the door of a Church and from that hour the Light of Christ began to spread all over Europe! And do you think the Lord is short of Luthers? Do you imagine that He has no sword or spear left in His armory? I tell you He has as many instruments within reach as there are stars in the sky! When the influence of the Gospel appears to recede, it is like the tide when it is ebbing out. Steadily it goes back and if we did not know better, we should begin to think that the silver waves would all give place to mire and shingle, yet when the hour comes, at the very minute, the waters pause and remain at one point awhile.
 
 Then up comes the first wave of the wash and another and another and another and another, rising, advancing, conquering the shore till the set has come to her fullness again! So must it be and so shall it be with the ocean of the Truth of God! Only let us have faith and we shall see the Gospel at the flood, again, and old England covered with it! Doubt what you like, Brothers and Sisters, but do not doubt Divine Truth or doubt God! Hold on to the side that is most disgraced and dishonored, that has the worst word from men, for Christ and His Church usually have the bleak side of the hill. Be content to breast the stream with courage learned from your Redeemer and Lord, for the day comes when to have stood with the Truth and with the Son of the Highest will be the grandest honor that a creature can have worn. May that honor be ours, for Jesus' sake. Amen.
-
-PORTION OF SCRIPTURE READ BEFORE SERMON: 2 Timothy 2. HYMNS FROM "OUR OWN HYMN BOOK": 192, 664, 196.
-
-To my beloved church and congregation:
-
-Dear friends: After a long and severe illness I am now on my way to the South of France to seek rest and gather strength in a less trying climate. The Church has requested me to take three months' furlough and as this corresponds with the serious counsel of physicians and judicious friends, I shall probably accept the considerate advice. I have promised to correspond with you and with my sermon readers, week by week, by a note appended to the sermon, or by a short discourse such as I have written during the last two weeks.
-
-This, then, to commence with: I have reached Paris by easy stages and I am none the worse for the traveling, but all the better for the change. Snow is falling heavily and may detain us, but if not, we hope to be at Mentone next Wednesday. It would have been a far greater pleasure to me to have been able to occupy my pulpit, but as this must not be, I am right glad to speak by the press. May the weekly sermon be used by the Lord in a greater degree, now that the preacher's voice ceases for a while to proclaim His Gospel. One great favor I have to ask of you all: will you unite in hearty prayer that there may be a great revival at the Tabernacle during my absence?
-
-You have united to celebrate the twenty-fifth year of my pastorate by noble testimonies which I have dedicated to the Lord's work. Now unite with even greater ardor in seeking a great, a surpassing, a crowning spiritual blessing! The Lord's own Word is, "Bring you all the tithes into the storehouse and prove Me now, herewith, if I will not open the windows of Heaven and pour you out a blessing, that you shall not have room enough to receive it." You have fulfilled the precept, now enquire for the promise!
-
-The Lord has guaranteed heavenly blessing, a Divine blessing, an overwhelming blessing, do not be content without it, or it will look as if you despised the promise of the Lord. We stand on vantage ground, now. Let us plead with double importunity, saying, "I will not let You go unless You bless me." Then will the windows open and the Divine hand pour out the benediction of His Spirit, and salvation shall come to multitudes through Christ Jesus our Lord. My love be with you all. Yours for Jesus' sake, C H. Spurgeon
