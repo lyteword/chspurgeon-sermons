@@ -152,4 +152,4 @@ Well, dear Friends, we have Heaven! We have God Himself because we have Christ, 
 > Read your title clear,  
 > To mansions in the skies,  
 
-and the Lord make Jesus to be to your hearts, today, joyfully and blessedly His own Amen.
+And the Lord make Jesus to be to your hearts, today, joyfully and blessedly His own Amen.
