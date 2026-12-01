@@ -70,7 +70,7 @@ But at the last the night comes in real earnest; he has lived long enough, and h
 > Far from the world of grief and sin,  
 > With God eternally shut in,  
 
-he is numbered with the saints in light, and the promise is fulfilled, "At evening time it shall be light."
+He is numbered with the saints in light, and the promise is fulfilled, "At evening time it shall be light."
 
 And now, my gray-headed hearer, will it be so with thee? I remember the venerable Mr. Jay once in Cambridge, when preaching, reaching out his hand to an old man who sat just as some of you are sitting there, and saying, "I wonder whether those gray hairs are a crown of glory, or a fool's cap; they are one or else the other." For a man to be unconverted at the age to which some of you have attained is indeed to have a fool's cap made of gray hairs; but if you have a heart consecrated to Christ, to be his children now, with the full belief that you shall be his for ever, is to have a crown of glory upon your brows.
 
