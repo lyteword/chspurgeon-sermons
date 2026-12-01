@@ -107,7 +107,7 @@ But what are they for? They are sent with the same object with which God sent ho
 > Hornets bring me to His feet,  
 > Lay me low and keep me there,  
 
-and you have got the drift of what these daily hornets do. You would not pray if you had not trouble! I am afraid you would grow lax, cold, indifferent, but these sting you, and you say, "I must go to my God for comfort under this pest, this nuisance."
+And you have got the drift of what these daily hornets do. You would not pray if you had not trouble! I am afraid you would grow lax, cold, indifferent, but these sting you, and you say, "I must go to my God for comfort under this pest, this nuisance."
 
 Why, what a blessing that is for you to be stung to your Father's feet, blessed sting that brings you there! You would not value the promises half as much if it were not for the hornets. You turn to some precious Word of God that just suits your case, and you say, "I never saw such sweetness in that as I do now. Blessed be God for sending a passage so suitable to my condition." The hornets take you to the promise, and seem to point you to the place where the milk and honey flow.
 
