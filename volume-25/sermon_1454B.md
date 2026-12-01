@@ -27,7 +27,7 @@ What a plaintive prayer this is! Carefully consider that this poor, weak, humble
 
 "But I wish I could sit and feast where others of God's children do. Oh that I could talk of rapt fellowship and close communion and joy and overflowing bliss! They tell me, some of them, that they sit down on the doorstep of Heaven and look within and see the golden streets and that, sometimes, they hear stray notes from the harps of the blessed ones in the far-off country. Oh, how I wish I had a sip of these joys! But, woe is me, I dwell in Mesech and sojourn in the tents of Kedar; the only music that I hear is the din of a sinful world, the viols of them that make merry in wantonness. I miss those precious things which the saints delight in."
 
-Poor sorrowing Heart, let me say to you, and say in God's name: if you love your Lord, all things are yours. They are yours freely to enjoy even at this moment! The Lord denies you no Covenant blessing. Make bold to appropriate the sacred joys, for if you are the least child in the family, yet the heritage of God's children is the same for everyone! There is no choice thing that God will keep away from you. No, if there is one morsel more dainty than another it is reserved for such as you are! Be bold, then! If you are the Benjamin in the family, you shall have Benjamin's mess which is 10 times larger than any other! He will comfort you and bless you.
+Poor sorrowing Heart, let me say to you, and say in God's name: if you love your Lord, all things are yours. They are yours freely to enjoy even at this moment! The Lord denies you no Covenant blessing. Make bold to appropriate the sacred joys, for if you are the least child in the family, yet the heritage of God's children is the same for everyone! There is no choice thing that God will keep away from you. No, if there is one morsel more dainty than another it is reserved for such as you are! Be bold, then! If you are the Benjamin in the family, you shall have Benjamin's mess which is ten times larger than any other! He will comfort you and bless you.
 
 Only be of good cheer and when you are praying, "Favor me with the favor which You bear to Your people," let your faith hear Him say, "I am your portion." Rejoice in the Lord your God! Lift up the hands that hang down and confirm the feeble knees. Is not my text a sweet prayer for you? Pray it in faith and be at peace.
 
@@ -37,7 +37,10 @@ But now you find your pleasure somewhere else. You have left your first love and
 
 And, then, I think your next trouble will be this: you feel that you have lost your fellowship with Christ and you are right in so feeling, for, "How can two walk together except they are agreed?" How could Christ have fellowship with you in the ways of folly? Do you think Christ would come and talk comfortably to you while you are frivolous, or while you are unclean? How could that be? All joyful communion between your soul and God is broken and well may you pray, "O visit me with Your salvation. Come back to me, Lord. Come and dwell in me again:
 
-'Why should my foolish passions roam? Where can such sweetness be As I have tasted in Your love, As I have found in Thee?'
+> Why should my foolish passions roam?  
+> Where can such sweetness be  
+> As I have tasted in Your love,  
+> As I have found in Thee?  
 
 Come back, my Lord, and visit me with Your salvation." Is not this a prayer made on purpose for you?
 
@@ -76,5 +79,3 @@ This is a common scene to many of you, this great gathering in the Tabernacle. I
 You will remember my entreaties and then you will renew your agony with a wail which shall never end! You will cry, "God called, but I refused! He stretched out His hands, but I regarded Him not and now the day of Grace is past and the Christ whom I despised laughs at my calamity; there is no hope; no hope! I knocked too late at Mercy's door. My lamp went out. I was a foolish virgin and I am shut out in outer darkness where there is weeping and wailing and gnashing of teeth."
 
 In the name of the everlasting God I pray you submit yourselves to Christ your Lord at once and you shall live! Amen. Amen.
-
-PORTION OF SCRIPTURE READ BEFORE SERMON: Psalm 51. HYMNS FROM "OUR OWN HYMN BOOK": 51, 584, 556.
