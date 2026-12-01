@@ -104,7 +104,7 @@ Why, He has come forth in the full glory of Resurrection and is saying to the wo
 > Covered is my unrighteousness,  
 > From condemnation I am free,  
 
-for Christ has risen from the dead! O, Sinner, I pray God to lead you sweetly to read the mystery of the Resurrection and to give you peace tonight.
+For Christ has risen from the dead! O, Sinner, I pray God to lead you sweetly to read the mystery of the Resurrection and to give you peace tonight.
 
 But this is not all. Now lift up your eyes away from the garden, to the top of Olivet, and away from the top of Olivet, for, lo, He mounts the skies! His disciples gaze and as they gaze, He ascends. He rises higher and higher, till a cloud receives Him out of their sight. But though that cloud has come between us, faith's eyes can pierce it, and we can see the angels meeting Him on the way.
 
