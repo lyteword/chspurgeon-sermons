@@ -40,7 +40,7 @@ Let all the Glory be ascribed unto the Almighty Redeemer! With a high hand and a
 > As willing captives of our Lord  
 > We sing the triumphs of His Word,  
 
-and confess Him to be our Master and none beside. Remember that I also said we are His servants and He our Master because we have willingly surrendered ourselves to Him. Recall to your memories that blessed time when you gave yourselves up to Jesus under the sweet constraint of His love. Was it not a good day in which you said:
+And confess Him to be our Master and none beside. Remember that I also said we are His servants and He our Master because we have willingly surrendered ourselves to Him. Recall to your memories that blessed time when you gave yourselves up to Jesus under the sweet constraint of His love. Was it not a good day in which you said:
 
 > Now, Lord, I would be Yours alone  
 > Come, take possession of Your own,  
