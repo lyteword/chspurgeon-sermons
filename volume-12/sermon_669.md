@@ -160,12 +160,12 @@ Oh, my Brothers and Sisters, the mere letter of Gospel doctrine will not do to d
 > Read my title clear  
 > To mansions in the skies,  
 
-and glad enough have I been to light on some such word as this:
+And glad enough have I been to light on some such word as this:
 
 > Rock of Ages, cleft for me,  
 > Let me hide myself in You,  
 
-and to sing:
+And to sing:
 
 > Nothing in my hands I bring,  
 > Simply to Your Cross I cling.  
