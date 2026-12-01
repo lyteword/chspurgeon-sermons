@@ -127,7 +127,7 @@ When the Lord Jesus Christ has forgiven you so freely, are you to take your serv
 > Let love through all your actions run,  
 > And all your words be kind,  
 
-is said in the little hymn which we used to learn when we were children. We should practice it now, and,
+Is said in the little hymn which we used to learn when we were children. We should practice it now, and,
 
 > Live like the blessed Son  
 > That meek and lowly Child.  
