@@ -46,7 +46,7 @@ And we shall ultimately (Glory be to His name!) sit together in the same Heaven 
 > Nothing in my hand I bring,  
 > Simply to Your Cross I cling,  
 
-must be the common footing and the like confession of both before the God of Mercy. Thus much by way of tribute to the high character of the centurion and the high motives to emulate it.
+Must be the common footing and the like confession of both before the God of Mercy. Thus much by way of tribute to the high character of the centurion and the high motives to emulate it.
 
 Secondly, in the centurion we see coupled with this high and noble repute, deep humiliation of soul. "I am not worthy that You should enter under my roof." Humility, then, it appears, may exist in any condition. There are some men who are too mean to be humble. Do you understand me? They are too crouching, crawling, sneaky and abject to be humble. When they use humble words, they disgrace the words they use! You perceive at once that it is rather a rise than a stoop for them to be humble.
 
