@@ -52,7 +52,7 @@ Wherever they were, if they were but under the shadow of that cloud they were qu
 > Home, home, sweet home,  
 > There's no place like home,  
 
-says the song, and certainly, if God is our home, the song has a depth of sweetness in it. At home one feels safe. An Englishman's house is his castle; who shall intrude upon him there? When the bolt is drawn, when the curtains are drawn, when the family gathers round the fireside, then we have shut the world and all our enemies' babbling tongues out and we dwell in quiet. So when we get to our God, not bolts of brass nor gates of iron could guard God's people so well as that wall of fire which Jehovah is to all His chosen. When we draw near to God in sweet communion we feel as if the devil himself were dumb:
+Says the song, and certainly, if God is our home, the song has a depth of sweetness in it. At home one feels safe. An Englishman's house is his castle; who shall intrude upon him there? When the bolt is drawn, when the curtains are drawn, when the family gathers round the fireside, then we have shut the world and all our enemies' babbling tongues out and we dwell in quiet. So when we get to our God, not bolts of brass nor gates of iron could guard God's people so well as that wall of fire which Jehovah is to all His chosen. When we draw near to God in sweet communion we feel as if the devil himself were dumb:
 
 > Then, let the earth's old pillars shake,  
 > And all the wheels of Nature break.  
