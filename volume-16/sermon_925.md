@@ -60,7 +60,7 @@ Moreover, He did all this voluntarily, and His fitness much lies here. If a subs
 > From the highest Throne in Glory  
 > To the Cross of deepest woe,  
 
-was such a descent that there was an infinite merit in it. When He stooped, even to the grave itself, there was an infinite merit by which Justice was satisfied, the Law was vindicated, and those for whom He died were effectually saved.
+Was such a descent that there was an infinite merit in it. When He stooped, even to the grave itself, there was an infinite merit by which Justice was satisfied, the Law was vindicated, and those for whom He died were effectually saved.
 
 I do not want to proceed to the other point until everyone here has got the thought, and grasped it, and received it. We have gone astray, but the straying of as many of us as believe, were laid on Christ. We have each chosen our own way of sin, but those sins are not ours now; they are laid on our great Substitute; if we are trusting in Him. He has paid to the utmost farthing all the debt of those sins. He has borne the fullness of Divine wrath, and there is no wrath against us. Just as the bullock was laid on the altar to be burnt, God's wrath came like consuming fire and burnt the bullock, and there was no fire left. So when the wrath of God fell on Christ, it consumed Him, and there was no fire left, no wrath left; it spent itself.
 
