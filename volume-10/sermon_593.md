@@ -72,7 +72,7 @@ We have that hymn of Newton's, which you will find in your Rippon's Selection:
 > I would, but cannot sing,  
 > I would, but cannot pray,  
 
-and so on. Still more remarkable is that hymn:
+And so on. Still more remarkable is that hymn:
 
 > I asked the Lord that I might grow  
 > In faith and love and every Grace.  
