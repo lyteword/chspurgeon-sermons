@@ -49,7 +49,7 @@ Oh, what would you give if you could fill
 > That aching void,  
 > The world can never fill,  
 
-but which only the same love that you had at first, can ever fully satisfy!
+But which only the same love that you had at first, can ever fully satisfy!
 
 And now, beloved, where did you and I lose our first love, if we have lost it? Let each one speak for himself, or rather, let me speak for each.
 
