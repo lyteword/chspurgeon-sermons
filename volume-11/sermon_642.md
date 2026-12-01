@@ -121,7 +121,7 @@ Must you confess that so many missionaries might be sent out tomorrow if you jus
 > Love so amazing, so Divine  
 > Demands my soul, my life, my all,  
 
-but I think it would make me carry it out.
+But I think it would make me carry it out.
 
 I will not propose to you that you should act indiscreetly in giving so as to beggar your families, or deprive yourselves of what is necessary! You know I am not so foolish. But I am speaking to many Christians who have not only enough to spare, but who will continue to accumulate and accumulate and accumulate and I cannot think that they can feel that they are doing right in the sight of God. O God! This great city needs preachers, needs the Gospel, thousands need even bread to keep them from starving, and yet many of Your professing people are heaping their coffers higher and higher!
 
