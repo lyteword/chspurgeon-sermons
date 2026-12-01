@@ -58,7 +58,7 @@ Says he, in his strange language, "If they did but dart a little glance at the b
 > My name from the palms of his hands,  
 > Eternity cannot erase;  
 
-remember it is quite enough, if you can only sing:
+Remember it is quite enough, if you can only sing:
 
 > I can but perish if I go,  
 > I am resolved to try;  
