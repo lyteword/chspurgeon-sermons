@@ -1,6 +1,6 @@
 # Sermon 1621 | The Ark of the Covenant
 
-> And it shall come to pass, when you are multiplied and increased in the land, in those days, says the Lord, they shall say no more, The ark of the co venant of the Lord: neither shall it come to mind: neither shall they remember it; neither shall they visit it; neither shall that be done any more.  
+> And it shall come to pass, when you are multiplied and increased in the land, in those days, says the Lord, they shall say no more, The ark of the covenant of the Lord: neither shall it come to mind: neither shall they remember it; neither shall they visit it; neither shall that be done any more.  
 > Jeremiah 3:16  
 
 This text speaks concerning the material ark. I should like to append to that another which speaks of the ark spiritually and tells us where its antitype is to be found: "And the temple of God was opened in Heaven and there was seen in His temple the ark of His testament (or covenant)" Revelation 11:19.  
@@ -69,7 +69,7 @@ We come boldly because we come through Jesus! Who is afraid of Jesus? Who shudde
 
 Notice how frequently the Word associates angels with our Lord. For instance, when Jacob saw the ladder which reached to Heaven and God at the top of it, there were angels ascending and descending upon it. Cherubim were on all the curtains of the Most Holy Place which enclosed the ark and the ministry of angels is interwoven into the great covenant plan of salvation. "Are they not all ministering spirits, sent forth to minister for them who shall be heirs of salvation?" Consider, then, that the angels on the Mercy Seat typify the power of God by which He will defend His people. Right well did He defend them, for who could harm them when He was in the midst of them?
 
-Yet we will not speak of the ark. Neither will we remember it. Neither will we visit it, for we see in Christ Jesus that all the power of God is on our side! He is, "God With Us," and if God is with us, who can be against us? Every angel is the servant of our Covenant Head and so the guardian of every member of Christ. As He might have summoned 12 legions of angels by one uplifted glance to Heaven, so will He fill the mountain with horses of fire and chariots of fire whenever His people need such succor! The stars in their courses fight for the Savior and for the saved ones. Nothing shall, by any means, harm them! In Heaven and earth and Hell, the warrant of the great King stands in full force, "Touch not My anointed, and do My Prophets no harm." And this protection comes to us because we are preserved in Christ Jesus.
+Yet we will not speak of the ark. Neither will we remember it. Neither will we visit it, for we see in Christ Jesus that all the power of God is on our side! He is, "God With Us," and if God is with us, who can be against us? Every angel is the servant of our Covenant Head and so the guardian of every member of Christ. As He might have summoned twelve legions of angels by one uplifted glance to Heaven, so will He fill the mountain with horses of fire and chariots of fire whenever His people need such succor! The stars in their courses fight for the Savior and for the saved ones. Nothing shall, by any means, harm them! In Heaven and earth and Hell, the warrant of the great King stands in full force, "Touch not My anointed, and do My Prophets no harm." And this protection comes to us because we are preserved in Christ Jesus.
 
 An eighth explanation, however, I must close with, so far as this second head is concerned. The ark was much reverenced by the Jews because it was the center of their nationality. Around the ark in the wilderness gathered all the tribes. The pillar of fire and cloud above the ark of the Covenant was God's flaming standard marking the pavilion where the Lord of Hosts abode. After they were settled in Canaan, it was the center of the nation. There the tribes go up, the tribes of the Lord, unto the testimony of our God. Today we have no such sacred ark or chest. We have no palladium or central standard. There is a church which has a man they call, "infallible," who is her center, and there are others who, in their cravings after uniformity in the churches would, I have no doubt, soon create a second hierarchy and bring forth by prodigious birth a second pope, but it is not so among us! God will not have it so! He will have no human center and our very divisions are overruled to prevent such a thing.
 
@@ -87,19 +87,25 @@ The text takes you a step farther, for it says of the original ark, "neither sha
 
 Carry Christ in your heart, even as the Israelite bore the ark in his affections. Oh love the Lord, all you His saints! You can love other things too much, but not your Lord! Embrace Him! Cry in the language of the Song, "Let Him kiss me with the kisses of His mouth." Outsiders do not understand the Song. They say it is a mere love ditty. They never will understand it till the Lord Jesus is laid on their hearts. But when He is once there, their Joy, their All, they will need just such golden speech as Solomon's Song! And every word of it will be dear to their souls. Let us, then, love our Lord with all our hearts.
 
-And, next, if we should ever grow dull or cold at any time, let us take the third step in the text and let us remember the Lord: "What peaceful hours I once enjoyed, How sweet their memory still."
+And, next, if we should ever grow dull or cold at any time, let us take the third step in the text and let us remember the Lord:
 
-If I have not this enjoyment now, I will remember it and struggle till I find my Lord again. O my Lord, I will remember You. If I forget You, let my heart forget to beat
+> What peaceful hours I once enjoyed,  
+> How sweet their memory still.  
+
+If I have not this enjoyment now, I will remember it and struggle till I find my Lord again. O my Lord, I will remember You. If I forget You, let my heart forget to beat.
 
 > Gethsemane, can I forget?  
 > Or there Your conflict see,  
 > Your agony and bloody sweat,  
 > And not remember Thee!  
-> When to the Cross I turn m eyes,  
+> When to the Cross I turn my eyes,  
 > And rest on Calvary,  
 > Lamb of God! My Sacrifice!  
-> 1 must remember Thee. Remember You and all Your pains, And all Your love to me.  
-> Yes, while a breath, a pulse remains, Will I remember Thee.  
+> I must remember Thee.  
+> Remember You and all Your pains,  
+> And all Your love to me.  
+> Yes, while a breath, a pulse remains,  
+> Will I remember Thee.  
 
 O memory, leave no other name than that of Jesus recorded upon your tablets! Let us sometimes set apart a little space for the exercise of our memory. It is good for children at school to have their memories trained. Should not we sometimes, especially we who speak so much, get alone and sanctify our memory by going over all the blessings of the Covenant which come to us by Christ. All the glory of His Person and all the wonders of His work? Oh, yes, we must remember it!
 
@@ -111,4 +117,4 @@ If you live where they are giving up on Prayer Meetings, carry home a live coal 
 
 The last thing is, "Neither shall that be done any more," but the margin has it, "Neither shall that be magnified any more." Transfer your reverence, then, and as you cannot magnify the literal Mercy Seat, come and magnify Christ, who is the real Mercy Seat. Oh, that I knew how to speak words worthy to lie under the soles of my Master's feet! Oh, that I could speak a sentence that was fit to be laid in the road like the palm branches with which the disciples strewed His way, not worthy to be touched by His feet, but by the feet of the beast that He rode upon! I am not worthy to unloose His shoe lace! He is so glorious that archangels fall on their faces to adore Him! Heaven is splendid, but the splendor of Heaven is the Presence of my Lord and Master! His Throne is a glorious high throne, but it owes its Glory and its height to Him that sits upon it! Hallelujah unto You, O Christ! Hallelujah forever and ever, for You were slain and have redeemed us unto God by Your blood! If the Jew was ever permitted to look upon the golden chest of the ark, he saw but little compared with what I see in You, You Man, You God!
 
-The wood that could not rot, covered over with precious gold, was a poor representation of His perfect Manhood and glorious Godhead. The ark was crowned, but we see Jesus made a little lower than the angels and crowned King Of kings and Lord of lords! Again my heart cries hallelujah! The Jew could but see a slab of gold that was called the Throne of God, but we see the spotless, perfect life and infinitely precious Atonement of Christ which are better than the much fine gold. I see God, not as a light for the eyes, but as shining upon the soul in Jesus, my Lord. Oh, the Glory, the Glory of that Light of God! I am reconciled! I am a child of God! I am brought near! Jehovah speaks to me! I speak to Him! Hallelujah! All praise to Him through whom such fellowship is rendered possible so that a man can see God and live! Glory, glory be unto Him who is now in the Temple above! The veil is torn and faith can see Jesus, to whom we come this day. God bless you this day. God bless you, Beloved! Amen.
+The wood that could not rot, covered over with precious gold, was a poor representation of His perfect Manhood and glorious Godhead. The ark was crowned, but we see Jesus made a little lower than the angels and crowned King of kings and Lord of lords! Again my heart cries hallelujah! The Jew could but see a slab of gold that was called the Throne of God, but we see the spotless, perfect life and infinitely precious Atonement of Christ which are better than the much fine gold. I see God, not as a light for the eyes, but as shining upon the soul in Jesus, my Lord. Oh, the Glory, the Glory of that Light of God! I am reconciled! I am a child of God! I am brought near! Jehovah speaks to me! I speak to Him! Hallelujah! All praise to Him through whom such fellowship is rendered possible so that a man can see God and live! Glory, glory be unto Him who is now in the Temple above! The veil is torn and faith can see Jesus, to whom we come this day. God bless you this day. God bless you, Beloved! Amen.
