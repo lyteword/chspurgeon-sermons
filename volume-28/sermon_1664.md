@@ -49,61 +49,50 @@ Do not be contented till you reach to that! But do be confident that He who heal
 
 Let us now proceed a step further. As we have spoken of God's healing our circumstances, so now we have to think of the Lord's healing our bodies. Why are diseases and pains left in the bodies of God's people? Our bodies are redeemed, for Christ has redeemed our entire manhood, but if Christ is in us, the body is still dead because of sin, even though the spirit is alive because of righteousness. It is not till the resurrection that we shall enjoy the full result of the redemption of the body. Resurrection will accomplish for our bodies what regeneration has done for our souls. We were born again. Yes, but that divine work was exercised only upon our spiritual nature, our bodies were not born again, therefore they still abide under the liability of disease, decay and death, though even these evils have been turned into blessings.
 
-This frail, sensitive and earthly frame, which Paul calls, "this vile body," grows weary and worn and, by-and-by, it will fade away and die unless the Lord shall come. And even if He should come, this feeble fabric must be totally changed, for flesh and blood, as they now are, cannot inherit the kingdom of God. Neither can corruption dwell with incorrup-tion. Even to this day the body is under death because of sin and is left so on purpose to remind us of the effects of sin, that we may feel within ourselves what sin has done, and may the better guess at what sin would have done if we had remained under it, for the pains of Hell would have been ours forever. These griefs of body are meant, I say, to make us remember what we owe to the redemption of our Lord Jesus, and so to keep us humble and grateful.
+This frail, sensitive and earthly frame, which Paul calls, "this vile body," grows weary and worn and, by-and-by, it will fade away and die unless the Lord shall come. And even if He should come, this feeble fabric must be totally changed, for flesh and blood, as they now are, cannot inherit the kingdom of God. Neither can corruption dwell with incorruption. Even to this day the body is under death because of sin and is left so on purpose to remind us of the effects of sin, that we may feel within ourselves what sin has done, and may the better guess at what sin would have done if we had remained under it, for the pains of Hell would have been ours forever. These griefs of body are meant, I say, to make us remember what we owe to the redemption of our Lord Jesus, and so to keep us humble and grateful.
 
 Aches and pains are also sent to keep us on the wing for Heaven, even as thorns in the nest drive the bird from its sloth. They make us long for the land where the inhabitant shall no more say, "I am sick." Yet the Lord does heal our bodies. First He heals them by preventing sickness. A prevention is better than cure. The text says, "If you will diligently hearken to the voice of the Lord, your God, and will do that which is right in His sight, and will give ear to His commandments, and keep all His statutes, I will put none of these diseases upon you, which I have brought upon the Egyptians: for I am the Lord that heals you."
 
 It is concerning this same healing Lord that we read, "You shall not be afraid for the terror by night; nor for the arrow that flies by day; nor for the pestilence that walks in darkness; nor for the destruction that wastes at noonday. A thousand shall fall at your side, and ten thousand at your right hand; but it shall not come near you. Only with your eyes shall you behold and see the reward of the wicked. Because you have made the Lord, which is my refuge, even the Most High, your habitation; there shall no evil befall you, neither shall any plague come near your dwelling." Do we sufficiently praise God for guarding us from disease? I am afraid that His preserving care is often forgotten.
 
-Men will go 30 or 40 years, almost, without an illness, and forget the Lord, in consequence. That which should secure gratitude creates indifference! When we have been ill, we come up to the house of the Lord and desire to return thanks because of our recovery. Ought we not to give thanks when we are not ill and do not need to be recovered? Should it not be to you healthy folks a daily cause of gratitude to God that He keeps away those pains which would keep you awake all night and wards off those sicknesses which would cause your beauty to consume away like the moth? But we see this healing hand of the Lord more conspicuously when, like Hezekiah, we have been sick and have been restored.
+Men will go thirty or forty years, almost, without an illness, and forget the Lord, in consequence. That which should secure gratitude creates indifference! When we have been ill, we come up to the house of the Lord and desire to return thanks because of our recovery. Ought we not to give thanks when we are not ill and do not need to be recovered? Should it not be to you healthy folks a daily cause of gratitude to God that He keeps away those pains which would keep you awake all night and wards off those sicknesses which would cause your beauty to consume away like the moth? But we see this healing hand of the Lord more conspicuously when, like Hezekiah, we have been sick and have been restored.
 
 Sometimes we lie helpless and hopeless like dust ready to return to its fellow dust. We are incapable of exertion and ready to be dissolved. Then if the Lord renews our youth and takes away our sickness, we praise His name, and so we ought! It is not the doctor; it is not the medicine, these are but the outward means, it is the Lord who is the true physician and unto Jehovah-Rophi be the praise! "I am the Lord that heals you." Let those of us that have been laid aside and have been again allowed to walk abroad, lift up our hearts and our voices in thanksgiving to the Lord who forgives all our iniquities, who heals all our diseases!
 
 According to the analogy of the healing of Marah, the Lord does this by means, for He cast a tree into the water. Those who will use no medicine, whatever, certainly have no Scriptural warrant for their conduct. Even where cures are given to faith, yet the apostle says, "Is any sick? Let him send for the elders of the church, and let them pray over him, anointing him with oil in the name of the Lord." The anointing with oil was the proper medicine of the day and, possibly, a great deal better medicine than some of the drugs which are used nowadays. To the use of this anointing the promise is given, "and the prayer of faith shall raise the sick." Hezekiah was miraculously healed, but the Lord said, "Take a lump of figs and lay it upon the sore."
 
-God could have spoken a word and turned Marah sweet, but He did not choose to do so! He would exercise the faith and obedience of His people by bidding them cast a tree into the waters. The use of means is not to hinder faith, but to try it. Still, it is the Lord who works the cure and this is the point which is so often forgotten. Oh, come, let us sing unto Jehovah who has said: "I am the Lord that heals you"! Do not attribute to secondary means that which ought to be ascribed to God! His fresh air, warm sun, or bracing wind and refreshing showers do more for our healing than we dream of, or if medicine is used, it is He who gives virtue to the drugs and so, by His own Almighty hands, works out our cure. As one who has felt His restoring hand, I will personally sing unto Him who is the health of my countenance and my
-
-God.
+God could have spoken a word and turned Marah sweet, but He did not choose to do so! He would exercise the faith and obedience of His people by bidding them cast a tree into the waters. The use of means is not to hinder faith, but to try it. Still, it is the Lord who works the cure and this is the point which is so often forgotten. Oh, come, let us sing unto Jehovah who has said: "I am the Lord that heals you"! Do not attribute to secondary means that which ought to be ascribed to God! His fresh air, warm sun, or bracing wind and refreshing showers do more for our healing than we dream of, or if medicine is used, it is He who gives virtue to the drugs and so, by His own Almighty hands, works out our cure. As one who has felt His restoring hand, I will personally sing unto Him who is the health of my countenance and my God.
 
 Note this, that in every healing of which we are the subjects, we have a pledge of the resurrection. Every time a man who is near the gates of death rises up, again, he enjoys a kind of rehearsal of that grand rising when from beds of dust and silent clay the perfect saints shall rise at the sound of the trumpet of the archangel and the voice of God! We ought to gather from our restorations from serious and perilous sickness a proof that the God who brings us back from the gates of the grave can also bring us back from the grave, itself, whenever it shall be His time to do so! This should also be a further proof to us that if He can heal our bodies, the Lord can heal our souls! If this poor worm's meat, which so readily decays, can be revived, so can the soul which is united to Christ and quickened with His life! And if the Almighty Lord can cast out evils from this poor dust and ashes which must ultimately be dissolved, much more can He cast out all manner of evils from that immaterial spirit which is yet to shine in the brightness of the glory of God!
 
-Therefore, both from His healing your souls and from His healing your bodies, gather power to believe in the fact that He will heal your mental, moral and spiritual diseases! Lift up your hearts with joy as you sing of Jehovah-Rophi, "The Lord that heals You.": "Sinners of old, You did receive,
+Therefore, both from His healing your souls and from His healing your bodies, gather power to believe in the fact that He will heal your mental, moral and spiritual diseases! Lift up your hearts with joy as you sing of Jehovah-Rophi, "The Lord that heals you":
 
-With comfortable words and kind,
+> Sinners of old, You did receive,  
+> With comfortable words and kind,  
+> Their sorrows cheer, their needs relieve,  
+> Heal the diseased and cure the blind.  
 
-Their sorrows cheer, their needs relieve,
+> And are You not the Savior still,  
+> In every place and age the same?  
+> Have You forgot Your gracious skill,  
+> Or lost the virtue of Your name?  
 
-Heal the diseased and cure the blind.
+> Faith in Your changeless name I have;  
+> The good, the kind physician, You  
+> Are able now our souls to save,  
+> Are willing to restore them now.  
 
-And are You not the Savior still,
+> Though eighteen hundred years are past  
+> Since You did in the flesh appear,  
+> Your tender mercies ever last;  
+> And still Your healing power is here!  
 
-In everyplace and age the same?
+> Would You the body's health restore,  
+> And not regard the sin-sick soul?  
+> The sin-sick soul You love much more,  
+> And surely You shall make it whole.  
 
-Have You forgot Your gracious skill,
-
-Or lost the virtue of Your name?
-
-Faith in Your changeless name I have;
-
-The good, the kind physician, You
-
-Are able now our souls to save,
-
-Are willing to restore them now.
-
-Though eighteen hundred years are past
-
-Since You did in the flesh appear,
-
-Your tender mercies ever last;
-
-And still Your healing power is here! Would You the body's health restore,
-
-And not regard the sin-sick soul?
-
-The sin-sick soul You love much more,
-
-And surely You shall make it whole." The healing of Marah and the healing of the body are placed before the text and they shed a light upon it. They place this name of the Lord in a golden frame and cause us to look upon it with the greater interest.
+The healing of Marah and the healing of the body are placed before the text and they shed a light upon it. They place this name of the Lord in a golden frame and cause us to look upon it with the greater interest.
 
 Now we come to the healing of our souls. The Lord our God will heal our spirits and He will do it in somewhat the same manner as that in which He healed Marah. How was that? First, He made the people know how bitter Marah was. There was no healing for that water till they had tasted it and discovered that it was too brackish to be endured! But after they knew its bitterness, then the Lord made it sweet for them. So is it with your sin, my brothers and sisters! It must become more and more bitter to you. You will have to cry out, "O wretched man that I am, who shall deliver me?" You will have to feel that you cannot live upon anything that is within yourself. The creature must be made distasteful to you and all trusts that come of it, for God's way is first to kill and then to make alive, first to wound and then to heal. He begins by making Marah to be Marah and afterwards He makes it sweet!
 
@@ -117,15 +106,15 @@ Again, the task of turning Marah sweet was a very difficult one. No human power 
 
 But yet the work was very easy for God. How simple a thing it was just to take a tree and cast it into the bitter water and find it sweet at once! Even so it is an easy thing for God to make us a new heart and a right spirit and so to incline us to everything that is right and good. What a blessing is this! If I had to make myself holy, I must despair! And if I had to make myself perfect, and keep myself so, it would never be done! But the Lord Jehovah can do it and has already begun to do it! Things which I once hated I now love, all things have become new. Simple faith in Jesus Christ and the putting of the Cross into the stream does it all, and does it at once, too! And does it so effectually that there is no return of the bitterness, but the heart remains sweet and pure before the living God.
 
-The task was completely accomplished. The people came and drank of Marah just as freely as they afterwards drank of Elim or of the water that leaped from the smitten rock. So God can and will complete in us the change of our nature. Paul says, "I am persuaded that He that has begun a good work in you will perfect it until the day of Christ." The Lord has not begun to sweeten us a little with the intent of leaving us in a half-healed condition, but He will continue the process till we are without trace of defilement and made pure and right in His sight. This work is one which greatly glo-rifles God. If the change of Marah's water made the people praise God, much more will the change of nature make us adore Him forever and ever! We are going to be exalted, brethren, by-and-by, to the highest place in the universe, next to God! Man, poor, sinful man, is to be so changed as to be able to stand side by side with Christ, who has, for that very purpose, taken upon Himself human nature. We are to be above the angels! The highest seraphim shall be less privileged than the heirs of salvation!
+The task was completely accomplished. The people came and drank of Marah just as freely as they afterwards drank of Elim or of the water that leaped from the smitten rock. So God can and will complete in us the change of our nature. Paul says, "I am persuaded that He that has begun a good work in you will perfect it until the day of Christ." The Lord has not begun to sweeten us a little with the intent of leaving us in a half-healed condition, but He will continue the process till we are without trace of defilement and made pure and right in His sight. This work is one which greatly glorifies God. If the change of Marah's water made the people praise God, much more will the change of nature make us adore Him forever and ever! We are going to be exalted, brethren, by-and-by, to the highest place in the universe, next to God! Man, poor, sinful man, is to be so changed as to be able to stand side by side with Christ, who has, for that very purpose, taken upon Himself human nature. We are to be above the angels! The highest seraphim shall be less privileged than the heirs of salvation!
 
-Now, the tendency to pride would be very strong upon us, only that we shall always remember what we used to be and what power it was that has made us what we are. This will make it safe for God to glorify His people. There will be no fear of our sullying God's honor, or setting ourselves up in opposition to Him, as did lucifer of old. It shall never be said of any spirit washed in the precious blood of Jesus, "How are you fallen from Heaven, O son of the morning!" for the process through which we shall pass in turning our bitterness to sweetness will fill us with perpetual adoration and with constant reverence of the unspeakably mighty grace of God! Will it not be so, brethren? Do not your impulses even now lead you to feel that, when you gain your promised crowns, the first thing you will joyfully do will be to cast them at the feet of Jesus, and say, "Not unto us, not unto us, but unto Your name be glory forever and ever"?
+Now, the tendency to pride would be very strong upon us, only that we shall always remember what we used to be and what power it was that has made us what we are. This will make it safe for God to glorify His people. There will be no fear of our sullying God's honor, or setting ourselves up in opposition to Him, as did Lucifer of old. It shall never be said of any spirit washed in the precious blood of Jesus, "How are you fallen from Heaven, O son of the morning!" for the process through which we shall pass in turning our bitterness to sweetness will fill us with perpetual adoration and with constant reverence of the unspeakably mighty grace of God! Will it not be so, brethren? Do not your impulses even now lead you to feel that, when you gain your promised crowns, the first thing you will joyfully do will be to cast them at the feet of Jesus, and say, "Not unto us, not unto us, but unto Your name be glory forever and ever"?
 
 That sweetened Marah was all of God, our renewed nature shall be all of God. We shall not be able to take the slightest particle of credit to ourselves, nor shall we wish to do so. Brothers and sisters, the Lord will do it! He will be sure to do it because it will glorify His name. Let us draw comfort from this fact, there will be no interfering with the Lord by a rival claimant to honor! There will be no idolatry in us taking away part of His praises! Therefore He will do it and change our bitterness into perfect sweetness. Blessed be His name, He can do it, nothing will baffle the skill of "the Lord that heals you."
 
 Whenever I am cast down under a sense of corruption, I always like to get a hold of this divine name, "The Lord that heals you." "Thanks be to God who gives us the victory through our Lord Jesus Christ." "Faithful is He that has called you, who also will do it," says the apostle. He has not undertaken what He will fail to perform. Jehovah, who made Heaven and earth, has undertaken to make us perfect and to effectually heal us, therefore let us be confident that it will assuredly be accomplished and we shall be presented without spot before God! He who heals us is a God so glorious that He will certainly perform the work. There is none like unto the Omnipotent one! He is able to subdue all things unto Himself. His wisdom, power and grace can so work upon us that where sin abounded grace shall much more abound:
 
-> You can o vercome this heart of mine!  
+> You can overcome this heart of mine!  
 > You will victorious prove,  
 > For everlasting strength is Yours  
 > And everlasting love.  
@@ -134,10 +123,10 @@ Whenever I am cast down under a sense of corruption, I always like to get a hold
 > Cleanse this foul heart, and make it new,  
 > And write Your Law within.  
 
-He is a God who loves us so and makes us so precious in His sight that He gave Egypt for our ransom, Ethiopia and seba for us! A God so loving will surely perfect that which concerns us.
+He is a God who loves us so and makes us so precious in His sight that He gave Egypt for our ransom, Ethiopia and Seba for us! A God so loving will surely perfect that which concerns us.
 
 Moreover, a God so fond of purity, a God who hates sin so intensely and who loves righteousness so fervently will surely cleanse the blood of His own children! He must and will make His own family pure! "This people have I formed for Myself: they shall show forth My praise." The devil cannot hinder that decree. "They shall," says God, and they shall, too, no matter what shall stand in their way! They must and they shall show forth God's praise.
 
-Now, as you have believed in God for your justification and found it in Christ, so believe in God for your sanctifica-tion, that He will work in you to will and to do according to His good pleasure! Believe that He will exterminate in you the very roots of sin, that He will make you like Himself, without taint or speck, and that, as surely as you are trusting in Christ, you shall be whiter than snow, pure as the infinite Jehovah, and you shall stand with His first-born, accepted in the beloved! My soul seems to grasp this and to hold it all the more firmly because the Lord has turned my bitter circumstances into sweetness and has healed the sickness of my body.
+Now, as you have believed in God for your justification and found it in Christ, so believe in God for your sanctification, that He will work in you to will and to do according to His good pleasure! Believe that He will exterminate in you the very roots of sin, that He will make you like Himself, without taint or speck, and that, as surely as you are trusting in Christ, you shall be whiter than snow, pure as the infinite Jehovah, and you shall stand with His first-born, accepted in the beloved! My soul seems to grasp this and to hold it all the more firmly because the Lord has turned my bitter circumstances into sweetness and has healed the sickness of my body.
 
 Because of these former mercies, I know that He will heal the sickness of my spirit, and I shall be whole, that is to say, holy, without spot or trace of sin and so shall I be forever with the Lord. "Therefore comfort one another with these words." Brothers and sisters, if the Lord has taken you into His hospital and healed you, do not forget other sick folk! Freely you have received, freely give! Give today to the hospitals in which so many of the poor are cared for and relieved. Do it for Jesus' sake and may the Lord accept your offerings!
