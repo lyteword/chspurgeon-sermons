@@ -13,23 +13,19 @@ Nor are we only favored with the poetic story of the bride; we have, also, in th
 
 We have exclaimed, "Here one has been who was surely a child of God and since I am here, I may be a child of God, too. I have similar failings and weaknesses and I chide myself for them, but I will not utterly condemn myself and say I cannot be a believer, for I perceive that these spots were on others of God's children, too." The perception of our likeness to others who were truly saints has often afforded us a spark of hope when we were in amaze and dared scarcely hope that we were right towards God. Frequently the experience of others will help us to thread our way when it winds and twists and we cannot see an inch before us.
 
-The young man thinks that he understands himself, but no old man does. Ask the man who is best acquainted with himself and he will tell you that he is increasingly a riddle and that his experience becomes an enigma more profound every day. The believer feels that he needs the help of the divine Teacher to enable him to trace the thread of his spiritual life throughout all the tangle of the skein. It needs a grace-taught man to make himself out and to comprehend what he is and where he
-
-is and what is the very truth of his life's paradox. At times I ask myself, "Am I all sin, or is there yet a spark of grace?" Soon grace shines like the sun and then I almost dream that sin is extinct! We are driven to read ourselves in others. We look at the saints of Holy scripture and, as we mark their lives, we say, "I can understand this man better than I can myself, for lookers-on see more than players. And now, by understanding him, I begin, also, to comprehend my own position. I calculate my latitude and longitude by observing a star. I estimate the contending influences that rage within me by seeing how others drifted, or stemmed the torrent. I see the strange convolutions of my intertwisted soul in others and, as in a glass, I discern myself."
+The young man thinks that he understands himself, but no old man does. Ask the man who is best acquainted with himself and he will tell you that he is increasingly a riddle and that his experience becomes an enigma more profound every day. The believer feels that he needs the help of the divine Teacher to enable him to trace the thread of his spiritual life throughout all the tangle of the skein. It needs a grace-taught man to make himself out and to comprehend what he is and where he is and what is the very truth of his life's paradox. At times I ask myself, "Am I all sin, or is there yet a spark of grace?" Soon grace shines like the sun and then I almost dream that sin is extinct! We are driven to read ourselves in others. We look at the saints of Holy Scripture and, as we mark their lives, we say, "I can understand this man better than I can myself, for lookers-on see more than players. And now, by understanding him, I begin, also, to comprehend my own position. I calculate my latitude and longitude by observing a star. I estimate the contending influences that rage within me by seeing how others drifted, or stemmed the torrent. I see the strange convolutions of my intertwisted soul in others and, as in a glass, I discern myself."
 
 But, my brothers and sisters, we must take care that we do not wrongly use the memoirs of saints as recorded in Scripture; they are not all for our imitation, but many of them for our warning! You may not do all that a good man has done. If you were to copy certain of the actions of the most gracious men, you would soon find yourself more faulty than they, for you would be sure to throw the emphasis upon their errors, and their graces you would probably miss. You would copy their faults and aggravate them. Follow no man where he does not follow Christ! Above all, the lives of the saints may never be used as an excuse for our faults. We shall not be justified in following afar off because Peter did so, nor in calling fire from heaven upon our enemies because James and John wished to do so, nor in quarrelling because Paul and Barnabas fell into sore contention.
 
 We may wisely quote David as an encouragement to a penitent, that God will forgive his sin, but not as an apology for ourselves should we be tempted to commit the sin. We must often use the saints of God as beacons rather than as harbor-lights, as lighthouses set upon rocky coasts to advise us of the dangers into which they fell. Take care that Holy scripture is used for holy ends and that holy men are viewed as helps to holiness and not as excuses for imperfection. Let us learn from their virtues, imitation, but from their faults, warning, and from both, instruction. Judgment is profitable to direct. Follow the Lamb wherever He goes, but there is not a sheep of His flock to whom you may do the same. Do whatever Jesus does, copy the example of Christ in all its touches, so far as it is imitable, but do not the same even towards the beloved John, though his head is fresh from his Master's bosom; no, nor towards Paul, though he is not a whit behind the very chief of the apostles.
 
-We come, then, dear friends, to use the example of our text with those limitations which we have thus set forth. We have in the text, first, slumber confessed:"I sleep." But over against this there is wakefulness claimed:"but my heart is awake." Very soon we have mystery solved, how is it that the heart stays awake?:"It is the voice of my Beloved that knocks." Before we close we shall try, fourthly, to have a lesson learned out of the text. May the Holy Spirit make the whole subject profitable to us and practically influential upon our lives.
+We come, then, dear friends, to use the example of our text with those limitations which we have thus set forth. We have in the text, first, slumber confessed: "I sleep." But over against this there is wakefulness claimed: "but my heart is awake." Very soon we have mystery solved, how is it that the heart stays awake? "It is the voice of my Beloved that knocks." Before we close we shall try, fourthly, to have a lesson learned out of the text. May the Holy Spirit make the whole subject profitable to us and practically influential upon our lives.
 
 First, then, here is slumber confessed. The spouse laments her state and sighs out, "I sleep." It strikes us at once that her sleep is a recognized state. We are astonished that she should say, "I sleep," and we conclude that it is not so profound a sleep as it might be, for when a man can say, "I sleep," he is not altogether steeped in slumber! When children of God perceive their own imperfections and mourn over them, there is evidently a root of virtue in them, when they perceive the decay of their grace there is some grace left undecayed with which they are bemoaning their decline! I would not give you encouragement, dear brothers and sisters, if you are asleep at all, to continue in it, but yet I would say this, that if you mourn over your sluggishness, you are not altogether a sluggard, if you feel uneasy in your dullness you are not altogether given over to spiritual stupidity, if you are anxious to be awakened out of your slumber, it is certain that you are not given over to sleep yourself into the sepulcher of insensibility.
 
 God be thanked that you cannot enjoy pleasant dreams upon the bed of carelessness! You do not sleep as do others; you are evidently not steeped in that fatal slumber of spiritual death in which the dead world is slumbering all around. Infinite mercy has had some dealings with you and has made you to be spiritually awake so far that you can feel that you sleep and mournfully confess it. When a man detects pride within him but has grace enough to long to be humble; when a man feels hardness of heart but groans about it and wishes to be softened; when a man laments the stubbornness of his will and cries to God to give him full submission; when a man mourns a sluggishness of heart and strives after quickening, then he has marks and signs of spiritual life and of an inward energy which will, by God's grace, cast out his disease and bring him spiritual health!
 
-There is life where there is pain! There is growth where there is a yearning of desire! The holy fire still lingers in the breast, though it is so smothered by the ashes that only a little smoke can be discerned. It will revive again; it will kindle
-
-and burn up, for it is of God's creating. He who can mournfully say, "I sleep," will, one day, be wide awake. Be very thankful, therefore, when you have a tender conscience! Cultivate a quick perception and when you are aware of the slightest defalcation or decline, confess at once to God that you begin to sleep. Further, as this sleep is a matter recognized, so is it a matter complained of. The spouse is not pleased to sleep; she says, "I sleep," but she does not mention it as a matter for congratulation! She is not pleased with her condition.
+There is life where there is pain! There is growth where there is a yearning of desire! The holy fire still lingers in the breast, though it is so smothered by the ashes that only a little smoke can be discerned. It will revive again; it will kindle and burn up, for it is of God's creating. He who can mournfully say, "I sleep," will, one day, be wide awake. Be very thankful, therefore, when you have a tender conscience! Cultivate a quick perception and when you are aware of the slightest defalcation or decline, confess at once to God that you begin to sleep. Further, as this sleep is a matter recognized, so is it a matter complained of. The spouse is not pleased to sleep; she says, "I sleep," but she does not mention it as a matter for congratulation! She is not pleased with her condition.
 
 Here, again, I would remark that it is well for saints, when they perceive that they are in the least degree backsliding, that they should mourn before God and accuse themselves before Him. "Judge yourselves, that you be not judged." Before another person can hint that you are careless, find it out, yourself, and mourn over it. Before another can complain of your dullness and say, as the shipmen did to Jonah, "What do you mean, O sleeper?" complain about yourself. Act tenderly to others, but severely towards yourselves. So all prudent men will do if God keeps them prudent. This sleepiness is not a thing to be indulged in, but to be abhorred. To say the least of it, it is a low state of enjoyment. Sleep is peaceful and quiet, but it cannot enjoy the sweets of the senses and the delights which the mind can receive.
 
@@ -49,31 +45,37 @@ David writes in the Psalm, "I said, This is my infirmity." Quite right, David. I
 
 It is certainly not that dreadful sin which shall never be forgiven, either in this world or in that which is to come! When a man is brought very low by weakness of body and he cannot, on the sabbath, feel himself up to the mark in all respects, I do not think we should hold a church meeting and turn him out! Nor do I think that he should excommunicate himself! When a widowed spirit is broken with bereavement when the husband is dead; when children or brothers have died; when parents have been snatched away and the heart is very heavy, if the heart cannot rejoice in the Lord, it is a pity that it cannot, but there is a measure of infirmity as well as fault in the heaviness of the soul. In such cases good people may guardedly say with David, "This is my infirmity." May God help us when we feel such infirmities that we may speedily rise above them, being made strong in weakness and being taught to glory in infirmities because the power of Christ rests upon us.
 
-Again, I repeat it, for others we may put in the gentle word even as the Master did for His disciples:"The spirit truly is willing, but the flesh is weak," but for ourselves we should rather use heart-searching and self-condemnation that we may make the bed of slumber thorny to our idle flesh. Brothers and sisters, when a christian's soul is heavy with slumber, he ought to be ashamed. Think of who it is that loved us, even Jesus, the eternal Son of God! Has He loved us and can we ever be cold towards Him? Then blush and let the scarlet abide in the face! Think of what Jesus has done for us and what love He has manifested towards us. O Gethsemane! O Calvary! Are we thus redeemed and after this does our love decline into slumber? Break, my Heart! Break with indignation at yourself that such should be the case!
+Again, I repeat it, for others we may put in the gentle word even as the Master did for His disciples: "The spirit truly is willing, but the flesh is weak," but for ourselves we should rather use heart-searching and self-condemnation that we may make the bed of slumber thorny to our idle flesh. Brothers and sisters, when a Christian's soul is heavy with slumber, he ought to be ashamed. Think of who it is that loved us, even Jesus, the eternal Son of God! Has He loved us and can we ever be cold towards Him? Then blush and let the scarlet abide in the face! Think of what Jesus has done for us and what love He has manifested towards us. O Gethsemane! O Calvary! Are we thus redeemed and after this does our love decline into slumber? Break, my heart! Break with indignation at yourself that such should be the case!
 
 And what is this time in which we live? A time in which all the powers of darkness are on the alert, raging to do evil and mischief. Are we sleeping now, when the adversary is daily making an attack upon us? When men are dying and are perishing by millions, can it be that we slumber? And such as we are, who do little enough when we are wide awake and have little enough of power and ability, how is it that we can slumber? If we are lethargic, should we not bow ourselves in the dust before God and beseech Him to have mercy upon us? Furthermore, it is an evil to be fought against. When a man is obliged to say, "I sleep," let him not content himself with sleeping on. Now is the time for much prayer! Let him wrestle with this deadly foe till he is fully awakened!
 
 Falling into indifference on the road to heaven is something like sleeping on the vast plains of snow, where, if a man gives way to the natural inclination to slumber which comes on through the intense cold, he may lie down and never rise again! Oh, take care, you that are looking for heaven and eternal life, that you yield not to sleep, for your Master comes and it may be that within another hour you may hear the midnight cry! Let us whip ourselves with a strong resolve that we will not sleep. Let us say unto our soul, "Come, wake up! My spirit, you shall not sleep. This cannot be. I must not have it, I will not, I dare not. I will goad you, I will crucify you to the cross, for you shall not slay yourself with suicidal slumber."
 
-With this resolve let us seek out means of waking ourselves up. Sometimes we may do well to seek for a better ministry than we have attended. Alas, there are ministries which are as cradles to rock babes to sleep! There are preachers who charm most wisely if their intent is to send the universe to sleep. Beware of preaching which comforts you in idleness and increases
-
-your spiritual insensibility! There are certain preachers who mar the gospel and tell their tale so heartlessly that I think if all heaven did rock and reel with tempest, a man might yet sleep on so long as such soothing voices lulled his ears. We cannot afford to waste our sabbaths in listening to another gospel, or in hearing lullabies which make us duller than we were.
+With this resolve let us seek out means of waking ourselves up. Sometimes we may do well to seek for a better ministry than we have attended. Alas, there are ministries which are as cradles to rock babes to sleep! There are preachers who charm most wisely if their intent is to send the universe to sleep. Beware of preaching which comforts you in idleness and increases your spiritual insensibility! There are certain preachers who mar the gospel and tell their tale so heartlessly that I think if all heaven did rock and reel with tempest, a man might yet sleep on so long as such soothing voices lulled his ears. We cannot afford to waste our sabbaths in listening to another gospel, or in hearing lullabies which make us duller than we were.
 
 But if you cannot reach arousing ministry, read good books; turn to solid gospel treatises, such as the Puritans bequeathed us. Search the scriptures and the works of godly men whose words were all on fire; these thrown upon your soul like burning coals may set it on fire. Christian conversation, too, is another useful means of keeping us awake. John Bunyan mentions that in going over the Enchanted Ground the pilgrims, to prevent drowsiness, fell into good discourse. Here is his quaint rhyme about it:
 
-"When saints do sleepy grow, let them come here And hear how these two pilgrims talk together: Yes, let them learn of them in any wise, Thus to keep open their drowsy, slumbering eyes, saints 'fellowship, if it is managed well, Keeps them awake and that in spite of hell.'" Imitate this example, but if discourse does not avail, get to work for Christ! This is a very effective way of keeping yourself awake, God the Holy Spirit blessing you in it. In looking after the souls of others, your own soul will receive a watering.
+> When saints do sleepy grow, let them come here  
+> And hear how these two pilgrims talk together:  
+> Yes, let them learn of them in any wise,  
+> Thus to keep open their drowsy, slumbering eyes,  
+> Saints' fellowship, if it is managed well,  
+> Keeps them awake and that in spite of hell.  
 
-I do not think that soul-slumber so often visits the active as it does those who have little to do in the Master's service. If active service does not suffice, then cry mightily to God, "I sleep, my Savior! Awake me, I pray You!" You are half awake, already, if you can cry in that fashion. Cry again, "I sleep, my Lord! Use even a rod upon me to wake me rather than I should slumber." You are not asleep, Brother, Sister, you are already awakened; the bitter anguish of the soul in its horror of its own slumber has already been blessed of God to its awakening. Anyway, this sleep is an evil which must be overcome. Come, make up your minds, today, members of this church, that you will not yield to drowsiness!
+Imitate this example, but if discourse does not avail, get to work for Christ! This is a very effective way of keeping yourself awake, God the Holy Spirit blessing you in it. In looking after the souls of others, your own soul will receive a watering.
+
+I do not think that soul-slumber so often visits the active as it does those who have little to do in the Master's service. If active service does not suffice, then cry mightily to God, "I sleep, my Savior! Awake me, I pray You!" You are half awake, already, if you can cry in that fashion. Cry again, "I sleep, my Lord! Use even a rod upon me to wake me rather than I should slumber." You are not asleep, brother, sister, you are already awakened; the bitter anguish of the soul in its horror of its own slumber has already been blessed of God to its awakening. Anyway, this sleep is an evil which must be overcome. Come, make up your minds, today, members of this church, that you will not yield to drowsiness!
 
 I hope none of you are inclined to say, "Well, I may get to heaven in this sleepy way and so what does it matter? My fellow members would put me in the ambulance and carry me along like a wounded soldier and this will be easier than marching at the double, day after day." No, no, my brothers and sisters, we have enough of the invalid and wounded already! We have as many as we can carry of the non-effectives. We need no more. Ask the blessed Physician to make you strong so that you may tug at the guns with the rest of us, or charge the enemy at bayonet point when the trumpet sounds. I said, years ago, I would sooner lead a dozen real live earnest christians than a dozen hundred of the half-and-half sort and this feeling grows with me!
 
 I would almost as soon not be a christian as be as some christians are; they have enough religion to make them uncomfortable, but not enough to make them useful. They drink such shallow draughts that they increase their responsibility rather than their energy. Oh, for a deep draught of grace which shall fill us with all the fullness of God and make us men in Christ to the utmost capacity of our sanctified manhood! Cold meat may be pleasant, but cold religion is an ill dish to serve to Christ or to ourselves! God make us like those creatures that are said to live in the fire. May He fill us with His own Spirit and make us burn and blaze with an unquenchable heat of love towards Him of whom it is said that the zeal of God's house did eat Him up. He poured out His soul unto death that He might redeem us to Himself; let us see to it that we are altogether His own. With this I leave the sleeping for another theme.
 
-We reach the point of the paradox; here is watchfulness claimed by one who confessed to sleep. "My heart is awake," says the Bride, "I sleep, but my heart is awake." It may seem an odd thing to sleep and yet to be awake, but I commenced by saying that the christian is a great puzzle. Ralph Erskine's," believer's Riddle," is a remarkable production, but every word of it may be justified by experience and by scripture. A man is a mass of contradictions, but a man in Christ is far more so. He truly says,
+We reach the point of the paradox; here is watchfulness claimed by one who confessed to sleep. "My heart is awake," says the Bride, "I sleep, but my heart is awake." It may seem an odd thing to sleep and yet to be awake, but I commenced by saying that the Christian is a great puzzle. Ralph Erskine's "Believer's Riddle" is a remarkable production, but every word of it may be justified by experience and by scripture. A man is a mass of contradictions, but a man in Christ is far more so. He truly says,
 
-I'm in my own and others' eyes
+> I'm in my own and others' eyes  
+> A labyrinth of mysteries.  
 
-a labyrinth of mysteries." We are asleep and awake at the same time. As Erskine rhymes it,
+We are asleep and awake at the same time. As Erskine rhymes it,
 
 > Both sleeping flesh I have, that rests  
 > In sloth unto my shame,  
@@ -82,29 +84,25 @@ a labyrinth of mysteries." We are asleep and awake at the same time. As Erskine 
 
 There is an inner life within every christian which can never die and there is about him an inward death which can never rise to life. Jesus said, "The water that I shall give him shall be in him a well of water springing up into everlasting life." Therefore this divine life, though it may grow weak and feeble and slumbering, yet never passes into the condition of absolute death, or even of complete insensibility. Somewhat of heaven is about the man of God when the earth encompasses him most. "Sin shall not have dominion over you"; God still has the throne, even when Satan rages most. This inward life usually shows itself in the uneasiness of the declining heart. When a believer feels that he is not what he ought to be, nor what he wants to be, he cannot be happy. He cannot rest and be content. There was a time when such a condition would have satisfied him, but now he is distressed beyond measure and, like Noah's dove, finds no rest for the sole of his feet. Hear him sing in the minor key:
 
-"Where is the blessedness I knew
+> Where is the blessedness I knew  
+> When first I saw the Lord?  
+> Where is the soul-refreshing view  
+> Of Jesus and His Word?  
 
-When first I saw the Lord?
+> What peaceful hours I then enjoyed!  
+> How sweet their memory still!  
+> But they have left an aching void  
+> The world can never fill.  
 
-Where is the soul-refreshing view
-
-Of Jesus and His Word?
-
-What peaceful hours I then enjoyed!
-
-How sweet their memory still!
-
-But they have left an aching void
-
-The world can never fill." He sleeps, but his heart beats, sighs and palpitates with dire unrest!
+He sleeps, but his heart beats, sighs and palpitates with dire unrest!
 
 The inner life shows itself, also, in desire, for the heart is the seat of desire and it leads the man to say, "I am not what I would like to be. I live at a poor dying rate; Christ's love is so great to me and mine to Him so chill. Lord, lift me out of this frozen state. I cannot bear this grave of lethargy. Lord, bring my soul out of prison! Give me more grace. Give me grace to love Jesus better and to be more like He is. Poor as I am, I long to be enriched by Your love and mercy. O visit me with Your salvation!" Such a pleading heart is still awake though the mind may be dull. The Lord judges us by our earnest desires more than by our accomplishments.
 
-An old writer says if you send a man on horseback for the doctor, if the horse is a sorry jade that cannot move quickly, you praise the man when you see him whipping and spurring and doing his best to hurry the horse along. You do not blame him for that which is beyond his power. So he says, oftentimes, when our desires whip and spur our languid spirits, God sees what a rate we would go at if we could and He takes the will for the deed. Often our desires are so awakened that we would harness the lightning and bit the tempest if we could and spur both to a swifter speed! Desires prove wakefulness:"I sleep, but my heart is awake."
+An old writer says if you send a man on horseback for the doctor, if the horse is a sorry jade that cannot move quickly, you praise the man when you see him whipping and spurring and doing his best to hurry the horse along. You do not blame him for that which is beyond his power. So he says, oftentimes, when our desires whip and spur our languid spirits, God sees what a rate we would go at if we could and He takes the will for the deed. Often our desires are so awakened that we would harness the lightning and bit the tempest if we could and spur both to a swifter speed! Desires prove wakefulness: "I sleep, but my heart is awake."
 
 The spouse gave another proof of her wakefulness by her discernment. She says, "It is the voice of my Beloved that knocks." Even when half asleep she knew her Lord's voice. You may catch a true believer at his worst, but he still knows the gospel from everything else and can detect another gospel in a moment! You shall come forth with all your eloquence, your poetry and sweet concocted phrases; with a something that is not the gospel of the blessed God and you shall, for a moment, please the ears of the christian because of the literary excellence of your address. But he soon detects you. It is true of all Christ's sheep, "A stranger they will not follow, for they know not the voice of strangers."
 
-The awakening believer perceives that the most musical voice of a stranger has not the charm in it which is found in the voice of His Lord. Yes, he soon closes his ears to it in disgust and in holy trembling lest he should be deceived. His resolve is, "I will hear what God the Lord will speak." He determines to be deaf to other voices, but to his Redeemer he says, "Speak, Lord, for Your servant hears." Blessed is he who in his dullest state can still discern and discriminate and cry, "It is the voice of my Beloved."
+The awakening believer perceives that the most musical voice of a stranger has not the charm in it which is found in the voice of his Lord. Yes, he soon closes his ears to it in disgust and in holy trembling lest he should be deceived. His resolve is, "I will hear what God the Lord will speak." He determines to be deaf to other voices, but to his Redeemer he says, "Speak, Lord, for Your servant hears." Blessed is he who in his dullest state can still discern and discriminate and cry, "It is the voice of my Beloved."
 
 This wakefulness of heart shows itself often in the soul chiding itself. "I sleep," she says. She would not have blamed herself as I have tried to describe her doing if she had not been, in some measure, awake. This blessed living wakefulness within the heart will, by-and-by, display itself in action. The heart will wake up all that is within us and we shall hasten to our Beloved. It is wonderful how a true christian flies back to his God as soon as the Spirit of the Lord sets him free from the net. "Whom have I in heaven but You and there is none upon earth that I desire besides You." Brothers and sisters, you and I cannot rest anywhere short of Christ! When we were ravens, we could rest on our own wings, or on the carrion of this world, but now that we have been made doves, we must seek our Noah and His ark!
 
@@ -112,37 +110,44 @@ A friend at the back of this tabernacle furnished me with some pigeons but a lit
 
 The spouse has dove's eyes and she sees from afar. She makes short work of it and is back, again, with all the speed of the chariots of Amminadib! This puzzle of, "I sleep, but my heart is awake," has been experienced by thousands. I quote no solitary instances; there are hundreds of the same. I lately met with a little poem by Thomas Vaughan which touched my heart because it so aptly described my state. I will read it, to show you that the paradox of a believer's life is no fiction of mine, but is the frequent experience of God's people. In a little out-of-the way poem, which perhaps no one of you has ever seen, Vaughan quaintly sings:
 
-"My sweetest Jesus! 'Twas Your voice,
+> My sweetest Jesus! 'Twas Your voice,  
+> 'If I am lifted up I'll draw all to the sky,'  
+> Yet I am here! I'm stifled in the clay,  
+> Shut up from You and the fresh feast of day.  
+> I know Your hand's not short, but I'm unfit,  
+> A foul, unclean thing to take hold of it!  
+> I am all dirt! Nor can I hope to please  
+> Unless in mercy You love a disease.  
+> Diseases may be cured, but who'll reprieve  
+> Him that is dead? Tell me, my God, I live.  
+> 'Tis true, I live: but I so sleep that I  
+> Cannot move, scarcely hear when You call!  
+> Sin's lullabies charm me when I would come  
+> But draw me after You and I will run.  
+> You know I'm sick: let me not feasted be,  
+> But keep a diet, all prescribed by Thee.  
+> Should I carve for myself, I would exceed  
+> To surfeits soon and by self-murder bleed.  
+> I ask for stones and scorpions, but still crest  
+> And all for love: should not You grant, I were lost.  
+> Dear Lord, deny me still: and never sign  
+> My will, but when that will agrees with Yours  
+> And when this conflict's past and I appear  
+> To answer, what a patient I was here,  
+> How I did weep when You did woo: repine  
+> At Your best sweets and in a childish whine  
+> Refuse Your proffered love; yet cry and call,  
+> For rattles of my own to play withal:  
+> Look on Your cross and let Your blood come in  
+> When mine shall blush as guilty of my sin.  
+> Then shall I live, being rescued in my fall.  
+> A text of mercy to Your creatures all  
+> Who having seen the worst of sins in me,  
+> Must needs confess, the best of love's in Thee.  
 
-'If I am lifted up I'll draw all to the sky,'
+Does not this writer dip his pen into your soul's sorrows?
 
-Yet I am here! I'm stifled in the clay,
-
-Shut up from You and the fresh feast of day. I know Your hand's not short, but I'm unfit, a foul, unclean thing to take hold of it! I am all dirt! Nor can I hope to please
-
-Unless in mercy You love a disease. Diseases may be cured, but who'll reprieve Him that is dead? Tell me, my God, I live.
-
-'Tis true, I live: but I so sleep that I cannot move, scarcely hear when You call! Sin's lullabies charm me when I would come But draw me after You and I will run.
-
-You know I'm sick: let me not feasted be, But keep a diet, all prescribed by Thee.
-
-Should I carve for myself, I would exceed
-
-To surfeits soon and by self-murder bleed.
-
-I ask for stones and scorpions, but still crest And all for love: should not You grant, I were lost. Dear Lord, deny me still: and never sign My will, but when that will agrees with Yours And when this conflict's past and I appear
-
-To answer, what a patient I was here, How I did weep when You did woo: repine At Your best sweets and in a childish whine Refuse Your proffered love; yet cry and call, For rattles of my own to play withal: Look on Your cross and let Your blood come in
-
-When mine shall blush as guilty of my sin.
-
-Then shall I live, being rescued in my fall. A text of mercy to Your creatures all
-
-Who having seen the worst of sins in me, Must needs confess, the best of love's in Thee." Does not this writer dip his pen into your soul's sorrows?
-
-Spare me a minute or two while I dwell on the head of mystery solved. "I sleep, but my heart is awake." Why is her heart awake? It is because the voice and knock of her Beloved are heard. Every child of God has a wondrous union with Christ. "Because I live," says Christ," you shall live also." Ask why you are alive in such a body of death and grave of sin as your poor nature is? You live because Christ lives and you cannot die till He does! This is why you cannot sleep as do others, because He does not sleep. "He that keeps Israel shall neither slumber nor sleep," and till Christ's spiritual life shall
-
-altogether slumber out into forgetfulness and inaction yours never shall. The mystic union between yourselves and Jesus secures you from destruction which, apart from Him, would sweep you away as with a brook.
+Spare me a minute or two while I dwell on the head of mystery solved. "I sleep, but my heart is awake." Why is her heart awake? It is because the voice and knock of her Beloved are heard. Every child of God has a wondrous union with Christ. "Because I live," says Christ, "you shall live also." Ask why you are alive in such a body of death and grave of sin as your poor nature is? You live because Christ lives and you cannot die till He does! This is why you cannot sleep as do others, because He does not sleep. "He that keeps Israel shall neither slumber nor sleep," and till Christ's spiritual life shall altogether slumber out into forgetfulness and inaction yours never shall. The mystic union between yourselves and Jesus secures you from destruction which, apart from Him, would sweep you away as with a brook.
 
 This is why, dear friends, when you get where you should not be, you cannot be happy because Jesus is not happy when you are there! He groans over your follies. They cost Him wounds and bloody sweat and death and they must cost you something, too, if you indulge in them. That field all tangled with the brambles tore the Shepherd when He sought you out and the briars will tear you, also, if you wander there. The reason why you are awake at all is because Jesus calls you. His voice rings in your ears through His Word both heard and read. He more than calls; He knocks at your heart by affliction, by mercy, by warning, by comfort. He will do more with you, yet, if you are His; He will put in His hand by the hole of the door and then you shall open to Him and He will come and sup with you and you with Him.
 
