@@ -15,9 +15,7 @@ God's people are in Scripture owned as such when it is winter with their spirits
 
 Apostles could say, "We know and we are quite sure about it, that we have passed from death unto life, because we love the Brethren." Therefore we also may be encouraged by our sense of love to the saints to enjoy the same assured confidence that we also have passed from death unto life. You may, some of you, think this an insecure ground of consolation. But I can bear witness that it is, like the conies' hole among the rocks, a very useful shelter from the enemy.
 
-That is a very choice evidence, too, where God speaks of those that think upon His name: "A book of remembrance was written before Him for them that feared the Lord and that thought upon His name." If our thoughts dwell lovingly
-
-upon the name of the Lord, this is a saving sign. And yet how small a thing it seems! Thoughts are like straws but they show which way the wind blows. Surely the Lord's net of comfort has meshes small enough to hold the smallest fish.
+That is a very choice evidence, too, where God speaks of those that think upon His name: "A book of remembrance was written before Him for them that feared the Lord and that thought upon His name." If our thoughts dwell lovingly upon the name of the Lord, this is a saving sign. And yet how small a thing it seems! Thoughts are like straws but they show which way the wind blows. Surely the Lord's net of comfort has meshes small enough to hold the smallest fish.
 
 That, again, is very comforting where the Lord says, "Your heart shall live that seek Him." Even seekers shall live. Though as yet they are rather seekers than possessors, they have the Lord's promise of eternal life. Though they are only pursuing and have become faint in the pursuit, yet the love which set them pursuing will keep them following on. That is a blessed Word, indeed: "Whosoever shall call upon the name of the Lord shall be saved." "I do call upon His name," says one, "I know I do. I am crying to Him in prayer. I do wish to have His name named upon me. I choose Him to be my God and I dedicate myself to Him. And if that is calling upon God's name, then, truly, I am a child of God."
 
@@ -33,9 +31,7 @@ Aid me with your prayers while I try to answer the question: who are these peopl
 
 They are not a profane people, that is clear; they neither mock sin nor God's Word. It is a terrible sign of hardness of heart when a man can find no comic book so ready to his hand as Holy Scripture. Surely if men must play with words, I know not that they are always to be blamed. But they should find the word of man sufficient for their amusement and not take Jehovah's Word to be their racket ball. Oh, it is ill with a man's soul, be sure of that, when he can treat the Word of the Lord with lightness and regard it as no more than the word of Shakespeare or Spenser. Such are not the men that tremble at God's Word but very far from it.
 
-They would not themselves care to be so described. In fact, they would scorn the idea of being afraid of the Book they despise. Some there are that are downright scoffers. They twist texts of Scripture. They pervert them to make mischief of
-
-them. They will hold up even the blessed Christ of God to ridicule. And the Holy Spirit, although to speak ill of Him is a fearful thing, yet even He has not been free from their profane utterances. No, the proud man and the profane man are as far asunder as the poles from the man that trembles at God's Word.
+They would not themselves care to be so described. In fact, they would scorn the idea of being afraid of the Book they despise. Some there are that are downright scoffers. They twist texts of Scripture. They pervert them to make mischief of them. They will hold up even the blessed Christ of God to ridicule. And the Holy Spirit, although to speak ill of Him is a fearful thing, yet even He has not been free from their profane utterances. No, the proud man and the profane man are as far asunder as the poles from the man that trembles at God's Word.
 
 I must put down the careless in the same list and say of the Lord's tremblers they are not indifferent people. We have among us a class who cause us great sorrow of heart. They are not likely to jest at God's Word, but yet it has no power over them. They do not scoff at it but they do not feed on it. They have too much thought and sense to become infidels. But yet they overlook the importance of the Truth which they accept. God's Book lies in their houses honored but unread. They do not much trouble to go and hear about its meaning. Or if through custom they become attendants at the House of God, they hear the Gospel but it goes in one ear and out the other.
 
@@ -105,11 +101,17 @@ It is too high a place for us! To lie as a doormat at His temple gate for the po
 
 And what does God say He will do? He says, "To this man will I look"; look first with approval. The Lord seems to say, "I will not look on proud Pharisees. I will not look on the presumptuous. But I will look at the lowly trembling penitent. I will fix My eye upon him. He shall be countenanced by Me. I will lift up the light of My countenance upon him. He is right with Me and I will show Myself gracious to him." It is right that the creature should tremble at the Creator, right that the sinner should tremble before his Judge. It is right that a child should give due honor to his august Father; therefore will the Lord look upon such a one with approval. Sweetly does Miss Steele pray in her song:
 
-"Low at Your feet my soul would lie, Here safety dwells and peace Divine; Still let me live beneath Your eye, For life, eternal life is Yours."
+> Low at Your feet my soul would lie,  
+> Here safety dwells and peace Divine;  
+> Still let me live beneath Your eye,  
+> For life, eternal life is Yours.  
 
 The text means, next, that He will look upon him with care. You know how we use the expression, "I will look to Him?" Thus will God look to the man that trembles at His Word. You that can stand alone may look to yourselves. But he that trembles shall have God to look to him. When you are afraid, cry, "Hold You me up and I shall be safe," and your tottering footsteps shall be firmer than a giant's tread. When you grow so self-satisfied that as the young man you can run without weariness, you shall both be weary and fall. Oh, trust not in yourselves but tremble before the Lord and He will look to you and see that no evil shall come near unto you!
 
-"With sacred awe we pronounce His name, whom words nor thoughts can reach; a contrite heart shall please Him more than noblest forms of speech."
+> With sacred awe we pronounce His name,  
+> whom words nor thoughts can reach;  
+> a contrite heart shall please Him more  
+> than noblest forms of speech.  
 
 The look of the Lord shall mean a third thing, namely, delight. We had a part of that in the term approbation; it is marvelous that God should take delight in the man that trembles at His Word. The Lord has no such pleasure in the careless and carnally secure. He that goes tramping through his Christian career as if he were somebody and all were safe is no favorite of Heaven. The man who takes things easily and self-confidently, with a kind of happy-go-lucky feeling that all must end well with him; he has no consideration from God. Have you seen the fine professor who has despised the tender in heart? Mark that man, for the end of that man will be a crash: "great shall be the fall thereof."
 
