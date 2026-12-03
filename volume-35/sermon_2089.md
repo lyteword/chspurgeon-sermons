@@ -15,9 +15,7 @@ First, I shall invite you to consider Israel's hearing of the Gospel: "Unto us w
 
 First, then, let us think of Israel's hearing of the Gospel. Whether you take it as our translators have put it in the Authorized Version, "Unto us was the Gospel preached as well as unto them," or accept the Revised rendering, "Indeed, we have had good tidings preached unto us, even as also they," it comes to much the same meaning. For the message of Moses and the reports of the faithful spies were both typical of the Gospel which was brought to us by our Lord and His Apostles. Our Gospel is more clear than theirs. Yet they had the Gospel also, in all the essential truths of it and had they fully believed it, it would have been a saving Gospel to them.
 
-We shall notice, first, that the good news brought to Israel was a Gospel of rest for slaves, a promise of deliverance for men who cried by reason of sore bondage. This was a fit emblem of that news which comes to us in the Gospel of Jesus Christ. Listen to the words of Moses in the sixth of Exodus: "Wherefore say unto the children of Israel, I am the Lord and I will bring you out from under the burdens of the Egyptians and I will rid you out of their bondage and I will
-
-redeem you with a stretched out arm, and with great judgments. And I will take you to Me for a people and I will be to you a God. And you shall know that I am the Lord your God, which brings you out from under the burdens of the Egyptians. And I will bring you in unto the land, concerning the which I did swear to give it to Abraham, to Isaac and to Jacob. And I will give it you for an heritage. I am the Lord."
+We shall notice, first, that the good news brought to Israel was a Gospel of rest for slaves, a promise of deliverance for men who cried by reason of sore bondage. This was a fit emblem of that news which comes to us in the Gospel of Jesus Christ. Listen to the words of Moses in the sixth of Exodus: "Wherefore say unto the children of Israel, I am the Lord and I will bring you out from under the burdens of the Egyptians and I will rid you out of their bondage and I will redeem you with a stretched out arm, and with great judgments. And I will take you to Me for a people and I will be to you a God. And you shall know that I am the Lord your God, which brings you out from under the burdens of the Egyptians. And I will bring you in unto the land, concerning the which I did swear to give it to Abraham, to Isaac and to Jacob. And I will give it you for an heritage. I am the Lord."
 
 This was exceedingly glad news to the bond slaves in Egypt. These men were made to labor to exhaustion. They had to work in making bricks and, as you well remember, they were denied the straw so necessary to their manufacture. And yet the count of their bricks was not diminished. They had no rest from toil by day or night. And if they did not supply the full number of bricks, they were cruelly beaten by their taskmasters. Truly the tribes of Israel were in a very evil case. They groaned by reason of their bitter bondage and that promise was a wonderful Gospel to them: "I will bring you out from under the burdens of the Egyptians."
 
@@ -27,7 +25,10 @@ There is perfect rest to be had, rest from all the burdens which the cruel Phara
 
 The Gospel of rest is preached to you, my Hearers, even as it was preached to Israel in Egypt. Have you understood it? Have you received it in your hearts? Have you so mixed faith with the glad news that you have accepted it and made it true in your own proper persons? Can you sing:
 
-"My heart is resting, O my God, I will give thanks and sing. My heart is at the secret source Of every precious thing"?
+> My heart is resting, O my God,  
+> I will give thanks and sing.  
+> My heart is at the secret source  
+> Of every precious thing.  
 
 Note next, that the good tidings to Israel was a Gospel of redemption in order to their entering into the promised rest. They were slaves to Pharaoh; how could they become dwellers in Canaan? They might truthfully say, "We cannot break our bonds." The power of Egypt would hold Israel as with an iron hand. But with a high hand and an outstretched arm, Jehovah, their God, determined to bring them out. And bring them out He did. Connected with that power of arm there was the price of sacrifice. For they were redeemed typically by the blood of the Passover Lamb. That blood, sprinkled on the lintel and on the two side posts, preserved their houses when the destroying angel passed through the land of Egypt with his death sword.
 
@@ -97,8 +98,8 @@ Assuredly it was not the fault of the Gospel which they heard. In itself it is c
 
 Concerning the Gospel which I have preached to you, I can truly say that if you miss blessedness, it is not because you are straitened in the Gospel, or are discouraged by the narrowness of the Lord's Grace:
 
-> What more can He say,   
-> Than to you He has said?   
+> What more can He say,  
+> Than to you He has said?  
 
 What larger provision, what greater promise can God give to guilty man than this: "He that believes in Him has everlasting life?" Pardon of sin, justification of your persons, salvation of your souls and everlasting bliss; what more can be set before you? If this does not touch you, what will?
 
