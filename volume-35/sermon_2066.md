@@ -11,7 +11,9 @@ The first thing that is necessary to spiritual life at all is to recognize the P
 
 There are favored times when, like John, we are on His bosom. We feel His heart beating with true affection to us. We not only believe His love but there is a kind of sense, which I may not call sense either, for it belongs not to the grosser forms of sensation, but there is a kind of spiritual sensitiveness which causes us to feel that Jesus loves us. We seem to say, "God is love, I know, I feel." For in our very hearts the love of God is shed abroad by the Holy Spirit. Then are we raised to His bosom. And it is a blessed posture to be in:
 
-"Oh, that we could with holy John Forever lean our heads upon The bosom of our Lord!"
+> Oh, that we could with holy John  
+> Forever lean our heads upon  
+> The bosom of our Lord!  
 
 We are described, also, as being in the hands of Christ. All His saints are in His hand. He gives unto them eternal life and they shall never perish, for he says, "none shall pluck them out of my hand." See your position in the hollow of His hand, while in the Father's hand the hand of Christ is embraced and He tells us "none is able to pluck them out of my Father's hand."
 
@@ -23,7 +25,10 @@ We must leave those other positions and consider the one in our text. And we hav
 
 First, at His feet is a becoming posture. This is proper because of the majesty of His Person. As He is Divine, "at His feet" is the creature's becoming place. Jesus is "God over all, blessed forever." Let us exhibit the lowliest reverence whenever we think of Him. He comes very near us and we sing at the communion table:
 
-"His sacred name a common word On earth He loves to hear; There is no majesty in Him Which love may not come near."
+> His sacred name a common word  
+> On earth He loves to hear;  
+> There is no majesty in Him  
+> Which love may not come near.  
 
 But there is majesty; there is Divine majesty. Jesus is our Brother but He is the first-born among many Brethren. He has a human head but on that head are many crowns. He wears a nature like our own but that Nature is in union with His Godhead and we cannot think of Him without bowing with lowly adoration before Him. The sun and the moon and the eleven stars make obeisance to this star of Bethlehem. All the sheaves bow before this Joseph's sheaf, as it stands upright in the midst. Jesus, You are He whom Your Brethren shall praise! All Your mother's sons shall bow down before You, for You are exceedingly glorious. Behold, every tongue shall confess that You are Lord and every knee shall bow before You. Therefore with glad prostration of spirit we bow at Your feet even now.
 
@@ -37,10 +42,10 @@ Oh, utter nothingness, you are something as compared with us. For we are less th
 
 Our ambition is that He would rule us entirely. It is a scepter of Divine Grace with which Jesus reigns over His trusting people, but it is quite as powerful as the iron scepter. Oh, that He would use it and crush our lusts with it and break our sinful desires with it like potter's vessels, till we should be wholly given up to Him!
 
-> In my spirit rule and conquer,   
-> There set up Your eternal throne;   
-> Wean my heart from every creature,   
-> You to love and You alone.   
+> In my spirit rule and conquer,  
+> There set up Your eternal throne;  
+> Wean my heart from every creature,  
+> You to love and You alone.  
 
 This is the Christian's desire. He would lie joyfully submissive at the Savior's feet, completely subjected by the conquering Lord.
 
@@ -76,7 +81,7 @@ While he sat at the feet of that great One who had rescued him from so terrible 
 
 "Old things are passed away. Behold, all things are become new." We see a new Heaven and a new earth and we are made completely new creatures. Where should we sit but at His feet who makes all things new? You that have found Christ and now greatly need rest, do not try to find rest anywhere but in Him. Come and sit "at His feet." Have no more cries, no more fears, no more doubts, no more despairs. Christ has saved you. Sit still and remember what He has done and what He is doing. Sit still and look up at His dear face and say, "Blessed be the altogether lovely One who plucked me out of the jaws of Hell and delivered me from between the teeth of the dragon." O dear Friends, there is no rest like resting at Jesus' feet!
 
-"Here it is I find my Heaven while upon the Cross I gaze."
+> Here it is I find my Heaven while upon the Cross I gaze.  
 
 Now, turn with your finger a little farther to the forty-first verse of the same chapter and you will find out that "at Jesus' feet" is a very helpful posture for a pleading intercessor, for one who is himself saved and is pleading for others. "Behold, there came a man named Jairus and he was a ruler of the synagogue: and he fell down at Jesus' feet and besought Him that He would come into his house: for he had only one daughter, about twelve years of age and she lay a dying."
 
@@ -100,6 +105,9 @@ Hear them as they commence the rapturous strain! Their notes, how sweet, how ser
 
 And lo, they cast their crowns at His sacred feet! The whole company is still lifting up the song to its utmost glory but soon they fall on their faces, prostrate before the Throne. "At His feet" is their loftiest position. Let us imitate them, and making the worship more ecstatic than before, bow before Him:
 
-"Lo, at His feet, with awful joy The adoring armies fall! With joy they shrink to nothing there, Before the eternal All."
+> Lo, at His feet, with awful joy  
+> The adoring armies fall!  
+> With joy they shrink to nothing there,  
+> Before the eternal All.  
 
 So let us praise Him for all that He has done for us. And, as we praise Him, let us sink lower and lower and lower, till in ourselves we are nothing and Christ alone lives in us. Let no thought of self, nor wish for self, nor dream of self intrude but let Jesus be All in All. "At His feet." There shall our Heaven be found. When our soul is deepest bathed in grateful praise we shall fall down on our faces and worship the Lamb. The Lord bless you, and keep you at His feet forever. Amen.
