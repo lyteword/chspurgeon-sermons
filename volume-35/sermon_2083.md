@@ -29,15 +29,21 @@ Note here that He does this for those that are still straying. I have marked, in
 
 Indeed, it is so. Though you harden yourself against the Lord, though you refuse to turn at His rebuke, yet if you are His redeemed, His eyes of love mark you. In all your willful wanderings He follows you. He sees you, He seeks you! Oh that you may yield, by His Grace, and find that He saves you! O you that are now in the flock, think of the love of Christ to you when you were outside the fold. When you had no wish to return. When, seeing Him pursuing you, you only ran faster to escape His almighty love! Let us sing together:
 
-"Determined to save, He watched over my path, When, Satan's blind slave, I sported with death."
+> Determined to save, He watched over my path,  
+> When, Satan's blind slave, I sported with death.  
 
 Notwithstanding all my rebellion and all my willful transgression, He still loved me with His heart and pursued me with His Word. Oh, how we ought to love sinners, since Jesus loved us and died for us while we were yet sinners! We must care for drunkards while they still pass round the cup. Swearers even while we hear them swear. And profligates while we mourn to see them polluting our midnight streets. We must not wait till we see some better thing in them, but feel an intense interest for them as what they are, straying and lost. When the sheep is torn with the thorns of the waste places and is sick and worn to skin and bones with long wanderings and hunger, we must seek its restoration, though we see in it no desire to submit itself to the Shepherd's care and rule. Such was our Savior's love to us; such must be our love to lost ones.
 
-The Shepherd takes a peculiar interest in the lost, not only as now straying, but as having already gone very far away. Carefully consider these words: "If he should find it." That "if tells its own tale.
+The Shepherd takes a peculiar interest in the lost, not only as now straying, but as having already gone very far away. Carefully consider these words: "If he should find it." That "if" tells its own tale.
 
 The sheep had become so terribly lost that it was not likely to be found again; it had wandered into so dense a thicket, or strayed into so wild a region that it seemed scarcely within the bounds of hope that it would ever be discovered and brought back. We do not often meet with an "if" in reference to the work of Christ. But here is one: "If he should find it." This does not show weakness in the Shepherd but the desperate danger of the sheep. I have often heard it said by those who come to confess Christ and to acknowledge His love to them, that they are struck with wonder that they, above all others, should be doing any such thing. When we sit at the Lord's Table the feast is very wonderful. But the greatest wonder is the guest, when I am there. How humbly do we each one sing:
 
-"Why was I made to hear Your voice, And enter where there's room, When thousands make a wretched choice, And rather starve than come?" But it is so. The Good Shepherd is today seeking many whose salvation seems highly improbable if not utterly impossible. Herein is love that He should go after those whose finding is by no means a certainty, nor even a probability! Very improbable, almost impossible, is the task He undertakes! Yet in such He takes a deep interest.
+> Why was I made to hear Your voice,  
+> And enter where there's room,  
+> When thousands make a wretched choice,  
+> And rather starve than come?  
+
+But it is so. The Good Shepherd is today seeking many whose salvation seems highly improbable if not utterly impossible. Herein is love that He should go after those whose finding is by no means a certainty, nor even a probability! Very improbable, almost impossible, is the task He undertakes! Yet in such He takes a deep interest.
 
 Moreover, those toward whom our Lord has these thoughts of love have often sinned so as to have brought themselves into the deadliest danger. "For the Son of Man is come to save that which was lost." Saving implies ruin, peril, jeopardy, yes, destruction already in a measure present. Are not many now playing with the fire of Hell? What is that unquenchable fire, but sin, in its nature and results? Men are trifling on the brink of eternal woe: "Their foot shall slide in due time." Playing with edged tools is nothing in danger compared with sporting with your lusts. And many are doing so.
 
@@ -49,7 +55,10 @@ Jesus could not endure to report a loss upon the flock handed over to Him of the
 
 No, no! Value one soul more than a world's purchase. The full company of the redeemed is far from being made up as yet and the Lord has much people in this city not yet brought to His feet. Therefore, never dream of ceasing your labors. Rest not till the hour shall come:
 
-"When all the chosen race Shall meet around the Throne; Shall bless the conduct of His Grace, And make His glories known."
+> When all the chosen race  
+> Shall meet around the Throne;  
+> Shall bless the conduct of His Grace,  
+> And make His glories known.  
 
 Secondly, may the Spirit of God help me while I remind you that our Lord put forth special exertion to save one solitary individual.
 
@@ -95,11 +104,10 @@ Listen again, let that one be somebody that is quite out of the way. Try and thi
 
 "I have a class and a work," one says. Yes. I want you for a little while to leave the ninety and nine. I pray that you may feel called to look after some one greatly depraved person, or some utterly neglected child. Keep up your ninety-and-nine class, if you possibly can, but at all hazards, go after the one. Make an unusual effort, go out of your way. Let ordinary service be placed second for the time being. It will be a healthy change for you and perhaps, a great relief. Perhaps you will come back and do more good with the ninety and nine after you have been away a little while with the straying one. You are getting a little moldy. And you are just a wee tired of the monotony of your work.
 
-Every Sunday the same girls, or the same boys and the same form of lesson. Well, cut the whole concern for a little and go after the one sheep that has gone astray. "You are giving us odd advice, Mr. Spurgeon." If it is not in my text, then do not follow it. But if it is in our dear Master's words, I trust you will carry it out bravely. When you go after that one, have all your wits about you. Go and seek, and that you cannot do unless you are alert. Follow up the straying one. Did you say that you would wait till he called at your house? Is that your notion of seeking lost sheep? Is that the
+Every Sunday the same girls, or the same boys and the same form of lesson. Well, cut the whole concern for a little and go after the one sheep that has gone astray. "You are giving us odd advice, Mr. Spurgeon." If it is not in my text, then do not follow it. But if it is in our dear Master's words, I trust you will carry it out bravely. When you go after that one, have all your wits about you. Go and seek, and that you cannot do unless you are alert. Follow up the straying one. Did you say that you would wait till he called at your house? Is that your notion of seeking lost sheep? Is that the way of sportsmen in the autumn? Do they sit in the drawing room till the pheasants fly by the window? That would be poor sport:
 
-way of sportsmen in the autumn? Do they sit in the drawing room till the pheasants fly by the window? That would be poor sport:
-
-"O come, let us go and find them, In the paths of death they roam."
+> O come, let us go and find them,  
+> In the paths of death they roam.  
 
 Go after them, for so our Shepherd did. He braved the mountain's slippery side. I do not suppose the Shepherd had any greater love for mountain tracks than you have. But up the rough tracks He climbed, for the sheep's sake. Go after sinners into their poverty and wretchedness, until you find them.
 
