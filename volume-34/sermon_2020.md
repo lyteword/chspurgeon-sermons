@@ -23,11 +23,19 @@ May the Lord do the same with us in reference to the precious Truths of His Gosp
 
 But I go a step further and say that it is necessary for us to be thus specially instructed, even though we know a Truth well enough to plead it in prayer, as Jeremiah did when he cried, "There is nothing too hard for You." That man is no mean scholar in the classes of Christ who has learned to handle Scriptural Truths when pleading with the Lord. Oh, that we used more argument in prayer! Prayers are weak when they lack pleadings. "Bring forth your strong reasons, says the Lord." The sinews of prayer are the holy arguments which we urge with the Lord, such as His own promises and our great needs. His own glory, His covenant, the malice of the enemy, and so forth. We know great Truths of God well when we see their bearing towards God in supplication.
 
-And yet, though we may be able to plead it in supplication, we may not even, then, know the Truth to the full. O men of God, you that are fathers in Israel, may the Holy Spirit still teach you, till you know all the power and fullness of His Truth. In lowliness of spirit I doubt not that you still cry,  "I find myself a learner yet, Unstable, weak and apt to slide." May the Comforter continually bring to your remembrance the things which Jesus has told you till you know the heart and soul of them.
+And yet, though we may be able to plead it in supplication, we may not even, then, know the Truth to the full. O men of God, you that are fathers in Israel, may the Holy Spirit still teach you, till you know all the power and fullness of His Truth. In lowliness of spirit I doubt not that you still cry,
+
+> I find myself a learner yet,  
+> Unstable, weak and apt to slide.  
+
+May the Comforter continually bring to your remembrance the things which Jesus has told you till you know the heart and soul of them.
 
 You gracious mothers in Israel, may God reveal Himself to you more and more and even those Truths which you already plead in your closet may He yet cause you to realize more vividly still. May you weave songs as well as prayers out of the Truth of God. This Truth of His omnipotence may He come and speak to our hearts as He did to the heart of Jeremiah:  "Behold, I am Jehovah, the God of all flesh.  Is there anything too hard for Me?" But I must yet go a step further. It is necessary for God thus to reveal Truth individually to each of our hearts even though we may have acted on it. Jeremiah had acted on the fact that nothing was too hard for God. He had but very little money. And in days of famine and pestilence money was very precious. A morsel of bread was worth silver during the siege. Poor Jeremiah had not many shekels and those shekels would all be wanted in one way and another for the necessaries of life. And yet he had counted into the scales the price of a piece of land at Anathoth, which he would probably never see, much less enjoy.
 
-The Lord had bid him do so and he had done it without demur. Beloved, it is a great thing to be a little child before God, unquestioningly obedient to our Father's will. We may not calculate consequences, nor estimate difficulties. We are to do what the Lord tells us, as He tells us, when He tells us. O you Jeremiahs, it is:  "Yours not to reason why, Yours at all price to buy."
+The Lord had bid him do so and he had done it without demur. Beloved, it is a great thing to be a little child before God, unquestioningly obedient to our Father's will. We may not calculate consequences, nor estimate difficulties. We are to do what the Lord tells us, as He tells us, when He tells us. O you Jeremiahs, it is:
+
+> Yours not to reason why,  
+> Yours at all price to buy.  
 
 Jeremiah did not doubt, debate, or even delay. He signed the deed and took care to have it properly preserved. If you see any difficulty, obey the Lord first and seek an explanation afterwards, for so the Prophet did. He obeyed in the full confidence that nothing was too hard for God.
 
@@ -67,7 +75,12 @@ Moreover, the name sets forth the Truth that He is immutable. He is "I Am that I
 
 Yet in the text please notice that the argument is also founded on the Lord's relation to man. "I am the Lord, the God of all flesh." There is no other God for man anywhere or at any time save Jehovah. The gods of the heathen, aha, aha! They deserve no such name: they are idols but our God made the heavens. There is one living and true God for all flesh. There is, there can be no other. There is no room for another god, for our God fills all things. He is the God of all flesh, for "it is He that made us and not we ourselves."
 
-We have neither been evolved by Law, nor struck out by chance. The wretched it, which idiots talk of, is no sire of ours, Jehovah is the Maker of all flesh:  "His sovereign power, without our aid, Made us of clay and formed us men." We rejoice that all flesh have such a God. Yet note that before the Lord, men are only "flesh." Hear this, you kings and great ones of the earth! He calls you "flesh." How sorrowfully do we see the truth of this in the heart-rending sickness of one of the greatest and best beloved of potentates! How wretchedly do we see it amidst the pomp of the funeral when the greatest of the great are carried out to be laid in the pasture of the worm!
+We have neither been evolved by Law, nor struck out by chance. The wretched it, which idiots talk of, is no sire of ours, Jehovah is the Maker of all flesh:
+
+> His sovereign power, without our aid,  
+> Made us of clay and formed us men.  
+
+We rejoice that all flesh have such a God. Yet note that before the Lord, men are only "flesh." Hear this, you kings and great ones of the earth! He calls you "flesh." How sorrowfully do we see the truth of this in the heart-rending sickness of one of the greatest and best beloved of potentates! How wretchedly do we see it amidst the pomp of the funeral when the greatest of the great are carried out to be laid in the pasture of the worm!
 
 Hear this, you men of light and leading! You who have bedecked your names with all the letters of the alphabet! You, too, with all your learning, are but flesh. Do I hear you say of such a one; he is a great man? Is "great" a word which can be linked with flesh? What is the grandeur, the glory, the pomp of flesh? All flesh is grass and grass is cut down and withers. Right surely is he accursed that trusts in man and makes flesh his arm. You tell me of the charms of beauty. You sing of your beloved so white and ruddy; think what they will come to by-and-by. Flesh! Ah me! Leave it to itself. Is there anything fouler or more putrid than flesh when God calls back the spirit which quickens it?
 
@@ -77,7 +90,7 @@ As the Lord makes the dull gold of earth into clear gold, like unto transparent 
 
 Poor Jeremiah is puzzled; he has been buying that acre or two of land which he will never see and his pockets are empty. And Baruch has been putting away the title-deeds in an earthen vessel, with a half-smile upon his face. The Prophet sits down and thinks over the transaction and his reason as the devil whispers, "What a fool you are! You might just as well have bought a horn of the new moon." Yet, somehow it must be made to appear a wise and sensible transaction, for the Lord never makes fools of His people. Jeremiah feels that as the command came from Jehovah, his own judgment is out of court; it is for the Lord and not for him to make good the transaction.
 
-All Jerusalem was to be burned and destroyed. What could be the use of his purchase? But, then, the condition of Jerusalem was not the point to be considered. God had said, "I am Jehovah," and that had put the King of Judah and his mighty men out of the reckoning. Is anything too hard for Jehovah? Come, Jeremiah, rake up your difficulties. Set in order the discouraging circumstances. Call in your friends, who all shake their heads at you and point their fingers to their brows, as much as to insinuate that you are a little gone from your senses. And then, answer them all with this:  "nothing is too hard for Jehovah."
+All Jerusalem was to be burned and destroyed. What could be the use of his purchase? But, then, the condition of Jerusalem was not the point to be considered. God had said, "I am Jehovah," and that had put the King of Judah and his mighty men out of the reckoning. Is anything too hard for Jehovah? Come, Jeremiah, rake up your difficulties. Set in order the discouraging circumstances. Call in your friends, who all shake their heads at you and point their fingers to their brows, as much as to insinuate that you are a little gone from your senses. And then, answer them all with this: "Nothing is too hard for Jehovah."
 
 This clears the deck of every doubt that would board your vessel. This is the blessed argument which answers every difficulty and sets faith upon a rock from which it cannot be removed! "My soul, wait you only upon God. For my expectation is from Him."
 
@@ -121,7 +134,7 @@ Attempt great things for God. Attempt something which as yet you cannot do. Any 
 
 Let the text be a reason for adoration. O You to whom nothing is hard, we adore You! We worship You with all our hearts and this day we believingly link our weakness with Your omnipotence. We trust You for life, for death, for eternity. Dear Savior, we trust You now with all our sins and sorrows. Nothing is too hard for You, therefore save Your poor servants according to the riches of Your grace. 
 
-> A guilty, weak and helpless worm,   
-> On Your kind arms I fall;   
-> Be You my strength and righteousness,   
+> A guilty, weak and helpless worm,  
+> On Your kind arms I fall;  
+> Be You my strength and righteousness,  
 > My Jesus and my All.  
