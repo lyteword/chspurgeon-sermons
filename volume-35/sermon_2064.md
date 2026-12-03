@@ -23,7 +23,8 @@ Now, what the Lord spoke upon in the commencement of His interview with Solomon 
 
 First, our proper place in prayer. The Lord said, "I have heard your prayer and your supplication, that you have made before Me." There is the place to pray, "before Me," that is to say, before the Lord. Let us talk a little about this matter:
 
-"Whenever we seek Him, He is found, and every place is hallowed ground."
+> Whenever we seek Him, He is found,  
+> and every place is hallowed ground.  
 
 But we should take care that the place is hallowed by our prayer being deliberately and reverently presented before God.
 
@@ -31,9 +32,7 @@ This place is not always found. The Pharisee went up to the temple to pray but e
 
 The nearer the Church, sometimes the farther from God. And in the very center of it, in the midst of the assembly where prayer is likely to be made, you may not be "before God" at all. Praying before God is a more spiritual business than is to be performed by turning to the east or to the west, or bowing the knee, or entering within walls hallowed for ages. Alas, it is easy enough to pray and not to pray before God! And it is not so easy, it is indeed a thing not to be done except by the power of the Spirit, to "enter into that which is within the veil," and to stand before the Mercy Seat, all blood-besprinkled, consciously and really in the presence of the Invisible, to fulfill that precept, "You people, pour out your hearts before Him." "Before Him" is the place for the soul's outpouring, and blessed, are they that know it and find it!
 
-This blessed place "before God" can be found in public prayer. Solomon's prayer before God was offered in the midst of a great multitude. The priests stood in their places and the Levites kept their due order. The people were gathered together and all the armies of the tribes of Israel stood in the streets of the holy city when Solomon bowed his knee and
-
-cried mightily unto his God. It is evident that he was enabled, that day, not to pray to please the people, that they might note his eloquent language and be gratified with the appropriate performance, he was inspired to pray before the Lord.
+This blessed place "before God" can be found in public prayer. Solomon's prayer before God was offered in the midst of a great multitude. The priests stood in their places and the Levites kept their due order. The people were gathered together and all the armies of the tribes of Israel stood in the streets of the holy city when Solomon bowed his knee and cried mightily unto his God. It is evident that he was enabled, that day, not to pray to please the people, that they might note his eloquent language and be gratified with the appropriate performance, he was inspired to pray before the Lord.
 
 Ah, Brethren, those of us who have to conduct your devotions strive hard that we may be seen of God in secret when heard of men in public. And I am sure that we never pray so rightly or so usefully for you as when we only remember you in a very inferior sense but seem to be surrounded as with a cloud, enclosed within the secret place of the Most High, even when we stand supplicating aloud for you in the public assembly of God's people. The same is true of each of you; it is wrong for you, in a Prayer Meeting, to pray with a view to an individual of importance, or with the remembrance of those present whose respect you would like to obtain.
 
@@ -69,9 +68,7 @@ I will change the run of our thought for a little while to notice, with much ear
 
 I have often had occasion to remark that the wise men of modern times whose principal characteristic is that they think so much of themselves and so very little of anybody else, tell us that prayer is an excellent exercise, good and comforting and useful. But they say that we are not to suppose that it has any effect upon God whatever. We enquire of them, "Would you have us go on praying after the information you have given?" "Oh, yes," they say, "Oh yes, of course. It is a pious exercise, a proper and edifying thing. Go on praying but do not think that God hears."
 
-Brothers and Sisters, it is evident that they think us idiots. Evidently they consider praying men to be born fools. If it is certain that prayer has no effect upon God, my Brothers and Sisters, I would just as soon whistle when I rise in the morning as pray. And I would as soon close my eyes at night in dumb silence as run over a set of ineffectual words. There
-
-could be no good in prayer if it should be proved that it never went beyond the room in which it was uttered. When it ceases to be accepted by the Lord and honored by His response, we shall abandon it.
+Brothers and Sisters, it is evident that they think us idiots. Evidently they consider praying men to be born fools. If it is certain that prayer has no effect upon God, my Brothers and Sisters, I would just as soon whistle when I rise in the morning as pray. And I would as soon close my eyes at night in dumb silence as run over a set of ineffectual words. There could be no good in prayer if it should be proved that it never went beyond the room in which it was uttered. When it ceases to be accepted by the Lord and honored by His response, we shall abandon it.
 
 If there is neither hearing, nor answering, we shall have reduced ourselves to the level of the worshippers of Baal. And we have not come to that, yet. We are obliged to you wise men for your compliments. But we shall not follow your absurd advice! Your pretty praises of our devotion as a pleasing and instructive exercise are quite lost upon us, since they involve a covert insult. You may take back your compliments, if you please. For our opinion of your wisdom is almost equal to your opinion of ours.
 
@@ -131,7 +128,8 @@ But may His heart also be with us to fill us with His Divine life and love and t
 
 Now, Brothers and Sisters who happen to be worshipping with us on this occasion but are not members with us, I entreat you kindly to pray for this house and this Church. I would, in return, pray for your place of worship and for the Church to which you belong. You will, however, readily forgive us if we think, just now, after our thirty-three years of this particular Church and its interests. We must praise the Lord for all His mercy towards us. Grace personally received must be personally acknowledged. You see, we are at home and we must think of our own home. I can truly sing:
 
-"Here my best friends, my kindred dwell, Here God my Savior reigns."
+> Here my best friends, my kindred dwell,  
+> Here God my Savior reigns.  
 
 "I dwell among my own people," said the Shunammite. And there is no joy like it for a Christian minister and a Christian Church member, to feel that he dwells among his own people and is happy with them. To be driven from Church to Church, as some are, is a wretched business. To be like others, changing their views as often as the moon, happy nowhere, miserable everywhere, agreeing with nobody, not even with themselves, is a poor business. Persons of that kind, I hope, will not join this Church just yet, or, if they do, may the Lord convert them as they come in.
 
