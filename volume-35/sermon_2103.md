@@ -5,7 +5,7 @@
 
 Because man had perfect righteousness before the Fall, he enjoyed perfect blessedness. If you and I shall, by Divine Grace, attain to blessedness hereafter, it will be because God has restored us to righteousness. As it was in the first Paradise, so must it be in the second; righteousness is essential to the blessedness of man. We cannot be truly happy and live in sin. Holiness is the natural element of blessedness. And it can no more live out of that element than a fish could live in the fire.
 
-The happiness of man must come through his righteousness; his being right with God, with man, with himself; indeed, his being right all round. Since, then, the first blessedness of our unfallen state is gone and the blessedness of perfection hereafter is not yet come, how can we be blessed in the interval which lies between? The answer is, "Blessed are they which do hunger and thirst after righteousness." Though they have not yet attained the righteousness they desire, yet even the longingfor it makes them a blessed people.
+The happiness of man must come through his righteousness; his being right with God, with man, with himself; indeed, his being right all round. Since, then, the first blessedness of our unfallen state is gone and the blessedness of perfection hereafter is not yet come, how can we be blessed in the interval which lies between? The answer is, "Blessed are they which do hunger and thirst after righteousness." Though they have not yet attained the righteousness they desire, yet even the longing for it makes them a blessed people.
 
 The massive blessedness of the past, and the priceless blessedness of the eternal future, are joined together by a band of present blessedness. The band is not so massive as those two things which it unites. But it is of the same metal, has been fashioned by the same hand and is as indestructible as the treasures which it binds together.
 
@@ -19,9 +19,7 @@ Who shall resist a man hungering and thirsting? His whole being fights to satisf
 
 This desire is like hunger and thirst in constancy. Not that it is always equally raging, for the hungry man is not always equally in pain. But, still, he can never quite forget the gnawing within, the burning at the heart. Blessed is the man who is always desiring righteousness with an insatiable longing that nothing can turn aside. Hunger and thirst are irrepressible. Until you feed the man, his wants will continue to devour him. You may give a hungry man the best music that was ever drawn from strings, or breathed from pipes, but his cravings are not soothed; you do but mock him.
 
-You may set before him the fairest prospect. But unless in that prospect there stands conspicuous a loaf of bread and a cup of water, he has no heart for flood or field, mountain or forest. They are blessed, says Christ, who, with regard to righteousness, are always seeking it and cannot be satisfied until they find it. The desire toward righteousness, which a
-
-man must have in order to be blessed, is not a faint one, in which he feebly says, "I wish I could be righteous." Neither is it a passing outburst of good desires. But it is a longing which, like hunger and thirst, abides with a man and masters him.
+You may set before him the fairest prospect. But unless in that prospect there stands conspicuous a loaf of bread and a cup of water, he has no heart for flood or field, mountain or forest. They are blessed, says Christ, who, with regard to righteousness, are always seeking it and cannot be satisfied until they find it. The desire toward righteousness, which a man must have in order to be blessed, is not a faint one, in which he feebly says, "I wish I could be righteous." Neither is it a passing outburst of good desires. But it is a longing which, like hunger and thirst, abides with a man and masters him.
 
 He carries it to his work, carries it to his house, carries it to his bed, carries it wherever he, himself, goes, for it rules him with its imperative demands. As the horse-leech cries, "Give, give," so does the heart cry after purity, integrity and holiness when once it has learned to hunger and thirst after righteousness.
 
@@ -35,19 +33,23 @@ The hunger now takes another form. The pardoned and justified man now desires to
 
 His longing is not only to be treated as righteous by God, which comes through the atoning blood and righteousness of the Lord Jesus Christ, but that he may be actually righteous before the heart-searching God. Nor will this suffice him; not only must his conduct be right, but he pants to be himself right. He finds within himself irregular desires and he would have these utterly destroyed. He finds tendencies towards unrighteousness. And although he resists these, and overcomes them, yet the tendencies themselves are abhorrent to him.
 
-He finds longings after pleasures that are forbidden. And though he rejects those pleasures with loathing, his trouble is that he should have any inclination towards them at all. He wants to be so renewed that sin shall have no power over him. He has learned that a lustful look is adultery, that a covetous desire is theft, and that wrongful anger is murder. And therefore he craves not only to be free from the look and the desire and the passion, but even from the tendencyin that direction. He longs to have the fountain of his being cleansed. He hungers to, "put on the new man, which after God is created in righteousness and true holiness."
+He finds longings after pleasures that are forbidden. And though he rejects those pleasures with loathing, his trouble is that he should have any inclination towards them at all. He wants to be so renewed that sin shall have no power over him. He has learned that a lustful look is adultery, that a covetous desire is theft, and that wrongful anger is murder. And therefore he craves not only to be free from the look and the desire and the passion, but even from the tendency in that direction. He longs to have the fountain of his being cleansed. He hungers to, "put on the new man, which after God is created in righteousness and true holiness."
 
 He thirsts to be "renewed in knowledge, after the image of Him that created him." He cannot be content till he is himself like Jesus, who is the image of the invisible God, the mirror of righteousness and peace. But, mark you, if the man should even attain to this, his hunger and thirst would only take another direction. The godly man hungers and thirsts to see righteousness in others. At times, when he sees the conduct of those around him, he cries, "My soul is among lions. And I lie even among them that are set on fire." The more holy he becomes, the more sin vexes his righteous soul and he cries, "Woe is me, that I sojourn in Meshech, that I dwell in the tents of Kedar!"
 
 He often wishes that he had "wings like a dove," that he might "fly away and be at rest." Like Cowper, he cries:
 
-"Oh, for a lodge in some vast wilderness, Some boundless contiguity of shade, Where rumor of oppression and deceit, Of unsuccessful or successful war, Might never reach me more!"
+> Oh, for a lodge in some vast wilderness,  
+> Some boundless contiguity of shade,  
+> Where rumor of oppression and deceit,  
+> Of unsuccessful or successful war,  
+> Might never reach me more!  
 
 He hungers for godly company; he thirsts to see the unholy made holy. And therefore he cries in his daily prayer, "Your kingdom come. Your will be done in earth, as it is in Heaven." With hunger and thirst he cries, "Lord, end the reign of sin! Lord, cast down idols! Lord, chase error from the earth! Lord, turn men from lust and avarice and cruelty and drunkenness." He would live for righteousness and die for righteousness. The zeal of it consumes him.
 
 Brothers and Sisters, I hope you have been able to follow, by your own knowledge, the various movements of this absorbing passion for righteousness, which I have thus feebly sketched for you. Note well that these concentrated appetites are very discriminating. The man does not long for twenty things but only for one thing and for that one thing by itself. The hunger and the thirst are "after righteousness." The man does not hunger for wealth; he would rather be poor and be righteous, than be rich through evil.
 
-He does not hunger after health, though he would wish to have that great blessing, yet he would rather be sick and have righteousness, than enjoy good health and be unrighteous. He does not even set before himself, as his great object, the rewardsof righteousness. These are very desirable; the respect of one's fellows, peace of mind and communion with God, are by no means little things. But he does not make these the chief objects of his desire, for he knows that they will be added to him if in the first place he seeks after righteousness itself.
+He does not hunger after health, though he would wish to have that great blessing, yet he would rather be sick and have righteousness, than enjoy good health and be unrighteous. He does not even set before himself, as his great object, the rewards of righteousness. These are very desirable; the respect of one's fellows, peace of mind and communion with God, are by no means little things. But he does not make these the chief objects of his desire, for he knows that they will be added to him if in the first place he seeks after righteousness itself.
 
 If there were no Heaven, the godly man would wish to be righteous. If there were no Hell, he would dread unrighteousness. His hunger and thirst are after honesty, purity, rectitude and holiness; he hungers and he thirsts to be what God would have him to be. Always distinguish between seeking Heaven and seeking God, between shunning Hell and shunning sin. For any hypocrite will desire Heaven and dread Hell. But only the sincere hunger after righteousness.
 
@@ -61,9 +63,7 @@ The man that is hungry and thirsty after righteousness is the wrestling man. Thi
 
 Beloved, these are by no means common. Multitudes of people in the world never hunger and thirst after righteousness. Some of you would like to be saved. But you can do very well if you are not. A man that is hungry and thirsty will never say, "I should like a meal but I can do very well without it." And you do not hunger and thirst, if you can rest without the blessing you profess to value. If you hunger and thirst after righteousness, you want it at once; these cravings will not bear delay; they clamor for immediate supplies. The hungry man's tense is the present.
 
-Oh, how many there are who, by their delay and by their carelessness, prove that they never hunger and thirst after righteousness! I see also others who are righteous already. They are as good as they want to be. Hear the man talk: "I do not make any profession of religion but I am a great deal better than many that do." Oh, yes, I know you, Sir. And the Virgin Mary knew you, for she said in her song, "He has filled the hungry with good things. And the rich he has sent
-
-empty away." You will one day be emptied but you will never be filled. Why should you be? You are so blown up with wind that there is no room for the heavenly substance within your heart.
+Oh, how many there are who, by their delay and by their carelessness, prove that they never hunger and thirst after righteousness! I see also others who are righteous already. They are as good as they want to be. Hear the man talk: "I do not make any profession of religion but I am a great deal better than many that do." Oh, yes, I know you, Sir. And the Virgin Mary knew you, for she said in her song, "He has filled the hungry with good things. And the rich he has sent empty away." You will one day be emptied but you will never be filled. Why should you be? You are so blown up with wind that there is no room for the heavenly substance within your heart.
 
 Many refuse the Lord Jesus Christ, who is the Bread of Heaven. No man can be said to be hungry if he refuses wholesome food. When your child sits down at the table and says that he does not want any dinner, he is evidently not hungry. They that put Christ away and will not have His atonement and His sanctification, are not hungry after righteousness. Many criticize the little things of the Gospel, the insignificant matters about the minister's voice and tone and appearance.
 
@@ -71,7 +71,7 @@ When a man sits down to dinner and begins to notice that one of the dishes is ch
 
 "Give me a knife and a chance," says the man who is hungry. "Give me the Gospel," says the anxious enquirer, "and I care nothing for the eloquence." Beloved, I wish you may so hunger and thirst after righteousness, that trifles may be trifles to you and the essential Truth of God be your only care.
 
-But alas, there are some that we are sure do not hunger and thirst after righteousness, for they do not care even to hearabout it. When your boy stays out in the road at dinnertime, you may be sure that he is not very hungry. The dinner bell is a very prevailing reasoner when it finds its arguments within the listener. As soon as there is notification that food is to be had, the hungry man hastens to the table. I would to God we had more spiritually hungry people to preach to. He would be a blessed preacher who preached to them, for he would be preaching to a blessed people. "Blessed are they which do hunger and thirst after righteousness: for they shall be filled."
+But alas, there are some that we are sure do not hunger and thirst after righteousness, for they do not care even to hear about it. When your boy stays out in the road at dinnertime, you may be sure that he is not very hungry. The dinner bell is a very prevailing reasoner when it finds its arguments within the listener. As soon as there is notification that food is to be had, the hungry man hastens to the table. I would to God we had more spiritually hungry people to preach to. He would be a blessed preacher who preached to them, for he would be preaching to a blessed people. "Blessed are they which do hunger and thirst after righteousness: for they shall be filled."
 
 I have very feebly given you the description of the character and now I come to notice the remarkable declaration of our Lord. He says, "Blessed are they which do hunger and thirst after righteousness."
 
@@ -79,9 +79,7 @@ This is a paradox. It does not seem possible that people should be hungry and th
 
 Or, perhaps, another friend sitting here is crying, "God has been very gracious to me. But my children, my husband, my brother, they are living in sin and these are my daily burdens. I have come here with a very heavy heart because they know not the Lord."
 
-Hearken, dear Friend, and be encouraged. Whatever form your hunger after righteousness may take, you are a blessed person. Albeit that you endure that pain about yourself and others, you are blessed. Hunger and thirst often cause a sinking feeling and that sinking feeling sometimes turns to a deadly faintness. It may be I am speaking to one who has reached that stage. To him I say, "You are blessed." I hear you sighing, "Oh, that I could be what I want to be! O wretched man that I am! Who shall deliver me from the body of this death?
-
-"These inward corruptions, these evil imaginations, they will kill me, I cannot bear them. God has taught me to love what is good and now to will is present with me but how to perform that which is good, I find not. Even my prayers are interrupted by wandering thoughts and my tears of repentance have sin mixed with them." Beloved, I understand that faintness and sinking, that groaning and pining. But, nevertheless, you areblessed, for the text says it, and it is a very remarkable saying, "Blessed are they which do hunger and thirst after righteousness."
+Hearken, dear Friend, and be encouraged. Whatever form your hunger after righteousness may take, you are a blessed person. Albeit that you endure that pain about yourself and others, you are blessed. Hunger and thirst often cause a sinking feeling and that sinking feeling sometimes turns to a deadly faintness. It may be I am speaking to one who has reached that stage. To him I say, "You are blessed." I hear you sighing, "Oh, that I could be what I want to be! O wretched man that I am! Who shall deliver me from the body of this death? These inward corruptions, these evil imaginations, they will kill me, I cannot bear them. God has taught me to love what is good and now to will is present with me but how to perform that which is good, I find not. Even my prayers are interrupted by wandering thoughts and my tears of repentance have sin mixed with them." Beloved, I understand that faintness and sinking, that groaning and pining. But, nevertheless, you are blessed, for the text says it, and it is a very remarkable saying, "Blessed are they which do hunger and thirst after righteousness."
 
 Why are they blessed? Well, first, because Jesus says they are. And if He says it, we do not need any further proof. If, looking round on the crowd, our Lord passes by those who are self-satisfied, and if His eyes light on the men that sigh, and cry, and hunger and thirst after righteousness and if, with smiling face, He says, "These are the blessed ones," then depend upon it; they are so. For I know that those whom He declares to be blessed must be blessed, indeed. I would rather be one whom Christ counted blessed, than one who was so esteemed by all the world; for the Lord Jesus knows better than men do.
 
@@ -109,7 +107,7 @@ Our Lord, on the Cross, said, "I thirst," and that thirst of His lips and of His
 
 I think I must have astonished some who have been mourning and crying, "Oh, that the Lord would give me to live upon His righteousness and I would thank Him forever and ever!" Why, you are one of the blessed! "Alas," cries one, "I am pining to be delivered from sin; I do not mean from the punishment of it, Sir, but from the taint of it. I want to be perfectly pure and holy." Do you? My dear Friend, you are numbered among the blessed at this very moment.
 
-A great professor at your side in the pew is saying, "Blessed be God, I am perfect already" Well, I am not sure about that party's blessedness. That fine bird is not mentioned in my text. But I am sure about yonder soul that hungers and thirsts after righteousness, for the Word is clear and plain: "Blessed are they which do hunger and thirst after righteousness."
+A great professor at your side in the pew is saying, "Blessed be God, I am perfect already." Well, I am not sure about that party's blessedness. That fine bird is not mentioned in my text. But I am sure about yonder soul that hungers and thirsts after righteousness, for the Word is clear and plain: "Blessed are they which do hunger and thirst after righteousness."
 
 And now I close with the best of all, special satisfaction. "Blessed are they which do hunger and thirst after righteousness: for they shall be filled."
 
@@ -117,7 +115,10 @@ This is a singular statement. They are to be blessed while they hunger and thirs
 
 Ours is a Gospel wherein lies many an orthodox paradox. He that is filled by Christ hungers more than he did before, only the hunger is of another kind and has no bitterness in it. He that hungers most is the man who is full in the highest sense:
 
-"I thirst but not as once I did, The vain delights of earth to share. Your wounds, Immanuel, all forbid That I should seek my pleasures there."
+> I thirst but not as once I did,  
+> The vain delights of earth to share.  
+> Your wounds, Immanuel, all forbid  
+> That I should seek my pleasures there.  
 
 Lord, when I get what You give me of Your Divine Grace, then I feel a new craving, which seeks after higher things! My soul enlarges by what it feeds upon and then it cries, "Give me still more." When a man leaves off crying for more, he may doubt whether he has ever received anything at all. Divine Grace fills and then enlarges. Increase of Grace is increase of capacity for Grace. Cry still, "Lord, increase my faith, my love, my hope, my every Grace! Enlarge my soul, that I may take in more and more of You!"
 
@@ -129,7 +130,10 @@ But this is our anchor; there is a power which makes for righteousness, and that
 
 Next, we are also filled with the righteousness of Christ. What if I am sinful, what if I have no righteousness that I dare bring before God. Yet:
 
-"Jesus, Your blood and righteousness My beauty are, my glorious dress." True, I have to cry with the leper, "Unclean, unclean." And yet, as a Believer in the Lord Jesus, I am justified in Him, accepted in Him, and in Him complete. God looks on me, not as Iam, but as Christ is. He sees me through the perfect obedience of the Well-Beloved and I stand before Him without condemnation., No, with full acceptance and favor. The more you think of the righteousness of Christ, the more it will fill you with grateful satisfaction; for His righteousness is far greater than your unrighteousness.
+> Jesus, Your blood and righteousness  
+> My beauty are, my glorious dress.  
+
+True, I have to cry with the leper, "Unclean, unclean." And yet, as a Believer in the Lord Jesus, I am justified in Him, accepted in Him, and in Him complete. God looks on me, not as I am, but as Christ is. He sees me through the perfect obedience of the Well-Beloved and I stand before Him without condemnation. No, with full acceptance and favor. The more you think of the righteousness of Christ, the more it will fill you with grateful satisfaction; for His righteousness is far greater than your unrighteousness.
 
 Yet you will be crying all the same, "O Lord, perfect me in Your image, and give me righteousness!" A fullness of Divine content, even to running over, will be yours, while you sing, "There is therefore now no condemnation to them which are in Christ Jesus." "Therefore being justified by faith, we have peace with God through our Lord Jesus Christ." You will be satisfied, first, with the righteous character of God, and next, with the plan of Divine righteousness revealed in Christ Jesus.
 
@@ -147,9 +151,7 @@ It is true that I might have remembered with sadness the multitudes of sinners w
 
 But for a poor soul like I am, it has been Heaven enough to save a single soul from death. I reckon it a great reward to save a little child. It is bliss to me to bring a humble working man to the Lord's feet and see him learning the way of righteousness. Oh, try it, Beloved! Try and see if hunger after the souls of men will not be followed by a fullness of delight, which will again lead on to further hunger to bring back lost sheep to Christ's fold. You will never say, "I have had many conversions, and therefore I am satisfied to have no more." No, the more you succeed, the more you will hunger and thirst that Christ's kingdom may come in the hearts of the sons of Adam.
 
-By-and-by we shall quit this mortal body and we shall find ourselves in the disembodied state, "forever with the Lord." We shall have no ears and eyes, but our spirit will discern and understand without these dull organs. Set free from this material substance, we shall know no sin. Soon will sound the resurrection trumpet and the spirit will enter the refined and spiritualized body and perfected manhood will be ours. Then the man will have his eyes but they will never cast a lustful glance. He will have his ears, but they will never long for unclean talk. He will have his lips but they will never
-
-lie.
+By-and-by we shall quit this mortal body and we shall find ourselves in the disembodied state, "forever with the Lord." We shall have no ears and eyes, but our spirit will discern and understand without these dull organs. Set free from this material substance, we shall know no sin. Soon will sound the resurrection trumpet and the spirit will enter the refined and spiritualized body and perfected manhood will be ours. Then the man will have his eyes but they will never cast a lustful glance. He will have his ears, but they will never long for unclean talk. He will have his lips but they will never lie.
 
 He will have a heart that will always beat truly and obediently; there will be nothing amiss within his perfect manhood. Oh, what a Heaven that will be to us! I protest that I want no other Heaven than to be with Christ and to be like He is. Harps for music, and crowns for honor are little as compared with the "kingdom of God and His righteousness." Then shall we be filled with righteous society. You will not have to watch your tongue, for fear somebody should make you an offender for a word.
 
@@ -157,7 +159,10 @@ You will not be plagued with idle chit-chat and silly gossip when you get to Hea
 
 Then will come a thousand years of perfect peace and rest, and joy and glory. And you will be there. What a swimming in a sea of righteousness will be yours! You will then be like Christ in all things and all your surroundings will agree with His. Heaven and earth shall link hands in righteousness. Eternity will follow with its unbroken blessedness. There shall be no impurity in the kingdom of the blessed God. No devil to tempt, no flesh to corrupt, no want to worry, nothing to disturb. But you will be:
 
-"Far from a world of grief and sin, With God eternally shut in." Oh, this will be to be filled with righteousness!
+> Far from a world of grief and sin,  
+> With God eternally shut in.  
+
+Oh, this will be to be filled with righteousness!
 
 My Hearers, you will never be filled unless you hunger first. You must hunger and thirst here, that you may be filled hereafter. If you are hungering and thirsting, what should you do? Look to Jesus, for He alone can satisfy you. Believe on our Lord Jesus Christ. Believe on Him now, for He is made of God unto us righteousness. And if you want righteousness you will find it in the Lord Jesus Christ, the Only Begotten Son of God.
 
