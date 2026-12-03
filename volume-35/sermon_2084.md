@@ -37,7 +37,10 @@ On the other hand, they are equally mistaken who delight in the preaching of dut
 
 Beloved, we prize the whole range of the Words of the Lord. We do not set aside the histories any more than the promises:
 
-"I'll read the histories of Your love, And keep Your Laws in sight, While through the Promises I love With ever fresh delight."
+> I'll read the histories of Your love,  
+> And keep Your Laws in sight,  
+> While through the Promises I love  
+> With ever fresh delight.  
 
 Above all, do not drop into the semi-blasphemy of some who think the New Testament vastly superior to the Old. I would not err by saying that in the Old Testament you have more of the bullion of Truth than in the New, for therein I should be falling into the evil which I condemn. But this I will say; they are of equal authority; and that they cast such light upon each other that we could not spare either of them. "What therefore God has joined together, let not man put asunder." In the whole Book, from Genesis to Revelation, the Words of Jehovah are found and they are always pure words.
 
@@ -69,7 +72,10 @@ As men and women deck themselves with silver by way of ornament, so are the Word
 
 Beloved, I need not enlarge in your presence upon the preciousness of the Word of God. You have, many of you, prized it long and have proved its value. I have read of a German Christian woman who was accustomed to mark her Bible whenever she met with a passage which was especially precious to her. But towards the end of her life she ceased from the habit, for she said, "I find it unnecessary. For the whole of the Scripture has now become most precious to me." To some of us the priceless volume is marked from beginning to end by our experience. It is all precious and altogether precious:
 
-"No treasures so enrich the mind, Nor shall Your Word be sold For loads of silver well refined, Nor heaps of choicest gold."
+> No treasures so enrich the mind,  
+> Nor shall Your Word be sold  
+> For loads of silver well refined,  
+> Nor heaps of choicest gold.  
 
 Furthermore, this text sets before us not only the purity and preciousness of the Lord's Words but the permanence of them. They are as silver which has passed through the hottest fires. Truly, the Word of God has for ages stood the fire, and fire applied in its fiercest heat, "tried in a furnace of earth," that is to say in that furnace which refiners regard as their last resort. If the devil could have destroyed the Bible he would have brought up the hottest coals from the center of Hell. He has not been able to destroy one single line! Fire, according to the text, was applied in a skillful way; silver is placed in a crucible of earth, that the fire may get at it thoroughly.
 
