@@ -45,7 +45,7 @@ We may outgrow teachers and pastors but not Apostles and Prophets. That human sy
 
 It is a quickening as well as a living Word. I am so glad of this because at times I feel altogether dead. But the Word of God is not dead. And coming to it we are like the dead man, who, when he was put into the grave of the Prophet, rose again as soon as he touched his bones. Even these bones of the Prophets, these words of theirs spoken and written thousands of years ago, will impart life to those who come into contact with them. The Word of God is thus exceedingly alive. I may add it is so alive that you need never be afraid that it will become extinct.
 
-They dream, they dream that they have put us among the antiquities, those of us who preach the old Gospel that our fathers loved! They sneer at the doctrines of the Apostles and of the Reformers and declare that Believers in them are left high and dry; the relics of an age which has long since ebbed away. Yes, so they say! But what they say may not after all be true. For the Gospel is such a living Gospel that if it were cut into a thousand shreds every particle of it would live and grow. If it were buried beneath a thousand avalanches of error, it would shake off the incubus and rise from its grave, If it were cast into the midst of fire it would walk through the flame as it has done many a time, as though it were in its natural element.
+They dream, they dream that they have put us among the antiquities, those of us who preach the old Gospel that our fathers loved! They sneer at the doctrines of the Apostles and of the Reformers and declare that Believers in them are left high and dry; the relics of an age which has long since ebbed away. Yes, so they say! But what they say may not after all be true. For the Gospel is such a living Gospel that if it were cut into a thousand shreds every particle of it would live and grow. If it were buried beneath a thousand avalanches of error, it would shake off the incubus and rise from its grave. If it were cast into the midst of fire it would walk through the flame as it has done many a time, as though it were in its natural element.
 
 The Reformation was largely due to a copy of the Scriptures left in the seclusion of a monastery and there hidden till Luther came under its influence and his heart furnished soil for the living seed to grow in. Leave but a single New Testament in a Popish community and the evangelical faith may at any moment come to the front; even though no preacher of it may ever have come that way. Plants unknown in certain regions have suddenly sprung from the soil; the seeds have been wafted on the winds, carried by birds, or washed ashore by the waves of the sea. So vital are seeds that they live and grow wherever they are borne.
 
@@ -91,29 +91,26 @@ We will not attempt to solve this metaphysical problem. God's Word comes in and 
 
 The Word of God lays down very straight lines and separates between the natural and the spiritual, the carnal and the Divine. You would think sometimes, from the public prayers and preaching of clergymen, that we were all Christian people. But Holy Scripture does not sanction this flattering estimate of our condition. When we are gathered together the prayers are for us all and the preaching is for us all, as being all God's people; all born so, or made so by Baptism, no question about that! Yet the way the Word of God talks is of quite another sort.
 
-It talks about the dead and the living; about the repentant and the impenitent. It talks about the believing and the unbelieving, about the blind and the seeing; about those called of God and those who still lie in the arms of the Wicked One. It speaks with keen discrimination and separates the precious from the vile. I believe there is nothing in the world that divides congregations, as they ought to be divided, like the plain preaching of the Word of God. This it is that makes our places of worship to be solemn spots, even as Dr. Watts sings:  "Up to her courts with joys unknown
+It talks about the dead and the living; about the repentant and the impenitent. It talks about the believing and the unbelieving, about the blind and the seeing; about those called of God and those who still lie in the arms of the Wicked One. It speaks with keen discrimination and separates the precious from the vile. I believe there is nothing in the world that divides congregations, as they ought to be divided, like the plain preaching of the Word of God. This it is that makes our places of worship to be solemn spots, even as Dr. Watts sings:
 
-The holy tribes repair;
+> Up to her courts with joys unknown  
+> The holy tribes repair;  
+> The Son of David holds the throne,  
+> And sits in judgment there.  
+> He hears our praises and complaints;  
+> And, while His awful voice  
+> Divides the sinners from the saints,  
+> We tremble and rejoice.  
 
-The Son of David holds the throne,
+The Word of God is discriminating.
 
-And sits in judgment there.
-
-He hears our praises and complaints;
-
-And, while His awful voice
-
-Divides the sinners from the saints,
-
-We tremble and rejoice." The Word of God is discriminating.
-
-Once more, the Word of God is marvelously revealing to the inner self. It pierces between the joints and marrow,  and marrow is a thing not to be got at very readily. The Word of God gets at the very marrow of our manhood; it lays bare the secret thoughts of the soul. It is "a discerner of the thoughts and intents of the heart." Have you not often, in hearing the Word, wondered how the preacher could so unveil that which you had concealed? He says the very things in the pulpit which you had uttered in your bed-chamber. Yes, that is one of the marks of the Word of God, that it lays bare a man's inmost secrets. It shows him that which he had not even himself perceived. The Christ that is in the Word sees everything. Read the next verse: "All things are naked and open to the eyes of Him with whom we have to do."
+Once more, the Word of God is marvelously revealing to the inner self. It pierces between the joints and marrow, and marrow is a thing not to be got at very readily. The Word of God gets at the very marrow of our manhood; it lays bare the secret thoughts of the soul. It is "a discerner of the thoughts and intents of the heart." Have you not often, in hearing the Word, wondered how the preacher could so unveil that which you had concealed? He says the very things in the pulpit which you had uttered in your bed-chamber. Yes, that is one of the marks of the Word of God, that it lays bare a man's inmost secrets. It shows him that which he had not even himself perceived. The Christ that is in the Word sees everything. Read the next verse: "All things are naked and open to the eyes of Him with whom we have to do."
 
 The Word not only lets you see what your thoughts are, but it criticizes your thoughts. The Word of God says of this thought, "it is vain," and of that thought, "it is acceptable." Of this thought, "it is selfish," and of that thought, "it is Christ-like." It is a Judge of the thoughts of men. And the Word of God is such a discerner of the thoughts and intents of the heart that when men twist about and wind and wander, yet it tracks them. There is nothing so difficult to get at as a man. You may hunt a badger and run down a fox but you cannot get at a man; he has so many doublings and hiding places. Yet the Word of God will dig him out and seize on him. When the Spirit of God works with the Gospel, the man may dodge and twist but the preaching goes to his heart and conscience and he is made to feel it and to yield to its force.
 
 Many times, I do not doubt, dear Brothers and Sisters, you have found comfort in the discerning power of the Word. Unkind lips have found great fault with you. You have been trying to do what you could for the Lord and an enemy has slandered you and then it has been a delight to remember that the Master discerns your motive. Holy Scripture has made you sure of this by the way in which it understood and commended you. He discerns the true object of your heart and never misinterprets you. And this has inspired you with a firm resolve to be the faithful servant of so just a Lord. No slander will survive the Judgment Seat of Christ. We are not to be tried by the opinions of men but by the impartial Word of the Lord. And therefore, we rest in peace.
 
-I have been all this while over the first part of the discourse. I have only a minute or two just to show One or two lessons we ought to gather from the qualities of the Word of God that I have described.
+I have been all this while over the first part of the discourse. I have only a minute or two just to show one or two lessons we ought to gather from the qualities of the Word of God that I have described.
 
 The first is this. Brothers and Sisters, let us greatly reverence the Word of God. If it is all this, let us read it, study it, prize it and make it the man of our right hand. And you that are not converted, I do pray you treat the Bible with a holy love and reverence and read it with the view of finding Christ and His salvation in it. Augustine used to say that the Scriptures are the swaddling-bands of the child Christ Jesus, while you are unrolling the bands, I trust you will meet with Him.
 
@@ -131,10 +128,8 @@ Why did he like it so well? I think he liked it all the better because it had be
 
 They desire me to use a new one. I have not tried it. What have I to do with a weapon which has seen no service? I have proved the Sword of the Lord and of Gideon and I mean to keep to it. My dear Comrades in Arms, gird this sword about you and disdain the wooden weapons with which enemies would delude you! Let us use this blade of steel, well tempered in the fire, against the most obstinate, for they cannot stand against it. They may resist it for a time but they will have to yield. They had better make preparations for surrender. For if the Lord comes out against them with His own Word, they will have to give in and cry to Him for mercy.
 
-Next, if we want to discriminate at any time between the soul and the Spirit and the joints and marrow, let us go to the Word of God for discrimination. We need to use the Word of God just now upon several subjects. There is that matter of holiness, upon which one says one thing, and another says something else. Never mind what they all say, go to the
-
-Book, for this is the umpire on all questions. Amidst the controversies of the day about a thousand subjects, keep to this infallible Book and it will guide you unerringly.
+Next, if we want to discriminate at any time between the soul and the Spirit and the joints and marrow, let us go to the Word of God for discrimination. We need to use the Word of God just now upon several subjects. There is that matter of holiness, upon which one says one thing, and another says something else. Never mind what they all say, go to the Book, for this is the umpire on all questions. Amidst the controversies of the day about a thousand subjects, keep to this infallible Book and it will guide you unerringly.
 
 And lastly, since this Book is meant to be a discerner, or critic, of the thoughts and intents of the heart, let the Book criticize us. When you have issued a new volume from the press, which you do every day, for every day is a new treatise from the press of life; take it to this great critic and let the Word of God judge it. If the Word of God approves you, you are approved. If the Word of God disapproves you, you are disapproved. Have friends praised you? They may be your enemies in so doing. Have other observers abused you? They may be wrong or right, let the Book decide.
 
-A man of one Book, if that Book is the Bible; is a man, for he is a man of God. Cling to the living Word and let the Gospel of your fathers, let the Gospel of the martyrs, let the Gospel of the Reformers, let the Gospel of the blood-washed multitude before the Throne of God, the Gospel of our Lord Jesus Christ, be your Gospel and none but that,  and it will save you and make you the means of saving others to the praise of God. 
+A man of one Book, if that Book is the Bible; is a man, for he is a man of God. Cling to the living Word and let the Gospel of your fathers, let the Gospel of the martyrs, let the Gospel of the Reformers, let the Gospel of the blood-washed multitude before the Throne of God, the Gospel of our Lord Jesus Christ, be your Gospel and none but that, and it will save you and make you the means of saving others to the praise of God.
