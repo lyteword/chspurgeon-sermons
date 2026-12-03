@@ -1,6 +1,6 @@
 # Sermon 2059 | The Miracles of Our Lord's Death
 
-> Jesus, when He had cried again with a loud voice, yielded up the ghost. And, behold, the veil of the temple was rent in two from the top to the bottom. And the earth did quake and the rocks rent; and the gra ves were opened. And many bodies of the saints which slept, arose and came out of the graves after His resurrection and went into the holy city and appeared unto many.  
+> Jesus, when He had cried again with a loud voice, yielded up the ghost. And, behold, the veil of the temple was rent in two from the top to the bottom. And the earth did quake and the rocks rent; and the graves were opened. And many bodies of the saints which slept, arose and came out of the graves after His resurrection and went into the holy city and appeared unto many.  
 > Matthew 27:50-53  
 
 Our Lord's death is a marvel set in a surrounding of marvels. It reminds one of a Kohinoor surrounded with a circle of gems. As the sun, in the midst of the planets which surround it, far outshines them all, so the death of Christ is more wonderful than the miracles which happened at the time. Yet, after having seen the sun, we take pleasure in studying the planets, and so, after believing in the unique death of Christ and putting our trust in Him as the Crucified One, we find it a great pleasure to examine in detail those four planetary wonders mentioned in the text, which circle round the great sun of the death of our Lord Himself.
@@ -51,15 +51,21 @@ And Christ, in His very death, suffices to make the earth quake beneath His Cros
 
 Only a hint or two upon the third miracle. The rocks rent. I have been informed that, to this very day, there are at Jerusalem certain marks of rock-rending of the most unusual kind. Travelers have said that they are not such as are usually produced by earthquake, or any other cause. Upon that I will say but little. But it is a wonderful thing that, as Jesus died, as His soul was rent from His body, as the veil of the temple was rent in two, so the earth, the rocky part of it, the most solid structure of all, was rent in gulfs and chasms in a single moment.
 
-What does this miracle show us but this; the insensible startled. What? Could rocks feel? Yet they rent at the sight of Christ's death. Men's hearts did not respond to the agonizing cries of the dying Redeemer but the rocks responded;  the rocks were rent. He did not die for rocks. Yet rocks were more tender than the hearts of men, for whom He shed His blood:  "Of reason all things show some sign,
+What does this miracle show us but this; the insensible startled. What? Could rocks feel? Yet they rent at the sight of Christ's death. Men's hearts did not respond to the agonizing cries of the dying Redeemer but the rocks responded; the rocks were rent. He did not die for rocks. Yet rocks were more tender than the hearts of men, for whom He shed His blood:
 
-But this unfeeling heart of mine," said the poet. And he spoke the truth. Rocks could rend but yet some men's hearts are not rent by the sight of the Cross. However, Beloved, here is the point that I seem to see here, that obstinacy and obduracy will be conquered by the death of Christ.
+> Of reason all things show some sign,  
+> But this unfeeling heart of mine,  
+
+Said the poet. And he spoke the truth. Rocks could rend but yet some men's hearts are not rent by the sight of the Cross. However, Beloved, here is the point that I seem to see here, that obstinacy and obduracy will be conquered by the death of Christ.
 
 You may preach to a man about death and he will not tremble at its certainty or solemnity. Yet try him with it. You may preach to a man about Hell but he will harden his heart, like Pharaoh, against the judgment of the Lord. Yet try him with it. All things that can move man should be used. But that which does affect the most obdurate and obstinate is the great love of God, so strangely seen in the death of the Lord Jesus Christ. I will not stay to show you how it is but I will remind you that it is so. It was this, which, in the case of many of us, brought tears of repentance to our eyes and led us to submit to the will of God. I know that it was so with me.
 
-I looked at a thousand things and I did not relent. But when "I saw One hanging on a tree:  "In agonies and blood,"
+I looked at a thousand things and I did not relent. But when
 
-and dying there for me, then did I smite upon my breast and I was in bitterness for Him as one that is in bitterness for his first-born. I am sure your own hearts confess that the great Rock-render is the dying Savior.
+> I saw One hanging on a tree,  
+> In agonies and blood,  
+
+And dying there for me, then did I smite upon my breast and I was in bitterness for Him as one that is in bitterness for his first-born. I am sure your own hearts confess that the great Rock-render is the dying Savior.
 
 Well, now, as it is with you, so shall you find it with other men. When you have done your best and have not succeeded, bring out this last hammer; the Cross of Christ. I have often seen on pieces of cannon, in Latin words, this inscription, "The last argument of kings." That is to say, cannons are the last argument of kings. But the Cross is the last argument of God. If a dying Savior does not convert you, what will? If His bleeding wounds do not attract you to God, what will? If Jesus bears our sin in His own body on the tree and puts it away and if this does not bring you to God, with confession of your sin and hatred of it, then there remains nothing more for you.
 
@@ -85,7 +91,10 @@ We shall not have need to come after you to lead you away from your old associat
 
 Which way did these people go after they had come out of their graves? We are told that "they went into the holy city." Exactly so. And he that has felt the power of the Cross may well make the best of his way to holiness. He will long to join himself with God's people. He will wish to go up to God's house and to have fellowship with the thrice-holy God. I should not expect that quickened ones would go anywhere else. Every creature goes to its own company, the beast to its lair and the bird to its nest. And the restored and regenerated man makes his way to the holy city.
 
-Does not the Cross draw us to the Church of God? I would not wish one to join the Church from any motive that is not fetched from the five wounds and bleeding side of Jesus. We give ourselves first to Christ and then to His people for His dear sake. It is the Cross that does it:  "Jesus dead upon the tree Achieves this wondrous victory."
+Does not the Cross draw us to the Church of God? I would not wish one to join the Church from any motive that is not fetched from the five wounds and bleeding side of Jesus. We give ourselves first to Christ and then to His people for His dear sake. It is the Cross that does it:
+
+> Jesus dead upon the tree  
+> Achieves this wondrous victory.  
 
 We are told, to close this marvelous story, that they went into the holy city "and appeared unto many." That is, some of them who had been raised from the dead, I do not doubt, appeared unto their wives. What rapture as they saw again the beloved husband! It may be that some of them appeared to father and mother. And I doubt not that many a quickened mother or father would make the first appearance to their children. What does this teach us but that if the Lord's Grace should raise us from the dead, we must take care to show it? Let us appear unto many. Let the life that God has given us be manifest. Let us not hide it but let us go to our former friends and make our epiphanies as Christ made His. For His Glory's sake let us have our manifestation and appearance unto others. Glory be to the dying Savior! All praise to the great Sacrifice!
 
