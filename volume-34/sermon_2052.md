@@ -1,6 +1,6 @@
 # Sermon 2052 | On His Breast
 
-> Now there was leaning on Jesus 'bosom one of His disciples, whom Jesus loved. Simon Peter therefore beckoned to him, that he should ask who it should be of whom He spoke. He then lying on Jesus 'breast said unto Him, Lord, who is it? Jesus answered, He it is to whom I shall give a sop, when I have dipped it. And when he had dipped the sop, he gave it to Judas Iscariot, the son of Simon.  
+> Now there was leaning on Jesus' bosom one of His disciples, whom Jesus loved. Simon Peter therefore beckoned to him, that he should ask who it should be of whom He spoke. He then lying on Jesus' breast said unto Him, Lord, who is it? Jesus answered, He it is to whom I shall give a sop, when I have dipped it. And when he had dipped the sop, he gave it to Judas Iscariot, the son of Simon.  
 > John 13:23-26  
 
 Picture the Lord and His Apostles at the holy Supper. A world of interest centers here. Two figures, strangely different, met in this scene; met, shortly afterwards to part and never to meet again. To look upon them, they seemed equally disciples of Jesus and from the position which one of them occupied, as leaning on the Lord's bosom and the other as the treasurer of the Master's little store, they seemed to be equally trusted and honored followers of the great Lord. You might not have known, by mere sight, which was the better man of the two. John or Judas.
@@ -11,7 +11,7 @@ One of them was the seer of the Apocalypse, the other was the son of perdition. 
 
 And to the left, the hypocrite will go to his dreadful end and to that Hell which must receive such traitors as he. There is something very solemn about this meeting of such strangely different characters in one common act and in the society of the same Divine Lord. John is here. Is Judas here? Let the question be started and passed round, "Lord, is it I?" He is the least likely to be the traitor who is nearest to his Lord's heart. He who occupies such a place as John did is not the betrayer. Oh that we might be fired with a loving ambition to be the disciple whom Jesus loved, leaning on Jesus' bosom!
 
-For then, though we ask the question, "Lord, is it I?" it will not linger long upon our hearts. For His love, shed abroad within them, shall answer every question of self-examination and we shall cry, "Lord, You know all things, You know that I love You." Let that stand as an introduction. Glance at yourself and your Brethren at the table and say.  How far shall we be like our Lord and the twelve? Will Peter and James and John and Judas all live over again in the assembly of tonight for the breaking of bread? And now our remarks will be very simple.
+For then, though we ask the question, "Lord, is it I?" it will not linger long upon our hearts. For His love, shed abroad within them, shall answer every question of self-examination and we shall cry, "Lord, You know all things, You know that I love You." Let that stand as an introduction. Glance at yourself and your Brethren at the table and say, How far shall we be like our Lord and the twelve? Will Peter and James and John and Judas all live over again in the assembly of tonight for the breaking of bread? And now our remarks will be very simple.
 
 And the first is this. Some disciples are specially loved of their Lord. We believe in the doctrine of election but the principle of election goes to be carried farther than some suppose. There is an election in the midst of the election and another within that. The wider circle contains the inner and a still more select circle forms the innermost ring of all. The Lord had a people around Him who were His disciples. Within them He had twelve. Within the twelve He had three. Within the three He had one disciple whom He loved. And I suppose that what took place around His blessed Person on earth takes place on a larger scale around His adorable Person which is the center of His Church both militant and triumphant.
 
@@ -45,12 +45,14 @@ It is so with you that have classes to look after, or families to care for; atte
 
 There is the first head; we perceive Jesus loves some of His disciples more than others.
 
-Now, secondly, we note that The beloved ones count this to be their greatest honor. This is evidently in the text. For John, who wrote these words, called himself, "one of His disciples, whom Jesus loved." And I think three times besides he speaks of himself as "that disciple whom Jesus loved." He took his name from his Lord's love, which he evidently counted to be his greatest honor. This was John's most notable title. As a servant of the Queen, having distinguished himself in the service of Her Majesty, becomes the lord of such-and-such a town and he takes the name of the place as a name of honor, so John drops his own birth-given name, as it were, and takes this title instead: "that disciple whom Jesus loves."
+Now, secondly, we note that the beloved ones count this to be their greatest honor. This is evidently in the text. For John, who wrote these words, called himself, "one of His disciples, whom Jesus loved." And I think three times besides he speaks of himself as "that disciple whom Jesus loved." He took his name from his Lord's love, which he evidently counted to be his greatest honor. This was John's most notable title. As a servant of the Queen, having distinguished himself in the service of Her Majesty, becomes the lord of such-and-such a town and he takes the name of the place as a name of honor, so John drops his own birth-given name, as it were, and takes this title instead: "that disciple whom Jesus loves."
 
-He wears it as a Knight of the Garter, or of the Golden Fleece, wears the mark of his Sovereign's esteem. He took it for his honor. And yet, Beloved, there was not a grain of boasting in it, nor even an approach to glorying in the flesh. A sense of love makes us happy but not haughty. How can I proudly boast that Jesus loves me? If you are loved of Him, you will feel that you so little merit it, indeed, that you so altogether demerit it, that you will be amazed to think that He loves you and it will never enter into your head that His love is your due. You will take the title of love but you will give the honor back to Jesus and often you will say. 
+He wears it as a Knight of the Garter, or of the Golden Fleece, wears the mark of his Sovereign's esteem. He took it for his honor. And yet, Beloved, there was not a grain of boasting in it, nor even an approach to glorying in the flesh. A sense of love makes us happy but not haughty. How can I proudly boast that Jesus loves me? If you are loved of Him, you will feel that you so little merit it, indeed, that you so altogether demerit it, that you will be amazed to think that He loves you and it will never enter into your head that His love is your due. You will take the title of love but you will give the honor back to Jesus and often you will say:
 
-> And when I shall die,   
-> 'Receive me,' I'll cry, For Jesus has loved me, I cannot tell why.   
+> And when I shall die,  
+> "Receive me," I'll cry,  
+> For Jesus has loved me,  
+> I cannot tell why.  
 
 You will not be able to tell why the Lord loves you so. This will be the wonder of eternity. But there will be no pride in the experience of being dear to the Lord, nor anything to excite self-laudation. You will feel that it would be a wicked thing to deny His matchless love but yet you will not carnally triumph over others because of it. There would be pride in the affectation of a modesty which would doubt the love of Jesus but there is no pride in the reception of that love, since you yourself are so evidently, so conspicuously undeserving, that no one will dream that Jesus could have loved you because there was anything good in you.
 
@@ -64,11 +66,16 @@ It was John a little altered under the New Testament dispensation, the old name 
 
 There are some, then, whom Jesus loves more than others and these men always count that love to be their highest honor.
 
-A step farther. A third remark, that This special love brings such men special privileges. It brought to John the first privilege of being very near to Jesus, his Lord. At that supper he was nearest to the place which Jesus occupied. You know they lay along at the supper somewhat in this fashion: leaning upon the left arm, so as to have the right with which to help themselves to each dish. Now John lay here and Jesus Christ lay just there, so that, when John turned a little backward there was the bosom of Jesus for him to put his head upon. And I suppose that when John asked the question, "Lord, who is it?" he turned his head over and said into his very ear, "Lord, who is it?"
+A step farther. A third remark, that this special love brings such men special privileges. It brought to John the first privilege of being very near to Jesus, his Lord. At that supper he was nearest to the place which Jesus occupied. You know they lay along at the supper somewhat in this fashion: leaning upon the left arm, so as to have the right with which to help themselves to each dish. Now John lay here and Jesus Christ lay just there, so that, when John turned a little backward there was the bosom of Jesus for him to put his head upon. And I suppose that when John asked the question, "Lord, who is it?" he turned his head over and said into his very ear, "Lord, who is it?"
 
 Nobody heard what he said. It was just whispered into the ear of his Lord when his head was in that sacred bosom. And the answer was not heard by anybody except John. But his position of being nearest was brought about by his being best loved. He was nearest in fellowship because dearest in love. Now, Beloved, if you are best loved by Christ, you live nearest to Him. I am sure of it. If you love Him best and He loves you best, you will be more in prayer than others. You will spend more time alone with Jesus than other Christians do. You will abound in petition and praise. You will read His Word with greater diligence. You will drink it in with greater delight.
 
-You will live for Him, too, with greater consecration. Your whole time will be spent in His company. When you are at your work in the house, or the field, or the shop, you will still be with Him. If you are better loved than others, your daily song will be:  "The day is dark, the night is long, Unblest with thoughts of You, And dull to me the sweetest song, Unless its theme be You."
+You will live for Him, too, with greater consecration. Your whole time will be spent in His company. When you are at your work in the house, or the field, or the shop, you will still be with Him. If you are better loved than others, your daily song will be:
+
+> The day is dark, the night is long,  
+> Unblest with thoughts of You,  
+> And dull to me the sweetest song,  
+> Unless its theme be You.  
 
 "He feeds among the lilies," and keeps near the pure in heart. Our Well-Beloved's delights are with those who delight in Him. You will be close to Jesus if you are dear to Him. The two things go together. If you are living far away in the cold regions of broken fellowship, then I am sure you have but very little conscious enjoyment of the love of Jesus Christ your Lord. The dearest must be the nearest. That is the first privilege.
 
@@ -80,12 +87,12 @@ Pearls are not to be cast before swine. But believe me, at this moment we have, 
 
 Then is there a third benefit, not only of nearness and endearment but of confidence towards the Lord. For it was a bold thing, surely, for John to lean his head on Christ's bosom. Our Lord did not say, "No, John. No. I am your Master and your Lord. Do you do this to Me as if I were your equal?" No. The meaning of that blessed text, "Him that comes to Me I will in no wise cast out," runs in other directions besides that which we generally think of. If you come to Jesus in the most intense manner, He will not repulse you. If your head shall come into His bosom, He will not cast your head out. If you can get your very heart into His heart and come closer to Him than even John dared to do, if you carry that coming beyond all previous comings, yet Jesus neither will, nor can, resent the nearest approaches of anyone of His believing people.
 
-We lose a great deal of Christ's loving fellowship because we are so formal and distant towards Him. We seem to think that He came among men to show them their distance from God and not to be as a Brother to them, to reveal God to them. Jesus seeks to reach our hearts, He stoops to our littleness. Let us pluck up courage to draw near to Him. Well does our hymn put it. 
+We lose a great deal of Christ's loving fellowship because we are so formal and distant towards Him. We seem to think that He came among men to show them their distance from God and not to be as a Brother to them, to reveal God to them. Jesus seeks to reach our hearts, He stoops to our littleness. Let us pluck up courage to draw near to Him. Well does our hymn put it:
 
-> Let us be simple with Him, then,   
-> Not backward, stiff, or cold;   
-> As though our Bethlehem could be   
-> What Sinai was of old.   
+> Let us be simple with Him, then,  
+> Not backward, stiff, or cold;  
+> As though our Bethlehem could be  
+> What Sinai was of old.  
 
 Lean on him. Lean on the bosom of the Christ of God who loves us and has given Himself for us. Make a confidant as well as a confidence of your Lord. Put all the weight of your care, all the weight of your whole self, and all that concerns you upon Him and then recline with delight upon His bosom.
 
@@ -105,9 +112,15 @@ Brethren, we value knowledge, culture, science. But when we put them at their hi
 
 I have done, when I notice two things. The first is this, that the favored position which John occupied did not screen him from the necessity of asking the question, "Lord, is it I?" There really was no suspicion of him, nor any reason for such suspicion. But his heart was in a right state and, therefore, he felt it necessary to say, "Lord, is it I?" as well as any of the rest. And I make this remark because the very persons who do not say, "Lord, is it I?" are those who ought to say it. If you are enjoying more of God's love tonight than ever you did in your life, yet do not profess to have climbed above the need of self-examination, when the question comes, "Are you really one of His?" do not chase it away, as if it were an impertinence?
 
-Entertain the enquiry till you can satisfy it with a sufficient answer. Some professors can afford to sneer at holy anxiety. May I never be of their number! I have heard them ridicule the question:  "Do I love the Lord or no? Am I His, or am I not?"
+Entertain the enquiry till you can satisfy it with a sufficient answer. Some professors can afford to sneer at holy anxiety. May I never be of their number! I have heard them ridicule the question:
 
-Now, I do not hesitate to say that every man who loves the Lord has had to ask that question. And has had to ask it all the more because the truth and fervency of his love have made him jealous of himself. He has such an overwhelming sense of what his love ought to be and he has such a consciousness of shortcoming, that he is quite sure to say, "Do I love the Lord?" It is not your bold talker that is your true lover after all. There is a confidence which is fatal:  "He who never doubted of his state, He may; perhaps he may too late."
+> Do I love the Lord or no?  
+> Am I His, or am I not?  
+
+Now, I do not hesitate to say that every man who loves the Lord has had to ask that question. And has had to ask it all the more because the truth and fervency of his love have made him jealous of himself. He has such an overwhelming sense of what his love ought to be and he has such a consciousness of shortcoming, that he is quite sure to say, "Do I love the Lord?" It is not your bold talker that is your true lover after all. There is a confidence which is fatal:
+
+> He who never doubted of his state,  
+> He may; perhaps he may too late.  
 
 If you say, "I am rich and increased in goods and have need of nothing," while you are naked and poor and miserable, it will be a sad deception and the awakening out of it will be sadder still. But if you say, "Oh that I loved my Redeemer more! Oh that I served Him better! But I do love Him. My heart is His and He does love me," then you have answered the question of, "Lord, is it I?" and you may go your way contented.
 
