@@ -17,9 +17,7 @@ I would ask you, first, Do you think religion makes men unhappy? Have you poison
 
 Is not your verdict different from that of those who have tried godliness for themselves? Do you not know that many, for the joy they have found in the love of Christ, have renounced all sinful pleasures and utterly despised them? They were once fascinated with the world but they tasted higher joys and shook off the spell. He that drinks of the river of the Water of Life will count the streams of sin to be foul and brackish and will no more drink thereof. Many a Believer, for the joy that is set before him, has, in the service of God, encountered much ridicule, endured severe losses and borne great hardships. And he has done so with delight.
 
-Have you not also seen, in many afflicted Christians, a peace which you yourself do not know? Have you not observed their patience under adversity? They have been poor but perfectly content. They have been sick and yet cheerful, racked with pain and yet joyous. Under the apprehension of surgical operations, have you not seen them happily resigned? Have
-
-you ever seen one of them die? How often have we heard them singing in their death throes, which have been to them, death joys! Is it not a fact which cannot be disputed, that faith in our Lord Jesus has uplifted the sorrowful and has rendered others supremely happy?
+Have you not also seen, in many afflicted Christians, a peace which you yourself do not know? Have you not observed their patience under adversity? They have been poor but perfectly content. They have been sick and yet cheerful, racked with pain and yet joyous. Under the apprehension of surgical operations, have you not seen them happily resigned? Have you ever seen one of them die? How often have we heard them singing in their death throes, which have been to them, death joys! Is it not a fact which cannot be disputed, that faith in our Lord Jesus has uplifted the sorrowful and has rendered others supremely happy?
 
 This joy has sprung entirely from their hope in Christ, their communion with God, their delight in the Truth of God revealed in Holy Scripture. Have we not among us in Christian fellowship many notable proofs that:
 
@@ -37,11 +35,10 @@ Is not this a rich and rare consolation? Comfort which left us under the power o
 
 If suffering is a fire, the consolations of God assure us that it is a refining fire, which only consumes our dross. Do you not think that the comfortable fruits of righteousness, which are brought forth in those Believers who are exercised by trial, are the source of great comfort to the afflicted of the Lord?
 
-"Since all that I meet shall work for my good, The bitter is sweet, the medicine is food."
+> Since all that I meet shall work for my good,  
+> The bitter is sweet, the medicine is food.  
 
-Another reflection sweetly cheers the heart of the tried one during his tribulation, namely, that he has a Comrade in it. We are not passing through the waters alone. We have a Fellow-Sufferer, of whom we read, "In all their affliction He was afflicted." Our Lord drank, long ago, of that cup we sip. He knows the sting of treachery, the stab of calumny, the spit of scorn. For He was "in all points tempted like as we are." Many of us have found this to be an eminent comfort. Do you not think it must be so? Has not many a man, at the sound of another's voice, been cheered in the darkness of the
-
-night when pursuing a dangerous way? Has not the presence of a stronger and wiser one acting as guide been quite enough to remove all dread?
+Another reflection sweetly cheers the heart of the tried one during his tribulation, namely, that he has a Comrade in it. We are not passing through the waters alone. We have a Fellow-Sufferer, of whom we read, "In all their affliction He was afflicted." Our Lord drank, long ago, of that cup we sip. He knows the sting of treachery, the stab of calumny, the spit of scorn. For He was "in all points tempted like as we are." Many of us have found this to be an eminent comfort. Do you not think it must be so? Has not many a man, at the sound of another's voice, been cheered in the darkness of the night when pursuing a dangerous way? Has not the presence of a stronger and wiser one acting as guide been quite enough to remove all dread?
 
 If the Son of God is with us, surely there is an end of every sort of fear. Does He not use this as His own note of cheer, saying, "Fear you not, for I am with you?" Besides, "the consolations of God" lie also in the direction of compensations. You hear the rod, yes, but this is the small drawback to heavenly sonship, if drawback, indeed, it is. You have become a son of God and, "what son is there whom his Father chastens not?" You are an heir of God, joint heir with Jesus Christ. And in accepting heirship will you not cheerfully take the Cross, too, seeing it is part of the entail?
 
@@ -61,11 +58,7 @@ I will begin my examination by putting to one disciple this question: Have you e
 
 Do you not know enough of the great doctrines of the Gospel and of the vast privileges of the redeemed? It may be so. We have heard of persons in Australia who walked habitually over nuggets of gold. We have heard of a bridge being built with what seemed common stones but it contained masses of golden ore. Men did not know their wealth. Is it not a pity that you should be poor in comfort and yet have all this gold of consolation at your feet? You have, lying within the leaves of your Bible, checks for millions and yet you have scarcely a penny to spend. What a pity!
 
-Is it listlessness? Have you ever felt desirous to know the best of the Christian life? Have you ever had the sacred ambition to gain all the blessings which are provided in the Covenant of Grace? It is amazing how indifferent some people can be; they can fret when within reach of unutterable joy! I have heard of a person who walked some seven hundred
-
-miles to see Niagara Falls. When he was within seven miles, he thought he heard the roar of the cataract and he called to a man working in the fields and said, "Is that the roar of Niagara?" The man answered, "I don't know but I guess it may
-
-be. What if it is?"
+Is it listlessness? Have you ever felt desirous to know the best of the Christian life? Have you ever had the sacred ambition to gain all the blessings which are provided in the Covenant of Grace? It is amazing how indifferent some people can be; they can fret when within reach of unutterable joy! I have heard of a person who walked some seven hundred miles to see Niagara Falls. When he was within seven miles, he thought he heard the roar of the cataract and he called to a man working in the fields and said, "Is that the roar of Niagara?" The man answered, "I don't know but I guess it may be. What if it is?"
 
 With surprise, the good man said, "Do you live here?" "Born and bred here," the man answered. "And yet you don't know whether that thundering noise is from the waterfall?" "No, Stranger," said he, "I don't care what it is. I have never seen those falls. I look after my farm." No doubt there are many within hail of Heaven's choicest joys who have never cared to know them. They hope they are saved but they don't care for great joy. They use their spade and their hoe and dig their potatoes. But Niagara is nothing to them. Many look well to this life but do not arouse themselves to gain present spiritual joy.
 
@@ -81,11 +74,9 @@ The fault is not in these, but in yourself. Surely, dear Friend, some evil thing
 
 But you come down again just as readily. Why is this? Surely, you are in a very changeful frame and live by feeling rather than by principle. Are not the grounds of comfort always the same? If a promise is true this morning, it will be true this afternoon. And if it is a real source of comfort to you this afternoon, it ought to be a comfort to you on Monday, and all the other days of the week. If the feast does not alter, and yet it does not satisfy you as it once did, you must be ill; some fever or other disease is upon you. Haste away to the Great Physician of souls and say to Him, "Lord, search me and try me and see what evil thing there is in me and make me right, that I may again be satisfied with heavenly food." It is childish to be so changeful. Grow in Divine Grace and be rooted in faith.
 
-Does the cause of your greater grief lie in a trial to which you do not fully submit? I think I hear you admit that you faint under your load. "If you faint in the day of adversity, your strength is small." But He gives more Grace. Get it. Are
+Does the cause of your greater grief lie in a trial to which you do not fully submit? I think I hear you admit that you faint under your load. "If you faint in the day of adversity, your strength is small." But He gives more Grace. Get it. Are you impatient? Do you kick against the pricks? Do you feel that you can endure no longer? Since you are impatient, do you wonder that you are unhappy? Since you walk contrary to God, do you wonder that He walks contrary to you? Do not find fault with His consolations? Find fault with your own rebellious heart. When a child rebels against his father, it is not likely that his father's love will be a source of much comfort to him.
 
-you impatient? Do you kick against the pricks? Do you feel that you can endure no longer? Since you are impatient, do you wonder that you are unhappy? Since you walk contrary to God, do you wonder that He walks contrary to you? Do not find fault with His consolations? Find fault with your own rebellious heart. When a child rebels against his father, it is not likely that his father's love will be a source ofmuch comfort to him.
-
-Dear Friend, the Lord help you to get rid of impatience and you will be rid of anguish. Take the cup and drink it and say, "Not as I will, but as You will." And an angel will appear unto you strengthening you. As it was with your Lord in a similar case, so shall it be with you. Are you alarmed at what may yet come? Do you dread the future? Well, if you will import trouble from the future, blame not the consolations of God. For He has told you that, "the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof." He has never taught you to pray, "Give me tomorrow my daily bread;" He has limited you and pegged you down to this," Give us this day our daily bread." Will you not be content to live by the day? Walking with Him who is the God of Eternity, you may leave days and years to Him. And let one day at a time be enough for you.
+Dear Friend, the Lord help you to get rid of impatience and you will be rid of anguish. Take the cup and drink it and say, "Not as I will, but as You will." And an angel will appear unto you strengthening you. As it was with your Lord in a similar case, so shall it be with you. Are you alarmed at what may yet come? Do you dread the future? Well, if you will import trouble from the future, blame not the consolations of God. For He has told you that, "the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof." He has never taught you to pray, "Give me tomorrow my daily bread;" He has limited you and pegged you down to this, "Give us this day our daily bread." Will you not be content to live by the day? Walking with Him who is the God of Eternity, you may leave days and years to Him. And let one day at a time be enough for you.
 
 It may be that while you are thus without the enjoyment of Divine consolation, Satan is tempting you to look to other things for comfort. I pray you, touch not the wine cup, if this is placed before you as a means of consolation. A dark hour is often the crisis in the history of a man of God; if he can weather this storm he will have fair sailing.
 
@@ -115,13 +106,11 @@ Some Believers are of this sort. Because they had a serious loss, they must rob 
 
 You should cry, "O Lord, put me right with Yourself! I cannot be content to be always repining and lamenting! If there are consolations to be had in You, let me have them now. I know there is no consolation anywhere else. To whom should I go? You alone have the words of eternal life! There is no secret thing with me, my God, upon which I can rely. I must have Your consolation, or I shall have no comfort!"
 
-Here comes the most practical question of all and with this I close. If it is so, that you have up to now found heavenly consolations to have small effect with you and yet have nothing better to put in their place, Is there not a cause for your failure? Will you not endeavor to find it out?
+Here comes the most practical question of all and with this I close. If it is so, that you have up to now found heavenly consolations to have small effect with you and yet have nothing better to put in their place, is there not a cause for your failure? Will you not endeavor to find it out?
 
 Dear Friends, you that seek to be right, you that desire to be full Christians and yet cannot rejoice in God, at least not often, nor greatly, is there not some sin indulged? A child of God may go on with a sin unwittingly and that for years. And all the while that sin may be causing a dreadful leakage in his joy. You cannot be wrong in life and thought and word, without a measure of joy oozing away. Take a good look at yourself and examine your life by the light of Scripture, and if you find that you have been doing something wrong unawares, or for which you have made an unworthy excuse, away with the evil! Away with it at once! When this Achan is stoned and the accursed thing is put away, you will be surprised to find what joy, what comfort, will immediately flow into your soul.
 
-Next, may there not have been some duty neglected? We are not saved by good works. But if any Christian omits a good work, he will find it injurious to his peace. Many Christian people never get into the clear light of full assurance because they do not obey their conscience upon every point. I pray you, never quarrel with conscience, for it will have the best of it with you, if you have a conscience. If you go contrary to conscience, there will be trouble inside the little
-
-kingdom of your soul, as sure as you are alive. "Oh but I have always been intending to do it." That makes it the greater sin that you have not done it, for evidently you knew your Lord's will.
+Next, may there not have been some duty neglected? We are not saved by good works. But if any Christian omits a good work, he will find it injurious to his peace. Many Christian people never get into the clear light of full assurance because they do not obey their conscience upon every point. I pray you, never quarrel with conscience, for it will have the best of it with you, if you have a conscience. If you go contrary to conscience, there will be trouble inside the little kingdom of your soul, as sure as you are alive. "Oh but I have always been intending to do it." That makes it the greater sin that you have not done it, for evidently you knew your Lord's will.
 
 Have you considered that any willful omission of duty is not one sin, but many? It is your duty to do it now. It is a sin that you have not done it already. It will be your duty to do it tomorrow. It will be another sin if you omit it tomorrow. How often the omission creates a new sin, I cannot tell; but as surely as you rob God of obedience, sin will rob you of comfort. If you neglect obedience to the precept, you cannot have the comfort of the promise. Get that matter seen to at once. Omitted duty is like a little stone in the sole of your shoe. It is small, and some say it is a non-essential matter, but it is just because it is so small that it can do so much mischief.
 
@@ -129,7 +118,10 @@ If I had a great pebble in my boot, I should be sure to get it out. But a tiny s
 
 A thing in itself harmless and even lovely, may grievously provoke the Lord through our heart going after it. Brother, Sister, is it so? Do you love anything as you love God? I suggest that you should at once cry:
 
-"The dearest idol I have known, Whatever that idol is, Help me to tear it from its throne, And worship only You."
+> The dearest idol I have known,  
+> Whatever that idol is,  
+> Help me to tear it from its throne,  
+> And worship only You.  
 
 If you do not remove the idol from its throne, if God loves you, He will make your Dagon fall and be broken. If you want to lose that which is the object of your comfort and delight, love it too much. This is a sort of unwillful murder which good people can perform upon their children and their friends. Idolize and destroy. Love the creature more than the Creator, and it may be necessary that they should be taken from you altogether.
 
@@ -137,15 +129,21 @@ But, Beloved, if you do not enjoy the consolations of God, do you not think it i
 
 How can we prosper if we leave our God, who is the element of our life? Say with David, in the Psalm we sang just now:
 
-"Like as the hart for water brooks In thirst does pant and bray; So pants my longing soul, O God, That come to You I may." And then you will not long be disquieted, for you will go on to sing:
+> Like as the hart for water brooks  
+> In thirst does pant and bray;  
+> So pants my longing soul, O God,  
+> That come to You I may.  
 
-"For yet I know I shall Him praise, Who graciously to me, The health is of my countenance, Yes, my own God is He."
+And then you will not long be disquieted, for you will go on to sing:
+
+> For yet I know I shall Him praise,  
+> Who graciously to me,  
+> The health is of my countenance,  
+> Yes, my own God is He.  
 
 If any of you have not the joy of the Lord which you once possessed, is it not possible that when you did have it, you grew proud? "Jeshurun waxed fat and kicked." He will have to be starved a bit to bring him to his senses. Ah, I have known a child of God so happy in the Lord, so useful, and so blessed in every way, that he began to think he was something out of the ordinary. He grew very sublime. As to the poor Brethren around him, he could hardly put up with them; they were more dead than alive. They were weaklings, foolish men, mere babes and so on.
 
-He saw a poor tried Believer looking out of one of the windows of Doubting Castle and instead of helping him out, he bullied him so much for being there at all, that the poor prisoner was more shut up than ever. Look at him! He is a fine fellow! He never had sad doubts. He never felt anxious fears. Not he! You remind me, my dear Brother, of the fat cattle mentioned in Ezekiel, of whom the Prophet says that they thrust with side and with shoulder and pushed all the
-
-diseased with their horns till they had scattered them. "Therefore, thus says the Lord God unto them, Behold, I, even I, will judge between the fat cattle and between the lean cattle."
+He saw a poor tried Believer looking out of one of the windows of Doubting Castle and instead of helping him out, he bullied him so much for being there at all, that the poor prisoner was more shut up than ever. Look at him! He is a fine fellow! He never had sad doubts. He never felt anxious fears. Not he! You remind me, my dear Brother, of the fat cattle mentioned in Ezekiel, of whom the Prophet says that they thrust with side and with shoulder and pushed all the diseased with their horns till they had scattered them. "Therefore, thus says the Lord God unto them, Behold, I, even I, will judge between the fat cattle and between the lean cattle."
 
 The Lord will not have you condemn the weak and sneer at the feeble. You may yet be such yourselves. His consolations will be small with you if His people are small with you. If you do not care for the little ones who believe in Him, neither will He be quick to comfort you. Be humble. Take the lowest place. If you will lie low before the Lord, He will lift you up. But if you lift up yourself, God will throw you down.
 
