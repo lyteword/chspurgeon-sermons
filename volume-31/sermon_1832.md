@@ -1,7 +1,7 @@
 # Sermon 1832 | Elijah's Plea
 
 > Let it be known that I have done all these things at Your word.  
-> 1Kings 18:36  
+> 1 Kings 18:36  
 
 The acts of Elijah were very singular. It had not been known, from the foundations of the earth, that a man could shut up the doors of the rain for the space of three years. Yet Elijah suddenly leaped upon the scene, announced the judgment of the Lord and then disappeared for a time. When he reappears, at the bidding of God, he orders Ahab to gather the priests of Baal and to put to the test the question as to whether Baal or Jehovah was, indeed, God. Bullocks shall be slain and laid upon the wood without fire, and the God who shall answer by fire shall be determined to be the one living and true God, the God of Israel. We might question within ourselves what right the Prophet had to restrain the clouds, or to put God's honor under test. Suppose the Lord had not willed to answer him by fire? Had he any right to make the Glory of God hang upon such terms as he proposed?
 
@@ -21,19 +21,15 @@ Next, I would apply this teaching to a whole Church. I am afraid many Churches o
 
 Real prosperity must come to any Church that walks according to Christ's rules, obeys Christ's teaching and is filled with Christ's Spirit! I would exhort all members of Churches that are in a poor way just now, to see to it that all things are done at God's Word, and then wait hopefully in holy confidence. The fire from Heaven must come, the blessing cannot be withheld!
 
-The same principle may be applied, also, to any individual Believers who are in trouble through having done right. It happens often that a man feels, "I could make money, but I must not, for the course proposed would be wrong. Such a situation is open, but it involves what my conscience does not approve. I will rather suffer than I will make gain by doing anything that is questionable." It may be that you are in great trouble distinctly through obedience to God. Then you are the man above all others who may lay this case before the Most High, "Lord, I have done all these things at Your Word and You have said, 'I will never leave you nor forsake you.' I beseech you interpose for me." Somehow or other God will provide for you. If He means you to be further tried, He will give you strength to bear it, but the probabilities are, that now He has tested you, He will bring you forth from the fire as gold
+The same principle may be applied, also, to any individual Believers who are in trouble through having done right. It happens often that a man feels, "I could make money, but I must not, for the course proposed would be wrong. Such a situation is open, but it involves what my conscience does not approve. I will rather suffer than I will make gain by doing anything that is questionable." It may be that you are in great trouble distinctly through obedience to God. Then you are the man above all others who may lay this case before the Most High, "Lord, I have done all these things at Your Word and You have said, 'I will never leave you nor forsake you.' I beseech you interpose for me." Somehow or other God will provide for you. If He means you to be further tried, He will give you strength to bear it, but the probabilities are, that now He has tested you, He will bring you forth from the fire as gold.
 
 > Do good and know no fear,  
 > For so you in the land shall dwell,  
-> And God your food prepare,  
+> And God your food prepare.  
 
 Once again. I would like to apply this principle to the seeking sinner. You are anxious to be saved. You are attentive to the Word of God and your heart says, "Let me know what this salvation is and how to come at it, for I will have it whatever stands in the way." You have heard Jesus say, "Strive to enter in at the strait gate." You have heard His bidding, "Labor not for the meat which perishes, but for that which endures to life eternal." You long to enter the strait gate and eat of the meat which endures. You would give worlds for such a gift! You have spoken well, my Friend. Now, listen, you cannot have Heaven through your doings, as a matter of merit. There is no merit possible to you, for you have sinned and are already condemned! But God has laid down certain lines upon which He has promised to meet you and to bless you. Have you followed those lines? For if you have, He will not be false to you!
 
-It is written, "He that believes and is baptized shall be saved": can you come before God and say, "I have believed and have been baptized?" Then you are on firm pleading ground. It is written again, "Whoever confesses and forsakes
-
-his sins shall have mercy." When you have confessed them and forsaken them, you have a just claim upon the promise of God and you can say to Him, "Lord, fulfill this Word unto Your servant, upon which You have caused me to hope. There is no merit in my faith, or my baptism, or my repentance, or my forsaking of sin, yet as You have put Your promise side by side with these things, and I have been obedient to them, I now come to you and say, 'Prove Your own Truth, for I have done all these things at Your Word.'" No sinner will come before God, at last, and say, "I trusted as You bid me trust and yet I am lost!" It is impossible! Your blood, if you are lost, will be on your own head, you shall never be able to lay your soul's damnation at the door of God. He is not false, it is you that are false You see, then, how the principle can be applied in prayer, "I have done these things at Your Word; therefore, O Lord, do as You have
-
-said."
+It is written, "He that believes and is baptized shall be saved": can you come before God and say, "I have believed and have been baptized?" Then you are on firm pleading ground. It is written again, "Whoever confesses and forsakes his sins shall have mercy." When you have confessed them and forsaken them, you have a just claim upon the promise of God and you can say to Him, "Lord, fulfill this Word unto Your servant, upon which You have caused me to hope. There is no merit in my faith, or my baptism, or my repentance, or my forsaking of sin, yet as You have put Your promise side by side with these things, and I have been obedient to them, I now come to you and say, 'Prove Your own Truth, for I have done all these things at Your Word.'" No sinner will come before God, at last, and say, "I trusted as You bid me trust and yet I am lost!" It is impossible! Your blood, if you are lost, will be on your own head, you shall never be able to lay your soul's damnation at the door of God. He is not false, it is you that are false. You see, then, how the principle can be applied in prayer, "I have done these things at Your Word; therefore, O Lord, do as You have said."
 
 We shall go a little over the same ground while I ask you to put yourselves through your paces by way of self-examination as to whether or not you have done all these things at God's Word.
 
@@ -59,23 +55,26 @@ It may be, my Friend, that you have neglected prayer. Now, prayer is one of thos
 
 Possibly, however, you may be a Believer in Christ and you may have no peace because you are associated with ungodly people. You may go with them to their follies and mix with them in their amusements. You see, you cannot serve God and Mammon! Thus says the Lord, "Come out from among them: be you separate: touch not the unclean thing, and I will be a Father unto you, and you shall be My sons and daughters, says the Lord Almighty." I know a man who sits in this place, he is probably here tonight. And concerning him I am persuaded that the only thing that keeps him from Christ is the company with which he mingles. I will not say that his company is bad in itself, but it is bad for him, and if there is anything that is right in itself, yet if to me it becomes ruinous, I must give it up.
 
-We are not commanded to cut off warts and excrescences, but Jesus bids us cut off right arms and pluck out right eyes, good things in themselves, if they are stumbling blocks in our way so that we cannot get at Christ. What is there in the world that is worth keeping if it involves me in the loss of my soul? Away with it! Therefore many things which are lawful to another, perhaps to you may not be expedient because they are injurious. Many things cause no harm to the
-
-bulk of men and yet to some one man they would be the most perilous things and, therefore, he should avoid them. Be a law to yourselves and keep clear of everything that keeps you away from the Savior.
+We are not commanded to cut off warts and excrescences, but Jesus bids us cut off right arms and pluck out right eyes, good things in themselves, if they are stumbling blocks in our way so that we cannot get at Christ. What is there in the world that is worth keeping if it involves me in the loss of my soul? Away with it! Therefore many things which are lawful to another, perhaps to you may not be expedient because they are injurious. Many things cause no harm to the bulk of men and yet to some one man they would be the most perilous things and, therefore, he should avoid them. Be a law to yourselves and keep clear of everything that keeps you away from the Savior.
 
 Perhaps, however, you say, "Well, as far as I know, I keep out of all evil associations and I am trying to follow the Lord." Let me press you with a home question, will you be obedient to Jesus in everything?
 
-"For know, nor of the terms complain, Where Jesus comes He comes to reign."
+> For know, nor of the terms complain,  
+> Where Jesus comes He comes to reign.  
 
 If you would have Christ for a Savior, you must also take Him for a King. Therefore it is that He puts it to you, "He that believes and is baptized shall be saved." Will the baptism save me? Assuredly not, for you have no right to be baptized until you are saved by faith in Jesus Christ! But remember, if Christ gives you the command, if you accept Him as a King, you are bound to obey Him! If, instead of saying, "Be baptized," He had simply said, "Put a feather in your cap," you might have asked, "Will putting a feather in my cap save me?" No, but you are bound to do it because He bids you! If He had said, "Put a stone in your pocket and carry it with you": if that were Christ's command, it would be necessary that you take the stone and carry it with you! The less there seems to be of importance about a command, often the more hinges upon it.
 
 I have seen a rebellious boy, to whom his father has said, "Son, pick up that stick. Pick up that stick." There is no very great importance about the command and so the youth sullenly refuses to obey. "Do you hear, Son? Pick up that stick." No. He will not. Now, if it had been a great thing that he had been told to do, something that was somewhat beyond his power, it would not have been so clear an evidence of his rebellion when he refused to do it! But when it is but a little and trifling thing and yet he refuses to obey, it glaringly shows his rebellion! Therefore, I lay great stress upon this, you who believe in Jesus Christ should do according to His Word. Say, "Lord what would You have me do? Be it what it may, I will do it, for I am Your servant."
 
-I want you, if you would be Christ's, to be just like the brave men that rode at Balaclava,
+I want you, if you would be Christ's, to be just like the brave men that rode at Balaclava:
 
-"Yours not to reason why; Yours but to do and die" if it need be, if Jesus calls you to do it. Be this your song,
+> Yours not to reason why;  
+> Yours but to do and die  
 
-"Through floods and flames if Jesus leads, I'll follow where He goes."
+If it need be, if Jesus calls you to do it. Be this your song:
+
+> Through floods and flames if Jesus leads,  
+> I'll follow where He goes.  
 
 That kind of faith which at the very outset cries, "I shall not do that, it is not essential": and then goes on to say, "I do not agree with that and I do not agree with the other": is no faith at all! In that case it is you that is master, and not Christ. In His own house you are beginning to alter His commands. "Oh," says one, "but as to baptism: I was baptized, you know, a great many years ago, when I was an infant." Oh really? You have heard of Mary when her mistress said, "Mary go into the drawing room and sweep it and dust it." Her mistress went into the drawing room and found it dusty. She said, "Mary, did you not sweep the room and dust it?" "Well, Ma'am, yes I did, only I dusted it first and then I swept it."
 

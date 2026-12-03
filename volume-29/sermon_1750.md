@@ -29,7 +29,12 @@ The Word employed to set forth faith in the Scriptures sometimes signifies to le
 
 I sometimes illustrate it by that passage of Paul where he says, "The word is near you, even in your mouth." When a morsel is in your mouth, if you desire to possess it so as never to lose it, what is the best thing to do? Swallow it! Let it go down into the inward parts. Now the word that we preach is, according to the Apostle, "in your mouth", suffer it, then, by God's Grace, to go down into your heart, and you shall find it true that, "with the heart man believes unto righteousness; and with the mouth confession is made unto salvation." This is the faiths which saves the soul.
 
-In the second place we will consider why faith is selected as the way of salvation. I would remind you that if we could not answer this question it would not matter, since the Lord has appointed believing as the way of Grace, it is not ours to challenge His choice. Beggars must not be choosers! Let us trust, if so the Lord ordains. But we can answer this question in a measure. First, it is clear that no other way is possible. It is not possible for us to be saved by our own merits, for we have already broken the Law of God and, future obedience, being already due, cannot make up for past defects, "Could my tears forever flow, Could my zeal no respite know, All for sin could not atone You must save, and You alone."
+In the second place we will consider why faith is selected as the way of salvation. I would remind you that if we could not answer this question it would not matter, since the Lord has appointed believing as the way of Grace, it is not ours to challenge His choice. Beggars must not be choosers! Let us trust, if so the Lord ordains. But we can answer this question in a measure. First, it is clear that no other way is possible. It is not possible for us to be saved by our own merits, for we have already broken the Law of God and, future obedience, being already due, cannot make up for past defects:
+
+> Could my tears forever flow,  
+> Could my zeal no respite know,  
+> All for sin could not atone;  
+> You must save, and You alone.  
 
 The road of good works is blocked up by our past sins and it is sure to be further blocked up by future sins, we ought, therefore, to rejoice that God has commended to us the open road of faith! God has chosen the way of faith that salvation might be by Divine Grace. If we had to do anything in order to save ourselves, we would be sure to impute a measure of virtue to our own doing, or feelings, or prayers, or almsgivings and we would thus detract from the pure Grace of God. But salvation comes from God as a pure favor, an act of undeserved generosity and benevolence, and the Lord will, therefore, only put it into the hand of faith, since faith arrogates nothing to herself. Faith, in fact, disowns all idea of merit, and the Lord of Grace therefore elects to place the treasure of His love in the hands of faith.
 
@@ -57,7 +62,20 @@ Those blessed hands of the Crucified! If they do but touch us, we are strengthen
 
 So you hope to be saved by what you do, do you? May I ask you, Friend, whom you are serving in all this? I will tell you. You are serving yourself! All that you do is to win happiness for yourself. How, then, are you serving God? You are living a selfish life, though it is tinged with the color of spirituality. What is done by you in the matter of religion has no objective but that you may be saved and go to Heaven. Your most zealous work is all for self. Suppose I say to you, "I know that I am saved. I know that Jesus has put away my sin. I know that He will not permit me to perish?" Why, then, there is room in my case for the serving of the Lord because of what He has done for me! Now I have not myself to save, I have Christ to serve!
 
-Gratitude is the motive of the Gospel and under its power, unselfish virtue is possible, but not upon the ground of legal service. Pure virtue, it seems to me, is a sheer impossibility till a man is saved because it always must partake, till then, of the low and groveling view of benefiting himself by what he is doing. When once the great transaction is done, and you are saved, then you are lifted up into a nobler sphere and you say, "Then why O blessed Jesus Christ, Should I not love You well? Not for the hope of winning Heaven, Nor of escaping Hell! Not with the hope of gaining anything, Not seeking a reward, But as You have loved me, O ever-loving Lord, So would I love You, dearest Lord, And in Your praise will sing Solely because You are my God, And my Eternal King."
+Gratitude is the motive of the Gospel and under its power, unselfish virtue is possible, but not upon the ground of legal service. Pure virtue, it seems to me, is a sheer impossibility till a man is saved because it always must partake, till then, of the low and groveling view of benefiting himself by what he is doing. When once the great transaction is done, and you are saved, then you are lifted up into a nobler sphere and you say:
+
+> Then why, O blessed Jesus Christ,  
+> Should I not love You well?  
+> Not for the hope of winning Heaven,  
+> Nor of escaping Hell!  
+> Not with the hope of gaining anything,  
+> Not seeking a reward,  
+> But as You have loved me,  
+> O ever-loving Lord,  
+> So would I love You, dearest Lord,  
+> And in Your praise will sing  
+> Solely because You are my God,  
+> And my Eternal King.  
 
 Therefore faith inspires us with a higher motive than the Law can suggest. Faith soon creates love for man, for, if the Lord Jesus has saved you, my Brothers and Sisters, you will speedily desire that others may be saved, also. You have tasted of this honey and the sweetness upon your own tongue prevails you to invite others to the feast. He who has been brought into the liberty of Free Grace would set free every captive sinner if he could.
 
@@ -73,7 +91,7 @@ The tears were in my eyes, the dog had beaten me. I said, "Good dog! Good dog, y
 
 O that you would all trust Him! God lifts His sword against you, run into His arms! He threatens you, grasp His promise! He pursues you, fly to His dear Son! Trust at the foot of the Cross in His full Atonement and you must be saved!
 
-Now, I am going to finish in a way suitable to this Luther memorial. You have heard a great deal about Luther's preaching salvation by faith alone. Now, let us turn to Luther's life and see what Luther himself meant by it. What kind of faith did Luther himself exhibit by which he was justified? First, in Luther's case, faith led him to an open avowal of what he believed. Luther did not mean to go up to Heaven by the back stairs, as many young men hope to do. You wish to be Christians on the sly, so as to escape the offense of the Cross. Luther did not refuse to confess Christ and take up his cross and follow Him. He knew that he, who with his heart believes, must also with his mouth make confes-sion, and he did so right nobly.
+Now, I am going to finish in a way suitable to this Luther memorial. You have heard a great deal about Luther's preaching salvation by faith alone. Now, let us turn to Luther's life and see what Luther himself meant by it. What kind of faith did Luther himself exhibit by which he was justified? First, in Luther's case, faith led him to an open avowal of what he believed. Luther did not mean to go up to Heaven by the back stairs, as many young men hope to do. You wish to be Christians on the sly, so as to escape the offense of the Cross. Luther did not refuse to confess Christ and take up his cross and follow Him. He knew that he, who with his heart believes, must also with his mouth make confession, and he did so right nobly.
 
 He began teaching and preaching the Truth of God which had enlightened his own soul. One of his sermons displeased Duke George of Saxony, but as it saved a lady of high rank, Luther did not fret. He was not the man to conceal the Truth of God because it was dangerous to avow it. Tetzel came with his precious indulgences and his releases for souls in "purgatory." Thousands of good Catholics were indignant, but no one would bell the cat. Luther called Tetzel, "servant of Pope and of the devil," and declared, "As he came among us practicing on the credulity of the people, I could not refrain from protesting against it and opposing his odious career." Without mimicking words, or attempting to speak politely, Luther went at him, fearless of the consequences. He believed in the blessings of Grace, "without money and without price," and he did not conceal his convictions! He nailed his Theses to the Church door where all might read them.
 

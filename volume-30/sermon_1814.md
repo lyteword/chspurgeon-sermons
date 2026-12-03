@@ -3,7 +3,7 @@
 > I know thy works: behold I have set before thee an open door, and no man can shut it: for thou hast a little strength, and hast kept my word, and hast not denied my name. Because thou hast kept the word of my patience, I will also keep thee from the hour of temptation, which shall come upon all the world, to try them that dwell upon the earth.  
 > Revelation 3:8, 10  
 
-THIS is a message to the angel of the church at Philadelphia, and it is full of instruction to churches and ministers at this present time. "He that hath an ear, let him hear what the Spirit saith unto the churches." The Philadelphian church was not great, but it was good: it was not powerful, but it was faithful. The Spirit says, "Thou hast a little strength." Every band of believers has some strength: weak as we are in ourselves, the very fact of our possessing faith proves that we have a portion of strength. Still that strength is a matter of degrees and certain churches have a little strength, but only a little. I suppose that the Philadelphian church had but little strength in the following respects: the number of its members would be small, and it had therefore but little strength for undertaking any extensive enterprize which would call for numerous bands of workers. The brethren needed all their strength concentrated on their home work, for they were few, and the miss of one or two from home evangelization and edification would be greatly felt. A church may have a very short muster-roll, and yet it may be very dear to God, who thinks more of quality than of quantity, more of obedience than of numbers. They had also little strength in the direction of talent. They were not like that famous church at Corinth, where everybody could teach everybody, but where nobody cared to learn of any one. They had but small ability to speak with tongues, or work miracles, or teach the word; but they adhered faithfully to what they had been taught by the apostles of the Lord: they were not brilliant, but they were sound. Churches with few men of learning or eloquence in them may yet be greatly approved of the Lord, who cares more for grace than learning, more for faith than talent. In all probability they were, like most of the churches of that day, possessed of very little pecuniary strength. They could do but little where money would be required. They were a company of poor people with no man of means among them; and there are many such churches that are peculiarly precious to the heart of God, who cares nothing for gold, and everything for sincerity. Possibly they were little, too, in those things which go side by side with grace: I mean in knowledge, and in power to utter what they knew. This was a pity; but as it was their misfortune and not their fault, they were not blamed for it. The Lord does not blame us for having little strength, but for having little love, little faith, little zeal, little consecration.
+This is a message to the angel of the church at Philadelphia, and it is full of instruction to churches and ministers at this present time. "He that hath an ear, let him hear what the Spirit saith unto the churches." The Philadelphian church was not great, but it was good: it was not powerful, but it was faithful. The Spirit says, "Thou hast a little strength." Every band of believers has some strength: weak as we are in ourselves, the very fact of our possessing faith proves that we have a portion of strength. Still that strength is a matter of degrees and certain churches have a little strength, but only a little. I suppose that the Philadelphian church had but little strength in the following respects: the number of its members would be small, and it had therefore but little strength for undertaking any extensive enterprize which would call for numerous bands of workers. The brethren needed all their strength concentrated on their home work, for they were few, and the miss of one or two from home evangelization and edification would be greatly felt. A church may have a very short muster-roll, and yet it may be very dear to God, who thinks more of quality than of quantity, more of obedience than of numbers. They had also little strength in the direction of talent. They were not like that famous church at Corinth, where everybody could teach everybody, but where nobody cared to learn of any one. They had but small ability to speak with tongues, or work miracles, or teach the word; but they adhered faithfully to what they had been taught by the apostles of the Lord: they were not brilliant, but they were sound. Churches with few men of learning or eloquence in them may yet be greatly approved of the Lord, who cares more for grace than learning, more for faith than talent. In all probability they were, like most of the churches of that day, possessed of very little pecuniary strength. They could do but little where money would be required. They were a company of poor people with no man of means among them; and there are many such churches that are peculiarly precious to the heart of God, who cares nothing for gold, and everything for sincerity. Possibly they were little, too, in those things which go side by side with grace: I mean in knowledge, and in power to utter what they knew. This was a pity; but as it was their misfortune and not their fault, they were not blamed for it. The Lord does not blame us for having little strength, but for having little love, little faith, little zeal, little consecration.
 
 The Philadelphian saints, like the limpet, which has but little strength, stuck firmly to the rock, and they are commended for it. They had little strength, but they kept God's word, and they did not deny his name. Possibly if they had felt stronger they might have presumptuously quitted the word of the Lord for the opinions of men, as the Galatians did, and then they would have lost their reward. May every church of the Lord Jesus Christ, whether it have little strength or much, be concerned to be steadfast in the faith, loyal to King Jesus, firm in the truths which Christ has taught us by the Holy Ghost.
 
@@ -23,21 +23,14 @@ More, however, is meant than simply loving the word, though that is no small thi
 
 Furthermore, in addition to the inner possession and the hearty belief of the truth, we must be ready to adhere to it at all times. That, perhaps, is the central thought here: "Thou hast kept my word." Why, there are great folk among us that never care to believe according to God's word at all. They have thought out what they believe; their theology is made out of their own substance, as spiders spin their webs out of their own bowels. But, surely, in everything which concerns the doctrines of our most holy faith, we must make reference to a "Thus, saith the Lord." It is not what I think; it is not what some greater man may think; it is not what may be the consensus of all the enlightened minds of the period; the decision lies with what the Lord has spoken. God's thoughts are as high above ours as the heavens are above the earth; dare we drag them down and sit in judgment on them? If the thought of the age happens to be right, well and good; but it is not upon temporary opinion that we rest. Our faith stands not in the wisdom of man, but in the power of God. What is taught in Holy Scripture is sure truth to us, and every other statement must bow to it. Chillingworth said what ought to be true, though I am afraid that it is not: "The Bible and the Bible alone is the religion of Protestants." I should like to see a few more of such Protestants. Many say that we ought to keep "abreast of the times," whatever that may mean; and that there is a certain "spirit of the age," to which we should be subject. This to me is treason against sovereign truth. I know of one only spirit to whom I desire to be subject, and that is the Spirit of all the ages, who never changes. By his teaching we are not only nineteen centuries behind the present age, but we come in at the back of all the ages of human history. If we have but little strength, we mean to let the times and the spirits go where they like, we shall keep to the Holy Spirit and to his eternal teachings. Supposing that we have not such big heads as some have, and cannot excogitate or multiply sophisms and inventions as they do, it will be no small thing to be commended at the last, in these terms: "Thou hast a little strength, but thou hast kept my word." Brother, cling to God's word; cling to infallible and immutable revelation! Whatever novelty comes up, keep to the word of Jesus! Whatever discovery may be made by the wise men of the age, let Christ be wisdom unto you. Regard the new teachers no more than you would the wise men of Gotham, for those who oppose themselves to God's word are fools. Let them cry, "Lo here," or "lo there," but believe them not. Here is your anchorage. The Book is our ultimatum.
 
-"Within this sacred volume lies
-
-The mystery of mysteries;
-
-Happiest they of human race
-
-To whom our God hath given grace
-
-To read, to mark, to think, to pray,
-
-To know the right, to learn the way;
-
-But better they had ne'er been born
-
-Who read to doubt, or read to scorn."
+> Within this sacred volume lies  
+> The mystery of mysteries;  
+> Happiest they of human race  
+> To whom our God hath given grace  
+> To read, to mark, to think, to pray,  
+> To know the right, to learn the way;  
+> But better they had ne'er been born  
+> Who read to doubt, or read to scorn.  
 
 That which is not in Holy Scripture is not to be received as matter of faith in the Christian church; but that which is there is to be received and held with that stern steadfastness, that incorruptible faith, which no more changes than the unchanging truth which it has grasped. Woe be to the man who is first a Calvinist, then an Arminian, then a Palagian, then a Unitarian; never finding rest for the sole of his foot; keeping nothing because he has nothing to keep. This Philadelphian church had won the commendation, "Thou hast kept my word." Dear hearer, see that you win it too.
 
@@ -75,22 +68,14 @@ Or perhaps the text may mean that if the temptation shall come you shall be pres
 
 All this I have spoken to the people of God, but I am not ignorant that there are some here who do not know God's word, nor love it. They have never embraced it, and to them no blessing can come through it. But why should you not receive it? Does it not strike you as being reasonable that, if God has spoken, his creatures ought to believe what he has spoken, that after he has laid down the law there should remain no room for questioning?
 
-"This is the judge that ends the strife,
-
-When wit and reason fail."
+> This is the judge that ends the strife,  
+> When wit and reason fail.  
 
 Come you, then, and search the Scriptures, for in them you think you have eternal life, and they are they which testify of Christ and let it not be said that you will not come unto him that you might have life. As God bears testimony in his word to his own dear Son, believe that testimony; accept the Saviour whom he has given, and find immediate salvation: find it to-night. Go out of the place saying, "I believe it." "He that believeth hath everlasting life," for "this is life eternal, to know thee, the only true God, and Jesus Christ, whom thou hast sent." I warrant you if you get faith into your soul, and the word becomes your joy and comfort, you will never let it go. You will sing as we did just now, and as I sang very heartily:
 
-"Let all the forms that men devise
-
-Assault my soul with treacherous art
-
-I'll call them vanity and lies,
-
-And bind the gospel to my heart."
+> Let all the forms that men devise  
+> Assault my soul with treacherous art  
+> I'll call them vanity and lies,  
+> And bind the gospel to my heart.  
 
 So may God bless you. Amen.
-
-Portion of Scripture read before sermon: John 17.
-
-Hymns from "Our Own Hymn Book": 669, 667, 486.

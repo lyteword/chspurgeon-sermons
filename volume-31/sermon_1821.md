@@ -49,29 +49,32 @@ Let me tell you another thing that ought to cheer you, and it is this. You are b
 
 God grant that it may be done at this very moment.
 
-I will tell thee another cheering fact to help thee to overcome thy sin, and break the cart-ropes that now bind thee, There is in the world a mysterious Being whom thou knowest not, but whom some of us know, who is able to work thy liberty. There dwells upon this earth a mysterious Being, whose office it is to renew the fallen, and restore the wandering. We cannot see him, or hear him, yet he dwells in some of us, as Lord of our nature. His chosen residence is a broken heart and a contrite spirit. That most powerful Being is God, the third person of the blessed Trinity, the Holy Ghost, who was given at Pentecost and who has never been recalled, but remains on earth to bless the people of God. He is here still and wherever there is a soul that would be free from sin this free Spirit waits to help him. Wherever there is a spirit that loathes its own unholiness, this Holy Spirit waits to cleanse him. Wherever there is a groaning one asking to be made pure, this pure Spirit is ready to come and dwell in him, and make him pure as God is pure. O, my hearer, he waits to bless you now: he is blessing you while I speak. I feel as if his divine energy went forth with the word and entered into your soul as you are listening. I trust I am not mistaken. If thou believest in Jesus Christ, the Son of God, believe thou also in the power of the Holy Spirit to make thee a new creature, and cleanse thee, and deliver thee from every fetter, and make thee the Lord's free man.
+I will tell thee another cheering fact to help thee to overcome thy sin, and break the cart-ropes that now bind thee. There is in the world a mysterious Being whom thou knowest not, but whom some of us know, who is able to work thy liberty. There dwells upon this earth a mysterious Being, whose office it is to renew the fallen, and restore the wandering. We cannot see him, or hear him, yet he dwells in some of us, as Lord of our nature. His chosen residence is a broken heart and a contrite spirit. That most powerful Being is God, the third person of the blessed Trinity, the Holy Ghost, who was given at Pentecost and who has never been recalled, but remains on earth to bless the people of God. He is here still and wherever there is a soul that would be free from sin this free Spirit waits to help him. Wherever there is a spirit that loathes its own unholiness, this Holy Spirit waits to cleanse him. Wherever there is a groaning one asking to be made pure, this pure Spirit is ready to come and dwell in him, and make him pure as God is pure. O, my hearer, he waits to bless you now: he is blessing you while I speak. I feel as if his divine energy went forth with the word and entered into your soul as you are listening. I trust I am not mistaken. If thou believest in Jesus Christ, the Son of God, believe thou also in the power of the Holy Spirit to make thee a new creature, and cleanse thee, and deliver thee from every fetter, and make thee the Lord's free man.
 
 I will tell thee one thing more, and I will have done. Our experience should be a great encouragement to you. I have tried to preach to you that are in the traces; poor worn-out cab-horses to the devil, post-horses of Satan that seem never to have a holiday, dragging your cart of sin behind you through the slush of the foul city of Vanity. The mercy is that you are not horses, but men born for nobler purposes. You may be free, for some of us are free. Oh, what a load I had behind me once: my wagon of inbred sin was a huge one indeed. Had it not been for the grace of God I should have perished in the impossible attempt to move it. I do not think that my load as to overt sin was at all like that which some of you are dragging, for I was but a child, and had not yet plunged into the follies of the world; but then I had a dogged will, a high spirit, an intense activity, and a daring mind, and all this would have driven me headlong to perdition if the Spirit of God had not wrought in me to subdue me to the will of the Lord. I felt within my spirit the boilings up of that secret cauldron of corruption which is in every human bosom, and I felt that I was ruined before God, and that there was no hope for me. My burden of inward sin at fifteen years of age was such that I knew not what to do. We have seen pictures of the Arabs dragging those great Nineveh bulls for Mr. Leyard, hundreds of them tugging away; and I have imagined how Pharaoh's subjects, the Egyptians, must have sweated and smarted when they had to drag some of the immense blocks of which his obelisks were composed, thousands of men dragging one block of masonry; and I seemed to have just such a load as that behind me, and it would not stir. I prayed, and it would not stir. I took to reading my Bible, but my load would not stir. It seemed stuck in the mire, and no struggling would move the awful weight. Deep ruts the wheels were in. My load would not be moved, and I did not know what to do. I cried to God in my agony, and I thought I must die if I did not get delivered from my monstrous cumber: but it would not stir. I have no drag behind me now. Glory be to God, I am not bound with a cart-rope to the old wagon. I have no hamper behind me, and as I look back for the old ruts where the cart stopped so long I cannot even see their traces. The enormous weight is not there! It is clean gone! There came One by who wore a crown of thorns: I knew him by the marks in his hands and in his feet; and he said, "Trust me, and I will set thee free." I trusted him, and the enormous weight behind me was gone. It disappeared. As I was told, it sank into his sepulcher, and it lies buried there, never to come out again. My cart-rope snapped, my cords of vanity melted, I was out of harness. Then I said, "The snare is broken, and my soul hath escaped as a bird out of the snare of the fowler. I will tell the story of my deliverance as long as I live." I can say tonight,
 
-"E'er since by faith I saw the stream His flowing wounds supply, Redeeming love has been my theme, and shall be till I die."
+> E'er since by faith I saw the stream  
+> His flowing wounds supply,  
+> Redeeming love has been my theme,  
+> And shall be till I die.  
 
 Oh, my beloved hearers, believe in Christ as I did. The gospel comes to each sorrowing sinner, and it says, Trust the Savior and there is joy for thee. There is but a veil of gauze between thee and peace; move the hand of faith, and that veil will be torn to pieces. There is but a step between thy misery and music and dancing and a life of perpetual delights; take that step out of self and into Christ, and all is changed for ever. Ask Jesus to break thy bonds, and with a touch of his pierced hand, he will make thee free as the swallow on the wing which no cage can hold. Thou shalt see him, and see thy sin never again for ever.
 
 God bless thee, and break the cart-ropes, and remove the cords of vanity, for Jesus' sake. Amen.
 
-"Listen now! the Lord hath done it! For he loved us unto death; It is finished! He has saved us! Only trust to what he saith. He hath done it! Come and bless him, Spend in praise your ransomed breath Evermore and evermore. "Oh, believe the Lord hath done it! Wherefore linger? Wherefore doubt? All the cloud of black transgression He himself hath blotted out. He hath done it! Come and bless him, Swell the grand thanksgiving shout, Evermore and evermore."
+> Listen now! the Lord hath done it!  
+> For he loved us unto death;  
+> It is finished! He has saved us!  
+> Only trust to what he saith.  
+> He hath done it! Come and bless him,  
+> Spend in praise your ransomed breath  
+> Evermore and evermore.  
 
-Portion of Scripture Read Before Sermon: Isaiah 5.
-
-Hymns from Our Own Hymn Book: 235, 587, 553.
-
-To my hearers and readers.
-
-Dear Friends, Owing to delays upon the road, I only reached this place on Saturday night, wearied and weak; but this morning I am refreshed! and hope to rest in real earnest. I should not sit down to write these lines were it not for the importunate requests of many friends who are so kindly interested in me. It is a joy to live in the hearts of others and to be thought of by them. But what is to be said of the great privilege of being thought upon of the Lord? "This honor have all the saints." Each one of them may say, "I am poor and needy, yet the Lord thinketh upon me." Hence he delights to hear from us because his delight is in us. What joy lies in the assurance that his thoughts towards us are thoughts of peace, and not of evil! "How precious also are thy thoughts unto me, O God!" We are often wandering in thought, or we are cast down, and doubtful, and anxious, but he saith, "My thoughts are not your thoughts." "The mountains shall depart, and the hills be removed, but my kindness shall not depart from thee."
-
-In this confidence let us possess our souls. Our lives, our cares, our trials, our concerns are all considered by a love which never grows cold, a wisdom which never mistakes, and a power which never fails. Wherefore, let us have delight in the Almighty, and lift up our faces unto God, seeing he taketh pleasure in his people, and remembers them in their low estate with a mercy which endureth for ever.
-
-Yours in the ever-remembering Father,
-
-H. Spurgeon. Mentone, February first.
+> Oh, believe the Lord hath done it!  
+> Wherefore linger? Wherefore doubt?  
+> All the cloud of black transgression  
+> He himself hath blotted out.  
+> He hath done it! Come and bless him,  
+> Swell the grand thanksgiving shout,  
+> Evermore and evermore.  
 
