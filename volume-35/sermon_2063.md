@@ -43,10 +43,10 @@ These are the general lessons which we learn from the history. Now I intend to t
 
 There is teaching in this narrative, first of all in reference to the grace that is in Christ Jesus. Let me show you this. The woman was to get together empty vessels; these were to be set in her room. All these empty vessels were filled. As long as there were any empty vessels left, the oil kept flowing in till they were all filled to the brim. When they were all filled she asked for one more but there was not another empty one. And then the oil stopped, but not till then. We will use this as an emblem of spiritual things and this one verse shall interpret our symbol:
 
-> Dear dying Lamb, Your precious blood   
-> Shall never lose its power,   
-> Till all the ransomed Church of God   
-> Be saved to sin no more.   
+> Dear dying Lamb, Your precious blood  
+> Shall never lose its power,  
+> Till all the ransomed Church of God  
+> Be saved to sin no more.  
 
 As long as there is one of God's people unsaved, as long as there is a seeking, repenting, sinner, yet unpardoned, there will be found to be merit in the Savior still to flow out, till every vessel that needs to be filled with mercy shall be filled and that to the very brim.
 
@@ -86,9 +86,7 @@ Do not try to be a full one, nor a half-full one. But be an empty vessel and Chr
 
 Oh, that I could lead your hearts into the Truth of God that we are saved through faith and that not of ourselves, it is the gift of God! Come, empty Pitcher, stand beneath the flowing fountain and it will surely fill you. Do you understand me? The Lord make you to prove that you do so by your practical compliance with my exhortation.
 
-I shall further use the text in another way, in reference to answers to prayer. My conviction is,
-
-Brethren, that we do not pray enough. I do not, by this remark, measure our prayers by time but I mean that we do not ask enough of God. We are not straitened in Him but we are often straitened in ourselves. The Prophet's advice to the woman was, "Borrow empty vessels," notice the next word, "borrow not a few." It was needful, thus to urge her to large things. Covetous men need restraining but in asking of the Lord, our hearts need enlarging.
+I shall further use the text in another way, in reference to answers to prayer. My conviction is, Brethren, that we do not pray enough. I do not, by this remark, measure our prayers by time but I mean that we do not ask enough of God. We are not straitened in Him but we are often straitened in ourselves. The Prophet's advice to the woman was, "Borrow empty vessels," notice the next word, "borrow not a few." It was needful, thus to urge her to large things. Covetous men need restraining but in asking of the Lord, our hearts need enlarging.
 
 This godly widow had the blessing now at her disposal to increase or diminish. If she borrowed few vessels, she would have but little oil. If she borrowed many vessels they should all be filled and she should have much oil. She was herself to measure out what she should have. And I believe that you and I, in the matter of spiritual blessings from God, have more to do with the measurement of our mercies than we think. We make our blessings little, because our prayers are little.
 
