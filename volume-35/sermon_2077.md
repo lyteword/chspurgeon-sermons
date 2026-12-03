@@ -51,9 +51,7 @@ Did God Himself cover His Glory with a veil of our inferior clay? Then He means 
 
 The glory of Christ is further seen in His atoning sacrifice. But you stop me and say, "That was His humiliation and His shame." Yes, it is true, and therefore it is His Glory. Is not the Christ to every loving heart most of all glorious in the death of the Cross? What garment does so well become our Beloved as the vesture dipped in His own blood? He is altogether lovely. Let Him be arrayed as He may. But when our believing hearts behold Him covered with bloody sweat we gaze upon Him with adoring amazement and rapturous love. His flowing crimson bedecks Him with a robe more glorious than the imperial purple. We fall at His feet with sevenfold reverence when we behold the marks of His passion.
 
-Is He not most of all illustrious as our dying Substitute? Beloved, here lies the marrow of the Gospel. Jesus Christ suffered in our place. "He His own self bore our sins in His own body on the tree." That glory of His Cross which we again declare to be greater glory than any other, is Gospel to us. On His Cross He bore the whole weight of Divine justice
-
-in our place. The iron rod of Jehovah which would have broken us into pieces like potters' vessels fell on Him. He "became obedient to death, even the death of the Cross," and in that act He slew death and overcame him that had the power of death, that is, the devil:
+Is He not most of all illustrious as our dying Substitute? Beloved, here lies the marrow of the Gospel. Jesus Christ suffered in our place. "He His own self bore our sins in His own body on the tree." That glory of His Cross which we again declare to be greater glory than any other, is Gospel to us. On His Cross He bore the whole weight of Divine justice in our place. The iron rod of Jehovah which would have broken us into pieces like potters' vessels fell on Him. He "became obedient to death, even the death of the Cross," and in that act He slew death and overcame him that had the power of death, that is, the devil:
 
 > His Cross a sure foundation laid For glory and renown,   
 > When through the regions of the dead He passed to reach the crown.   
@@ -62,7 +60,10 @@ Beloved, the glory of His sacrificial death by which He blotted out our sin and 
 
 We will now travel a little further to His resurrection, wherein His Glory is more palpable to us. He could not be held by the bonds of death. He was dead; His holy body could die but it could not see corruption. Having slept a little while within the chamber of the tomb, He arose and came forth to light and liberty; the living Christ glorified by His resurrection. Who shall tell the glory of the risen Lord?
 
-"Rising, He brought our Heaven to light, And took possession of the joy." Rising, He sealed our justification. Rising, He rifled the sepulcher and released the captives of death. He was "declared to be the Son of God with power by the resurrection from the dead."
+> Rising, He brought our Heaven to light,  
+> And took possession of the joy.  
+
+Rising, He sealed our justification. Rising, He rifled the sepulcher and released the captives of death. He was "declared to be the Son of God with power by the resurrection from the dead."
 
 Let us rejoice that He is not dead, but ever lives to make intercession for us. This is the Gospel to us; because He lives we shall live also. "He is able to save them to the uttermost that come unto God by Him, seeing He ever lives to make intercession for them." Oh the glory of our risen Lord! Consider it deeply, meditate upon it earnestly. And as you do so, hear the clear sound of glad tidings of great joy. For our greatest consolation we do not look to this precept or to that promise so much as to Jesus Himself. It is He who has by His rising from the dead given us the surest pledge and guarantee of our deliverance from the prison of guilt, the dungeon of despair and the sepulcher of death.
 
@@ -114,7 +115,8 @@ We read of one that when the surgeons were trying to extract a bullet from his c
 
 It makes the sick saint well to think of the triumphs of his Lord. Have you ever, when you have been sitting here heavy in heart, been borne aloft on wings of delight when we have been singing:
 
-"Bring forth the royal diadem, And crown Him Lord of all"?
+> Bring forth the royal diadem,  
+> And crown Him Lord of all.  
 
 Surely there is a Gospel in the glory of Christ to our sad hearts. That Gospel lifts us out of the dumps of doubt and fear into the clear blue sky of heavenly fellowship. God grant that we may feel this uplifting more and more! Thus have I tried to describe the qualities of this light. But you must see it for yourselves.
 
