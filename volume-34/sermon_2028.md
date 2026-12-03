@@ -25,7 +25,7 @@ Is there not weight in this? Does not the context support it? As the love into w
 
 Having turned the text over many times, I thought that we might be able to gather up a considerable amount of its real meaning if we thought of it thus, first, here are two precious things for us to enter into; the love of God and the patience of Christ. And, secondly, here are two eminent virtues to be acquired by us, the love of God, that is, love to God and the patience of Christ; the patient waiting for Christ.
 
-To begin, then, here are Two precious things for us to enter into. We cannot enter into them except as the Lord directs our hearts. There is a straight entrance into them but we do not readily find it. It needs the Holy Spirit to direct our feet along the narrow way which leads to this great blessedness.
+To begin, then, here are two precious things for us to enter into. We cannot enter into them except as the Lord directs our hearts. There is a straight entrance into them but we do not readily find it. It needs the Holy Spirit to direct our feet along the narrow way which leads to this great blessedness.
 
 The first precious thing which we are to enter is the love of God. Beloved, we know the love of God in various ways. Many know it by having heard of it, even as a blind man may thus know the charms of an Alpine landscape. Poor knowledge this! Others of us have tasted of the love of God, have talked about the love of God, have prayed and have sung concerning the love of God. All very well, but Paul meant a dove of a brighter feather. To be directed into the love of God is quite another thing from all that we can be told of it. A fair garden is before us. We look over the wall and are even allowed to stand at the door while one hands out to us baskets of golden apples. This is very delightful. Who would not be glad to come so near as this to the garden of heavenly delights?
 
@@ -43,7 +43,10 @@ Neither be you afraid to enter into this love by remembering its antiquity. Some
 
 He had chosen you, thought of you, provided for you and made ten thousand forecasts of loving kindness towards you before the earth was. Beloved Believer, you were engraved on the hands of Christ even then. Oh that the Lord would direct you into the antiquity of His love. It shall make you greatly prize that love to think that it had no beginning and shall never, never have an end.
 
-Again. I pray that we may be directed into the love of God as to its infallible constancy. The unchangeable Jehovah never ceases to love His people. It would be a wretched business to be directed into the love of God only to find it a thing of the past. O believing Soul, you have not to deal with things which once were gems of the mine but now are dreams of the night. Oh, no! The love of God abides forever the same. When you are in darkness the Lord still sees you with an eye of love:  "He saw you ruined in the Fall, Yet loved you notwithstanding all."
+Again. I pray that we may be directed into the love of God as to its infallible constancy. The unchangeable Jehovah never ceases to love His people. It would be a wretched business to be directed into the love of God only to find it a thing of the past. O believing Soul, you have not to deal with things which once were gems of the mine but now are dreams of the night. Oh, no! The love of God abides forever the same. When you are in darkness the Lord still sees you with an eye of love:
+
+> He saw you ruined in the Fall,  
+> Yet loved you notwithstanding all.  
 
 When you were without strength, "in due time Christ died for the ungodly." Since you have known Him He has never varied in His love. When you have grown cold He has loved you. When you have grown cruel He has loved you. You have grievously provoked Him till He has taken down His rod and made you smart. But He has loved you in the smiting. With God there is as much love in chastening as in caressing. He never abates in fervor towards His ancient friends. Has He not said, "I am the Lord. I change not. Therefore you sons of Jacob are not consumed?" I pray the Lord to direct us into the immutability of His Divine love, for this is a great medicine in the day of soul-trouble.
 
@@ -77,17 +80,20 @@ But is it not marvelous that He keeps His betrothal with you and will do so, tho
 
 Now, Beloved, what is wanted is that we be directed into this patience of Christ. The choicest saints in different ages of the world have studied most the passion of our Lord. And although nowadays we hear from the wise men that it is sensuous to talk about the Cross and the five wounds and so forth, for my part I feel that no contemplation ever does me so much real benefit as that which brings me very near my bleeding Lord. The Cross for me! The Cross for me! Here is doctrine humbling, softening, melting, elevating, sanctifying. Here is Truth that is of Heaven and yet comes down to earth; love that lifts me away from earth even to the seventh Heaven.
 
-Have you ever read the words of holy Bernard, when his soul was all on fire with love of that dear name of which he so sweetly sang:  "Jesus the very thought of You
+Have you ever read the words of holy Bernard, when his soul was all on fire with love of that dear name of which he so sweetly sang:
 
-With sweetness fills my breast?" Why, Bernard is poet, philosopher and Divine, and yet a child in love. Have you studied Rutherford's letters and the wondrous things which he says about his own dear Lord? For an hour at Glory's gate commend me to heavenly Master Rutherford. Have you ever held fellowship with George Herbert, that saintly songster? Hear him as he cries,  "How sweetly does my Master sound! My Master!
+> Jesus the very thought of You  
+> With sweetness fills my breast?  
 
-As ambergris leaves a rich scent
+Why, Bernard is poet, philosopher and Divine, and yet a child in love. Have you studied Rutherford's letters and the wondrous things which he says about his own dear Lord? For an hour at Glory's gate commend me to heavenly Master Rutherford. Have you ever held fellowship with George Herbert, that saintly songster? Hear him as he cries,
 
-Unto the taster,
+> How sweetly does my Master sound! My Master!  
+> As ambergris leaves a rich scent  
+> Unto the taster,  
+> So do these words a sweet content,  
+> An oriental fragrance, my Master!  
 
-So do these words a sweet content,
-
-An oriental fragrance, my Master!" O Friends, I can wish you no greater blessing than to be directed into these two things; the love of God and the patience of your Savior. Enter both at the same time. You cannot divide them; why should you? The love of God shines best in the patience of the Savior. And what is the patience of Christ but the love of the Father? "What God has joined together, let no man put asunder." May the Lord lead us into both of them at this hour and continue upon us the heavenly process all the rest of our lives, in all experiences of sorrow and of rapture and in all moods and growths of our spirit!
+O Friends, I can wish you no greater blessing than to be directed into these two things; the love of God and the patience of your Savior. Enter both at the same time. You cannot divide them; why should you? The love of God shines best in the patience of the Savior. And what is the patience of Christ but the love of the Father? "What God has joined together, let no man put asunder." May the Lord lead us into both of them at this hour and continue upon us the heavenly process all the rest of our lives, in all experiences of sorrow and of rapture and in all moods and growths of our spirit!
 
 But now I must ask your attention for the few minutes that remain to me to what is, perhaps, still the real gist of the text. Here are two eminent virtues to be acquired.
 
@@ -107,12 +113,12 @@ If you come to love God with all consuming zeal you will not be hindered by crit
 
 It will also stimulate holy desire. They that love God can never have enough of Him; certainly never too much. Sometimes they are found pining after Him. When we love the Lord, we chide the laggard hours which keep us from His coming. Time has not wings enough. 
 
-> My heart is with Him on His Throne,   
-> And ill can brook delay,   
-> Each moment listening for the voice,   
-> 'Rise up and come away.'   
+> My heart is with Him on His Throne,  
+> And ill can brook delay,  
+> Each moment listening for the voice,  
+> 'Rise up and come away.'  
 
-a heavenly love-sickness sometimes makes God's handmaids swoon. For they long to see the Beloved face to face and to be like Him and to be with Him where He is. The Lord direct your hearts into the love of God in some such fashion as this. For it will make you sit loose by all things here below.
+A heavenly love-sickness sometimes makes God's handmaids swoon. For they long to see the Beloved face to face and to be like Him and to be with Him where He is. The Lord direct your hearts into the love of God in some such fashion as this. For it will make you sit loose by all things here below.
 
 Do you ever feel that your wings are growing? Do you ever sigh, "Oh, that I had wings like a dove! For then would I fly away and be at rest?" And this love, better still, will transform the character. It is wonderful what a difference love makes in the person that is possessed with it. A poor timid hen that will fly away from every passerby loves its offspring and when it has its chicks about it, it will fight like a very lion for its young. And when the love of Christ comes into a timid Believer, how it changes him! It takes the love of sin away and implants a sublime nature.
 
@@ -130,9 +136,14 @@ Pray for the patience of waiting His will, saying, "Let Him do what seems Him go
 
 We want to be directed into patience towards Christ and especially in patience in waiting for His coming. That, no doubt, is very justly inferred and so it is put in our translation very prominently: "Patient waiting for Christ." He will come, Brothers. He will come, Sisters. It is true the interpreters of the Book of Revelation told us that He was to come three hundred years ago and there are thousands upon thousands of books in the British Museum which were very dogmatic upon this point and yet they have all been disproved by the lapse of time.
 
-Men were as sure as sure could be that Christ would come just then. And He did not, for He is bound by His Word,  not by their interpretation of it. He will come at the appointed hour. To the jots and tittles, God's Word will stand. He will come to the tick of the clock. We know not when. We need not ask. But let us wait.
+Men were as sure as sure could be that Christ would come just then. And He did not, for He is bound by His Word, not by their interpretation of it. He will come at the appointed hour. To the jots and tittles, God's Word will stand. He will come to the tick of the clock. We know not when. We need not ask. But let us wait.
 
-Just now some of you may be, as I am, troubled because the Lord does not yet appear to vindicate His cause. And there is noise and triumph among the priests of Baal. The Lord direct our hearts into the patience of Christ. It is all right. Clouds gather. The darkness becomes more dense. The thunder rolls, friends flee in confusion. What next? Well, perhaps before we have hardly time for dread, silver drops of gracious rain may fall and the sun may break through the clouds and we may say to ourselves, "Who would have thought it?":  "You fearful saints, fresh courage take, The clouds you so much dread Are big with mercy and shall break In blessings on your head."
+Just now some of you may be, as I am, troubled because the Lord does not yet appear to vindicate His cause. And there is noise and triumph among the priests of Baal. The Lord direct our hearts into the patience of Christ. It is all right. Clouds gather. The darkness becomes more dense. The thunder rolls, friends flee in confusion. What next? Well, perhaps before we have hardly time for dread, silver drops of gracious rain may fall and the sun may break through the clouds and we may say to ourselves, "Who would have thought it?":
+
+> You fearful saints, fresh courage take,  
+> The clouds you so much dread  
+> Are big with mercy and shall break  
+> In blessings on your head.  
 
 May the Lord direct each one of us into the patient waiting for Christ! I am sorry, very sorry, that there are persons here to whom all this must seem a strange lot of talk. They know nothing about it. Dear Souls, you cannot at present know anything about it. You must first be born again. A total change of heart must come over you before you can enter into the love of God or the patience of Christ. May that change take place tonight, before you go to sleep!
 

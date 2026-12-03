@@ -43,7 +43,8 @@ You can tell the sheep of Christ by their being marked in the ear. "My sheep hea
 
 Oh, what a hearing we have sometimes given to Christ! I have heard Him with my body, my soul, my spirit; at least, I have thought so. But whether in the body, or out of the body, I could not tell. If in the body, every pore has been an ear for my Lord's sweet voice. As though my blood were tingling from the crown of my head to the sole of my foot, so has my spirit been wholly and entirely affected by the charming tones of the voice of the Well-Beloved, Oh, that He would speak tonight! Can you not hear Him? Beloved, is He not now calling us? Do you not rejoice to hear Him?
 
-"No music's like His charming voice, Nor half so sweet can be."
+> No music's like His charming voice,  
+> Nor half so sweet can be.  
 
 So, you see, a noteworthy mark of the elect ones lies in their attention to Jesus, their Shepherd. He calls in vain to others. But His sheep hear His voice.
 
@@ -55,27 +56,22 @@ But this might make us tremble if we did not know that the expression, "I know t
 
 "I know how they trust My promises. I know how they look to My atoning blood. I know how in their inmost souls they rejoice in My name. I know them and approve their secret thoughts." O sweet words, understood in that sense! And this is one part of the character of the Lord's people, that He did foreknow them in His Sovereign Grace, and now He personally knows them by taking a delight in them.
 
-This Divine complacency leads to a very intense observation of them. "He knows the way that I take." "The Lord knows the way of the righteous." He has an eye upon them and marks their paths. His ears are open to their cry and He hears their petitions. Though there is all the world for His omniscience to consider, yet He looks upon each one of His sheep as much as if there were only that one person in the universe. Oh, to think of this! "I know them," sounds like mu-
-
-sic in this sense. He that knows the stars and knows the infinite multitude of living creatures in the universe, has a special and peculiar knowledge of His own chosen.
+This Divine complacency leads to a very intense observation of them. "He knows the way that I take." "The Lord knows the way of the righteous." He has an eye upon them and marks their paths. His ears are open to their cry and He hears their petitions. Though there is all the world for His omniscience to consider, yet He looks upon each one of His sheep as much as if there were only that one person in the universe. Oh, to think of this! "I know them," sounds like music in this sense. He that knows the stars and knows the infinite multitude of living creatures in the universe, has a special and peculiar knowledge of His own chosen.
 
 "I know them," says He. And He intends, by that, an intense observation. Now, Beloved, just try a little here, to see whether you come into this number: "I know them." Does the Lord know you as His own? Has He had personal communion with you and you with Him? Or will He have to say to you at the last, "I never knew you?" Why, some of you have made Him know you! You have gone to Him in such trials and in such troubles and you have cried to Him in such bitterness and anguish, that, if He asks your name, you can say:
 
-"Once a sinner near despair
+> Once a sinner near despair  
+> Sought Your Mercy Seat by prayer;  
+> Mercy heard and set him free;  
+> Lord, that mercy came to me!  
 
-Sought Your Mercy Seat by prayer;
-
-Mercy heard and set him free;
-
-Lord, that mercy came to me!" When You did help me in great need, when You did pass by my great sin, then did You know me, O my Lord! "Do You ask me who I am? Ah, my Lord! You know my name." Just as some men know right well the importunate beggar who is often at their door, so does the Lord, for certain, know some of you, for you go every day begging at His gate, and you receive constant alms at His hand. Besides that, you go every day thanking Him for the mercies you receive. He knows your name, the name of one who is drowned in debt to His infinite bounty. He can never forget your groans and cries.
+When You did help me in great need, when You did pass by my great sin, then did You know me, O my Lord! "Do You ask me who I am? Ah, my Lord! You know my name." Just as some men know right well the importunate beggar who is often at their door, so does the Lord, for certain, know some of you, for you go every day begging at His gate, and you receive constant alms at His hand. Besides that, you go every day thanking Him for the mercies you receive. He knows your name, the name of one who is drowned in debt to His infinite bounty. He can never forget your groans and cries.
 
 And day by day your praises are a memorial to Him. By His love and pity and compassion, He is sure to remember you. Sooner can a woman forget her sucking child than your God forget you. Well, here are things well worth the noting, attention and intimacy. Are these yours?
 
 But here is one more: actual obedience. How does He put it? "I know them and they follow Me." All the Lord's sheep are marked in the foot, as well as in the ear. The foot and ear marks must be in every sheep of the Lord's flock. "They follow Me." That is to say, they openly avow Him as their Shepherd. Other shepherds come and other sheep go after them. But these sheep know the Lord Jesus and they follow Him. He, alone, is their Leader. They are not ashamed to admit it. They take up their cross and follow the Cross-bearer and they bear His name.
 
-More than that, they practically carry out their open avowal and they follow Him in daily life, copying His example. They not only say, "He is my Leader," but they follow Him. Christ's sheep try to follow in the track that the Shepherd marks for them. Christ's people are never so happy as when they can put down their feet where Christ put His feet down. The very marks that He has left by His bleeding footsteps we would desire to follow all day and every day. Beloved, look carefully to this! Do what Jesus did, according to your measure and power. This is what the people of God try to do. If you do not endeavor to be like Christ, you are not His sheep. For of His sheep it is true, "I know them and they follow
-
-Me."
+More than that, they practically carry out their open avowal and they follow Him in daily life, copying His example. They not only say, "He is my Leader," but they follow Him. Christ's sheep try to follow in the track that the Shepherd marks for them. Christ's people are never so happy as when they can put down their feet where Christ put His feet down. The very marks that He has left by His bleeding footsteps we would desire to follow all day and every day. Beloved, look carefully to this! Do what Jesus did, according to your measure and power. This is what the people of God try to do. If you do not endeavor to be like Christ, you are not His sheep. For of His sheep it is true, "I know them and they follow Me."
 
 And this is personally operative upon them. I could not tell you exactly in English words, but the Greek word gives here a kind of personality to the whole company. "My sheep hear My voice," that is, the whole of the flock of God. "I know them," that is, again, the whole flock of them, altogether. But, "they follow Me," is in the plural number. It is as though it said, "They, each one, follow Me." We, who are the Lord's chosen, hear as a mass and the Lord knows the whole Church, for, as a whole, it is redeemed by Christ.
 
@@ -103,9 +99,7 @@ No, I do not think it will ever be done well in that way. He that is born again,
 
 But when I read that Christ gave His sheep eternal life, I looked at it as a kind of moral life insurance for my soul and I came to Christ and trusted Him to keep me to the end. I shall suffer a grievous disappointment if I ever find out that the life of God in me is not eternal and that the new birth does not assure final perseverance.
 
-I did not go up to the booking office and take a ticket for a quarter of the distance to Heaven. But I took my ticket all the way through. I trust, no, I know, that according to my faith, so will it be unto me. I am very glad to have my through ticket with me and I believe that unless the train of Almighty Grace smashes up, which it never will, I shall
-
-get through to the Celestial terminus as surely as ever Divine power can draw me there, for so it is written: "I give unto My sheep eternal life."
+I did not go up to the booking office and take a ticket for a quarter of the distance to Heaven. But I took my ticket all the way through. I trust, no, I know, that according to my faith, so will it be unto me. I am very glad to have my through ticket with me and I believe that unless the train of Almighty Grace smashes up, which it never will, I shall get through to the Celestial terminus as surely as ever Divine power can draw me there, for so it is written: "I give unto My sheep eternal life."
 
 Now, depend upon it, it is what you hold out to people that has much to do with how they behave themselves afterwards. Tell them that if they believe in Christ, they are going to get, not eternal life, but life for a little while, life for as long as they take good care of it, and I fear it will prove to be so. It may do them good to get the poor little change you offer them, but as surely as they are converted to a temporary life, they will die out before long.
 
@@ -125,9 +119,7 @@ Now we must go a step farther. We have no time to urge these arguments at any gr
 
 So, first, here is their security; they are in His hands. That is, in His possession and He grasps them, as a man holds a thing in his hand and says, "It is mine." Neither shall any take them away from being under His protection. Never shall they be plucked away from Christ. When He says this, He pledges His honor to preserve them, for if it could be that one were plucked out of His hand, then would the devils in Hell rejoice and say, "He could not keep them. He said that He would, but He could not. We have managed to pluck this one, or that one, out of the pierced hand of their Redeemer." But such a horrible exultation shall never be heard throughout the ages of eternity.
 
-"They shall never perish, neither shall any pluck them out of My hand." Someone wickedly said, "They may get out of His hand themselves." But how can this be true, when the first sentence is, "They shall never perish?" Treat Scripture honestly and candidly and you will admit that the promise, "they shall never perish," shuts out the idea of perishing by
-
-going out of the Lord's hand by their own act and deed. "They shall never perish, neither shall any pluck them out of My hand." Who is to loosen the clasp of that hand which was pierced with the nail for me? My Lord Jesus bought me too dearly ever to let me go. He loves me so well that His whole omnipotence will work with that hand, and unless there is something greater than Godhead, I cannot be plucked away from that dear, fast-holding grip.
+"They shall never perish, neither shall any pluck them out of My hand." Someone wickedly said, "They may get out of His hand themselves." But how can this be true, when the first sentence is, "They shall never perish?" Treat Scripture honestly and candidly and you will admit that the promise, "they shall never perish," shuts out the idea of perishing by going out of the Lord's hand by their own act and deed. "They shall never perish, neither shall any pluck them out of My hand." Who is to loosen the clasp of that hand which was pierced with the nail for me? My Lord Jesus bought me too dearly ever to let me go. He loves me so well that His whole omnipotence will work with that hand, and unless there is something greater than Godhead, I cannot be plucked away from that dear, fast-holding grip.
 
 Now, to make quite sure about it and to pile on the comfort, the Savior goes on to add the care and power of God Himself. Our Lord says, "My Father, which gave them Me." The saints of God are safe, because the Father gave them to His Son. He did not give Him a transitory inheritance. He did not bestow on Him a something which He might, after all, lose. Will the Lord Christ lose what His Father gave Him? You know how people say, "Oh, I hope that, if a burglar takes anything from my house, he will not take that cup, which is an heirloom. My father gave it to me."
 
@@ -143,13 +135,9 @@ Let me, by a symbol, illustrate the latter words of the text. There lie the chil
 
 Oh, the serene security of those who hear the voice of Christ and whom He calls His sheep! A double-handed force keeps them safe against all ill. Pluck away, Satan! You will never pluck them away from the hand of Jesus and the hand of His Father! "Who shall separate us from the love of Christ?" It is impossible to be done.
 
-And then the Savior finishes all by saying that, while He has spoken of the Father and Himself as two and two as they are as Persons, yet in their Divine Essence they are but One. He says, "I and My Father are One." And especially One in love to His people. "The Father Himself loves you," even as He loves His Son. And, while you read the love of Christ in His death, you must read the Father's love quite as much in that great sacrifice. It is true of our Lord Jesus that: "He loved the Church and gave Himself for it." But it is equally true of the Father: "God so loved the world, that He gave
+And then the Savior finishes all by saying that, while He has spoken of the Father and Himself as two and two as they are as Persons, yet in their Divine Essence they are but One. He says, "I and My Father are One." And especially One in love to His people. "The Father Himself loves you," even as He loves His Son. And, while you read the love of Christ in His death, you must read the Father's love quite as much in that great sacrifice. It is true of our Lord Jesus that: "He loved the Church and gave Himself for it." But it is equally true of the Father: "God so loved the world, that He gave His Only Begotten Son."
 
-His Only Begotten Son."
-
-They are one in an infinite love to all those who, called according to the Divine purpose, are following Christ and hearing His voice. I fall back with great joy upon this blessed conviction, that He will not suffer those to perish who have received eternal life at His hands. Of course, if you have only taken temporary life, if you only believe in that, you will get no more than you believe. Your gift will be measured by your faith. But if you say, "I gave myself up to Christ
-
-that He might be Alpha and Omega to me. And I wholly trust myself to Him without reserve, throughout all my life, to save me," He will do it.
+They are one in an infinite love to all those who, called according to the Divine purpose, are following Christ and hearing His voice. I fall back with great joy upon this blessed conviction, that He will not suffer those to perish who have received eternal life at His hands. Of course, if you have only taken temporary life, if you only believe in that, you will get no more than you believe. Your gift will be measured by your faith. But if you say, "I gave myself up to Christ that He might be Alpha and Omega to me. And I wholly trust myself to Him without reserve, throughout all my life, to save me," He will do it.
 
 "I am persuaded that He is able to keep that which I have committed unto Him against that day." "He which has begun a good work in you will perform it until the day of Jesus Christ." "The path of the just is as the shining light, that shines more and more unto the perfect day."
 
@@ -157,7 +145,10 @@ You are safe in Christ's hands. Know it, and feel the joy of it. "Oh," says one,
 
 If I were to propound that doctrine, your children would grow angry at such a slander upon their father. They would say, "No, we know better than that!" Far rather would I say to them, "My dear children, your father loves you. He will love you without end, therefore do not grieve him." Under such doctrine true children will say, "We love our ever-loving Father. We will not disobey Him. We will endeavor to walk in His ways."
 
-"It is love that makes our willing feet In swift obedience move." Our loving Lord will not cast away those to whom He is bound by marriage bonds.
+> It is love that makes our willing feet  
+> In swift obedience move.  
+
+Our loving Lord will not cast away those to whom He is bound by marriage bonds.
 
 "Well, but suppose we sin." He will chasten us and restore us. "If I believed that doctrine, I should live as I like," says one. Then you are not one of His sheep, for His sheep love holiness and will not love iniquity. The change worked by the new birth is such that a man will not return to his old ways of sin and folly. This is the doctrine. And how can you make it to be an indulgence to sin? True saints never turn the Grace of God into licentiousness but the very mention of eternal love leads them to careful obedience.
 

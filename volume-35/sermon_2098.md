@@ -15,7 +15,10 @@ Because God knew his way, Job turned from the unjust judgments of his unfeeling 
 
 These words afford rich consolation to the saints. And if I were to use them for that purpose, I should expect the Lord's people greatly to rejoice in the Lord, whose observant eyes and gracious thoughts are always upon them. Our whole condition lies open to Him with whom we have to do. Though never understood by men, we are understood by our God:
 
-"It is no surprising thing That we should be unknown; The Jewish world knew not their King, God's everlasting Son."
+> It is no surprising thing  
+> That we should be unknown;  
+> The Jewish world knew not their King,  
+> God's everlasting Son.  
 
 As the Son of God was known to the Father, though unknown to all the world, so are we hidden from the knowledge of men but well known of the Most High. "The Lord knows them that are His." "You have known my soul in adversities."
 
@@ -83,9 +86,7 @@ God knows your way, however falsely you may be represented by others. Those thre
 
 The Lord knows the way that you take, though you could not yourself describe that way. Some gracious people are slow of speech and they have great difficulty in saying anything about their soul affairs. Coming to see the elders of the Church is quite an ordeal. I am half afraid that they even feel it a trial to see me, poor creature that I am. They are timid in speech, though they would be bold in act. They could die for Jesus but they find it hard to speak for Him. Their heart is all right. But when they begin to talk, their tongue fails them. They are unable to describe their conversion, though they feel it. They love repentance but can barely describe their own repenting.
 
-They have believed in the Lord Jesus but it would puzzle them to tell what faith is. Trembling One, fall back on this: "He knows the way that I take." If I cannot express my faith, yet He accepts it; if I cannot describe His work in my soul, yet He discerns the work of His own hands. Another great mercy is that God knows the way we take when we hardly know it ourselves. There are times with the true children of God when they cannot see their way, nor even take their bearings. It is not every saint that knows his longitude and latitude. No, it is not every saint that is sure that he is a saint. We have to ask, "Is my repentance real? Is my faith true? Have I really passed from death to life? Am I the Lord's
-
-own?"
+They have believed in the Lord Jesus but it would puzzle them to tell what faith is. Trembling One, fall back on this: "He knows the way that I take." If I cannot express my faith, yet He accepts it; if I cannot describe His work in my soul, yet He discerns the work of His own hands. Another great mercy is that God knows the way we take when we hardly know it ourselves. There are times with the true children of God when they cannot see their way, nor even take their bearings. It is not every saint that knows his longitude and latitude. No, it is not every saint that is sure that he is a saint. We have to ask, "Is my repentance real? Is my faith true? Have I really passed from death to life? Am I the Lord's own?"
 
 I do not wish you to be in such a state; it is a pity that such a question should be possible. But I know full well that many sincere saints are often put to the question and not altogether without reason. Herein is comfort: the Lord knows His children and He knows the truth of their graces, the preciousness of their faith, the heavenliness of their life. For He is the Former, the Author of them all. He knows His own work and cannot be deceived. Therefore, dear Friends, let us feel confident in God's knowledge of us, since He is greater than our hearts and His verdict is more sure than that of conscience itself.
 
@@ -111,9 +112,7 @@ Besides, according to the text, these trials are tests: "When He has tried me." 
 
 The Lord lets the devil see that our love is not bought by temporal goods. That we are not mercenary followers but loving children of the Lord, so that under dire suffering we exclaim, "Though He slay me, yet will I trust in Him." By the endurance of grief, our sincerity is made manifest, and it is proven that we are not mere pretenders but true heirs of God.
 
-Once more upon this point, if you have met with troubles, remember they will come to an end. The holy man in our text says, "When He has tried me." As much as to say, He will not always be doing it. There will come a time when He will have done trying me. Beloved, put a stout heart to a steep hill and you will climb it before long. Put the ship in good
-
-trim for a storm, and though the winds may howl for a while, they will at length sob themselves asleep. There is a sea of glass for us after the sea of storms. Only have patience and the end will come.
+Once more upon this point, if you have met with troubles, remember they will come to an end. The holy man in our text says, "When He has tried me." As much as to say, He will not always be doing it. There will come a time when He will have done trying me. Beloved, put a stout heart to a steep hill and you will climb it before long. Put the ship in good trim for a storm, and though the winds may howl for a while, they will at length sob themselves asleep. There is a sea of glass for us after the sea of storms. Only have patience and the end will come.
 
 Many a man of God has lived through a hundred troubles when he thought one would kill him. And so will it be with you. You young beginners, you that are bound for the kingdom but have only lately started for it, be not amazed if you meet with conflicts. If you very soon meet with difficulties, be not surprised. Let your trials be evidence to you that you are in the right, rather than that you are in the wrong way: "for what son is he whom the Father chastens not?" He that will go to Hell will find many to help him there. But he that will go to Heaven may have to cut his way through a host of adversaries.
 
@@ -131,9 +130,7 @@ If His far-seeing eyes have spied out for us a long sickness and a gradual and p
 
 This confidence must be sustained by sincerity. If a man is not sure that he is sincere, he cannot have confidence in God. If you are a bit of gold and know it, the fire and you are friends. You will come forth out of it. For no fire will burn up gold. But if you suspect that you are some imitation metal, some mixture which glitters, but is not gold, you will then hate fire and have no good word for it. You will proudly murmur at the Divine dispensations, Why should I be put into the fire? Why should I be tried? You will kick against God's Providence if you are a hypocrite. But if you are really sincere, you will submit to the Divine hand and will not lie down in despair.
 
-The motto of pure gold is, "I shall come forth." Make it your hopeful confidence in the day of trouble. I want you to have this sense of sincerity which makes you know that you are what you profess to be, that you may also have the convic-
-
-tion that you will come forth out of every possible trial. I shall be tempted, but "I shall come forth." I shall be denounced by slander, but "I shall come forth." Be of good cheer; if you go into the fire gold, you will come forth gold!
+The motto of pure gold is, "I shall come forth." Make it your hopeful confidence in the day of trouble. I want you to have this sense of sincerity which makes you know that you are what you profess to be, that you may also have the conviction that you will come forth out of every possible trial. I shall be tempted, but "I shall come forth." I shall be denounced by slander, but "I shall come forth." Be of good cheer; if you go into the fire gold, you will come forth gold!
 
 Once more, he says, "I shall come forth as gold." But how does that come forth? It comes forth proved. It has been assayed and is now warranted pure. So shall you be. After the trial you will be able to say, "Now I know that I fear God. Now I know that God is with me, sustaining me. Now I see that He has helped me and I am sure that I am His."
 

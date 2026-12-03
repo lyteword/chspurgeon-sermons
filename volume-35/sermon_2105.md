@@ -29,7 +29,10 @@ Let no man deceive you with vain words, though there are many abroad in these da
 
 Next, John means "abide in Him" as to the uniformity of your trust. When you first enjoyed a hope, you rested upon Christ alone. I think I heard the first infant prattle of your faith when it said:
 
-"I'm a poor sinner and nothing at all, But Jesus Christ is my All in All." At first you had no experience upon which you could rely, you had no inward Divine Graces upon which you could depend; you rested wholly upon Christ and His finished work. You rested in no degree upon the works of the Law, nor upon your own feelings, nor upon your own knowledge, nor upon your own resolves. Christ was all.
+> I'm a poor sinner and nothing at all,  
+> But Jesus Christ is my All in All.  
+
+At first you had no experience upon which you could rely, you had no inward Divine Graces upon which you could depend; you rested wholly upon Christ and His finished work. You rested in no degree upon the works of the Law, nor upon your own feelings, nor upon your own knowledge, nor upon your own resolves. Christ was all.
 
 Do you not remember how you used to tell others that the Gospel precept was, "Only believe?" You cried to them, "Trust in Jesus! Get out of yourselves! Find all your wants provided for in Him." Now, Beloved, you have experience; thank God for it. Now you have the Graces of the Spirit; thank God for them. Now you know the things of God by the teaching of the Holy Spirit; be grateful for that knowledge. But do not now fly in the face of your Savior by putting your experience, or your Graces, or your knowledge, where He, and He alone, must be.
 
@@ -47,7 +50,8 @@ Surely, we should also understand by, "Abide in Him," that we are to persevere i
 
 The rule of the Master is always binding on all His disciples and they depart from Him in heart when they err from His rule. Reverence for the precept is as much included in our homage of Christ as credence of the doctrine. If you have been upright in your dealings, be upright. Be accurate to the penny in every payment. If you have been loving and generous, continue to be loving and generous. For your Lord's Law is love. If you have closely imitated the Lord Jesus, go on to copy Him still more minutely. Seek no new model; pray the Holy Spirit to work you to the same thing. To you, as a soldier, your Captain's word is Law:
 
-"Yours not to reason why, Yours but to dare and die."
+> Yours not to reason why,  
+> Yours but to dare and die.  
 
 "Abide in Him." I know you might be rich by doing that un-Christly act; scorn to win wealth in such a way. I know you may involve yourself in persecution if you follow your Lord closely; accept such persecution gladly and rejoice in it, for His name's sake. I know that a great many would say that for charity's sake you had better make compromises and keep in union with evil doctrine and worldly practice. But you know better. Be it yours to follow the Lamb wherever He goes. For this is what His beloved Apostle means when he says, "Abide in Him."
 
@@ -65,8 +69,10 @@ There is no war between the hand and the foot, for they abide in the head and so
 
 That is what John means with regard to Christ; we are not merely to call on Him but to abide in Him. Do not go to Jesus one day, and to the world another day; do not be a lodger with Him, but abide in Him. My friend spoke of changing from one omnibus to another, and I fear that some change from Christ to the world when the day changes from Sunday to Monday. But it should not be so. Say with Moses, "Lord, You have been our dwelling place in all generations." Your Cross is the tree of the family of love; within the thorn-hedge of Your suffering love our whole estate is shut in. Your name is posted on our home. We are not to You as tenants with a lease but we have a freehold in You. We can truly say and sing:
 
-> Here would I make a settled rest   
-> While others go and come; No more a stranger or a guest, But like a child at home.   
+> Here would I make a settled rest  
+> While others go and come;  
+> No more a stranger or a guest,  
+> But like a child at home.  
 
 Lord Jesus, I am at home nowhere but in You. In You I abide. Wherever else I lodge, I have in due time to shift my quarters. Whatever else I have, I lose it, or leave it. But You are the same and You change not. What a comfort to have our Lord Himself to be our chosen dwelling place in time and in eternity!
 
@@ -78,23 +84,20 @@ I hope your heart is so conscious that He has the words of eternal life that you
 
 Will you open your Testaments and just look at the verse which immediately precedes my text. What do you see? "You shall abide in Him. And now, little children, abide in Him." There is a promise made to those who are in Christ that they shall "abide in Him." But that promise does not render the precept unnecessary. For the Lord deals with us as with reasonable beings, not as with sticks and stones. And He secures the fulfillment of His own promise that we shall abide in Him, by impressing upon our hearts His sacred precept, whereby He bids us "abide in Him."
 
-The force He uses to effect His purpose is instruction, heart-winning and persuading. We abide in Him, not by a physical Law, as a mass of iron abides on the earth. But by a mental and spiritual Law, by which the greatness of Divine
-
-love and goodness holds us fast to the Lord Jesus. You have the guarantee that you shall abide in Christ in the Covenant engagement, "I will put My fear in their hearts, that they shall not depart from Me." What a blessed promise that is!
+The force He uses to effect His purpose is instruction, heart-winning and persuading. We abide in Him, not by a physical Law, as a mass of iron abides on the earth. But by a mental and spiritual Law, by which the greatness of Divine love and goodness holds us fast to the Lord Jesus. You have the guarantee that you shall abide in Christ in the Covenant engagement, "I will put My fear in their hearts, that they shall not depart from Me." What a blessed promise that is!
 
 You are to take care that you abide in Christ as much as if all depended upon yourself. And yet you can look to the promise of the Covenant and see that the real reason for your abiding in Christ lies in the operation of His unchanging love and Divine Grace. Moreover, Brethren, if you are in Christ Jesus, you have the Holy Spirit given you to enable you to abide in Him. Read the twenty-seventh verse: "But the anointing which you have received of Him abides in you and you need not that any man teach you: but as the same anointing teaches you of all things and is truth and is no lie, and even as it has taught you, you shall abide in Him."
 
 The Holy Spirit brings the Truth of God home to your heart with savor and unction, endearing it to your inmost soul. The Truth of God has so saturated you through the anointing, that you cannot give it up. Has not your Lord said, "The water that I shall give him shall be in him a well of water springing up unto everlasting life?" Thus, you see that what is commanded in one Scripture is promised and provided for in another. To His people, God's commands are en-ablings. As He bids you abide in Him, so by that very bidding He causes you to abide in Him to His praise and glory.
 
-Secondly, notice under what character John addresses these Believers. He says, "And
-
-now, little children." This indicates the Apostle's love to them. John lived to a great age. The tradition is that they used to carry him into the assembly, and when he could do nothing else, he would lift his hand, and simply say, "Little children, love one another." Here, to show his tender concern for those to whom he wrote, he called them, "little children." He could not wish them a greater blessing out of the depth of his heart's affection, than that they should faithfully abide in Christ.
+Secondly, notice under what character John addresses these Believers. He says, "And now, little children." This indicates the Apostle's love to them. John lived to a great age. The tradition is that they used to carry him into the assembly, and when he could do nothing else, he would lift his hand, and simply say, "Little children, love one another." Here, to show his tender concern for those to whom he wrote, he called them, "little children." He could not wish them a greater blessing out of the depth of his heart's affection, than that they should faithfully abide in Christ.
 
 Next, by this he suggests their near and dear relation to their Father in Heaven. You are the children of God. But as yet you are little ones, therefore do not leave your Father's house, nor run away from your elder Brother's love. Because you are little children, you are not of traveling years, therefore stay at home and abide in your Lord. Does he not hint at their feebleness? Even if you were grown and strong, you would not be wise to gather all together and wander away into the far country. But as you are so young, so dependent, so feeble, it is essential that you abide in Him. Shall a babe forsake its mother? What can you do apart from God? Is He not your life, your All?
 
 Does not the Apostle also gently hint at their fickleness? You are very changeable, like little babes. You are apt to be hot and cold in half an hour. You are this and that and fifty other things, in the course of one revolving moon. But, little children as you are, be faithful to one point; abide in your Savior. Change not towards your Redeemer. Stretch out your hands and clasp Him and cry:
 
-"My Jesus, I love You, I know You are mine, For You all the follies of sin I resign."
+> My Jesus, I love You, I know You are mine,  
+> For You all the follies of sin I resign.  
 
 Surrender yourself to Him by an Everlasting Covenant never to be cancelled. Be His forever and ever.
 
@@ -118,9 +121,7 @@ The Apostle also uses the term, "at His coming," or, "His Presence." This is the
 
 As to our Lord's "appearing," he would have us abide in Christ, that we may have confidence when He appears. Confidence at His appearing is the high reward of constant abiding in Christ. The Apostle keeps most prominent "the appearing" as an argument. A thousand things are to happen at our Lord's appearing. But John does not mention one of them. He does not hold it up as a thing to be desired that we may have confidence amid the wreck of matter and the crash of worlds, when the stars shall fall like autumn leaves, when the sun shall be turned into darkness and the moon into blood.
 
-He does not mention that the graves shall be opened and the dead shall rise, or when the heavens, being on fire, shall be dissolved, and the elements shall melt with fervent heat, the earth also, and the works that are therein, shall be burned up. Those will be direful times, days of terror and dismay. But it is not of these that he speaks particularly. For he regards all these events as swallowed up in the one great fact of the glorious appearing of our Lord and Savior Jesus
-
-Christ!
+He does not mention that the graves shall be opened and the dead shall rise, or when the heavens, being on fire, shall be dissolved, and the elements shall melt with fervent heat, the earth also, and the works that are therein, shall be burned up. Those will be direful times, days of terror and dismay. But it is not of these that he speaks particularly. For he regards all these events as swallowed up in the one great fact of the glorious appearing of our Lord and Savior Jesus Christ!
 
 His desire is that we may have confidence if He appears all of a sudden. What does he mean by having confidence when He shall appear? Why, this: that if you abide in Him when you do not see Him, you will be very bold should He suddenly reveal Himself. Before He appears, you have dwelt in Him and He has dwelt in you. What fear could His appearing cause you? Faith has so realized Him, that if suddenly He were to appear to the senses, it would be no surprise to you.
 
@@ -146,7 +147,7 @@ Who is that man? It is the man who has learned to abide in Christ. What is the w
 
 If you abide in the faith of Him, holding His Truth, following His example, and making Him your dwelling place, your Lord may come at any hour and you will welcome Him. The cloud, the Great White Throne, the blast of trumpets, the angelic attendants of the last assize, the trembling of creation, and the rolling up of the universe as a worn-out vesture will have no alarms for you. For you will not be ashamed at His coming.
 
-The date of that coming is concealed. When He shall come, no man can tell. Watch for Him and be always ready, that you may not be ashamed at His advent. Should a Christian man go into worldly assemblies and amusements? Would he not be ashamed should his Lord come and find him among the enemies of the Cross? I dare not go where I should be ashamed to be found should my Lord come all of a sudden. Should a Christian man ever be in a passion? Suppose his Lord should then and there come? Would he not be ashamed at His corning?
+The date of that coming is concealed. When He shall come, no man can tell. Watch for Him and be always ready, that you may not be ashamed at His advent. Should a Christian man go into worldly assemblies and amusements? Would he not be ashamed should his Lord come and find him among the enemies of the Cross? I dare not go where I should be ashamed to be found should my Lord come all of a sudden. Should a Christian man ever be in a passion? Suppose his Lord should then and there come? Would he not be ashamed at His coming?
 
 One here says of an offender, "I will never forgive her. She shall never darken my doors again." Would you not be ashamed if the Lord Jesus came and found you unforgiving? Oh, that we may abide in Him and never be in such a state that His coming would be unwelcome to us! Beloved, so live from day to day in duty and in devotion that your Lord's coming would be timely. Go about your daily business and abide in Him, and then His coming will be a glorious delight to you.
 

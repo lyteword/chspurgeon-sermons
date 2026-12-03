@@ -15,7 +15,12 @@ Many others are somewhat awake mentally but they are not looking right on, neith
 
 An arrow will never strike the mark if it travels in a zigzag direction. And the man whose life has no aim whatever, who pursues this, and then that, and then the other, what will he achieve? Are not many like "dumb driven cattle," going, they know not where? They have never yet discovered that this life is a preface to a life of a more Divine mold. They do not regard the present as the lowly porch of the glorious edifice of the future. They have not thought that time is but the doorstep of eternity, a thing of small account, save that it is linked with the endless ages.
 
-And so they seek after this, and then after that, and then after the other. And always after that which is too poor, too trifling to be the object of a mind capable of fellowship with God. How many there are whose spirit is agitated by a mere nothing, resembling:  "Ocean into tempest tossed To float a feather or to drown a fly"! To beings who lead such purposeless lives we would address the words of the wise man, "Let your eyes look right on and let your eyelids look straight before you." Have something to do and do it. Have something to live for and live for it. Get to know the right way and, knowing the right way, keep to it with full purpose of heart and concentration of faculty.
+And so they seek after this, and then after that, and then after the other. And always after that which is too poor, too trifling to be the object of a mind capable of fellowship with God. How many there are whose spirit is agitated by a mere nothing, resembling:
+
+> Ocean into tempest tossed  
+> To float a feather or to drown a fly!  
+
+To beings who lead such purposeless lives we would address the words of the wise man, "Let your eyes look right on and let your eyelids look straight before you." Have something to do and do it. Have something to live for and live for it. Get to know the right way and, knowing the right way, keep to it with full purpose of heart and concentration of faculty.
 
 O Man, see where you are going and go that way with your eyes open, resolutely marking every step as you take it. Look where you ought to look and then follow your eyes which shall thus be useful outriders to your life and help to make your way safe and wise. When you have sent your eyes before you to make sure of the way, it will be safe to follow. Look before you leap and only leap when looking bids you do so. If a man is to let his eyes look right on and his eyelids straight before him, then he is to have a way, and that way is to be a straight way, and in that straight way he is to persevere.
 
@@ -39,8 +44,8 @@ That same man of God speaks of "the love of Christ, which passes knowledge," eve
 
 Oh, that we studied Scripture more, that we were more teachable and waited more humbly upon the Lord for the light of His Spirit from day to day! Well says our singer. 
 
-> Hoard up His sacred Word, And feed thereon and grow;   
-> Go on to seek to know the Lord, And practice what you know.   
+> Hoard up His sacred Word, And feed thereon and grow;  
+> Go on to seek to know the Lord, And practice what you know.  
 
 In this matter let your eyes look right on and your eyelids straight before you. Other men may have their pursuits, this is yours; stick to it earnestly. The science of a crucified Savior shines like the moon in the midst of the stars as compared with all the other sciences which men may know; study it with your whole power of mind and heart. The angels on the Mercy Seat of the ark stood always looking downward and bending over. Hence the Apostle says, "Which things the angels desire to look into." And if they desire to look into the Ark of the Covenant and its sacred mysteries, how much more should we!
 
@@ -80,7 +85,10 @@ Look, look, look before you! Look where the Cross stands. Run that way. Let your
 
 Too many wound themselves by studying themselves. Every morning they think of what they should feel; all day long they dwell upon what they are not feeling. And at night they make diligent search for what they have been feeling. It looks to me like shutting up your shop and then living in the counting-house taking account of what is not sold. Small profits will be made in this way. You may look a long while into an empty pocket before you find a sovereign and you may look a long time into fallen nature before you find comfort. A man might as well try to find burning coals under the ice, as to find anything good in our poor human nature.
 
-When you look within, it should be to see with grief what the filthiness is. But to get rid of that filthiness you must look beyond yourself. I remember Mr. Moody saying that a mirror was a capital thing to show you the spots on your face. But you could not wash in a mirror. You want something very different when you would make your face clean. So let your eyes look right on:  "To the full atonement made, To the utmost ransom paid."
+When you look within, it should be to see with grief what the filthiness is. But to get rid of that filthiness you must look beyond yourself. I remember Mr. Moody saying that a mirror was a capital thing to show you the spots on your face. But you could not wash in a mirror. You want something very different when you would make your face clean. So let your eyes look right on:
+
+> To the full atonement made,  
+> To the utmost ransom paid.  
 
 Forget yourself and think only of Christ.
 
@@ -118,7 +126,10 @@ But this poor soul, under a sense of sin, said, "There was too much landscape, S
 
 After he had done preaching his sermon, an aged woman cried, "Dr. Manton, I came here this morning under concern of soul, wanting a blessing and I have not got it, for I could not understand you." The preacher meekly replied, "The Lord forgive me! I will not so offend again." He had overlooked the poor and had thought mainly of my Lord Mayor. Special sermons before Mayors and Queens and assemblies are seldom worth a penny a thousand. The Gospel does not lend itself to show performances. I am not here to give you intellectual treats; my eyes look right on to your salvation. Oh that yours may look that way!
 
-Go after Christ, dear Friend. Seek after Christ with your whole heart and soul. Feel that the one thing you must have is to be reconciled to God by the death of His Son. Keep on with that cry, "None but Christ; none but Christ." Make this your continual litany:  "Give me Christ, or else I die; Give me Christ, or else I die."
+Go after Christ, dear Friend. Seek after Christ with your whole heart and soul. Feel that the one thing you must have is to be reconciled to God by the death of His Son. Keep on with that cry, "None but Christ; none but Christ." Make this your continual litany:
+
+> Give me Christ, or else I die;  
+> Give me Christ, or else I die.  
 
 Then you will soon find Him. "Let your eyes look right on and let your eyelids look straight before you," and you shall see the Lord of Grace appearing to you through the mist and through the cloud, that same Savior who stands in the midst of us even now and cries, "Look unto Me, and be you saved, all the ends of the earth: for I am God and there is none else."
 

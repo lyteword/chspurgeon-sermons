@@ -49,7 +49,7 @@ In the fullness of time each redeemed one individually accepts for himself the g
 
 Believers may know that when Jesus died they were delivered from the claims of Law and when He rose again their justification was secured. The blood of the Lamb is a real price which did effectually ransom His elect. The blood of the Lamb is a real cleansing which did really purge away sin. This we believe and declare. And by this sign we conquer. Christ crucified, Christ the Sacrifice for sin, Christ the effectual Redeemer of men; we will proclaim everywhere, and thus put to rout the powers of darkness.
 
-I have shown you the sword. I now come, in the second place, to speak to the question, How Do we use it? "They overcame him by the blood of the Lamb."
+I have shown you the sword. I now come, in the second place, to speak to the question, How do we use it? "They overcame him by the blood of the Lamb."
 
 When a man gets a sword, you cannot be quite certain how he will use it. A gentleman has purchased a very expensive sword with a golden hilt and an elaborate scabbard; he hangs it up in his hall and exhibits it to his friends. Occasionally he draws it out from the sheath and he says, "Feel how keen is the edge!" The precious blood of Jesus is not meant for us merely to admire and exhibit. We must not be content to talk about it and extol it and do nothing with it. But we are to use it in the great crusade against unholiness and unrighteousness, till it is said of us, "They overcame him by the blood of the Lamb."
 
@@ -83,10 +83,10 @@ Still further, the Believer will have need to overcome the enemy in the heavenly
 
 What is the way of access? If the foul Fiend will not move out of the way, can we force our passage? By what weapon can we drive away the Adversary so as to come to God? Is it not written that we are made near by the blood? Is there not a new and living way consecrated for us? Have we not boldness to enter into the Holiest by the blood of Jesus? We are sure of God's love when we see that Christ died for us. We are sure of God's favor when we see how that Atonement has removed our transgressions far from us. We perceive our liberty to come to the Father and therefore we each one say. 
 
-> I will approach You. I will force   
-> My way through obstacles to You;   
-> To You for strength will have recourse,   
-> To You for consolation flee!   
+> I will approach You. I will force  
+> My way through obstacles to You;  
+> To You for strength will have recourse,  
+> To You for consolation flee!  
 
 Pleading the propitiation made by the blood of the Lamb, we dare draw near to God. Behold, the evil spirit makes way before us. The sacred name of Jesus is one before which he flees. This will drive away his blasphemous suggestions and foul insinuations better than anything that you can invent. The dog of Hell knows the dread name which makes him lie down; we must confront him with the authority and especially with the Atonement of the Lamb of God. He will rage and rave all the more if we send Moses to him, for he derives his power from our breaches of the Law and we cannot silence him unless we bring to him the great Lord who has kept the Law, and made it honorable.
 
@@ -130,6 +130,6 @@ Many dare not hold the old doctrine nowadays because they would be thought narro
 
 This much we are resolved on, we will be true to our convictions concerning the sacrifice of our Lord Jesus. For if we give up this, what is there left? God will not do anything by us if we are false to the Cross. He uses the men who spare not their reputations when these are called for in defense of the Truth of God. Oh to be at a white heat! Oh to flame with zeal for Jesus! O my Brothers and Sisters, hold to the old faith and say, "As for the respect of men, I can readily forfeit it. But as for the Truth of God, that I can never give up." This is the day for men to be men. For, alas, the most are soft creatures. Now we need backbones as well as heads. To believe the Truth concerning the Lamb of God and truly to believe it; this is the essential of an overcoming life. Oh for courage, constancy, fixedness, self-denial, willingness to be made nothing for Christ! God give us to be faithful witnesses to the blood of the Lamb in the midst of this ungodly world!
 
-As for those of you who are not saved, does not this subject give you a hint? Your hope lies in the blood of the Lamb:  "Come, guilty souls and flee a way, Like doves, to Jesus' wounds."
+As for those of you who are not saved, does not this subject give you a hint? Your hope lies in the blood of the Lamb:  "Come, guilty souls and flee away, Like doves, to Jesus' wounds."
 
 The atoning sacrifice, which is our glory, is your salvation. Trust in Him whom God has set forth to be the propitiation for sin. Begin with this and you are saved. Every good and holy thing which goes with salvation will follow after. But now, this morning, I pray you accept a present salvation through the blood of the Lamb. "He that believes in Him has everlasting life."

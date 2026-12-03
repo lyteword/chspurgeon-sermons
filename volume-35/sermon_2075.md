@@ -9,7 +9,8 @@ Remember, the division was not a piece of brickwork, nor even an arrangement of 
 
 Now, beloved Friends, the priests of old, the holy and the Most Holy Place were only "patterns of things in the heavens." They were not the things, themselves. In them we see instructive types and symbols but nothing more. How greatly we may rejoice as we read the eleventh verse of the chapter before us! It begins with "But." And, oh, what a blessed "but" for you and for me! Up till then religion dealt with externals such as meats and drinks and washings and carnal ordinances and priests who could only offer the blood of bulls and of goats. But the coming of the Messiah changed all this. We pass from shadow to substance:
 
-"Finished all the types and shadows Of the ceremonial Law."
+> Finished all the types and shadows  
+> Of the ceremonial Law.  
 
 Now have Divine Grace and the Truth of God come by Jesus Christ. Read on: "Christ came." How the bells ring out joyously: "Christ came." It was the music of Bethlehem: "Christ came." It was the song of Anna and Simeon: "Christ came." This will be the joy of the whole earth when once earth understands her truest privilege: "Christ came." The good things were still come for many a year. But now "Christ came," we have them in possession. No son of Aaron stands before us but the Christ, the truly Anointed One, commissioned of the Lord to introduce man to his offended God. Anointed by the eternal Spirit without measure, the Lord Jesus Christ appears in the end of the world to put away sin by the sacrifice of Himself and then to destroy the separating veil by going in unto the Father.
 
@@ -29,9 +30,10 @@ Thus the Person of our Lord was unique among men and it is that pure Personality
 
 The sacrifice of our Lord was, in the highest sense, substitutionary. The penalty of sin is death. And Jesus died. All through the old Law there is no atonement except by the death of a victim. Indeed, this is what God has said from the beginning, even in the Garden. Still is this the sentence of the Law: "The soul that sins, it shall die." Sin necessitates death. The Lord Jesus Christ did not come to earth to make a reconciliation by the holiness of His life, or by the earnestness of His teaching but by His death. The text says, "With His own blood he entered."
 
-He must die in the place of guilty men before He could enter Heaven on their behalf. Just as the calves and the bullocks in the type were slain and their blood poured out before God, so must Jesus be slain in the sinner's place. O Beloved, let us cling to the great Truth of God of the vicarious sacrifice which is the chief teaching of this sacred Book. Take this away and I do not see anything left in the Bible at all which can be called good news. the very soul of the doctrine of Christ is atonement by His death:
+He must die in the place of guilty men before He could enter Heaven on their behalf. Just as the calves and the bullocks in the type were slain and their blood poured out before God, so must Jesus be slain in the sinner's place. O Beloved, let us cling to the great Truth of God of the vicarious sacrifice which is the chief teaching of this sacred Book. Take this away and I do not see anything left in the Bible at all which can be called good news. The very soul of the doctrine of Christ is atonement by His death:
 
-"He bore, that we might never bear, His Father's righteous ire."
+> He bore, that we might never bear,  
+> His Father's righteous ire.  
 
 The victim was killed, but it was also consumed by the holy fire upon the altar of God. Our Lord offered up Himself unto God, not only by the death which came from the Cross, but by the consuming of soul which came from the horror of bearing human sin.
 
@@ -43,7 +45,8 @@ Our Lord owed nothing to the justice of God on His own account; He was "holy, ha
 
 In that sacrifice none could share and in the after-entrance none could have a part at the time. Read Leviticus 16:17: "There shall be no man in the tabernacle of meeting when he goes in to make an atonement in the Holy Place, until he comes out that he may make an atonement for himself, for his household and for all the assembly of Israel." Even in sympathy we cannot enter the inner shrine of His sacrifice. In their innermost depths they are unapproachable. Jesus treads the winepress alone. Gethsemane; who can stand in the garden and view the bloody sweat and hear the deep groaning of that mighty heart? Even the favored three are overcome with sorrow and fall asleep:
 
-"Who can penetrate through you, Lonesome, dark Gethsemane?"
+> Who can penetrate through you,  
+> Lonesome, dark Gethsemane?  
 
 But as for Calvary, where the darkness was denser still, till midday turned to midnight, as an emblem of what was going on, into that awful blackness we cannot peer. "Your unknown sufferings" still remains one of the best descriptive expressions concerning that which can never be described. All this, I say, was His own personal grief for sins in which He had no personal share; this was His sacrifice of entrance.
 
@@ -71,7 +74,8 @@ Had our High Priest merely lifted the veil and passed in, we might have supposed
 
 And now, Beloved, He has entered into the Holy Place once in the sense that He has entered in the fullest and most complete manner. When the High Priest went up to the Mercy Seat, he drew near to the symbol of God but not necessarily near to God Himself. But our Lord Jesus Christ, as Mediator, came so near to God that no nearness could be greater. He always was in His Godhead one with the Father, but as God and Man in one Person, He is now forever with God. He says, "I and My Father are One." The nearness of the God-man Christ Jesus to His Father is something to think upon with reverent pleasure. For, remember:
 
-"In the Person of His Son We are as near as He."
+> In the Person of His Son  
+> We are as near as He.  
 
 Christ has gone into the glory of the Father and He has made a way for us to enter into like nearness. The road is open, the access is free; God meets us and invites us to meet Him. He waits to speak with us, as a man speaks with his friend. I wish I knew how to put this before you. But I fail. I pray you to think it over. Let these feeble words suffice to suggest to you the manner of His entrance as set forth by the word "once."
 
@@ -121,7 +125,7 @@ When prophecy is all fulfilled and we pass into the dread future, we fear not de
 
 Oh, leap for joy, you Believers in Jesus! For He has obtained eternal redemption for you! He would not go within the veil unto His Father till He had fully wrought out your redemption. He stayed here till He could cry exultingly, "It is finished." And then, but not till then, He gave up the ghost and entered into His Father's Presence. Rejoice that you have no trifle here, but an eternal redemption. This is no thing of today, or tomorrow but of the eternal past and future.
 
-I have done, but let me ask my beloved Hearers, one by one, Have you this eternal redemption? Do you believe in the Lord Jesus? He that believes in Him has everlasting life and that is the outcome of eternal redemption. Do you believe in the Son of God? Faith in Him is the greatest of all works, even as our Lord said, "This is the work of God, that you believe on Him whom He has sent." All other works are like the chaff on the threshing floor, if we refuse to believe in God's grandest deed of love and wisdom.
+I have done, but let me ask my beloved Hearers, one by one, have you this eternal redemption? Do you believe in the Lord Jesus? He that believes in Him has everlasting life and that is the outcome of eternal redemption. Do you believe in the Son of God? Faith in Him is the greatest of all works, even as our Lord said, "This is the work of God, that you believe on Him whom He has sent." All other works are like the chaff on the threshing floor, if we refuse to believe in God's grandest deed of love and wisdom.
 
 God's noblest deed rejected, we reject God Himself. He has manifested Himself in the sacrifice of Christ as nowhere else. And if we turn our backs upon the Cross, if we refuse to believe in the Incarnate God dying for human sin, we show a rebellion of heart against God which must destroy us. No sin can equal the sin of refusing God's way of mercy. If you come confessing sin and if you accept the great Sin Offering as presented for you, you shall be brought near to God. If you, too, by faith can dip your finger in this blood and sprinkle it upon the Mercy Seat, even as Christ, your High Priest, has sprinkled it, then you, too, shall stand within the veil with Jesus.
 

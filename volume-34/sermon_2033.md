@@ -101,10 +101,10 @@ Faith is the surest of all sin-killers; in fact its tendency is to extirpate sin
 
 "My Jesus died because of my sin," says the pardoned sinner, "therefore no sin shall abide in my heart. Away, O sin! Away, forever." Some favorite sin cries, "Let me lodge within you," but he cries, "It cannot be, for I love Jesus." Sin slew our Savior; how can we be on friendly terms with it? We hate it with perfect hatred. Sin pleads, "Is it not a little one?" But the grateful heart sees great evil in a little sin, since the great Father abhors all iniquity. If the little sin was not the spear which pierced the Lord, it helped to make the crown of thorns which tore His blessed brow and therefore away with it, away with it. 
 
-> The dearest idol I have known,   
-> Whatever that idol is,   
-> Help me to tear it from its throne,   
-> And worship only You.   
+> The dearest idol I have known,  
+> Whatever that idol is,  
+> Help me to tear it from its throne,  
+> And worship only You.  
 
 Nothing creates more indignation and revenge against sin than a grateful sense of "Free Grace and dying love." Surely this is no mean help towards moral purification. Faith in God is effective for the noblest ends upon the soul because it elevates the mind. The man who is hoping to be saved by his own works and efforts begins on earth and ends there. But the habit of looking up to God is in itself a blessing. It is something to have learned to look beyond this dunghill of fallen humanity in which no one will ever find a pearl. It is something, I say, to wait upon God because your expectation is from Him.
 
@@ -132,6 +132,11 @@ If from this pulpit I were to read out certain incidents of your past lives, I d
 
 What joy will be yours when Jesus comes, when His smile shall light up the universe, and when He shall acknowledge you before the angels of God! You were with Him in His humiliation, you shall be with Him in His exaltation. You loved Him and served Him here below, you shall sit upon His Throne and reign with Him forever and ever. Ah, then, whatever little you may have suffered for His sake will be as nothing in comparison with the exceeding weight of glory. Whatever struggling of heart and pain of soul you felt in escaping from the sin which enthralled you will be your joy when the result is seen in your eternal perfection. The bliss of beholding the face of our Beloved will be Heaven enough for us.
 
-Even now I feel eager to quit this feeble body at the bare thought of being with the Bridegroom of my soul:  "My eyes shall see Him in that day, The God that died for me; And all my rising bones shall say, Lord, who is like to You?"
+Even now I feel eager to quit this feeble body at the bare thought of being with the Bridegroom of my soul:
+
+> My eyes shall see Him in that day,  
+> The God that died for me;  
+> And all my rising bones shall say,  
+> Lord, who is like to You?  
 
 May you and I, by God's Grace, behold our Redeemer when He shall stand in the latter day upon the earth! Amen.

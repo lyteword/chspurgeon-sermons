@@ -21,7 +21,7 @@ Always let your preaching and your hearing look towards the personal Savior. Thi
 
 This morning we will confine our thoughts to one theme and unite with the Apostle in a strong desire to know our Lord in connection with the power of His resurrection. The resurrection of the Lord Jesus was, in itself, a marvelous display of power. To raise the dead body of our Lord from the tomb was as great a work as the creation. The Father, the Son, and the Holy Spirit each worked this greatest miracle. I need not stay to quote the texts in which the resurrection of our Lord is ascribed to the Father, who brought again from the dead that great Shepherd of the sheep.
 
-Nor need I mention Scriptures in which the Lord is said to have been quickened by the Holy Spirit. Nor those instances in which that great work is ascribed to the Lord Jesus, Himself. But assuredly the Sacred Writings represent the Divine Trinity in Unity as gloriously co-operating in the raising again from the dead the Person of our Lord Jesus Christ. it was, however, an especial instance of our Lord's own power. He said, "Destroy this Temple and in three days I will raise it up." He also said, concerning His life, "I have power to lay it down and I have power to take it again."
+Nor need I mention Scriptures in which the Lord is said to have been quickened by the Holy Spirit. Nor those instances in which that great work is ascribed to the Lord Jesus, Himself. But assuredly the Sacred Writings represent the Divine Trinity in Unity as gloriously co-operating in the raising again from the dead the Person of our Lord Jesus Christ. It was, however, an especial instance of our Lord's own power. He said, "Destroy this Temple and in three days I will raise it up." He also said, concerning His life, "I have power to lay it down and I have power to take it again."
 
 I do not know whether I can convey my own thought to you. What strikes me very forcibly is this: no mere man going to his grave could say, "I have power to take my life again." The departure of life leaves the man necessarily powerless; he cannot restore himself to life. Behold the sacred Body of Jesus embalmed in spices and wrapped about with linen. It is laid within the sealed and guarded tomb; how can it come back to life? Yet Jesus said, "I have power to take My life again." And He proved it. Strange power; that spirit of His which had traveled through the under lands and upwards to the eternal Glory; had power to return and to re-enter that holy Thing which had been born of the virgin and to revivify that flesh which could not see corruption.
 
@@ -53,10 +53,10 @@ They were nailed to crosses and bound to stakes to be burned. But the enthusiasm
 
 In these evil days fact is turned into myth and truth into opinion. Our Lord's resurrection is a literal fact; when He rose from the dead He was no specter, ghost, or apparition. But as He was a real Man who died the cruel death of the Cross, so He was a real Man who rose again from the dead, bearing in His body the marks of the crucifixion. His appearance to His familiar companions was to them no dream of the night; no fevered imagination of enthusiastic minds. Jesus Christ took pains to make them sure of His real Presence and that He was really among them in His proper Person:
 
-> A Man there was, a real Man,   
-> Who once on Calvary died,   
-> That same blest Man arose from death.   
-> The mark is in His side!   
+> A Man there was, a real Man,  
+> Who once on Calvary died,  
+> That same blest Man arose from death.  
+> The mark is in His side!  
 
 There was as much reality about the rising of our Lord as about His death and burial. There is no fiction here. This literal fact gives reality to all that comes from Him and by Him. Justification is no mere easing of the conscience; it is a real arraying of the soul in righteousness. Adoption into the family of God is no fancy, but brings with it true and proper sonship. The blessings of the Gospel are substantial facts and not mere theological opinions. As the resurrection of the Lord Jesus Christ from the dead was a plain visible matter of fact; so are the pardon of sin and the salvation of the soul matters of actual experience and not the creatures of religious imagination.
 
@@ -74,7 +74,10 @@ Observe, first, that our Lord must have fully paid the penalty due to sin. He wa
 
 Yonder is the Receipt. Behold the Person of your risen Lord! He was your Hostage till the Law had been honored and Divine authority had been vindicated; that being done, an angel was sent from the Throne to roll back the stone and set the Hostage free. All who are in Him, and all are in Him who believe in Him, are set free by His being set free from the prison of the sepulcher:
 
-"He bore on the tree the ransom for me, And now both the sinner and Surety are free" Our Lord has blotted out the record which was against us and that in a most righteous way. Through the work of Jesus, God is just and the Justifier of him that believes. Jesus died for our sins but rose again for our justification. As the rising of the sun removes the darkness, so the rising of Christ has removed our sin. The power of the resurrection of Christ is seen in the justifying of every Believer. For the justification of the Representative is the virtual justification of all whom He represents.
+> He bore on the tree the ransom for me,  
+> And now both the sinner and Surety are free.  
+
+Our Lord has blotted out the record which was against us and that in a most righteous way. Through the work of Jesus, God is just and the Justifier of him that believes. Jesus died for our sins but rose again for our justification. As the rising of the sun removes the darkness, so the rising of Christ has removed our sin. The power of the resurrection of Christ is seen in the justifying of every Believer. For the justification of the Representative is the virtual justification of all whom He represents.
 
 When our Lord rose from the dead it was certified that the righteousness, which He came to work out, was finished. For what remained to be done? All was accomplished, and therefore He went up unto His Father's side. Is He toiling there to finish a half-accomplished enterprise? No, "This Man, after He had offered one sacrifice for sins forever, sat down at the right hand of God." Our righteousness is a finished one, for Jesus quit the place of humiliation and arose to His reward. He cried upon the Cross, "It is finished!" and His Word is true. The Father endorsed His claim by raising Him from the dead. Put on, therefore, O you faithful, this matchless robe of perfect righteousness! It is more than royal; it is Divine.
 
@@ -114,7 +117,8 @@ The last point is the consoling power of the resurrection of Christ.
 
 This consoling power should be felt as to all departed saints. We are often summoned to the house of mourning in this Church. We seldom pass a week without one or two deaths of beloved ones. Here is our comfort: Jesus says, "Your dead men shall live, together with My dead body shall they arise."
 
-"As the Lord our Savior rose So all His followers must."
+> As the Lord our Savior rose  
+> So all His followers must.  
 
 He is the first fruits from among the dead. The cemeteries are crowded, precious dust is closely heaped together. But as surely as Jesus rose from the tomb of Joseph all those who are in Him shall rise also. Though bodies may be consumed in the fire, or ground to powder, or sucked up by plants and fed upon by animals. Though they are made to pass though ten thousand changeful processes; yet there are no difficulties where there is a God. He that gave us bodies when we had none can restore those bodies when they are pulverized and scattered to the four winds. We sorrow not as those that are without hope. We know where the souls of the godly ones are; they are "forever with the Lord." We know where their bodies will be when the clarion blast shall wake the dead and the sepulcher shall give up its spoils. Sweet is the consolation which comes to us from the empty tomb of Jesus. "God has both raised up the Lord and will also raise up us by His own power."
 
@@ -130,7 +134,8 @@ In Paul's day to be a Christian was a costly matter. Imprisonment was the lighte
 
 My Brethren, my text is like a honeycomb dripping with honey. It has in it comfort for the ages to come. There will be a living issue for these dead times. Do you see that train steaming along the iron way? See, it plunges into a cavern in yonder hill! You have now lost sight of it. Has it perished? As on an angel's wing you fly to the top of the hill and you look down on the other side. There it comes steaming forth again from the tunnel, bearing its living freight to its destination. So, whenever you see the Church of God apparently plunging into a cavern of disaster or a grave of defeat, think not that the spirit of the age has swallowed it up! Have faith in God! His Truth will be uppermost yet:
 
-"The might with the right, and the right with the might shall be; and, come what there may to stand in the way, that day the world shall see."
+> The might with the right, and the right with the might shall be;  
+> And, come what there may to stand in the way, that day the world shall see.  
 
 The opposition of men might have proved a dark den in which the cause of God should have been hopelessly buried. But in the resurrection of our Lord we see a cavern turned into a tunnel and a way pierced through death itself. "Who are you, O great mountain?" The Alps are pierced; God's way is made clear. He triumphs over all difficulties. "The glory of the Lord shall be revealed and all flesh shall see it together; for the mouth of the Lord has spoken it."
 

@@ -23,25 +23,20 @@ The latter-day Gospel is not the Gospel by which we were saved. To me it seems a
 
 Many a pulpit, where Christ was once lifted high in all the glory of His atoning death, is now profaned by those who laugh at Justification by Faith. In fact, men are not now to be saved by faith but by doubt. Those who love the Church of God feel heavy at heart because the teachers of the people cause them to err. Even from a national point of view, men of foresight see cause for grave concern. Cowper sang, in his day, words worthy to be remembered now:
 
-"When nations are to perish in their sins, it is in the Church the leprosy begins; the priest, whose office is with zeal sincere,
+> When nations are to perish in their sins,  
+> It is in the Church the leprosy begins;  
+> The priest, whose office is with zeal sincere,  
+> To watch the fountain, and preserve it clear,  
+> Carelessly nods and sleeps upon the brink,  
+> While others poison what the flock must drink.  
+> His unsuspecting sheep believe it pure,  
+> And, tainted by the very means of cure,  
+> Catch from each other a contagious spot,  
+> The foul forerunner of a general rot.  
+> Then Truth is hushed, that Heresy may preach,  
+> And all is trash that Reason cannot reach.  
 
-To watch the fountain, and preserve it clear,
-
-Carelessly nods and sleeps upon the brink,
-
-While others poison what the flock must drink.
-
-His unsuspecting sheep believe it pure,
-
-And, tainted by the very means of cure,
-
-Catch from each other a contagious spot,
-
-The foul forerunner of a general rot.
-
-Then Truth is hushed, that Heresy may preach,
-
-And all is trash that Reason cannot reach." The old motto of the city of Glasgow was, "Let Glasgow flourish by the preaching of the Word." Our country has flourished by the preaching of the Word. And, under God, she has been raised to eminence because of her Protestant Christianity. And when she departs from this, the reason for maintaining her greatness will have ceased. This makes us mourn.
+The old motto of the city of Glasgow was, "Let Glasgow flourish by the preaching of the Word." Our country has flourished by the preaching of the Word. And, under God, she has been raised to eminence because of her Protestant Christianity. And when she departs from this, the reason for maintaining her greatness will have ceased. This makes us mourn.
 
 Another cause of mourning is when we see the holiness of the visible Church beclouded. I trust I am not given to finding fault where there is not fault. But I cannot open my eyes without seeing things done in our Churches which thirty years ago were not so much as dreamed of. In the matter of amusements, professors have gone far in the way of laxity. What is worse, the Churches have now conceived the idea that it is their duty to amuse the people. Dissenters who used to protest against going to the theater now cause the theater to come to them. Ought not many schoolrooms to be licensed for stage plays? If someone were to see to the rigid carrying out of the Law, would they not be required to take out a license for theatricals?
 
@@ -91,7 +86,7 @@ But they might at least cause their imputations to face both ways. My Brethren, 
 
 I do not think that any man who really thinks about the condition of the Church and then turns to the condition of the world in reference to the Church can walk up and down our streets exhibiting a perpetual gaiety of spirit. Other Truths of God operate upon us to make us glad, but this drags us down. There must be times when we get alone and pour out our hearts like water before the Lord and cry, "O Lord, how long before You will put forth Your saving power? How long before Your arm shall be made bare and the work of Divine Grace shall be carried on to the rescue of the fallen millions?"
 
-I have, at least, shown you that We are not without overflowing fountains of grief, but now, Beloved, having mourned unto you, it is time for me to change my tune. May the Lord cause the fountains of your pity to flow. But, at the same time, enable you to follow me while I say, in the second place that We may yet rejoice with Jerusalem. Why may we do so amid such reasons for mourning?
+I have, at least, shown you that we are not without overflowing fountains of grief, but now, Beloved, having mourned unto you, it is time for me to change my tune. May the Lord cause the fountains of your pity to flow. But, at the same time, enable you to follow me while I say, in the second place that we may yet rejoice with Jerusalem. Why may we do so amid such reasons for mourning?
 
 We may rejoice with the chosen of the Lord when we remember, first of all, that God has not changed either in nature, or in love to His people, or in the purpose of His Grace. Before we were born He was able to achieve His purposes of love and He will accomplish the good pleasure of His will when we are no more praying and working here below. When His Church was faithful, His Divine decree was carried out. And if His Church is unfaithful He is still Omnipotent and can, therefore, work out His great designs. He has not changed His system of working. He intends, still, to bless the world through the Church; He means to use His saved ones for the saving of others.
 

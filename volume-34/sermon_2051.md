@@ -43,7 +43,12 @@ This, then, is the man who sets Jesus at nothing. I wonder whether he is here to
 
 Having tried to find out Herod, let us now answer a second question. On what ground did he treat our Lord with contempt?
 
-Men have some reason or other for their acts, although often those reasons are most unreasonable. Before we consider the unhallowed reasons for this great crime, let us do homage to the name of the Son of God. O Lord Jesus, even in Your lowest humiliation You are worthy of all reverence. To Your friends You are all the more dear and the more honored because You were greatly despised. You, bound and brought a prisoner before the tetrarch, are free to rule our hearts. You were charged with sedition but we fall at Your blessed feet and proclaim You King of kings! Herod sets Him up as the butt of his ridicule and makes nothing of Him. As Herbert puts it:  "Herod and all his bands do set Me light, Who teach all hands to war, fingers to fight, And only the Lord of Hosts and might. Was ever grief like Mine?"
+Men have some reason or other for their acts, although often those reasons are most unreasonable. Before we consider the unhallowed reasons for this great crime, let us do homage to the name of the Son of God. O Lord Jesus, even in Your lowest humiliation You are worthy of all reverence. To Your friends You are all the more dear and the more honored because You were greatly despised. You, bound and brought a prisoner before the tetrarch, are free to rule our hearts. You were charged with sedition but we fall at Your blessed feet and proclaim You King of kings! Herod sets Him up as the butt of his ridicule and makes nothing of Him. As Herbert puts it:
+
+> Herod and all his bands do set Me light,  
+> Who teach all hands to war, fingers to fight,  
+> And only the Lord of Hosts and might.  
+> Was ever grief like Mine?  
 
 I suppose that part of the reason why he and his men of war made nothing of our Lord was because of His gentleness and patience. Our Lord had no sword and none of the temper of men who wear weapons. His visage was not like the face of a man of war; it was marred with grief but not with anger. Worn with sorrow but not with battle. He was the lamb and not the lion, the dove and not the eagle and therefore the fighting men despised Him.
 
@@ -53,9 +58,7 @@ Such precepts savor of cowardice to the blustering world. Non-resistance they ca
 
 Furthermore, our Lord was ridiculed by Herod because He refused to gratify his curiosity and amuse his love of sensation. The wicked Herod virtually said to the holy Jesus, "Come, work us a miracle. We hear that you did deliver from death, now release yourself from our hands. We hear that you did multiply loaves and fishes and feed multitudes. Give us a banquet here. You can do all things, so reports say of You, come, do some little thing that we may see and believe. Did not Moses work miracles before Pharaoh? Work a miracle before us."
 
-There stands our Lord, with all power in His hands but He will not lift a finger for His own deliverance and Herod's amusement. O blessed Jesus, it is the same still, You will not dazzle nor amuse and therefore men prefer any charlatan to You. Herod then begins to question Him. He asks Him this and that and the other, with many a jest rolled in between. But he receives no answer. He who answered blind beggars when they cried for mercy is silent to a prince who only seeks to gratify his own irreverent curiosity. Then the men-at-arms laugh at their silent victim. "Why," they say, "the man is dumb. Either He can say nothing for Himself, or He is obstinate and ill-mannered. He speaks not when He is spoken to.
-
-Has He lost His wits?"
+There stands our Lord, with all power in His hands but He will not lift a finger for His own deliverance and Herod's amusement. O blessed Jesus, it is the same still, You will not dazzle nor amuse and therefore men prefer any charlatan to You. Herod then begins to question Him. He asks Him this and that and the other, with many a jest rolled in between. But he receives no answer. He who answered blind beggars when they cried for mercy is silent to a prince who only seeks to gratify his own irreverent curiosity. Then the men-at-arms laugh at their silent victim. "Why," they say, "the man is dumb. Either He can say nothing for Himself, or He is obstinate and ill-mannered. He speaks not when He is spoken to. Has He lost His wits?"
 
 Thereupon they multiply their profane jests and make nothing of the silent One. I do not doubt that often men turn away from the faith because their curiosity is not gratified and they see nothing marvelous in it. A Gospel for the age! A brand new Gospel every year might suit them. But the old is stale; they know all about it and sneer at it. Plain Gospel is too plain for them. They desire adornment, or at least mystery and the pomp which veils the unknown. They would rather go where there are gorgeous ceremonies and mutterings in an unknown tongue amid the smoke of incense and the harmony of music. The simple Gospel of, "Believe and live," does not suit them. For it seems fit only for the poor and uneducated; thus they treat Jesus with contempt.
 
@@ -79,7 +82,7 @@ A man goes to a bookstall and turns over a book. It is a novel; he reads a page 
 
 Do I not convict some here present tonight? They have never set apart one solitary hour in their lives to the honest and candid consideration of the claims of Jesus, the Divine Savior. If it is so, you have, indeed, made Christ very cheap. And if you perish for lack of Him, your blood is on your own heads! If this is the medicine that will heal your disease, and you huff at it, and will not even hear of the cures it has worked, who is to blame if you perish? Who is to save the man who will not listen when salvation is put before him? Yet the great mass of our fellow citizens are of this kind.
 
-In London there are millions who make so little of Christ that they will not even come to hear what His ministers have to say about Him, nor read their Bibles, nor show the least interest in the matter. In many a house in London, Mahomet is practically as much esteemed as Jesus. Ah me,
+In London there are millions who make so little of Christ that they will not even come to hear what His ministers have to say about Him, nor read their Bibles, nor show the least interest in the matter. In many a house in London, Mahomet is practically as much esteemed as Jesus. Ah me!
 
 There are many others who prefer their business to Jesus. They would not mind giving some little attention to the Lord Jesus but then they are too busy just now. They say that they really cannot afford the time. O my busy Hearer! You will have to find time to die before long; why not think of that solemn certainty? You are very busy and yet you find time to eat. Have you no time to feed your soul? You find time to put on your dress, have you no time to dress your souls? You seek out the surgeon when you are ill. Have you no time to seek out a Savior for your sin-sick soul? Ah, it is not that; you have the time but you have not the heart.
 
@@ -99,15 +102,28 @@ There was a learned Romanist who once ventured to say that if salvation could on
 
 If any man sets up his righteousness in the place of Jesus Christ, the sin-removing Lamb, why then he has made nothing of Christ and the Lord will make less than nothing of him. Alas, that any man should be so profane as to think himself so good that he does not need God's Grace and the atoning blood! Such pride treats the Lord Christ with contempt and will bring sure destruction upon the man who is guilty of it.
 
-I have no doubt that there are many, also, who treat Christ with contempt because they have no conscience whatever as to His present claims upon them. O dear Sirs, if you did but know His kindness to the sons of men, even to His enemies and how He sought them with His tears and then bought them with His blood, you would feel forced to love Him:  "Surely Christ deserves the noblest place In every human heart." Truly know Jesus and you must love Him.
+I have no doubt that there are many, also, who treat Christ with contempt because they have no conscience whatever as to His present claims upon them. O dear Sirs, if you did but know His kindness to the sons of men, even to His enemies and how He sought them with His tears and then bought them with His blood, you would feel forced to love Him:
+
+> Surely Christ deserves the noblest place  
+> In every human heart.  
+
+Truly know Jesus and you must love Him.
 
 But some men do not think that they owe Him anything, or are in any need of Him. It is nothing to such that He died, for they did not require His death to save them; in their judgment they are not lost. Those who are of this mind will leave this Tabernacle tonight and will go back to the world just as they came in, practically saying, "Whether Jesus lived or whether He died and whatever He did or was, I care nothing, for I owe Him nothing." And yet you owe Him everything. You had not been here tonight if it were not for the mercy which has spared you and which has come to you through Him. The axe would have had you down long ago but for His intercession.
 
 There had been no Gospel to set before you tonight if it had not been for the death agony of the Lord Jesus. You owe the very opportunity of hearing the Gospel and the opportunity of accepting it to His dying love. Oh, that you had a conscience which would make you just towards Jesus! Oh, that you felt that you were bound to love Him and live for Him, because of all that He has done for guilty men!
 
-As they have no conscience of His claims upon them, so many have no fears concerning the day of His appearing. Whether you believe it or not, Jesus, as your Judge, is at the door. He said, years ago, "Behold, I am coming quickly." He is still coming and must soon arrive to commence the last dread session of justice. What matters it how many more years may elapse? They will fly like the wind. The day will come when Heaven and earth shall be ablaze. The thick darkness will lower down:  "And, withering from the vault of night, The stars shall pale their feeble light." The hour will come when the earth and sky will rock and reel and pass away, rolled up like a worn-out vesture. Then shall the trumpet ring out exceeding loud and long: "Awake, you dead and come to judgment!" How will you endure that voice which shall disturb the stillness of the sepulcher? "Come to judgment! Come to judgment! Come to judgment!" How it will peal forth! None of you will be able to resist the call. From your beds of dust you will start up amazed to a terrible awakening. From the sea, from the land, from the teeming cemetery, from the lonely grave, men will rise, and all of them stand before Christ!
+As they have no conscience of His claims upon them, so many have no fears concerning the day of His appearing. Whether you believe it or not, Jesus, as your Judge, is at the door. He said, years ago, "Behold, I am coming quickly." He is still coming and must soon arrive to commence the last dread session of justice. What matters it how many more years may elapse? They will fly like the wind. The day will come when Heaven and earth shall be ablaze. The thick darkness will lower down:
 
-In that day you will see nothing but the Great White Throne and Him that sits upon it. You will be unable to close your eyes, or to turn your gaze elsewhere. There will He sit and you will know Him by His scars:  "How resplendent shine the nail-prints! Every eye shall see Him move."
+> And, withering from the vault of night,  
+> The stars shall pale their feeble light.  
+
+The hour will come when the earth and sky will rock and reel and pass away, rolled up like a worn-out vesture. Then shall the trumpet ring out exceeding loud and long: "Awake, you dead and come to judgment!" How will you endure that voice which shall disturb the stillness of the sepulcher? "Come to judgment! Come to judgment! Come to judgment!" How it will peal forth! None of you will be able to resist the call. From your beds of dust you will start up amazed to a terrible awakening. From the sea, from the land, from the teeming cemetery, from the lonely grave, men will rise, and all of them stand before Christ!
+
+In that day you will see nothing but the Great White Throne and Him that sits upon it. You will be unable to close your eyes, or to turn your gaze elsewhere. There will He sit and you will know Him by His scars:
+
+> How resplendent shine the nail-prints!  
+> Every eye shall see Him move.  
 
 Still shall the trumpet thrill out the summons, "Come to judgment! Come to judgment! Come away!" And you must come, whether you will or not. And if you have despised the Lord as Savior, you will tremble before Him as Judge. You will then hear His voice, which in itself is sweeter than the harps of Heaven but to the ungodly it will be more full of thunder than the crash of tempest: "Depart! Depart! Depart!"
 
@@ -127,17 +143,17 @@ One soul would repay the travail in birth of myriads of zealous Christians. Lord
 
 But then, dear Friends, what do we make of Christ ourselves now? Well, that I cannot tell you, except it is in one word. Christ is All. Herod made nothing of Him. We make everything of Him. 
 
-> All my spacious powers can wish,   
-> In You do richly meet;   
-> Nor to my eyes is light so dear,   
-> Nor friendship half so sweet.   
+> All my spacious powers can wish,  
+> In You do richly meet;  
+> Nor to my eyes is light so dear,  
+> Nor friendship half so sweet.  
 
 Could any of you who love my Lord tell me what you think of Him? I am sure that you would break down in the attempt. For my own part, I always fail in the glad endeavor. 
 
-> When my tongue would hope to express   
-> All His love and loveliness,   
-> Then I lisp and falter forth   
-> Broken words not half His worth.   
+> When my tongue would hope to express  
+> All His love and loveliness,  
+> Then I lisp and falter forth  
+> Broken words not half His worth.  
 
 If we could give every drop of our blood for Jesus. If we could be burnt at a slow fire for a century for Him, He deserves all our suffering and all our life. Could our zeal know no respite, a whole eternity of service would not adequately set forth what we think of Him.
 
@@ -147,6 +163,11 @@ Let us set apart a season for adoration and reverent worship. Let us resolve tha
 
 It may be that some Brother here could preach about his Lord and yet he has not opened his mouth from timidity. Come, try, my Friend. Shake off your bashfulness. It may be that some Sister here might teach women, or get together a class of youngsters and glorify Christ by instructing them. I long to undo what Herod did and pay the Well-Beloved a recompense for His shame. Oh, how would I honor Him! But what am I? What can one person do? Come, all of you, my Brethren, and help to cry "Hosanna!"
 
-Alas, what are we all together? The music has no volume in it, compared with what He deserves. Come, all you saints and worship Him! And what are all the saints on earth? Come, you in Heaven, who bear the palm, redeemed, perfected and white-robed as you are, come, worship Him who washed your robes in His own blood! And what are all they? Even the armies of the redeemed suffice not. Come, all holy ones and praise Him:  "Angels, assist our mighty joys! Strike all your harps of gold! But when you raise your highest notes, His love can never be told."
+Alas, what are we all together? The music has no volume in it, compared with what He deserves. Come, all you saints and worship Him! And what are all the saints on earth? Come, you in Heaven, who bear the palm, redeemed, perfected and white-robed as you are, come, worship Him who washed your robes in His own blood! And what are all they? Even the armies of the redeemed suffice not. Come, all holy ones and praise Him:
+
+> Angels, assist our mighty joys!  
+> Strike all your harps of gold!  
+> But when you raise your highest notes,  
+> His love can never be told.  
 
 Therefore do I summon all things that are to praise the Lord, without whom was not anything made. I charge all living things to adore Him who is the resurrection and the life. Let space become one great mouth for song. Let time unceasingly flow with hallelujahs. Let eternity become an orchestra to the praise of Jesus who was mocked of Herod and his men of war. Glory be to His name! Hallelujah, Hallelujah, Amen.

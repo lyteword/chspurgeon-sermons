@@ -77,7 +77,12 @@ Looking unto Jesus you will get correct directions. For, as He sits at the finis
 
 Look to Jesus, for by that look He draws you. The great magnet up yonder is drawing us towards itself. Christ's cords of love give us speed. The more in the power of the Holy Spirit you meditate upon our Lord's passion on the Cross and His session on the Throne, the more will you be drawn towards Him and the faster will you move. "Draw me, we will run after You" is the cry of the Old Testament Church and it is ours also. Lord, we would look that You may draw.
 
-While we are running we look to our Lord as the Finisher of faith and we see Him leaning forward and holding out the crown:  "It is His all animating voice That calls us from on high; It is His own hand presents the prize To our aspiring eye."
+While we are running we look to our Lord as the Finisher of faith and we see Him leaning forward and holding out the crown:
+
+> It is His all animating voice  
+> That calls us from on high;  
+> It is His own hand presents the prize  
+> To our aspiring eye.  
 
 The sight of the crown removes all weight from our crosses. The race ceases to be severe when we see Jesus enthroned. I see Him today at the end of the course holding out the wreath to me and saying, "He that shall endure unto the end, the same shall be saved." Oh that you may each one see Him and feel that "the crown of glory that fades not away" is worthy of a life's running. Thus will Jesus, by holding out the reward, become the Finisher of faith.
 
@@ -135,6 +140,9 @@ We may spend next Sunday in Heaven! Does anybody shrink from such a prospect? No
 
 Formerly when great ships went to the Indies, the passengers would for a while toast the friends they left behind. But when they were in the Indian Ocean, they began to drink the health of friends ahead. Though comparatively young, I have many, many friends who are in the land beyond, to which I am making my way. I salute the glorified. Some of the dearest and best people that ever lived were members of this Church but they are now safely landed on the celestial shore. They are waiting and watching for us. We are coming, Brethren! We will be with you soon.
 
-Best of all, our Lord is there! Once crowned with thorns, His head is now radiant with the diadem of universal dominion. He will come to welcome us on that blessed shore. Hasten, O time! Be like a seraph with six wings and bear us swiftly to that golden strand where we shall see the face of Him we love and shall be:  "Far from this world of grief and sin, With God eternally shut in."
+Best of all, our Lord is there! Once crowned with thorns, His head is now radiant with the diadem of universal dominion. He will come to welcome us on that blessed shore. Hasten, O time! Be like a seraph with six wings and bear us swiftly to that golden strand where we shall see the face of Him we love and shall be:
+
+> Far from this world of grief and sin,  
+> With God eternally shut in.  
 
 Amen. Amen. Amen!

@@ -33,9 +33,7 @@ Learn this lesson before I pass on. If ever you are seeking the conversion of an
 
 There are instances in this place in which indefatigable love has followed up ungodly relatives until they have at last been saved by Sovereign Grace. Persevere with loving entreaties! Till you bury your unsaved ones, do not consider them dead. And do not bury them spiritually till they are dead really. Some are easily baffled. They have written the death warrant of their friend by ceasing to pray for him and yet that death warrant will never be written in the records of Heaven, for their friend will be brought to the Savior's feet.
 
-"Until He finds it." Now nail your colors to the mast. "Until He finds it." Go out, you under-shepherds for Christ. Wear this motto on your right hand. "Until I find it." Live or die, or work or suffer, whether the time is short or long,
-
-or the way is smooth or rough, let each one of you be bound to seek a soul "until He finds it." You will find it then, even as Christ found you. There I leave that first point.
+"Until He finds it." Now nail your colors to the mast. "Until He finds it." Go out, you under-shepherds for Christ. Wear this motto on your right hand. "Until I find it." Live or die, or work or suffer, whether the time is short or long, or the way is smooth or rough, let each one of you be bound to seek a soul "until He finds it." You will find it then, even as Christ found you. There I leave that first point.
 
 And now we come to the second: "and when He has found it." When he has found it, what does he do then? Well, first, he takes fast hold. "He lays it on his shoulders rejoicing." So when he has found it, the first thing is to get a tight grip of it. Look at him; he has got close up to the sheep. The poor thing is spent and yet may have strength enough to get away, therefore the shepherd takes good care that he shall not. He grasps his legs and holds him tight. That is what the Lord Jesus does when at last He gets a man broken down under a sense of sin, spent and worn out as to further resistance of Divine mercy.
 
@@ -47,10 +45,10 @@ Oh, I pray God that you may lie on those broad shoulders if you never have been 
 
 And as He thus carries the weight, observe that the distance is removed. We read in the next verse, "When He comes home," but there is nothing said about the road. For somehow our Master has the knack of being at home at once. The sinner may weary himself by twenty years of sin but in five minutes that may all be gone. It may have taken you fifty years to make yourself such a Hell-deserving sinner as you are, but it will not take Jesus fifty ticks of the clock to wash you and make you whiter than snow and get you back into the great Father's house. Truth to tell, the Shepherd's redeeming work is done already:
 
-> How dreadful was the hour,   
-> When God our wanderings laid, And did at once His vengeance pour   
-> Upon our Shepherd's head! How glorious was the Grace,   
-> When Christ sustained the stroke! His life and blood the Shepherd pays, a ransom for the flock.   
+> How dreadful was the hour,  
+> When God our wanderings laid, And did at once His vengeance pour  
+> Upon our Shepherd's head! How glorious was the Grace,  
+> When Christ sustained the stroke! His life and blood the Shepherd pays, a ransom for the flock.  
 
 By that redeeming process He brought us near to God. There is no weary journey back for shepherd or sheep. He grasps the sheep. He puts it on His shoulders and they are both back at the fold. But the particular point I want you to notice is when the Great Shepherd gets this burden on His back. We read, "When He has found it He lays it upon His shoulders," with great anxiety? Look to see whether it is so. Nothing of the sort. But is it not, "He lays it on His shoulders with great weariness?" No. Look! Look! "He lays it on His shoulders rejoicing, rejoicing."
 
@@ -76,7 +74,7 @@ But perhaps you are very weary, or not well. If I were weary I should not be wea
 
 Note, next, that lost ones are known in Heaven. I give you that thought more from the Greek than from the English hero. "When he comes home, he calls together his friends and neighbors, saying unto them, Rejoice with me. For I have found my sheep, the lost one." That is how it should run. It is as if the friends knew that one had been lost and the loss had been deplored; and the shepherd says, "I have found my sheep, you know which one, the lost one." Up there they know which are Christ's sheep, and which are lost. Heaven is nearer earth than some of us dream. How long does it take to get there?
 
-> One gentle sigh the spirit breaks; we scarce can say, "He's gone," before the ransomed spirit takes its mansion near the Throne.   
+> One gentle sigh the spirit breaks; we scarce can say, "He's gone," before the ransomed spirit takes its mansion near the Throne.  
 
 And there are more communications between earth and Heaven than some folks dream. For here it is clear that when the shepherd came home he said to them, "I have found the sheep," the lost one. So they knew all about it. It is evident, again, that they all knew there that the shepherd had gone after the sheep, for he says, "I have found my sheep which was lost." They all knew that he had gone on search, and therefore they could all understand his joy when he came back with the sheep.
 
@@ -94,6 +92,9 @@ I would say, "Stop, angels. For this man may go back and perish after all, if, a
 
 Now, if they have eternal life, it cannot come to an end. For eternal life is eternal, evidently. And if they have eternal life, the Shepherd and His friends may justifiably sing when one single possessor of that eternal life is brought to life and salvation. In the penitent man a work is done that never can be undone. And he is put where he never can be lost. Yes:
 
-"I to the end shall endure, As sure as the earnest is given; More happy but not more secure. Are the glorified spirits in Heaven."
+> I to the end shall endure,  
+> As sure as the earnest is given;  
+> More happy but not more secure.  
+> Are the glorified spirits in Heaven.  
 
 Sing away, angels! There is something to sing about now! And we will join with you in blessing and praising the unchanging God forever and forever. Amen.

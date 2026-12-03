@@ -7,7 +7,12 @@ Though I take Luke's statement as a text, I shall constantly refer to the versio
 
 This created, no doubt, great loneliness of spirit, and made her wish to hide herself out of sight. In the narrative before us she said not a word until the Savior drew it out of her, for her own lasting good. She acted very practically and promptly but she was a silent seeker; she would have preferred to have remained in obscurity, if so it could have been. Some here may belong to the great company of the timid and trembling ones. If courage before others is needed to secure salvation, matters will go hard with them. They shrink from notice and are ready to die of shame because of their secret grief.
 
-Cowper's hymn describes their inward feelings, when it says of the woman:  "Concealed amid the gathering throng She would have shunned your view, And if her faith was firm and strong, Had strong misgivings too."
+Cowper's hymn describes their inward feelings, when it says of the woman:
+
+> Concealed amid the gathering throng  
+> She would have shunned your view,  
+> And if her faith was firm and strong,  
+> Had strong misgivings too.  
 
 Such plants grow in the shade and shrink from the light of the sun. The nature of their sorrows forces them into solitary self-communion. Oh, that the Lord may heal such at this hour!
 
@@ -89,7 +94,12 @@ When we come to the end of self we come to the beginning of Christ! That last sh
 
 This brings to our notice, in the third place, What this woman did at last. Weaker and weaker had she become and her purse had become lighter and lighter. She hears of Jesus of Nazareth, a man sent of God who is healing sick folk of all sorts. She hears attentively. She puts the stories together that she hears. She believes them. They have the likeness of the Truth of God about them. "Oh," says she, "there is yet another opportunity for me. I will get in the crowd and if I can only touch the bit of blue which he wears as the border of his garment, I shall be made whole."
 
-Splendid faith! It was thought much of in her own day and we may still more highly prize it now that faith has grown so rare. Note well she resolved to trust in Jesus in sheer despair of doing anything else. My dear Friend, I do not know where you are sitting this morning in this great congregation. I almost wish I did, that I might come up to you and say to you personally, "Try Jesus Christ, trust Him and see whether He will not save you. Every other door is evidently shut; why not enter by Christ, the Door? There is no other life buoy. Lay hold on this! Say with our poet:  "I can but perish if I go; I am resolved to try; For if I stay away, I know I must forever die."
+Splendid faith! It was thought much of in her own day and we may still more highly prize it now that faith has grown so rare. Note well she resolved to trust in Jesus in sheer despair of doing anything else. My dear Friend, I do not know where you are sitting this morning in this great congregation. I almost wish I did, that I might come up to you and say to you personally, "Try Jesus Christ, trust Him and see whether He will not save you. Every other door is evidently shut; why not enter by Christ, the Door? There is no other life buoy. Lay hold on this! Say with our poet:
+
+> I can but perish if I go;  
+> I am resolved to try;  
+> For if I stay away, I know  
+> I must forever die.  
 
 Exercise the courage which is born of desperation. May God the Holy Spirit help you now to thrust forth your finger and get into touch with Jesus! Say, "Yes, I freely accept Christ. By God's grace, I will have Him to be my only hope. I will have Him now." Be driven to Jesus by force of circumstances. Since there is no other port, O weather-beaten boat, make for this One! Wanderer, here is a Refuge! Turn in here, for there is no other shelter.
 

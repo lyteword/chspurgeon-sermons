@@ -17,17 +17,13 @@ We perceive that men who talked in this godless fashion were proud. Therefore th
 
 Who talks like this but Pharaoh, the king, the potent one, accustomed to having his own will in everything? Those speak exceeding proud who have no knowledge of the Most High. Measuring themselves by others like themselves, they are not wise. The worm exalts itself above its meaner fellow worms and dreams not of the great Eternal One who fills all things. Pride is very apt to grow great when knowledge is small, and reverence is absent. Proud language usually goes with profane talk and blasphemous ideas. For it comes of the same kindred. "How long shall they utter and speak hard things? And all the workers of iniquity boast themselves?"
 
-If there is no God, or no God to care about, then straightway men delight in uttering things which make the blood of the godly curdle. They render no praise to God, since they seek all glory for themselves. Because of their own conceit, they question His wisdom, cavil at His Word, doubt His justice, impugn the sentences of His bar and speak evil of Him even as they wish. Give a man of proud heart a fluent tongue and opportunity enough to speak of God, and then take
-
-away from him the idea that God hears him, and there is no telling to what lengths of profanity he will hasten. His tongue is set on fire by Hell and it burns with an inconceivable fury.
+If there is no God, or no God to care about, then straightway men delight in uttering things which make the blood of the godly curdle. They render no praise to God, since they seek all glory for themselves. Because of their own conceit, they question His wisdom, cavil at His Word, doubt His justice, impugn the sentences of His bar and speak evil of Him even as they wish. Give a man of proud heart a fluent tongue and opportunity enough to speak of God, and then take away from him the idea that God hears him, and there is no telling to what lengths of profanity he will hasten. His tongue is set on fire by Hell and it burns with an inconceivable fury.
 
 If you have ever been forced to hear or read the expressions of renowned infidels, you can form some idea of how completely Satan works his will with godless men. Take God away and the brakes are taken off, and the train dashes down hill at terrific speed. "Their tongue walks through the earth," says David. No bounds can be set to the evil perambulations of an atheistic tongue. Not even Heaven itself is free from the assaults of its pride: "They set their mouth against the heavens." They slander God, Himself, because they imagine that He does not hear.
 
 Nor is this the end of the mischief. When the fear of God is taken away from men, they frequently proceed to persecute His servants. The Prophet complains, "They break in pieces Your people, O Lord, and afflict Your heritage." As they hate God, so they manifest their hate against His people. If they cannot get at the leader, if they cannot smite the shepherd, they will at least worry the flock. Read the long and cruel story of human malice against the Church of God; it mingles with the record of every nation; it is an awful history, written in tears and gore.
 
-The sacramental host of God's elect has left behind it in its marches a trail of blood and ashes, filling up, in the persons of the persecuted, that which was behind of the sufferings of the Lord. For all that grief was meant for Him if His enemies could but have poured it on His head. At times it has seemed as if God had given up His people and caused the rod of the wicked to rest upon His heritage. No wonder that it was so with them. For thus it pleased Him to deal with his Only Begotten Son. He delivered Him up to the world to do with Him as it wished. The Father did not interpose, though they spat in His face, though they scourged Him, though they blindfolded Him and buffeted Him and made nothing of
-
-Him.
+The sacramental host of God's elect has left behind it in its marches a trail of blood and ashes, filling up, in the persons of the persecuted, that which was behind of the sufferings of the Lord. For all that grief was meant for Him if His enemies could but have poured it on His head. At times it has seemed as if God had given up His people and caused the rod of the wicked to rest upon His heritage. No wonder that it was so with them. For thus it pleased Him to deal with his Only Begotten Son. He delivered Him up to the world to do with Him as it wished. The Father did not interpose, though they spat in His face, though they scourged Him, though they blindfolded Him and buffeted Him and made nothing of Him.
 
 Yes, though they nailed Him to the accursed tree and stood to gloat their cruel eyes upon His agonies, the great God did not interfere to save the Beloved of His soul. A greater force than almighty power held omnipotence itself in check, that it should not lift its finger to rescue the Lord's Anointed. If He was to save others, He could not be saved Himself. Though He cried, "My God, My God, why have You forsaken Me?" yet Jehovah left His own Son to die in the hands of the ungodly. You know the reason why. But, apart from that, it was a strange procedure.
 
@@ -53,13 +49,9 @@ Oh, yes, a God that hears and sees, we must have Him, or else we are orphaned in
 
 Though it is veiled in the language of philosophy, the scientific jargon which makes God into insensible force is covert atheism. I must have a God that hears and sees, and comes into the arena of my daily life and helps me because He loves me, or else I have no God. My God dwells with me and works for me, or else I have no God. Fine words, pretty phrases and magnificent definitions, are so many bags of wind and go for nothing; there cannot be a deaf God, nor a blind God, nor an insensible God. If any of you so believe, go to Bedlam and find there your fit associates. As for us, we know that the God of Abraham, of Isaac, and of Jacob is the living God and His memorial is that He hears prayer. So much for the first point.
 
-But, secondly, the notion that God cannot see and hear is an absurd notion. According
+But, secondly, the notion that God cannot see and hear is an absurd notion. According to our text, it is proved to be unreasonable. "He that planted the ear, shall He not hear?" Think of that argument; here is a creature which has ears and can hear; the God who created that being; can He not hear? Has He given to His creature more than He has Himself? Has He made a creature which excels Himself in essential faculties? Has He bestowed a sense which He Himself never had? How can it be? The God that makes a man with ears to hear, must possess hearing Himself.
 
-to our text, it is proved to be unreasonable. "He that planted the ear, shall He not hear?" Think of that argument; here is a creature which has ears and can hear; the God who created that being; can He not hear? Has He given to His creature more than He has Himself? Has He made a creature which excels Himself in essential faculties? Has He bestowed a sense which He Himself never had? How can it be? The God that makes a man with ears to hear, must possess hearing Himself.
-
-The very idea of hearing seems to me to necessitate that He who conceived the idea was Himself able to hear. He could not have borrowed the idea, for there was no other being but Himself in the beginning; from where did He get the thought but from His own being? That the mind of man should be reached by the gate of the ear, by an impression upon
-
-an auditory nerve, is a wonderful conception. If you do not think so, because you are so used to it, I would like you to tell me whether you could invent a sixth sense. You have hearing, smelling, taste, feeling, seeing. Will you invent another? You have not the power to invent another sense. And the idea of any sense which now exists must have been equally a feat of boundless wisdom, impossible to a being who could not hear and see.
+The very idea of hearing seems to me to necessitate that He who conceived the idea was Himself able to hear. He could not have borrowed the idea, for there was no other being but Himself in the beginning; from where did He get the thought but from His own being? That the mind of man should be reached by the gate of the ear, by an impression upon an auditory nerve, is a wonderful conception. If you do not think so, because you are so used to it, I would like you to tell me whether you could invent a sixth sense. You have hearing, smelling, taste, feeling, seeing. Will you invent another? You have not the power to invent another sense. And the idea of any sense which now exists must have been equally a feat of boundless wisdom, impossible to a being who could not hear and see.
 
 He that invented the idea, also planned the way by which hearing would become possible. What an intellect was that which forged the link between matter and mind, so that the movements of particles of air and the impression made by these upon the drum of the ear should turn into impressions upon mind and heart! God must have every power in perfection, or He could not have contrived and constructed such an admirable instrument as the ear.
 
@@ -87,9 +79,7 @@ I have been inclined to cry out myself, as the Psalmist did, "Why withdraw You Y
 
 In the cloudy and dark day look for the Light. He does see; He does hear; He must work for truth and righteousness. Shall He that made the ear not hear? Shall He that formed the eye not see? Be not guilty of so absurd a thought as to fancy that these evil days are not watched over by the Lord.
 
-But now, thirdly and briefly, that God hears His own must be especially certain, from the
-
-very argument of the text. "Why?" you say. Why, because they have new and spiritual ears and they have God-given spiritual eyes. And He that planted the spiritual ear, shall He not hear? And He that formed the spiritual eye, shall He not see? It has come to pass, my Brethren, that now when God speaks by His Spirit we hear Him, blessed be His name! Time was when His threats spoke to us as with noise of thunder. But we would not hear them.
+But now, thirdly and briefly, that God hears His own must be especially certain, from the very argument of the text. "Why?" you say. Why, because they have new and spiritual ears and they have God-given spiritual eyes. And He that planted the spiritual ear, shall He not hear? And He that formed the spiritual eye, shall He not see? It has come to pass, my Brethren, that now when God speaks by His Spirit we hear Him, blessed be His name! Time was when His threats spoke to us as with noise of thunder. But we would not hear them.
 
 Now we are humbled in the dust by His anger. He has given us ears which are joined to hearts of flesh. When He speaks by way of invitation, and says, "Seek you My face," we answer, "Your face, Lord, will I seek." Do you imagine that if God has given us the Divine Grace to hear His voice, He will not hear us when we lift up our voices to Him? Rather let us each one say, "I will hear what God the Lord will speak. For He will speak peace unto His people and to His saints."
 
@@ -121,19 +111,13 @@ Sometimes the angels come to our letter-boxes and cannot put in the answers beca
 
 Brothers and Sisters, we are at this time greatly concerned about the Master's kingdom. Some of us have no other trouble comparable to our anxiety about the cause of God and His Truth. We mourn as we see the evil leaven leavening the whole lump. Do you not think that the great Head of the Church is as much concerned about it as we are? It is His own kingdom. It is, therefore, more upon His mind than it can be upon ours. It is God's own Truth which is denied; it is His own Son that is dishonored.
 
-The glorious doctrine of the atonement, when we hear it scoffed at, we burn with indignation and our heart breaks with grief. Does not the Lord's heart also burn with indignation when the precious blood is trampled on? Is He indifferent to all this apostasy and heresy? Depend upon it, He is not. For "He that planted the ear, shall He not hear?" And He that has sworn to glorify His Son, will He forever stand still when that Son is dishonored, even in His own
+The glorious doctrine of the atonement, when we hear it scoffed at, we burn with indignation and our heart breaks with grief. Does not the Lord's heart also burn with indignation when the precious blood is trampled on? Is He indifferent to all this apostasy and heresy? Depend upon it, He is not. For "He that planted the ear, shall He not hear?" And He that has sworn to glorify His Son, will He forever stand still when that Son is dishonored, even in His own Church?
 
-Church?
-
-I have done when I say just this one thing more: a belief that God hears and sees has a very
-
-beneficial tendency upon those who firmly hold it. It works good in a thousand ways. Time would fail me to recount a tithe of them. It may suffice to take a thought or two, and turn the matter over in our minds. If we feel that God sees and hears, what an incentive it is to do right and to be valiant for His Truth! Soldiers will play the man in the presence of their prince. If our Lord looks on, what will we not do and dare?
+I have done when I say just this one thing more: a belief that God hears and sees has a very beneficial tendency upon those who firmly hold it. It works good in a thousand ways. Time would fail me to recount a tithe of them. It may suffice to take a thought or two, and turn the matter over in our minds. If we feel that God sees and hears, what an incentive it is to do right and to be valiant for His Truth! Soldiers will play the man in the presence of their prince. If our Lord looks on, what will we not do and dare?
 
 The same sense of His Presence will act as a check to any and every deed of sin. We cannot indulge the thought of evil when the Lord Himself hears that thought. Does the Lord look on and shall I sin in His Divine Presence? Shall I grieve Jesus when the Beloved of my soul is Himself close to me and watches, with regretful eye, each sinful movement? The solemn conviction that God hears is a check to evil and a stimulus for good.
 
-It acts grandly as a preservative against the desire of applause and the fear of man. He who knows assuredly that God hears him will speak the truth though all the world should listen, or though no one but God should hear him. It was a beautiful word which was spoken by a soldier to an open-air preacher not long ago. A friend who was preaching in the street had gathered a considerable audience. But as a troop of soldiers went by, with colors and martial music, the people were dispersed and the preacher was
-
-left almost alone. A soldier, who for some reason was marching outside the ranks, called to him, "Go on, Sir; God loves to hear you praising His Son Jesus."
+It acts grandly as a preservative against the desire of applause and the fear of man. He who knows assuredly that God hears him will speak the truth though all the world should listen, or though no one but God should hear him. It was a beautiful word which was spoken by a soldier to an open-air preacher not long ago. A friend who was preaching in the street had gathered a considerable audience. But as a troop of soldiers went by, with colors and martial music, the people were dispersed and the preacher was left almost alone. A soldier, who for some reason was marching outside the ranks, called to him, "Go on, Sir; God loves to hear you praising His Son Jesus."
 
 True, most true. God delights in the glories of Christ. What a grand audience you have if the Lord hearkens and hears you praising His Son! Do the despisers grind their teeth when they hear Jesus preached? Never mind. Let them wear out their hearts in wrath. They cannot rob Jesus of a beam of brightness. Keep on praising your Lord and Savior. For if men who have ears to hear will not hear, yet be sure your heavenly Father will not fail to listen.
 
@@ -141,20 +125,16 @@ We do not want applause from men, since God hears us. If the Queen were present 
 
 If God sees me, it is a small matter who may, or who may not see, and approve. We need to grow thus healthily independent of human judgment; for he who fawns for smiles, or trembles at frowns, will never lead a noble life for long. The assurance that God sees and hears, is a wonderful care-killer. Why should I be anxious? My heavenly Father knows that I have need of these things. What if I am in trouble? This, my Father knows. Brethren, if the Lord knows our soul is in adversity, and if his eye is ever upon us, are we not safe? Know that you serve One whose eyes are upon the righteous and whose ears are open to their cry and you will live above care.
 
-And, oh, how this will tend to promote your fellowship with God! When your heart sings, "He leads me. He hears me. He knows the way that I take," then are you filled with a sense of fellowship with the Eternal God. How we love Him who hears us always! Since He is always seeing us, we learn to see Him. "You God see me," is a word which brightens up
-
-our sad hearts till we also see God. We pass through the trouble, and toil, and temptation, and turmoil of this mortal life with serene spirit, since it is written, "Jehovah-Shammah, the Lord is there."
+And, oh, how this will tend to promote your fellowship with God! When your heart sings, "He leads me. He hears me. He knows the way that I take," then are you filled with a sense of fellowship with the Eternal God. How we love Him who hears us always! Since He is always seeing us, we learn to see Him. "You God see me," is a word which brightens up our sad hearts till we also see God. We pass through the trouble, and toil, and temptation, and turmoil of this mortal life with serene spirit, since it is written, "Jehovah-Shammah, the Lord is there."
 
 Suffering is no mean thing, if we suffer in full submission to the will of Him that hears and sees us. If He is but with us, all question is ended. We cheerfully say, "It is the Lord; let Him do what seems Him good." As long as his father was captain of the ship, his little son never knew a fear. For he was sure his father could steer the vessel safely to the haven.
 
 Be of good cheer; our Father who sees and hears us, is in the midst of His people; and not so much as one of them shall perish. If the Lord were away, or asleep, or deaf, we might be in a trembling mood. But while His ears and eyes are open to us, we cannot tolerate mistrust. By a little altering of the quaint poet's lines, we may say:
 
-"Though winds and waves assault my keel,
+> Though winds and waves assault my keel,  
+> He does preserve it. He does steer,  
+> Even when the boat seems most to reel.  
+> Storms are the triumph of His art,  
+> He cannot hide His eyes, much less His heart.  
 
-He does preserve it. He does steer,
-
-Even when the boat seems most to reel.
-
-Storms are the triumph of His art,
-
-He cannot hide His eyes, much less His heart." Go, speak with the wise Planter of the ear. For He will surely hear!
+Go, speak with the wise Planter of the ear. For He will surely hear!

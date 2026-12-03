@@ -29,25 +29,42 @@ O Sirs, this is no saving ordinance; it was never meant to be. Its intent relate
 
 And that is not worked by the corporeal act of swallowing bread and wine. You must be born again. And that is not effected by material substances, however consecrated; it is the work of the Holy Spirit. Until you have believed in Jesus and so know Him and know His power within you and have come to personal dealings with Him, instead of getting a blessing from the ordinance; you would eat and drink condemnation to yourselves, not discerning the Lord's body. You are not capable of discerning that body if you have no faith. Let every man examine himself as to his knowledge of our Lord and so let him eat of this bread and drink of this cup. If you do not know Him you cannot remember Him and therefore hands off from the tokens of remembrance.
 
-One word: one solemn word here, which I would speak with my whole soul. Remember, if you do not know Him; the day will come in which He will say to you, "I never knew you." If there is no personal intimacy between you and Christ, He will disown you in the day when He comes in the glory of His Father and all His holy angels with Him. It will be idle to say, "Lord, we have eaten and drunk in Your presence and You have taught in our streets." If you do not know Him, He does not know you and there will be simply this reply to all your claim derived from external religion:  "Depart from Me, you cursed, I never knew you."
+One word: one solemn word here, which I would speak with my whole soul. Remember, if you do not know Him; the day will come in which He will say to you, "I never knew you." If there is no personal intimacy between you and Christ, He will disown you in the day when He comes in the glory of His Father and all His holy angels with Him. It will be idle to say, "Lord, we have eaten and drunk in Your presence and You have taught in our streets." If you do not know Him, He does not know you and there will be simply this reply to all your claim derived from external religion: "Depart from Me, you cursed, I never knew you."
 
 But, dearly Beloved, if you do know the Lord, and I trust that many here do, indeed, know Him; then it is certain that He has manifested Himself to you. Wondrous love! Lord, how is it that You will manifest Yourself to us? You have looked to Him. You have trusted in Him. You have lived upon Him. And all this because He has remembered you in your low estate. You remember Him with joy at this moment because of your past experience of Him. He is so dear to you that you must remember Him. You could not live without Him. He is all your salvation and all your desire. Well, then, it is for you to come to this festival and do this in remembrance of Him.
 
-My first point shall be that The main object of the Lord's supper is evidently that we should remember Christ by it. Notice this particularly. It is not that you should call to mind a doctrine,  though I would not have you ignorant or unmindful of any Truth of God which the Spirit of God has revealed. Neither is it that you should be mindful of a precept, though, Beloved, I would have you be careful that in all things you do your
-
-Savior's will. But the essence of your business at His table is, "This do in remembrance of Me," that is, of Himself; of His own blessed Person.
+My first point shall be that the main object of the Lord's supper is evidently that we should remember Christ by it. Notice this particularly. It is not that you should call to mind a doctrine, though I would not have you ignorant or unmindful of any Truth of God which the Spirit of God has revealed. Neither is it that you should be mindful of a precept, though, Beloved, I would have you be careful that in all things you do your Savior's will. But the essence of your business at His table is, "This do in remembrance of Me," that is, of Himself; of His own blessed Person.
 
 Think not of Him as an abstraction! Dream not of Him as a mere idea! Do not merely contemplate Him as an historical Personage who was once before men and has now passed from off the canvas of history, as Confucius, Zoroaster, or the like. No. He ever lives and abides an actual, ever energetic force and power among men of every age. Jesus is of that Divine Nature which dwells perpetually in the present tense; the same yesterday, today and forever.
 
 Beloved, as you live by Him, you must learn to live in Him and with Him, so as to know Him as a Friend with whom you are really familiar. The Christ of our dreams is but a dream. We need a real, living, personal Christ and it is Jesus Christ Himself that we have to remember tonight at this table.
 
-And if we do this, we shall remember Him, first, with gratitude as our Savior. If I have anything of hope, I owe it all to You, incarnate God, Son of the Highest and Son of Mary, too. Your love, Your life, Your death, Your resurrection, Your power at the right hand of God, these must be the pillars of my hope, if hope I have at all:  "All our immortal hopes are laid In You, our Surety and our Head; Your Cross, Your cradle and Your Throne, Are big with glories yet unknown." He has saved us, Brethren, and loved us and blessed us with everlasting consolation within Himself. Oh, let us think of Him! The streams of which you drink are sweet. But think of the fountainhead. Your healing is a thing to sing of forever. Remember that you are healed by His stripes and think of those cruel scourges, those five wounds, that body covered with a bloody sweat, that dear, thorn-encircled brow, those eyes all dimmed with blood. Remember Jesus Himself, I pray you, and think neither of pardon, nor of justification, nor of sanctification apart from Him.
+And if we do this, we shall remember Him, first, with gratitude as our Savior. If I have anything of hope, I owe it all to You, incarnate God, Son of the Highest and Son of Mary, too. Your love, Your life, Your death, Your resurrection, Your power at the right hand of God, these must be the pillars of my hope, if hope I have at all:
 
-The streams of love I trace up to the fountain in the heart of Christ and remember Him tonight with deepest gratitude. Follow me, my Beloved, in this meditation; yes, go before me and get nearer to the heart of your Redeemer. You must remember Him, next, with profound reverence as your living example; your living and reigning Lord. Know you not that as many of you as have been washed in His blood are henceforth God's servants, even as He was? You are not to do your own will but His will who has redeemed you. His example is to you the embodiment of the Lord's will. Do we not sweetly sing:  "My dear Redeemer and my Lord, I read my duty in Your Word; But in Your life the Law appears Drawn out in living characters?" It is yours, then, to remember the Lord Jesus that you may follow Him. In sickness, remember Him in His patience. When you are persecuted, remember Him in His gentleness. In holy service, remember Him with His burning zeal. In your times of solitude, remember Him and His midnight prayers. And when you are in public and have to bear witness, remember Him and His lion-like declarations of the Gospel. Remember Him so that He becomes your pattern and you are the reproduction of Himself and so the best memorial of Him.
+> All our immortal hopes are laid  
+> In You, our Surety and our Head;  
+> Your Cross, Your cradle and Your Throne,  
+> Are big with glories yet unknown.  
+
+He has saved us, Brethren, and loved us and blessed us with everlasting consolation within Himself. Oh, let us think of Him! The streams of which you drink are sweet. But think of the fountainhead. Your healing is a thing to sing of forever. Remember that you are healed by His stripes and think of those cruel scourges, those five wounds, that body covered with a bloody sweat, that dear, thorn-encircled brow, those eyes all dimmed with blood. Remember Jesus Himself, I pray you, and think neither of pardon, nor of justification, nor of sanctification apart from Him.
+
+The streams of love I trace up to the fountain in the heart of Christ and remember Him tonight with deepest gratitude. Follow me, my Beloved, in this meditation; yes, go before me and get nearer to the heart of your Redeemer. You must remember Him, next, with profound reverence as your living example; your living and reigning Lord. Know you not that as many of you as have been washed in His blood are henceforth God's servants, even as He was? You are not to do your own will but His will who has redeemed you. His example is to you the embodiment of the Lord's will. Do we not sweetly sing:
+
+> My dear Redeemer and my Lord,  
+> I read my duty in Your Word;  
+> But in Your life the Law appears  
+> Drawn out in living characters?  
+
+It is yours, then, to remember the Lord Jesus that you may follow Him. In sickness, remember Him in His patience. When you are persecuted, remember Him in His gentleness. In holy service, remember Him with His burning zeal. In your times of solitude, remember Him and His midnight prayers. And when you are in public and have to bear witness, remember Him and His lion-like declarations of the Gospel. Remember Him so that He becomes your pattern and you are the reproduction of Himself and so the best memorial of Him.
 
 Thus enabled by the Holy Spirit to remember your Lord with gratitude as your Savior, with reverence as your Lord, you will remember Him with confidence as your strength. He has not left you in this world to serve Him at your own charges and to bear His Cross alone. Remember Him, for He remembers you so as to be ever with you. "Lo, I am with you always," says He, "even unto the end of the world." Will you let Him be near you unnoticed and unremembered? Never say, "I am lonely." You are not alone if you remember Jesus. O widow and fatherless one, say not, "I am comfortless." He has said, "I will not leave you comfortless: I will come to you."
 
-Remember Him without ceasing. When you are strong, remember Him. For your strength comes from Him. When you are weak, remember him. For He can give you the help you need. Oh, that in all times and places Christ were All in All to us!  "Remember You! Your death, Your shame Our hearts 'sad load to bear! O memory, leave no other name But His recorded there!"
+Remember Him without ceasing. When you are strong, remember Him. For your strength comes from Him. When you are weak, remember him. For He can give you the help you need. Oh, that in all times and places Christ were All in All to us!
+
+> Remember You! Your death, Your shame  
+> Our hearts' sad load to bear!  
+> O memory, leave no other name  
+> But His recorded there!  
 
 I would have the image of my Lord printed on the palms of my hands, that I might do nothing without Him. And I would have it painted on my eyes, that I might see nothing except through Him. It were better still to have it stamped upon my heart, that my very life might not beat except to the music of His name.
 
@@ -59,11 +76,18 @@ Remember Him, once again, as soon to come. Perhaps while yet these lips are feeb
 
 He said long ago, "Behold, I come quickly." He has been coming in haste ever since and He must be drawing very near. Now this is what we are always to remember, for His coming will be the manifestation of His people as well as of Himself. His coming will witness the reward of His saints as well as His own reward. Then shall He shine forth. And with Him, "the righteous shall shine forth as the sun in the kingdom of their Father."
 
-Alas, we too much forget Him in all these aspects! I fear that we more easily forget than remember. And yet the remembrance of One so dear should be natural to us. Did you suspect, when you were first converted, that you could ever forget Him? "Oh, no," you said,  "Let the babe forget its mother, Let the bridegroom slight his bride; True to You, I'll love no other, Clinging closely to Your side." So we said but not so have we done. How often we act as if we had not the living Christ to run to! We fret as if Jesus were still lying in the sepulcher. We act as if we were going to live here forever and did not expect our Lord to come and take us away to be with Him. We act as if we had no Master but our own wanton will. We act despairingly as if we had no Shepherd to take care of us and no Savior who had redeemed us with His precious blood. Come, Brethren, this will never do. It is dishonorable to our Lord and disgraceful to ourselves. You see the reason why the supper should have been instituted; our treacherous memories require it.
+Alas, we too much forget Him in all these aspects! I fear that we more easily forget than remember. And yet the remembrance of One so dear should be natural to us. Did you suspect, when you were first converted, that you could ever forget Him? "Oh, no," you said,
+
+> Let the babe forget its mother,  
+> Let the bridegroom slight his bride;  
+> True to You, I'll love no other,  
+> Clinging closely to Your side.  
+
+So we said but not so have we done. How often we act as if we had not the living Christ to run to! We fret as if Jesus were still lying in the sepulcher. We act as if we were going to live here forever and did not expect our Lord to come and take us away to be with Him. We act as if we had no Master but our own wanton will. We act despairingly as if we had no Shepherd to take care of us and no Savior who had redeemed us with His precious blood. Come, Brethren, this will never do. It is dishonorable to our Lord and disgraceful to ourselves. You see the reason why the supper should have been instituted; our treacherous memories require it.
 
 Let us gather to it as to a most needful, though right royal feast. For we have need to be reminded of our own dear Lord, who sweetly says to us, "This do in remembrance of Me."
 
-And now I take a second point. I want to show you all that The mode which our Lord has ordained of helping our memories is in itself exceedingly striking. It could not be more so. If I stood opposite to an altar garnished with paper roses and other childish things, and if I were to try and perform before you all some of these cute little functions which are considered sacred by the followers of Rome. I should need a long time to explain it all to you.
+And now I take a second point. I want to show you all that the mode which our Lord has ordained of helping our memories is in itself exceedingly striking. It could not be more so. If I stood opposite to an altar garnished with paper roses and other childish things, and if I were to try and perform before you all some of these cute little functions which are considered sacred by the followers of Rome. I should need a long time to explain it all to you.
 
 And when I had done my best, you would not be able to make heads or tails of it. I have stood and watched the Catholic priest at the altar with the earnest desire to see if there was anything to be learned and I could not learn anything. I could not make out what the ornamental person was at. I think I have read as much as most people about such things. But it does seem to me that if the behavior of the priest at the mass is a symbol, it is a very dark one, if it is intended to teach the people; they need to know a great deal before they can learn anything from it.
 
@@ -101,15 +125,18 @@ May your soul sing, "Although my house be not so with God. Yet He has made with 
 
 But there is yet one more thing. It is this. You are taught by this institution that the very best way in which you can remember Christ is by receiving Him. Oh, the sweetness of that Truth, if you will remember it when you come to this table! You are not asked to bring bread with you. It is here. You are not asked to bring a cup with you. It is here already provided. What have you to do? Nothing but to eat and to drink. You have to be receivers and nothing more.
 
-Well, now, whenever you want to remember your Lord and Master, you need not say, "I must do something for Him." No, no! Let Him do something for you. "Take the cup of salvation and call upon the name of the Lord":  "The best return for one like me, So wretched and so poor, Is from His gifts to draw a plea, And ask Him still for more."
+Well, now, whenever you want to remember your Lord and Master, you need not say, "I must do something for Him." No, no! Let Him do something for you. "Take the cup of salvation and call upon the name of the Lord":
+
+> The best return for one like me,  
+> So wretched and so poor,  
+> Is from His gifts to draw a plea,  
+> And ask Him still for more.  
 
 Lord, I cannot love You as I would love You but I can accept Your love. Let Your love drop into my heart just now. Lord, I cannot serve You as I would but I adore You because You do become my Servant and wash my feet as You did your disciples. Lord, I cannot bring You coals of fire out of my chilly heart. But here is my heart, come and cast the coals of fire of Your own Divine love into it!
 
-my Brethren, come and receive! Come and Receive! I think this is a very sweet intimation to those of you who feel as if you had nothing to come with. You do not need to come with anything except your hunger and thirst. A man that is invited to a meal need not say, "Oh but I have no bread." You are asked to a royal feast and you need not bring bread with you. He that invites you to His table will provide you with all you want. And when you desire to remember Him, your surest and best plan is to enjoy the good things which He sets before you. I have thus shown how suitable the ordinance is to help our memories.
+My Brethren, come and receive! Come and receive! I think this is a very sweet intimation to those of you who feel as if you had nothing to come with. You do not need to come with anything except your hunger and thirst. A man that is invited to a meal need not say, "Oh but I have no bread." You are asked to a royal feast and you need not bring bread with you. He that invites you to His table will provide you with all you want. And when you desire to remember Him, your surest and best plan is to enjoy the good things which He sets before you. I have thus shown how suitable the ordinance is to help our memories.
 
-Now, lastly, The object for which we are to come namely to remember Christ is one
-
-Which is in itself most inviting. Let me show you what I mean. There is one here who cries, "I have forgotten my Savior. I did love Him. I hope my love has not quite gone but I seem to be very cold. Alas, I have forgotten my Lord."
+Now, lastly, the object for which we are to come, namely, to remember Christ, is one which is in itself most inviting. Let me show you what I mean. There is one here who cries, "I have forgotten my Savior. I did love Him. I hope my love has not quite gone but I seem to be very cold. Alas, I have forgotten my Lord."
 
 Where should you go to have that love revived and refreshed? Should you not come where you will be helped to remember Him? He says, "This do in remembrance of Me." You say that you have forgotten your Lord. Come and remember Him again. Do not stay away but come with all the more eagerness. Remember Him as you did at first, when you came laden with guilt and full of fears, and when you just cast yourself upon your Lord and found peace. Come and rest in Him again.
 
@@ -117,11 +144,16 @@ Dear Brothers and Sisters, you that are afraid that your first profession was a 
 
 "Oh but I feel so weak." Yes but when a little child is very weak, there is still one thing which it can surely do; it can remember its mother. Memory is often quickened by our need; it is well when our sense of weakness makes us remember where our great strength lies. Remember, then, the Lord who is your strength and your song, for He also has become your salvation. Now, you poor little weak ones, where are you tonight? How gladly would I help you. But what better help can you desire than that which your Lord sets before you in these dear memorials of His death!
 
-1 know that some of you have been cruelly pushed about of late. The strong ones have said sharp things to you. Your Lord invites you to a cheering exercise which shall help you to forget the poor behavior of the proud. Poor, timid, trembling, half-believing, half-doubting One, and yet truly the Lord's, come to the table, come to remember your loving Redeemer! It is painful to remember yourself but it will be sweet to remember Him. "Oh," you say, "I cannot forget Him." I am glad you cannot. Still, come here and indulge your memory tonight and say. 
+I know that some of you have been cruelly pushed about of late. The strong ones have said sharp things to you. Your Lord invites you to a cheering exercise which shall help you to forget the poor behavior of the proud. Poor, timid, trembling, half-believing, half-doubting One, and yet truly the Lord's, come to the table, come to remember your loving Redeemer! It is painful to remember yourself but it will be sweet to remember Him. "Oh," you say, "I cannot forget Him." I am glad you cannot. Still, come here and indulge your memory tonight and say:
 
-> Gethsemane, can I forget, Or there Your conflict see, Your agony and bloody sweat, And not remember You? When to the Cross I turn my eyes, And rest on Calvary,   
-> Lamb of God, my Sacrifice,   
-> I must remember You.   
+> Gethsemane, can I forget,  
+> Or there Your conflict see,  
+> Your agony and bloody sweat,  
+> And not remember You?  
+> When to the Cross I turn my eyes,  
+> And rest on Calvary,  
+> Lamb of God, my Sacrifice,  
+> I must remember You.  
 
 There is one more thing I am going to say and I feel half ashamed to say it. Some professedly Christian people urge that they cannot come to the table because there are certain persons there who, in their judgment, should not be allowed to come. Is the Lord's Table to be a judgment seat, where we are to revise the verdict of the Church? "I cannot," said one to me, "join a Church, because I cannot find one that is perfect." No, I said and if you do not join a Church till you do find a perfect one, you must wait till you get to Heaven. And, besides, my dear Friend, if you ever find a perfect Church they will not take you in. For I am sure they would not be perfect any longer if they did. One sickly sheep would then have passed into the fold. So it is idle for you to be looking out for perfection.
 

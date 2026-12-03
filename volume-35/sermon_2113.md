@@ -18,27 +18,19 @@ May the Holy Spirit graciously aid us in our meditations while we first notice t
 
 First, this describes Joseph's character. He flourished near to God. He was an offshoot of the old tree and he was rooted deep by a well which always watered him. From his childhood until he died, the main point in Joseph's character was that he was in clear and constant fellowship with God, and therefore God blessed him greatly. He lived to God and was God's servant. He lived with God and was God's child. He looked up to Heaven for daily teaching and comfort. And God was with him so as not only to bless him but to bless others for his sake, as, for instance, the house of Potiphar, first, and afterwards Pharaoh, and all the land of Egypt, and all the famishing nations.
 
-In this respect his branches ran over the wall in scattering blessings far and wide, and all this was the result of living in constant communion with God. My dear Hearer, you profess to be a Christian, but have you really had dealings with God? I know you have been baptized and you come to the communion table. But have you pressed beyond the signs
-
-to the Lord Himself? Is there a root in your religion, and has that root struck deep into spiritual Truth? And have you received the life and power which come from the spiritual Fountain? Can you say with David, "My soul, wait you only upon God. For my expectation is from Him"?
+In this respect his branches ran over the wall in scattering blessings far and wide, and all this was the result of living in constant communion with God. My dear Hearer, you profess to be a Christian, but have you really had dealings with God? I know you have been baptized and you come to the communion table. But have you pressed beyond the signs to the Lord Himself? Is there a root in your religion, and has that root struck deep into spiritual Truth? And have you received the life and power which come from the spiritual Fountain? Can you say with David, "My soul, wait you only upon God. For my expectation is from Him"?
 
 The first blessing in the Book of Psalms is that the godly man should be, "like a tree planted by the rivers of water that brings forth his fruit in his season; his leaf also shall not wither. And whatever he does shall prosper." The great matter is being rooted by the Well, the drawing of supplies from the eternal storehouse of Christ Jesus the Lord, in whom it pleased the Father that all fullness should dwell.
 
 How can we fail to be fruitful if we draw our life and all its vigor from the Lord Jesus?
 
-Because Joseph lived near to God, he received and retained gracious principles. There is a great difference between religious principle and religious passion. Many persons are religious by starts and fits, according to their company, their feelings, or their whims. According to the influences under which they come, certain people become good, bad, or indifferent. But when a man lives in the Presence of the Lord, he has fixed principles which rule his heart and guide his life. He fears God, not because others fear Him, but because God is "to be had in reverence of all them that are about
+Because Joseph lived near to God, he received and retained gracious principles. There is a great difference between religious principle and religious passion. Many persons are religious by starts and fits, according to their company, their feelings, or their whims. According to the influences under which they come, certain people become good, bad, or indifferent. But when a man lives in the Presence of the Lord, he has fixed principles which rule his heart and guide his life. He fears God, not because others fear Him, but because God is "to be had in reverence of all them that are about Him."
 
-Him."
-
-He believes the revealed Truths of God, not because others believe them, but because he is sure that the Lord has spoken them, and therefore he knows them to be true. If anybody denies the faith, he stands up to it, for it is precious to his heart. His moral conduct and his spiritual life are upright, true, sincere and reverent, not because of the prejudices of education, or the force of example, but because the Lord has placed within him a new heart and a right spirit. He does not resort to another man's religious cistern. For there is within him "a well of water springing up into everlasting
-
-life."
+He believes the revealed Truths of God, not because others believe them, but because he is sure that the Lord has spoken them, and therefore he knows them to be true. If anybody denies the faith, he stands up to it, for it is precious to his heart. His moral conduct and his spiritual life are upright, true, sincere and reverent, not because of the prejudices of education, or the force of example, but because the Lord has placed within him a new heart and a right spirit. He does not resort to another man's religious cistern. For there is within him "a well of water springing up into everlasting life."
 
 He discerns between the Truth of God and error. For he has learned the Gospel for himself by the teaching of the Holy Spirit. He follows after holiness because he walks with the God of Holiness and the Law of the Lord is written upon the tablets of his heart. The Gospel of the Lord Jesus he receives by the witness of the Spirit. It is true to him, whether others receive it or reject it; he could part with anything and everything sooner than quit his hold upon the everlasting Truth of God. This it is to be a tree by a well, to have a religion based upon principles, to live by vital contact with the Lord.
 
-Many nowadays belong to this denomination or to that by pure accident of birth or position. They have never weighed their opinions in the balances of Scripture. Indeed, many have no idea what their principles are. We have Protestants nowadays who never protest against anything and Nonconformists who conform to everything which is in fashion. All this is bad. Ignorance in reference to Divine Truth is a very fruitful evil. We need an instructed people, if we are to have a fruitful people. Unless we get hold
-
-upon the Truth of God by the right hand of clear apprehension and hold it as our heart's treasure, we shall neither know the joy of it in days of calm, nor be held by it in nights of storm.
+Many nowadays belong to this denomination or to that by pure accident of birth or position. They have never weighed their opinions in the balances of Scripture. Indeed, many have no idea what their principles are. We have Protestants nowadays who never protest against anything and Nonconformists who conform to everything which is in fashion. All this is bad. Ignorance in reference to Divine Truth is a very fruitful evil. We need an instructed people, if we are to have a fruitful people. Unless we get hold upon the Truth of God by the right hand of clear apprehension and hold it as our heart's treasure, we shall neither know the joy of it in days of calm, nor be held by it in nights of storm.
 
 From where came martyrs in times of persecution, but from those who were in living union with God? From where shall come bold confessors in these apostatizing days, if not from among persons of like character? Unless we get men and women into the Church who, like Joseph, take root in the deep Truth of God's Word, we shall never see the Church in full health and glory.
 
@@ -46,11 +38,9 @@ Joseph showed his character throughout the whole of his life. As a child, his fa
 
 Joseph had dreams at night from God, because in the day he thought of God. No doubt they were supernatural and prophetic dreams. But I now speak after the manner of men; a dream is often the reflection of the wakeful thought. Joseph, as a youth, dwelt very near to God, and therefore he was forced to enter his protest against the evil conduct of his brothers. "Joseph brought unto his father their evil report." Soon he became a marked young man; his brothers felt he was not one of themselves and they hated him, called him a dreamer, and took the first occasion to get rid of him.
 
-Jacob's household was in a very sad condition; even the grossest vice was found among his sons. And young Joseph was a speckled bird among them. By their malice he was sold for a slave into Egypt. But no sooner is he there, than we
+Jacob's household was in a very sad condition; even the grossest vice was found among his sons. And young Joseph was a speckled bird among them. By their malice he was sold for a slave into Egypt. But no sooner is he there, than we read, "And the Lord was with Joseph." Potiphar bought him but the Lord made all that he did to prosper. It is difficult for a slave to become the steward of a great man. But Joseph did so. His master took no account of anything; he left it all absolutely in Joseph's hands and God blessed the house for Joseph's sake.
 
-read, "And the Lord was with Joseph." Potiphar bought him but the Lord made all that he did to prosper. It is difficult for a slave to become the steward of a great man. But Joseph did so. His master took no account of anything; he left it all absolutely in Joseph's hands and God blessed the house for Joseph's sake.
-
-And then there came in his way that great temptation. And you remember his gracious answer, "How can I do this great wickedness and sin against God?" God was evidently with him, keeping him in the way of innocence; he could not grieve his God, for his God was his delight. By false accusation he was cast into prison. But we read that "the Lord was with Joseph and showed him mercy and gave him favor in the sight of the keeper of the prison." Soon he became the un-der-jailer and was helpful to the prisoners. His branches were always running over the wall in the form of usefulness to others.
+And then there came in his way that great temptation. And you remember his gracious answer, "How can I do this great wickedness and sin against God?" God was evidently with him, keeping him in the way of innocence; he could not grieve his God, for his God was his delight. By false accusation he was cast into prison. But we read that "the Lord was with Joseph and showed him mercy and gave him favor in the sight of the keeper of the prison." Soon he became the under-jailer and was helpful to the prisoners. His branches were always running over the wall in the form of usefulness to others.
 
 The prison was brightened by his presence. And as soon as he was prepared for the position, a straight path was opened for him from the prison to the court of Pharaoh. In the hour of his elevation he did not forget God. When about to interpret the royal dreams, he said, "God shall give Pharaoh an answer of peace." He is a young man greatly gifted, and he may miss preferment if he mentions his religion, but this does not daunt him; again and again he says, "God has showed Pharaoh what He is about to do." On the throne his God is still with him and guides him in all things and he exclaims, "God has caused me to be fruitful in the land of my affliction."
 
@@ -84,19 +74,16 @@ If you would be happy at home, you must remember the old proverb, that when you 
 
 Are you of this true kind? Many will gladly walk with Christ when He wears silver sandals and a golden girdle. But if He walks barefoot through the mire, they seek other company. Oh, for that godliness which will strengthen you to quit your situation, to lose your wealth, to sacrifice your credit, and to part with your friends sooner than grieve your Lord! Oh, that you may never be unstable as water. For, if so, you will not excel! Your bow will only abide in strength if, like Joseph, the arms of your hands are made strong by the mighty God of Jacob.
 
-You must draw your soul's nourishment from secret fountains and wait upon the Lord where no eye sees you, or you will soon prove barren and unfruitful. To follow your Savior wherever He goes, you must daily derive your life from Him. I cannot close this first head without saying that while Joseph thus was placed in a position of very high independence of all outward things, he was very conscious of his entire dependence upon God. Take the well away and where was
-
-the fruitful bough? Remove "the deep that lies under," and then the resources even of so great a character as that of the Prime Minister of Egypt would have been dried up.
+You must draw your soul's nourishment from secret fountains and wait upon the Lord where no eye sees you, or you will soon prove barren and unfruitful. To follow your Savior wherever He goes, you must daily derive your life from Him. I cannot close this first head without saying that while Joseph thus was placed in a position of very high independence of all outward things, he was very conscious of his entire dependence upon God. Take the well away and where was the fruitful bough? Remove "the deep that lies under," and then the resources even of so great a character as that of the Prime Minister of Egypt would have been dried up.
 
 We can stand alone with God. But we fall without Him; we can bear the brunt of the battle without a friend or an armor-bearer; but if the Lord does not cover our head we are undone. Like Samson, we can slay the Philistines:
 
-"But if the Lord is once withdrawn,
+> But if the Lord is once withdrawn,  
+> And we attempt the work alone,  
+> When new temptations spring and rise,  
+> We find how great our weakness is.  
 
-And we attempt the work alone,
-
-When new temptations spring and rise,
-
-We find how great our weakness is." Dear young Friends, I exhort you to think for yourselves, and judge for yourselves, and act for yourselves with a holy independence of others. Yet never forget where your strength lies and never rely upon yourselves.
+Dear young Friends, I exhort you to think for yourselves, and judge for yourselves, and act for yourselves with a holy independence of others. Yet never forget where your strength lies and never rely upon yourselves.
 
 Never resolve to do anything apart from the Lord. Never say, "I am sufficient," but always, in conscious insufficiency, fall back upon that Divine Grace which never fails. Self is a mocker, pride is raging and whoever is deceived thereby is not wise. All your usefulness and all your faithfulness will come to an end unless you fix your entire dependence upon Jehovah, the Beginning and the End of all that is good. Keep by the deep Well of boundless love. Draw from the Fountain of all-sufficiency and may the Lord bless you from now on and forever!
 
@@ -130,9 +117,7 @@ Did you ever know a stream in England that ran for half a mile without someone t
 
 Draw your supplies at first hand. Do as he did who had been made ill with impure milk; he kept a cow of his own. Instead of expositors, read the Bible for yourself. In Bible light the Bible is best seen. If the human water pot fails, it will not matter if you are "a fruitful bough by a well."
 
-Lastly, I would remind you that this brings with it other blessings. If you are by the well, sending your roots into its waters, you will obtain fruitfulness. A fruitful tree is one which is well sustained at the root. Dear
-
-Friends, it is by no means wisdom to cry, "I will work hard and try to bear fruit." Fruit is not produced by work. No vine toils to produce grapes. It buds and blossoms and bears fruit in the order of its nature.
+Lastly, I would remind you that this brings with it other blessings. If you are by the well, sending your roots into its waters, you will obtain fruitfulness. A fruitful tree is one which is well sustained at the root. Dear Friends, it is by no means wisdom to cry, "I will work hard and try to bear fruit." Fruit is not produced by work. No vine toils to produce grapes. It buds and blossoms and bears fruit in the order of its nature.
 
 We have a great deal of fruitless working nowadays. Religion is pumped up. Devotion is too often mechanical. Godliness is supplanted by artificial excitement. And love to God by perpetual fussiness. Zeal for God is counterfeited by "much ado about nothing." If the inner, secret life, is in good order, precious fruit is brought forth both by sun and moon. The gardener never says, "It is time for me to go and work a hundredweight of grapes out of my vine." Oh dear, no! Beginning early in the year he spies a shoot, and by-and-by there is a tiny flower. And then leaves appear and so on, in regular order, and only at last can he hope to gather the rich cluster from the vine.
 
@@ -150,12 +135,10 @@ Geneva sent forth men who could gather crowds in regions crimsoned with the bloo
 
 That Truth of God, which is a matter of life and death to you, will take hold of your heart and soul and you will never part with it. I long to see a race of real men who will know the Truth and believe it in real fashion, men who have received a kingdom which cannot be moved; palaces of God whose foundations are in the rock.
 
-Another privilege of personal nearness to God; such men enjoy safety. Hear how Jacob puts it: "The archers have sorely grieved him and shot at him and hated him." If you live near to God you will be the target of the ungodly, and the
+Another privilege of personal nearness to God; such men enjoy safety. Hear how Jacob puts it: "The archers have sorely grieved him and shot at him and hated him." If you live near to God you will be the target of the ungodly, and the hatred of the world will cause you grief of heart. It cannot be avoided, for the seed of the serpent will nibble at the heel of the seed of the woman. Even to this day is Joseph sold into Egypt and separated from his Brethren:
 
-hatred of the world will cause you grief of heart. It cannot be avoided, for the seed of the serpent will nibble at the heel of the seed of the woman. Even to this day is Joseph sold into Egypt and separated from his Brethren:
-
-> No slacker grows the fight,   
-> No feebler is the foe.   
+> No slacker grows the fight,  
+> No feebler is the foe.  
 
 Keep close to God and His Word and you will be counted a Nazarene among your Brethren. But this shall not harm you. For it is added, "His bow abode in strength and the arms of his hands were made strong by the hands of the mighty God of Jacob." Deriving his strength from God, Joseph lived above the rage of men. He who keeps His people neither slumbers nor sleeps. Only live upon God; let your expectations be from God only, and you cannot be overcome of adversaries.
 
@@ -163,9 +146,7 @@ They that trust in princes will find them fickle. They that rely upon the multit
 
 All these blessings came upon the top of the head of him who was a fruitful bough by a well. Many of you religious people know nothing about precious things. Many professors live on the mere skins and husks of Divine Truth. They have never tasted the sweet kernels. A little religion is a mournful thing; they that drink deep get down to the sweetness. Many people have religion enough to make them wretched. If they had seven times as much, they would be joyful. The restraints and duties and formalities of religion have in them none of the fat things full of marrow, nor of the wines on the lees well refined.
 
-The best wines in God's House are in the cellar. Those who never go downstairs have no idea of the secret sweetness. A deep experience is a precious experience. The Lord fills certain of His people with pain and grief, that they may know His choicer consolations. We are too apt to let our roots run along just under the surface and so we get no firm footage. But trouble comes and then we grow downward, rooted in humility. Then we pierce the treasures of darkness and know the deep things of God. If you want a rich Christian, find a man who lives with God in secret and goes deep into Divine
-
-Truth.
+The best wines in God's House are in the cellar. Those who never go downstairs have no idea of the secret sweetness. A deep experience is a precious experience. The Lord fills certain of His people with pain and grief, that they may know His choicer consolations. We are too apt to let our roots run along just under the surface and so we get no firm footage. But trouble comes and then we grow downward, rooted in humility. Then we pierce the treasures of darkness and know the deep things of God. If you want a rich Christian, find a man who lives with God in secret and goes deep into Divine Truth.
 
 A shallow Believer is a poor and weak Believer. But the strong Christian is the man who lives on God and will not be put off with anything short of fellowship with Father, Son and Holy Spirit. This benediction, with which we close our public service, should be the perpetual benediction of every day. Dear Friends, I might add a thousand things but I will not. I will only say this: do, I pray you, dive into the depths. You that are beginning with holy things, begin deep and take sure root. See how soon buildings fall if they have insufficient foundations! Find your foundation in the Rock.
 

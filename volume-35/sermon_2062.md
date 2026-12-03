@@ -29,13 +29,10 @@ The Revised Version has it, "Thy bars shall be iron and brass;" and certainly th
 
 Still, I like the Old Version best, and the original certainly bears it, "Thy shoes shall be iron and brass." The Revised Version puts this in the margin: He shall have protection for his feet. The chief objection that has been raised to this is that it would be a very unusual thing for shoes to be made of iron and brass. Such a thing is not heard of anywhere else in Scripture, neither is it according to Oriental custom. For that reason I judge that the interpretation is the more likely to be correct, since the protection which God gives to his people is unusual. No other feet shall wear so singular a covering; but those who are made strong in the Lord shall be able to wear shoes of iron, and the Lord shall give them sandals of brass. As Og, the King of Bashan, was of the race of the giants, and "his bedstead was a bedstead of iron," so shall the Lord's champions wear shoes of iron. Theirs are no common equipments, for they are no common people. God's people are a peculiar people, and everything about them is peculiar. Even if the poetry of the passage would not bear to run upon all fours, there is no reason why it should, since it only relates to shoes. We may be quite content to take the notion of iron and brazen shoes with all its strangeness, and even let the strangeness be a commendation of it. You have peculiar difficulties, you are a peculiar people, you traverse a peculiar road, you have a peculiar God to trust in, and you may, therefore, find peculiar consolation in a peculiar promise: "Thy shoes shall be iron and brass."
 
-With shoes of iron and of brass,
-
-O'er burning marl thy feet shall pass,
-
-Tread dragons down, from fear set free;
-
-For as thy day thy strength shall be.
+> With shoes of iron and of brass,  
+> O'er burning marl thy feet shall pass,  
+> Tread dragons down, from fear set free;  
+> For as thy day thy strength shall be.  
 
 But what does this mean: "thy shoes shall be iron and brass?" Are there not several meanings? Does it not mean that our feet, tender and unprotected by nature, shall receive protection, protection from God? Our feebleness and necessity shall call upon God's grace and skill, and he will provide for us, and give to us exactly what we, by reason of our feebleness, so much need.
 

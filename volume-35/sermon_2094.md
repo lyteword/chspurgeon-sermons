@@ -1,6 +1,6 @@
 # Sermon 2094 | Foundation Work
 
-> And the king commanded and they brought great stones, costly stones and hewed atones, to lay the foundation of the house.  
+> And the king commanded and they brought great stones, costly stones and hewed stones, to lay the foundation of the house.  
 > 1 Kings 5:17  
 
 "The king commanded," that is the beginning of all. Holy zeal waits for the king's orders. But as soon as the command was given there was neither pause nor hesitation: "the king commanded and they brought." Oh, that it were always so in the Church of God. That the King's command were at once followed by His people's obedience! That obedience was true to every detail: "The king commanded and they brought great stones, costly stones, and hewed stones." They did not omit one particular, or deviate in the least degree. The advice of the Blessed Virgin to the servants at the marriage feast is our advice to all workers: "Whatsoever He says unto you, do it."
@@ -35,9 +35,7 @@ But we come into clearer light when we look at the Lord's greatest work of redem
 
 And today all things are worked according to the purpose of His eternal will. The foundation of redemption was securely laid in the Covenant of Grace, of which the Lord Jesus is the foundation. Infinite love, infallible wisdom, immutable faithfulness; all these combined to lay a foundation which can never be moved.
 
-Go a little further, dear Friends, and come to the day in which the Lord provided an atonement for us and thus laid an immovable foundation. It has been suggested that He might have saved us, if He willed, without a sacrifice, letting Law and Justice stand on one side. This is after the manner of the men of the day; the jerry-building of the hour scorns so mean a thing as a foundation. But God does not build in this vile fashion. God will have no flaw in the salvation of His
-
-people. And that there never might arise a question as to the justice of the Divine act by which their iniquity is passed over, He has exacted a penalty at the hand of their Surety.
+Go a little further, dear Friends, and come to the day in which the Lord provided an atonement for us and thus laid an immovable foundation. It has been suggested that He might have saved us, if He willed, without a sacrifice, letting Law and Justice stand on one side. This is after the manner of the men of the day; the jerry-building of the hour scorns so mean a thing as a foundation. But God does not build in this vile fashion. God will have no flaw in the salvation of His people. And that there never might arise a question as to the justice of the Divine act by which their iniquity is passed over, He has exacted a penalty at the hand of their Surety.
 
 Now the Lord justly forgives their transgression. Justice, vindicated by a glorious sacrifice, brings for a foundation "great stones, costly stones and hewed stones." All the angels of God might search all Heaven in vain to find a fit foundation stone for the Temple of Grace. But when the Only Begotten of the Father offered Himself without spot unto God, it was seen that He was in all respects fit to be the foundation of man's redemption. He is a chief Cornerstone, elect, precious, able to bear all that can be laid upon Him.
 
@@ -111,9 +109,7 @@ My time fails me. But under my third head I must carefully, though briefly, set 
 
 First, because it is suitable for God. You build your temple for God and not for men; you should, therefore, make that part of the building good which will be seen by Him. And as He sees it all, it must be all of the best. The Lord sees the foundation just as much as He does the topstone; all things are naked and open to the eyes of Him with whom we have to do. Even heathens recognized this. A Grecian sculptor had to prepare an image of a god for one of the temples. He was working away with all his might at the back of the head and at the hinder garments of the figure.
 
-One said to him, "Your work is needless, for that part of the figure is to be built into the wall." "But," said the sculptor, "the gods can see in the wall. This is for the gods, and not for men." Let us catch the spirit of the heathen artist and do work for God in a manner fit for the Omniscient. It is meet that the foundation which is invisible should be per-
-
-fect, if we expect the Invisible God to accept it. For otherwise, if we spend our strength on what is seen by men, it will be pretty evident that we, after all, are working for the praise of man, and not for the Glory of God.
+One said to him, "Your work is needless, for that part of the figure is to be built into the wall." "But," said the sculptor, "the gods can see in the wall. This is for the gods, and not for men." Let us catch the spirit of the heathen artist and do work for God in a manner fit for the Omniscient. It is meet that the foundation which is invisible should be perfect, if we expect the Invisible God to accept it. For otherwise, if we spend our strength on what is seen by men, it will be pretty evident that we, after all, are working for the praise of man, and not for the Glory of God.
 
 Next, look well to the foundation that is out of sight, for your own sake. No builder can afford to be negligent over the unseen part of a building. For it would involve a serious injury to his character. The very act of skimping is mean and degrading and lowers a man's tone. I do not care who he is, if he habitually trifles over that which is not seen, the habit will defile his sincerity in other respects and lead him to practical hypocrisy in religious concerns. The bare idea that we need not do our best if we are not seen, is debasing to the soul.
 
@@ -131,9 +127,7 @@ Besides, dear Fiends, to lay a good foundation, on Solomon's part, was the way t
 
 The service ended quietly and then he said, "I am so glad that everything has gone off safely. I do not think you should ever preach here again. For it is a very frail affair. But I thought that if I frightened you there would be more risk in a panic than in letting the service go on." Solomon had built with "great stones, costly stones and hewed stones." And therefore, when the vast multitudes came together around the temple, it never occurred to him to fear that the great weight of people might cause a subsidence of the foundation. Oh, no! He stood there and prayed to God with collected mind, altogether undisturbed by any apprehension of possible disaster.
 
-He that builds well for eternity will escape a thousand fears. Doubts and fears are often born of a knowledge that something has been left undone, or has been done poorly in the process of building upon Christ. Beloved Members of this
-
-Church, you that are often subject to doubts and fears, do you not think that these might be cured by a more real faith and truer dealings with God? Are you lax as to your private study of the Word, or negligent in your secret prayers? If so, I do not wonder that you have doubts.
+He that builds well for eternity will escape a thousand fears. Doubts and fears are often born of a knowledge that something has been left undone, or has been done poorly in the process of building upon Christ. Beloved Members of this Church, you that are often subject to doubts and fears, do you not think that these might be cured by a more real faith and truer dealings with God? Are you lax as to your private study of the Word, or negligent in your secret prayers? If so, I do not wonder that you have doubts.
 
 Here is a suggestion as to the way of curing and preventing them. Make your religion solid work; have no more of it in appearance than you have in reality. Get down to the rock every time. Do nothing with careless superficiality. If you pray, plead with your whole heart. If you hear the Word, put your very soul into it. Let your Motto be, "Sure work for eternity!" Specially look well to the underground and unseen parts of Godliness and so shall your comfort be constant and joyful.
 

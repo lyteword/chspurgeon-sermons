@@ -31,14 +31,14 @@ And you, dear Brothers and Sisters, whatever victories you win, whatever spoils 
 
 We had never won this victory if Jesus had not led us; we have it for His sake. We have it under His leadership. Without exception, all the saints on earth and in Heaven confess this to be true. 
 
-> I ask them from where their victory came?   
-> They, with united breath,   
-> Ascribe their conquest to the Lamb,   
-> Their triumph to His death.   
-> They marked the footsteps that He trod,   
-> His zeal inspired their breast,   
-> And, following their incarnate God,   
-> Possess the promised rest.   
+> I ask them from where their victory came?  
+> They, with united breath,  
+> Ascribe their conquest to the Lamb,  
+> Their triumph to His death.  
+> They marked the footsteps that He trod,  
+> His zeal inspired their breast,  
+> And, following their incarnate God,  
+> Possess the promised rest.  
 
 I will not say more upon this point but only ask you to remember that by nature we had all lost everything. We lost the garden with all its Paradisiacal joys. Lost this world, the very earth bringing forth thorns and thistles to us. Lost life, lost hope, lost peace, lost the favor of God. But Jesus has recovered all. All that the first Adam lost the second Adam has restored. David recovered all and Jesus has recovered all. We ourselves were lost. But Jesus has brought us back from the hand of the enemy. He has given us ourselves, if I may use such an expression, and now we who were dead are alive again; the lost are found. Once, every faculty of ours was being used for our own destruction but now, sanctified by the Grace of God, all is being used for God's glory and for our own ripening and perfecting.
 
@@ -46,27 +46,22 @@ Jesus has recovered us for ourselves and for our God; the prey has been taken fr
 
 We are set up to be forever trophies of the conquering power of Jesus, our glorious David. Look at all the saints in Heaven in their serried ranks and say of them all, "This is David's spoil." Look at the blood-bought Church of God on earth, the ten thousands that are already washed in His blood and following at His feet; we may say of all this ransomed flock, "This is David's spoil." Each one of us, looking at himself and all his past and all his future, may say, "This, too, is David's spoil."
 
-Christ has done it, done it all and unto His name let the whole host shout the victory. I feel as if I could stop the sermon and ask you to sing but it will be better if I content myself with repeating the hymn:  "Rejoice, you shining worlds on high,
+Christ has done it, done it all and unto His name let the whole host shout the victory. I feel as if I could stop the sermon and ask you to sing but it will be better if I content myself with repeating the hymn:
 
-Behold the King of Glory near!
+> Rejoice, you shining worlds on high,  
+> Behold the King of Glory near!  
+> He comes adorned with victory,  
+> He made our foes before Him flee.  
+> You heavenly gates, your leaves display,  
+> To make the Lord the Savior's way!  
+> Laden with spoils from earth and Hell,  
+> The Conqueror comes with God to dwell.  
+> Raised from the dead, He goes before;  
+> He opens Heaven's eternal door.  
+> To give His saints a blessed abode,  
+> Near their Redeemer and their God.  
 
-He comes adorned with victory,
-
-He made our foes before Him flee.
-
-You heavenly gates, your leaves display,
-
-To make the Lord the Savior's way!
-
-Laden with spoils from earth and Hell,
-
-The Conqueror comes with God to dwell.
-
-Raised from the dead, He goes before;
-
-He opens Heaven's eternal door.  To give His saints a blessed abode,
-
-Near their Redeemer and their God." But the most interesting part of our subject is this: all the booty was practically David's spoil but there was a part of it which was not recovered but was a clear gain. They recovered all they had lost and over and above there was a surplus of spoil from the defeated foe. Now, in the great battle of Christ on our behalf He has not only given us back what we lost but He has given us what Adam in his perfection never had. And I want you to dwell upon that, because this part of it is peculiarly our Lord's spoil. Those good things which we now possess over and above what we lost by sin come to us by the Lord Jesus. Now that the Son of God has come into the field He is not content with restoration. He turns the loss into a gain, the Fall into a greater rising.
+But the most interesting part of our subject is this: all the booty was practically David's spoil but there was a part of it which was not recovered but was a clear gain. They recovered all they had lost and over and above there was a surplus of spoil from the defeated foe. Now, in the great battle of Christ on our behalf He has not only given us back what we lost but He has given us what Adam in his perfection never had. And I want you to dwell upon that, because this part of it is peculiarly our Lord's spoil. Those good things which we now possess over and above what we lost by sin come to us by the Lord Jesus. Now that the Son of God has come into the field He is not content with restoration. He turns the loss into a gain, the Fall into a greater rising.
 
 And first, dear Friends, think; in Christ Jesus human nature is lifted up where it never could have been before. Man was made in his innocence to occupy a very lofty place. "You made him to have dominion over all the works of Your hands. You have put all things under his feet." Man would have enjoyed that dominion had he never fallen but he never could have obtained what he has now gained, for, "we see Jesus, who was made a little lower than the angels for the suffering of death, crowned with glory and honor."
 
@@ -122,9 +117,9 @@ Our manifestation of the full glory of God is another of the choice gifts which 
 
 I close with the most practical part of my sermon, that which we willingly give to Jesus may be called His spoil. There is a spoil for Christ which every true-hearted follower of His votes to Him enthusiastically. We have already seen that all things which we have are of Christ and that there are certain special gifts which are peculiarly of Christ. And now, what shall be David's spoil from you and from me? 
 
-> First, our hearts are His, alone, forever.   
-> Here's my heart, Lord, take and seal it,   
-> Seal it for Your courts above.   
+> First, our hearts are His, alone, forever.  
+> Here's my heart, Lord, take and seal it,  
+> Seal it for Your courts above.  
 
 Of every believing heart it may be said, "This is David's spoil." You and I must give ourselves tomorrow to earning our daily bread and our thoughts must go, to a large extent, after earthly things in the common pursuits of everyday life. But our hearts, our hearts, are as fountains sealed for our Well-Beloved.
 
@@ -150,10 +145,10 @@ There was a poor woman once, whose little fortune could be carried between her f
 
 We sometimes sing. 
 
-> Yet if I might make some reserve,   
-> And duty did not call,   
-> I love my God with zeal so great   
-> That I would give Him all.   
+> Yet if I might make some reserve,  
+> And duty did not call,  
+> I love my God with zeal so great  
+> That I would give Him all.  
 
 But do we mean it? If not, why do we sing falsehoods? There was a man who, in the Providence of God, had been enabled to lay by many thousands. He was a very rich and respected man. I have heard it said that he owned at least half-a-million. And at one collection, when he felt especially grateful and generous, he found a well-worn sixpence for the plate, for that was David's spoil! That was David's spoil! Out of all that he possessed, that sixpence was David's spoil! This was the measure of his gratitude!
 

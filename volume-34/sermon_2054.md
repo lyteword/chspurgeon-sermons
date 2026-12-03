@@ -9,7 +9,7 @@ Behold, the angels of God are innumerable! "The chariots of God are twenty thous
 
 What power resides in these mysterious beings! With what energy does the Lord clothe them! They are made to fly swiftly on the errands of His wisdom. "He makes His angels spirits and His ministers a flame of fire." Here we find one of these angels pouring his bowl upon the earth and causing a noisome and grievous sore upon men. Another empties his vial on the sea and it becomes as the blood of a dead man. A third angel pours out his bowl upon the rivers and the fountains of waters are stained as with blood.
 
-Here one ventures to pour his bowl upon the golden sun, that orb which is of this great world both eye and soul,  and the sun, as though its flame were re-fed with the most brilliant oil, burns with greater fury than ever. And we read, "Men were scorched with great heat and blasphemed the name of God, which has power over these plagues." What power, then, has God to accomplish His purposes when a single angel can do as much as this, and the Lord has myriads of them waiting to do His bidding?
+Here one ventures to pour his bowl upon the golden sun, that orb which is of this great world both eye and soul, and the sun, as though its flame were re-fed with the most brilliant oil, burns with greater fury than ever. And we read, "Men were scorched with great heat and blasphemed the name of God, which has power over these plagues." What power, then, has God to accomplish His purposes when a single angel can do as much as this, and the Lord has myriads of them waiting to do His bidding?
 
 Note yet again, how all men are within the reach of the Divine judgments. They proudly fancy that they can escape from God. Many a little Pharaoh says, in the hardness of his heart, "Who is the Lord, that I should obey His voice?" Boastful worldlings dream that they, at any rate, are beyond punishment. They reason their careful forethought will secure them against the calamities which others bring upon themselves. They are ungodly but still they take good care of themselves and keep clear of vice and extravagant wastefulness.
 
@@ -39,7 +39,7 @@ It is fallen nature washed and brushed and rouged, but allowed to remain fallen 
 
 And hence, again, it is but a transient repentance. They repent but for a season. While they see the immediate evil of their sin in its results they cry out as if they really hated sin. But their hatred is only a little tiff, which lasts for a while and then they make friends with their sins, as Pilate made friends with Herod. Their goodness is as the morning cloud. And as the early dew it passes away. Even Ahab once repented. But, oh, what a poor and short-lived repentance it was! We find men turning away from their sin for a time but then going back to it with a greater gusto, as men may abstain from food for some hours in order to increase their appetite for the banquet which is being prepared.
 
-Beware of that repentance which is not better than the vomit of a dog; how can it be acceptable with God? Beware of that repentance which comes ofyourself, for it comes of the flesh. And that which is born of the flesh is flesh and not better. That which is of the flesh is a mere flash; no sooner has it come than it is gone. "All flesh is grass" and the flower of it soon withers away. When the Spirit of the Lord blows upon the fairest flower of our poor nature it immediately withers up; how could it be otherwise with grass?
+Beware of that repentance which is not better than the vomit of a dog; how can it be acceptable with God? Beware of that repentance which comes of yourself, for it comes of the flesh. And that which is born of the flesh is flesh and not better. That which is of the flesh is a mere flash; no sooner has it come than it is gone. "All flesh is grass" and the flower of it soon withers away. When the Spirit of the Lord blows upon the fairest flower of our poor nature it immediately withers up; how could it be otherwise with grass?
 
 It is well that it should be withered up by the Spirit of God. For, left to itself, it will wither in a worse style and our destruction will be sure. "The Word of the Lord abides forever," but all the comeliness of man passes away. Beware, then, of a repentance which springs alone from terror, comes up in a night and withers in a night; appears and promises but promises only to delude.
 
@@ -79,12 +79,12 @@ That man truly, deeply, sincerely, repents who perceives that there is justice i
 
 Further, I believe that the man has repented to the glory of God when he spies out that there is a way by which God can be just and yet the justifier of the ungodly; when he sees the Lord Jesus Christ, the adorable Son of God coming in our human nature and becoming the Substitute for sinners and the Sacrifice for sin. That is true repentance which washes the Redeemer's feet with her tears and wipes them with the hairs of her head. Those dear feet had not been pierced when the woman thus washed them, but they have been pierced now. Let us wash the nail-prints with the tears of our repentance at this hour!
 
-Do you rejoice in Jesus crucified? Do you love Christ? Do you trust Him? Do you leap for joy at the very thought that God has set Him forth to be a propitiation for sin? This is repentance after a godly sort. This is repentance that needs not to be repented of. Repentance makes a rainbow with her tears of grief for sin and her glances of hope at the love of Christ and His great finished work. Repentance stands at the Cross and sees sin forgiven and then repents more than she ever did when she could not spy out forgiveness. She says of her sins. 
+Do you rejoice in Jesus crucified? Do you love Christ? Do you trust Him? Do you leap for joy at the very thought that God has set Him forth to be a propitiation for sin? This is repentance after a godly sort. This is repentance that needs not to be repented of. Repentance makes a rainbow with her tears of grief for sin and her glances of hope at the love of Christ and His great finished work. Repentance stands at the Cross and sees sin forgiven and then repents more than she ever did when she could not spy out forgiveness. She says of her sins:
 
-> I know they are forgiven,   
-> But now their pain to me   
-> Is all the grief and anguish   
-> They laid, my Lord, on You.   
+> I know they are forgiven,  
+> But now their pain to me  
+> Is all the grief and anguish  
+> They laid, my Lord, on You.  
 
 Sin in the anguish of conviction does not so effectually break a heart as sin forgiven. A sense of blood-bought pardon soon dissolves a heart of stone. Hannibal, it is said, dissolved the rocks of the Alps with vinegar. But Christ dissolves our hearts with love. He tells us, "I have blotted out your sins. I bore on the Tree the ransom for you. I have poured out My heart's blood that you might live." And then it is that we hate sin with a perfect hatred and are full of mourning because we pierced the Lord. Because evil is so hateful to the heart of Jesus we loathe it intensely. This is the repentance which glorifies God. The Lord grant such repentance to every one of us!
 
@@ -92,13 +92,14 @@ Mark you, it glorifies God in one other way: by setting the sinner ever afterwar
 
 While that passage relates mainly to our justification, yet the Lord Jesus Christ has also an eye to our sanctification. He has redeemed us that we may be a people zealous for good works and may in all things serve Him who has redeemed us, not with corruptible things, as silver and gold, but with His own precious blood. Perfect holiness is our aspiration. Oh that it were our attainment! But the very aspiration gives glory to the thrice holy God whom we desire to imitate.
 
-Now, beloved Friends, the judgments of God in and of themselves can never work evangelical repentance in a single human heart:  "Law and terrors do but harden,
+Now, beloved Friends, the judgments of God in and of themselves can never work evangelical repentance in a single human heart:
 
-All the while they work alone;
+> Law and terrors do but harden,  
+> All the while they work alone;  
+> It is a sense of blood-bought pardon  
+> That dissolves the heart of stone.  
 
-It is a sense of blood-bought pardon
-
-That dissolves the heart of stone." You see, then, how a gracious repentance glorifies God; do you know anything of such a repentance? Answer, I pray you, as before the Lord, whom no man can deceive.
+You see, then, how a gracious repentance glorifies God; do you know anything of such a repentance? Answer, I pray you, as before the Lord, whom no man can deceive.
 
 But now, thirdly, I go a step further. The judgments of God apart from divine grace may through our hardness of heart involve us in greater sin.
 
@@ -120,11 +121,9 @@ On such evenings as these it is strange what sorts of people make up the congreg
 
 O God, have mercy upon such! Many in this city are breaking a father's heart and bringing a mother's gray hairs with sorrow to the grave. After all they have endured they still cling to their filthy idols and go after their impure lusts. And they will do so until God shall end their days in His wrath and summon them to His bar. My heart breaks at the thought of some of you! Will you never repent and give God glory? Will you pursue your follies even into the unquenchable fires? Now this is a dreadful thing, that the judgments of God should, through the wickedness of men; even lead them to still greater sin.
 
-Therefore, in the last place, and with this I finish. The judgments of God are to be viewed
+Therefore, in the last place, and with this I finish. The judgments of God are to be viewed with great discretion. He who studies them must do it with solemn care.
 
-With great discretion. He who studies them must do it with solemn care.
-
-Judgments tend to good. Do not forget that. They ought to tend to good to you who are exercised by them. How many are aroused to think of better things by sickness in their own persons, or sudden death in others! National judgments are frequently a ministry of Divine Grace. The first year in which I came to London I was greatly struck with the access that one had at all hours of day and night to people's houses, into which no ministers of Christ had never been welcomed before. I remember, at two o; clock one Monday morning, I was in a house, now pulled down, close to London Bridge, to see a man who had spent the Sunday at Brighton and had come home to die with the cholera.
+Judgments tend to good. Do not forget that. They ought to tend to good to you who are exercised by them. How many are aroused to think of better things by sickness in their own persons, or sudden death in others! National judgments are frequently a ministry of Divine Grace. The first year in which I came to London I was greatly struck with the access that one had at all hours of day and night to people's houses, into which no ministers of Christ had never been welcomed before. I remember, at two o'clock one Monday morning, I was in a house, now pulled down, close to London Bridge, to see a man who had spent the Sunday at Brighton and had come home to die with the cholera.
 
 Yes, they sent for me at the dead of night often, then. And rich and poor, it mattered not, if they found someone willing to come and visit them; were eager for you to read and pray with them. Death was all around us, making havoc in these streets. Thus did cholera arouse our neighbors that they flocked to hear the Word out of very fear, but they are not so eager for a visit now. Thus, much benefit may there be in the plagues which are shot from the quiver of Providence.
 
@@ -142,7 +141,7 @@ Drawn by His love, turn to Him. Say in your heart, "I cannot offend any more. I 
 
 How much better to come cheerfully and willingly, led by motives of love to God, than to be like the bullock that is forced to bear the yoke, or the "horse, or the mule, which have no understanding: whose mouth must be held in with bit and bridle." Must you be beaten to Christ? How much more honorable to turn to God in the cheerful bright days that are now yours. Oh, that I could persuade you! If there is any right principle in you, you will yield and glorify God by hearty repentance.
 
-And then, again; remember you can repent now so much more clearly than in the hour of sickness. God helping you, this is a very good hour for repenting. I find that when I am in great pain, I cannot work out a case, I say to people, "Oh, don't come to me with your questions. There, go and do whatever you like. I shall be sure to say the wrong thing,  my judgment is not clear. I am in too much pain." How will you acceptably repent when you can hardly keep from crying out with agony? How will you rightly repent when the head is aching, when the heart is palpitating, when you are gasping for breath, when the death-sweat beads your brow? Oh, that you would think of these things now, while your intellect is clear and your body is not racked and tortured! God help you to do so!
+And then, again; remember you can repent now so much more clearly than in the hour of sickness. God helping you, this is a very good hour for repenting. I find that when I am in great pain, I cannot work out a case, I say to people, "Oh, don't come to me with your questions. There, go and do whatever you like. I shall be sure to say the wrong thing, my judgment is not clear. I am in too much pain." How will you acceptably repent when you can hardly keep from crying out with agony? How will you rightly repent when the head is aching, when the heart is palpitating, when you are gasping for breath, when the death-sweat beads your brow? Oh, that you would think of these things now, while your intellect is clear and your body is not racked and tortured! God help you to do so!
 
 And do you not see how much more likely it is to be genuine repentance, if it is rendered freely? You are not frightened now, and are more likely to be your honest self. You are not under terror now, and therefore you are not so likely to play the hypocrite. Tonight you have come into this place in good health. Happy and cheerful, and God has made everything bright about you. What can I better commend to you than immediately to seek the Lord? Does not wisdom, herself, speak and cry aloud to you now? Forsake sin and turn with purpose of heart to Jesus Christ the Savior, whose Spirit is even now working with you while these words are being spoken.
 

@@ -11,9 +11,7 @@ At this time we shall not keep strictly to the text but shall introduce other tr
 
 First, consider the Father's love to Christ Jesus because of His death and resurrection. This love was exceedingly sweet to Jesus. Persecuted by men and sometimes depressed in His own spirit, He comforts Himself with this, "Therefore does My Father love Me, because I lay down My life, that I might take it again." To be well-pleasing to the Father was everything with our Lord Jesus Christ. In heaviest toll, in dark slander, in deepest perplexity, if His Father only said, "This is My beloved Son, in whom I am well-pleased," Jesus was refreshed with meat which others knew not of.
 
-Beloved, let us be like our Lord Jesus in this; let the love of the Father to us be our comfort, our joy, our strength, our hope, our Heaven. What more can men or angels have than the love of God? Let that love be shed abroad in my heart by the Holy Spirit and even the celestial city cannot afford me a more pure and substantial delight. O my God, Your love is precious beyond all estimate! "Whom have I in Heaven but You? And there is none upon earth that I desire beside
-
-You."
+Beloved, let us be like our Lord Jesus in this; let the love of the Father to us be our comfort, our joy, our strength, our hope, our Heaven. What more can men or angels have than the love of God? Let that love be shed abroad in my heart by the Holy Spirit and even the celestial city cannot afford me a more pure and substantial delight. O my God, Your love is precious beyond all estimate! "Whom have I in Heaven but You? And there is none upon earth that I desire beside You."
 
 But to come back to our Lord. The Father took the greatest delight in His Son as laying down His life, first, because of the delight of Jesus in His Father's plans. Exceedingly high are the thoughts of God in reference to His dealings with the sinful sons of men. Jehovah could, with a word, make creatures that should be perpetually innocent of sin. He could also make creatures which He foreknew would choose evil ways and depart into rebellion. But a simple act of creation would not produce the character of elect man. A weapon may be struck from the anvil at a blow. But a Damascus blade needs special annealing to produce the temper needed in a champion's sword.
 
@@ -37,9 +35,7 @@ He did say, "If it is possible, let this cup pass from Me." And He there warrant
 
 He did not go to a suffering of which He was not aware. He was not, as one said, like a man who went in among machinery to set it right and was caught in a great wheel which was too strong for Him and so was dragged to death. My Brethren, our Lord knew all about the strength of that great wheel; He foretasted all the woe which the accomplishment of His Father's purpose would cost Him. But He went forward, resolvedly laying down His life, that He might take it again. Therefore His Father loved Him, as well He might. Victim by intent! Redeemer by resolve! Be You glorified forever!
 
-Let me put to you a little picture. No doubt our Queen has a strong affection for her sons. She loves them as her children. But if it should so befall that one of the princes was found upon the seacoast in the hour of storm, endeavoring to save men from a wreck. And if the prince, when others stood back, bravely ventured his life to rescue the perishing, would not his royal mother love him for his humanity? If he threw himself into the surf in his eagerness to
-
-save. If, foreseeing the consequences, he persevered in giving his own life that he might bring poor perishing men to shore; would not his mother feel that she loved him anew for his heroism? I think so.
+Let me put to you a little picture. No doubt our Queen has a strong affection for her sons. She loves them as her children. But if it should so befall that one of the princes was found upon the seacoast in the hour of storm, endeavoring to save men from a wreck. And if the prince, when others stood back, bravely ventured his life to rescue the perishing, would not his royal mother love him for his humanity? If he threw himself into the surf in his eagerness to save. If, foreseeing the consequences, he persevered in giving his own life that he might bring poor perishing men to shore; would not his mother feel that she loved him anew for his heroism? I think so.
 
 Would not any of us love with renewed affection a dear son who had displayed a sacred self-denial for the good of men? Now turn your thought, reverently, to the great Father of spirits, who loves His Son as His Son but yet loves Him especially, because, out of pure, unselfish love, He laid down His life without debate. Marvel not that He said, "Therefore does My Father love Me."
 
@@ -53,15 +49,11 @@ God has the deepest concern for order and Law. There was no anger in God against
 
 Every rank of angels and intelligent beings in all worlds would have been affected, affected mischievously, had it been proved that Jehovah had in any case set aside His own perfect Law and allowed the breach of it to go unpunished. It is not a case of private offense against an individual; it is rebellion against the highest authority. Sin must be punished, therefore. And Jesus came to do honor to the broken Law. He was innocent. But He voluntarily submitted Himself as the Representative for men, to suffer so that God could righteously forgive.
 
-The Law must be magnified and made honorable, and when the Lawmaker, Himself, died under the penalty of the Law, then a sufficient vindication was given to the vital principle of moral government. The Law became more illustrious in righteousness by the death of the Lord Jesus Christ than if every guilty son of Adam had been cast into Hell because of his transgressions. Christ's sufferings were unto the Law of God a full justification for the free pardon of guilty men, and as the Father looks at the Son and sees Him lay down His life that He might take it again, He is well content in justice to forgive, and in righteousness to justify, the sinner. Truly said the Lord Jesus, "Therefore does My Father love
-
-Me."
+The Law must be magnified and made honorable, and when the Lawmaker, Himself, died under the penalty of the Law, then a sufficient vindication was given to the vital principle of moral government. The Law became more illustrious in righteousness by the death of the Lord Jesus Christ than if every guilty son of Adam had been cast into Hell because of his transgressions. Christ's sufferings were unto the Law of God a full justification for the free pardon of guilty men, and as the Father looks at the Son and sees Him lay down His life that He might take it again, He is well content in justice to forgive, and in righteousness to justify, the sinner. Truly said the Lord Jesus, "Therefore does My Father love Me."
 
 Beloved, my heart delights in the thought that He who is a consuming fire against all sin, yet, when He looks on Christ, sees such a vindication given to His Law, that He can justly sheathe His sword and smile on those whom once He was bound to smite.
 
-Once more, I think we may say that the Father loves the Son in His death and resurrection, because He herein manifested His supreme love to men. We may say of our Lord Jesus, "Yes, He loved the people. All His saints are in His
-
-hands." The love of Jesus to His chosen is no new thing, no idea that sprang up yesterday, to perish tomorrow. Long ages ago, when the mountains were not brought forth and the ancient hills had not lifted their heads, the saints had a dwelling place in the heart of God. He saw us in the glass of His foreknowledge and loved us according to the predestination of His will.
+Once more, I think we may say that the Father loves the Son in His death and resurrection, because He herein manifested His supreme love to men. We may say of our Lord Jesus, "Yes, He loved the people. All His saints are in His hands." The love of Jesus to His chosen is no new thing, no idea that sprang up yesterday, to perish tomorrow. Long ages ago, when the mountains were not brought forth and the ancient hills had not lifted their heads, the saints had a dwelling place in the heart of God. He saw us in the glass of His foreknowledge and loved us according to the predestination of His will.
 
 From of old the Father loved us so as to give us His Son and the Son loved us so as to give His life a ransom for us. And because of this love to one chosen object there was a fresh display of love to each other. I said, in the opening of my discourse, that the Father always loved the Son as God, but in our text we have a love of Him as Man and God in one wondrous Personality, in which are blended the two natures of holy God and perfect Man. The Mediator loved us so that He died for us, a sacrifice unto God, presented by infinite love in our place. And He says, "Therefore does My Father love Me, because I lay down My life."
 
@@ -73,9 +65,7 @@ The Lord of Hosts, the Lord mighty in battle, has laid down His life and taken i
 
 But His greatest glory is that the Father loves Him. Sweet are the songs of the saved on earth and blessed are the anthems of the redeemed in Heaven. But to Jesus, the best reward which is possible lies in this word: "Therefore does My Father love Me." Before me, in this Divine love, I see a great deep, which I may not attempt to explore; I have but brushed the surface as with a swallow's wing.
 
-Secondly, consider the Father's complacency in us on account of His delight in His
-
-Son. Beloved, the Father loves His Son so much that His love overflows its banks and covers all of us whom the Lord Jesus has taken to be His own. The Father's love is like a great beacon kindled in honor of the Well-Beloved but shedding its radiance far and wide to enlighten those who sit in darkness and in the valley of the shadow of death. Let us contemplate this fact so fraught with blessing to all Believers.
+Secondly, consider the Father's complacency in us on account of His delight in His Son. Beloved, the Father loves His Son so much that His love overflows its banks and covers all of us whom the Lord Jesus has taken to be His own. The Father's love is like a great beacon kindled in honor of the Well-Beloved but shedding its radiance far and wide to enlighten those who sit in darkness and in the valley of the shadow of death. Let us contemplate this fact so fraught with blessing to all Believers.
 
 First, as our Lord Jesus is a Man, the Father places His work to man's account. The Lord had made man in His own image. He had created him a remarkable being of united matter and spirit. But man made a revolt from Him, so that, "it repented the Lord that He had made man on the earth." When the Lord looks upon our race at this moment, He cannot take satisfaction in creatures who have made themselves so vile. Our nature is prone to evil, and it cannot but be abhorrent unto the thrice-holy Jehovah.
 
@@ -85,7 +75,8 @@ Yet is man not blotted out from the list of beings, for there is one Man, true M
 
 Next, remember that the Lord Jesus has so glorified the Father, that His great achievements are made to redound to our benefit. All the works of God's hands praise Him. All the deeds of His Providence extol him. But redemption brings Him His highest honors. In the Person of the Redeemer, Jehovah is best made known:
 
-"God, in the Person of His Son, Has all His mightiest works outdone."
+> God, in the Person of His Son,  
+> Has all His mightiest works outdone.  
 
 When the Father hears dishonor put upon the Divine name by blasphemers, or false teachers. When He sees the drunkenness and lust, the pride and cruelty of men, He is grieved at His heart; but on the other hand, all the dishonor is covered and put away by the glory of the Character and work of the Man, Christ Jesus.
 
@@ -103,9 +94,7 @@ Remember the multitudes who have died in infancy, redeemed by precious blood fro
 
 Now, call to mind the number and the variety of sins which have been committed by the redeemed company. All those sins are washed away by the blood of Christ. The love of God in Christ Jesus sees no iniquity in Jacob, for the atonement has put away all manner of offenses. The love of the Father to Jesus has made us comely in His comeliness, despite the multitude of deformities which were found in us. O sea of love, in which so vast a host of sins was swallowed up! How greatly does the Father love the Son when, for His dear sake, He covers all the myriad causes of displeasure, and makes us precious in His sight!
 
-Then remember that while Jesus has redeemed so many and cleansed them from so many sins, He has done more. For by the Father's love to Him they are made partakers of very many most costly blessings. Could you calculate the wealth
-
-of benefits wherewith the Lord daily loads His redeemed? Covenant mercies, who shall weigh them? Yet they all come through the Father's love of Jesus.
+Then remember that while Jesus has redeemed so many and cleansed them from so many sins, He has done more. For by the Father's love to Him they are made partakers of very many most costly blessings. Could you calculate the wealth of benefits wherewith the Lord daily loads His redeemed? Covenant mercies, who shall weigh them? Yet they all come through the Father's love of Jesus.
 
 Above all, reflect that we have eternal life through our Lord's death. God so loves Jesus that, because of His temporary death, He has given endless life to all the redeemed. Jesus died once, and therefore we live forever. Because the Father's love to Him can never die and He ever lives, we shall live also. His passing sorrow brings us eternal glory. Because of Christ's death, millions and millions of years from now, we shall still be the children of God and shall be with Jesus where He is, beholding the glory which the Father has given Him. Admire the measureless merit of the Lord Jesus!
 
@@ -131,25 +120,26 @@ What love is this! He wills to die. He says of His life, "No man takes it from M
 
 Behold our Lord going to the slaughter as a sheep in regard to patience, but not like a sheep for knowledge and purpose; He knew what that slaughter meant and why He must endure it. "Lama Sabacthani!" was in its meaning known to Him before He uttered the cry. He foresaw the death on the Cross; He was made a curse for us, knowing what the curse meant and calmly resolving to bear it. For this deliberation of love He has our inexpressible gratitude and love. Do we not each one love Him? We should love Him, for Jesus laid down His life for each one of His people.
 
-This love in general is a delightful theme. But how tender and touching it becomes when each one sees his own participation in it and cries, "He loved me and gave Himself for me"! Love delights in personal pronouns, "My Beloved is mine and I am His." Love is most of all excited and called forth by a personal sense of gracious gifts received. It is a heart-moving song when we can sing, "Unto me, who am less than the least of all saints, is this Grace given." Remember, that to save one single soul, our Lord
-
-would have had to die and yet to save all men in the world He could have done no more.
+This love in general is a delightful theme. But how tender and touching it becomes when each one sees his own participation in it and cries, "He loved me and gave Himself for me"! Love delights in personal pronouns, "My Beloved is mine and I am His." Love is most of all excited and called forth by a personal sense of gracious gifts received. It is a heart-moving song when we can sing, "Unto me, who am less than the least of all saints, is this Grace given." Remember, that to save one single soul, our Lord would have had to die and yet to save all men in the world He could have done no more.
 
 And if there had been as many worlds of sinners as there are grains of sand upon the seashore, His one death would have been a sufficient vindication of the Law on account of them all. We can imagine no limit to the value of Christ's atoning sacrifice. Its object could not have been attained by anything less than the laying down of His life. He died for His flock and for each one of His sheep in particular; so that we may each one say today, "He loved me and gave Himself for me." And each one knows that for himself, with special intent, the Lord Jesus bore the agony and bloody sweat, the Cross and passion. Therefore we must, each one of us, love Him to our heart's utmost capacity.
 
-Indulge yourself with a sight of His love as it hangs bleeding on the tree. It may be, poor Soul, this morning you are bowed down with trouble because of sin and yet you are a child of God; see, then, how Jesus loves! Do what you did at first, when, in your soul's dark hour, you did look to Jesus. Look to His Cross. Look wholly to the slain Jesus. "His blood has made peace:
+Indulge yourself with a sight of His love as it hangs bleeding on the tree. It may be, poor Soul, this morning you are bowed down with trouble because of sin and yet you are a child of God; see, then, how Jesus loves! Do what you did at first, when, in your soul's dark hour, you did look to Jesus. Look to His Cross. Look wholly to the slain Jesus.
 
-And brought us release, And now the old bondage Forever must cease. Who trust in His might He leads into light; Nor can any enemy Break on His right."
+> His blood has made peace:  
+> And brought us release,  
+> And now the old bondage  
+> Forever must cease.  
+> Who trust in His might  
+> He leads into light;  
+> Nor can any enemy  
+> Break on His right.  
 
 Blessed, forever blessed, be Your dear name, O Jesus! There is none like it in Heaven, nor in the Heaven of heavens. How shall we praise Him? Our tears of gratitude come to our rescue. If we cannot speak His praises, we will weep them.
 
-I shall conclude by saying, consider what a fellowship is opened up between the saved
+I shall conclude by saying, consider what a fellowship is opened up between the saved ones and the Father. The Father loves the Son and we love Him, also, after our measure. Brethren, we are agreed with the great God with whom once we were at enmity. Since we have seen our Lord lay down His life for us, we love Him. How can we do otherwise? For the same reason the Father loves Him; the very strongest love is confirmed when a common object of affection becomes a rivet between the two parties. Two hearts may be one in married love, but their union is intensified when a baby's cry is heard in the house. Seldom are they parted by divorce who have blended their love in watching over a company of little children.
 
-ones and the Father. The Father loves the Son and we love Him, also, after our measure. Brethren, we are agreed with the great God with whom once we were at enmity. Since we have seen our Lord lay down His life for us, we love Him. How can we do otherwise? For the same reason the Father loves Him; the very strongest love is confirmed when a common object of affection becomes a rivet between the two parties. Two hearts may be one in married love, but their union is intensified when a baby's cry is heard in the house. Seldom are they parted by divorce who have blended their love in watching over a company of little children.
-
-Beloved, when the Father looks on Jesus, He sees One who is altogether lovely to Him, and when we look on Jesus in our poor, half-blind manner, we also are charmed by His beauties. No enmity can remain between a soul and God when love to Jesus becomes the master passion of life. By His Cross, our Lord has slain the enmity. His death has cast a bond
-
-around the divided ones and has reconciled us to God. The thrice-glorious Jehovah agrees with the blood-washed Sinner in glorifying His Son.
+Beloved, when the Father looks on Jesus, He sees One who is altogether lovely to Him, and when we look on Jesus in our poor, half-blind manner, we also are charmed by His beauties. No enmity can remain between a soul and God when love to Jesus becomes the master passion of life. By His Cross, our Lord has slain the enmity. His death has cast a bond around the divided ones and has reconciled us to God. The thrice-glorious Jehovah agrees with the blood-washed Sinner in glorifying His Son.
 
 In the blood of Jesus we are made clean, and therefore we love Him; the Father sees Jesus pouring out His heart's blood to make us clean and He loves Him on that account; thus the two who were apart are agreed in one. From now on we desire to honor Christ and we are grieved if He is not magnified. Whenever you hear a sermon which praises the Lord Jesus, does not your heart dance like David before the ark? But if your Lord is dishonored, do you not feel indignant? Could you not bear anything sooner than hear your Lord defamed?
 
@@ -161,12 +151,17 @@ If you have ever stood in the middle of a hall of mirrors, you have seen yoursel
 
 I think I hear you say, "Now I perceive that the Father Himself, loved men, for He gave the Son He loved so well to die for them and loved Him for dying on their behalf." This is an instructive discovery. When Abraham called Isaac to go up to Mount Moriah to be offered up as a sacrifice, Isaac could have resisted his father's will. But he did not. They went both of them together to the place of the offering. Abraham loved Isaac when he bound him; yes, he loved him all the more for consenting to be bound. Not only did Abraham, the father, offer his son, but Isaac, the son, voluntarily surrendered himself. And his father deeply loved him for that self-surrender.
 
-Jesus, the greater Isaac, did actually give up His life in our place, to achieve His Father's purpose, vindicate His Father's Law, and save the people whom His Father had given Him. Therefore does the Father love Him and we love Him, and we love the Father who freely delivered Him up for us all. Thus
-
-love completes its circle and God and man are made one by Christ's work, even as they are one in His Person.
+Jesus, the greater Isaac, did actually give up His life in our place, to achieve His Father's purpose, vindicate His Father's Law, and save the people whom His Father had given Him. Therefore does the Father love Him and we love Him, and we love the Father who freely delivered Him up for us all. Thus love completes its circle and God and man are made one by Christ's work, even as they are one in His Person.
 
 If anyone here has, by believing contemplation, found his way through the process described in my sermon, he is no longer an enemy to God, nor even a stranger to the Most High. For the death of Jesus has drawn him near. If you have followed me in this track, not merely with an attentive ear but with a willing heart, you are reconciled to God by the death of His Son. You love Jesus because He died and God loves Him for the same reason. You two have linked hands over the great Sacrifice.
 
 What a joy is this! I feel as if I could find no better conclusion than the glowing verse of William Williams:
 
-"To You, my God, my Savior, Praise be forever new. Let people come to praise You In numbers like the dew. Oh, that in every meadow The grass were harps of gold, To sing to Him for coming To ransom hosts untold!"
+> To You, my God, my Savior,  
+> Praise be forever new.  
+> Let people come to praise You  
+> In numbers like the dew.  
+> Oh, that in every meadow  
+> The grass were harps of gold,  
+> To sing to Him for coming  
+> To ransom hosts untold!  

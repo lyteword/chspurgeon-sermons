@@ -39,7 +39,10 @@ After having convicted us of sin, He leads us to repentance and to faith in Jesu
 
 Since that time, beloved Brethren, we have known the Holy Spirit in many ways: restraining from evil, stimulating to good, instructing, consoling, directing and enlivening. He has been to us the Spirit of reviving; we have grown dull and cold and sleepy, till that verse of the hymn has been verified:
 
-"In vain we tune our formal songs, In vain we strive to rise, Hosannas languish on our tongues, And our devotion dies."
+> In vain we tune our formal songs,  
+> In vain we strive to rise,  
+> Hosannas languish on our tongues,  
+> And our devotion dies.  
 
 But no sooner has the Spirit visited us than we have felt all alive, bright, cheerful and intense. Then our whole heart has run in the ways of God's commands and we have rejoiced in His name. How true is that word, "He restores my soul"! Thus have we known the Holy Spirit by His operations within us.
 
@@ -101,10 +104,10 @@ Brethren, when our Lord Jesus Christ came upon the earth and was beheld as God i
 
 The death of Christ was the way by which the Spirit was enabled to come to sinful men. By His great sacrifice the stone is rolled away which once blocked the road:
 
-> It is through the purchase of His death,   
-> Who hung upon the tree,   
-> The Spirit is sent down to breathe   
-> On such dry bones as we.   
+> It is through the purchase of His death,  
+> Who hung upon the tree,  
+> The Spirit is sent down to breathe  
+> On such dry bones as we.  
 
 When our Lord rose from the dead, we had the guarantee that even so the Spirit of God would quicken our mortal bodies and renew us into newness of life. But it was when our Lord ascended up on high, leading captivity captive that the Holy Spirit was actually given. When our Redeemer returned to His Father's Throne, He scattered the largess of Heaven; He gave the Holy Spirit to men of various offices and to His whole Church. Then were the days of refreshing by Divine visitation. Your ascended Lord gives you this token of His love, the indwelling of the Holy Spirit in you, prize it above all things. Do you know it? It seems like an impertinence for me to put this question to some of you who are gray-headed, and yet there is need. I trust you knew the Holy Spirit before I was born. But yet I cannot help pressing the enquiry, for you may not know Him even now.
 

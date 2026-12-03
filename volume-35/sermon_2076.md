@@ -61,7 +61,7 @@ Secondly, let us notice their trumpets. "From you sounded out the Word of the Lo
 
 Trumpets are also blown in time of war; many are the allusions to this in Scripture. Oh, that the Church of God may boldly sound the war trumpet, at this time, against impurity, intemperance, false doctrine and loose living! Our Lord has come to send a sword upon earth in these matters. Oh that from each one of us the war blast may be sounded without fear or hesitation! Gladly would we also earn the name given to the Apostles, "They that turn the world upside down." For at present it is wrong side up. A trumpet is also used simply for musical purposes and the testimony of the Church to her Lord Jesus should be the most melodious sound the ears of man have ever heard:
 
-"How sweet the name of Jesus sounds!"
+> How sweet the name of Jesus sounds!  
 
 Oh, to sound forth the glorious name "with trumpet and sound of cornet," that multitudes might be compelled to hear it! Oh, to make all earth and Heaven ring with that dear name! Somebody writing upon this verse compares the sounding forth to the voices of Church bells. I will suppose that you are sojourning among the hills and have almost lost reckoning of the days. How clearly are you told that it is the Sabbath morning when you hear the sweet voices of the bells from yonder tower far away! The call comes through the wood and over the moor and it seems to say, "Come here and worship, for the day of rest has come."
 
@@ -87,15 +87,19 @@ Oh, that the Holy Spirit would put fire into my sermon, that its live coals may 
 
 Brethren, the Word of the Lord ought to be sounded out because it is the Word of God. If it is the word of man let him spread it as he can. We are not concerned to help him. The word of man comes from a dying source and it will return to it. But the Word of the Lord endures forever:
 
-> Float, float, you winds, His story! And you, you waters, roll,   
-> Till, like a sea of glory,   
-> It spreads from pole to pole.   
+> Float, float, you winds, His story!  
+> And you, you waters, roll,  
+> Till, like a sea of glory,  
+> It spreads from pole to pole.  
 
 The Word of the Lord is so all-important that it should have a free course, run and be glorified. When He gives the word, great should be the company of them that publish it. If you believe the Gospel to be the Divine Word you dare not withhold it. The stones would cry out if you were silent.
 
 With many of us this is a matter of solemn obligation. The Word of God has been to us life from the dead, deliverance out of bondage, food for our hunger, strength for our weakness, comfort for our sorrow and satisfaction for our hearts. Spread it then:
 
-"Can you, whose souls are lighted With wisdom from on high, Can you, to men unenlightened, The lamp of life deny?"
+> Can you, whose souls are lighted  
+> With wisdom from on high,  
+> Can you, to men unenlightened,  
+> The lamp of life deny?  
 
 Seeing that God's Word has come to you with power and has saved you from all evil, you must sound it abroad.
 
@@ -113,9 +117,7 @@ Need I say more to show you how needful it is that we now should put a tongue in
 
 I want, during my last few minutes, to hint to the members of this Church and to those many friends far and near who have so generously associated with me in holy enterprises that we are the people to give forth this sound.
 
-It is our duty, first of all, because of our position. Thessalonica was a well-chosen center because it was a place of great resort. Ships were always coming into that port and going out again. Whatever was done at Thessalonica would soon be known in all quarters. We are placed in a central position in London. Who does not know the Tabernacle? Here the tribes come up and here the multitudes continually assemble. Friends from the country flock to this spot. And on any summer Sabbath, per-
-
-sons from all countries are in these pews and aisles. I state the simple truth when I speak of this house as known to some of all nations, and therefore what is done here, is done in the heart of England and in the center of the world.
+It is our duty, first of all, because of our position. Thessalonica was a well-chosen center because it was a place of great resort. Ships were always coming into that port and going out again. Whatever was done at Thessalonica would soon be known in all quarters. We are placed in a central position in London. Who does not know the Tabernacle? Here the tribes come up and here the multitudes continually assemble. Friends from the country flock to this spot. And on any summer Sabbath, persons from all countries are in these pews and aisles. I state the simple truth when I speak of this house as known to some of all nations, and therefore what is done here, is done in the heart of England and in the center of the world.
 
 If you, as a Church, can sound forth by your character and exertions the Word of God, you are in the most fit place for it. The position demands it of you; act not unworthily. Providence has forced us into prominence. We have not desired it, but we are known and observed by multitudes. If, Beloved, we keep the fire burning here it will be a beacon seen afar. If we are consecrated men and women we have a great opportunity. If my helpers will see to it that nothing fails in this place, we shall encourage many. But we shall dispirit thousands unless we carry on the work here with great vigor, the Lord being our helper.
 

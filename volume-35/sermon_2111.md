@@ -23,9 +23,7 @@ It is far too common to this day. But, thank God, through the efforts of tempera
 
 The Apostle has been pleased, in this passage, guided by the Holy Spirit, to put in apposition and, in some respects, in opposition, a prohibition and a command: "Be not drunk with wine, wherein is excess. But be filled with the Spirit." He had a reason for putting these two things together. There is a very, very, very wide and deep abyss between being drunk with wine and being filled with the Spirit. Drunkenness is down, down, down to the depths of the brute, and far lower still; fullness with the Spirit is up, up, up, to the very heights of God.
 
-How did it happen that in the same verse, without a break, Paul should put the two together, the prohibition and the command? There was a reason and a very good reason, for this conjunction of things so far apart in character. I think that I see two reasons. The first is because there is a parallel between them, a degree of similarity amid their infinite difference. Secondly, he so placed them because there is a contrast between them of a very striking kind. The contrast is as instructive as the parallel. "Be not drunk with wine." But hasten to the very opposite extreme and, "Be filled with the
-
-Spirit."
+How did it happen that in the same verse, without a break, Paul should put the two together, the prohibition and the command? There was a reason and a very good reason, for this conjunction of things so far apart in character. I think that I see two reasons. The first is because there is a parallel between them, a degree of similarity amid their infinite difference. Secondly, he so placed them because there is a contrast between them of a very striking kind. The contrast is as instructive as the parallel. "Be not drunk with wine." But hasten to the very opposite extreme and, "Be filled with the Spirit."
 
 First, let me draw the parallel. Why do men become drunk with wine, or other alcoholic liquors? There are several reasons. I shall not mention them all, for they are innumerable and many of them too ridiculous to be mentioned in a sermon.
 
@@ -37,9 +35,7 @@ I grant you, that it is natural that we should all wish to be somewhat exhilarat
 
 This is safe delight and therefore I commend it to you. It is safe delight, because it is holy delight, holy because it is the Holy Spirit that works it in you, and He makes you to delight in everything that is pleasing to the Holy God. Seek no longer the excitement which comes from the flowing bowl. Here is something more safe, more suitable, more sacred, more ennobling: "Be filled with the Spirit."
 
-I know there are some Christians who never have much joy. You remember one, an old acquaintance of yours, the elder brother. His experience was expressed to his father in grumbling tones: "Lo, these many years do I serve you, neither transgressed I at any time your commandment: and yet you never gave me a kid, that I might make merry with my friends." Far too many Christians are of that order. Hear what they say: "I have always been regular in my attendance on the means of Divine Grace, have read my Bible, have acted consistently with my profession. Yet I know nothing of
-
-delight in God."
+I know there are some Christians who never have much joy. You remember one, an old acquaintance of yours, the elder brother. His experience was expressed to his father in grumbling tones: "Lo, these many years do I serve you, neither transgressed I at any time your commandment: and yet you never gave me a kid, that I might make merry with my friends." Far too many Christians are of that order. Hear what they say: "I have always been regular in my attendance on the means of Divine Grace, have read my Bible, have acted consistently with my profession. Yet I know nothing of delight in God."
 
 Now, my dear Friend, take this advice, "Be filled with the Spirit." You have, as yet, received only a few drops from the Divine shower of His sacred influences. Ask for the rivers, the floods, the torrents of His sacred power. Let the heavenly floods come in and fill you up to the brim; then will you have a joy which shall rival the bliss of those who are before the Throne of God.
 
@@ -63,9 +59,7 @@ That man has little, if any, of the Spirit of God. For the Spirit destroys selfi
 
 Be filled with the Spirit. It will make you bold in the cause of the Lord Jesus. How bold the martyrs were! How bravely humble women were likely to speak up for Christ! How slaves, peasants, persons of no education, faced the Roman governors, yes, stood before the Roman Emperor, himself, and were not in the least afraid! When they cried, "To the lions with them!" they flinched not from so cruel an end. They were a brave people, those early Christians, for they were filled with the Spirit.
 
-And our men and women in England, in the days of Mary, how bold they were when filled with the Spirit! The Holy Spirit is the creator of heroes. If the Spirit of God is gone, we are a cowardly set. But if the Spirit of God shall come
-
-down upon us, as I hope He may, then every man and woman here, however timid by nature, will be able to bear witness for Christ, according as Christ shall call him to that work. O my Beloved, for whom I long and pray that you may be an army for the Lord, "Be filled with the Spirit."
+And our men and women in England, in the days of Mary, how bold they were when filled with the Spirit! The Holy Spirit is the creator of heroes. If the Spirit of God is gone, we are a cowardly set. But if the Spirit of God shall come down upon us, as I hope He may, then every man and woman here, however timid by nature, will be able to bear witness for Christ, according as Christ shall call him to that work. O my Beloved, for whom I long and pray that you may be an army for the Lord, "Be filled with the Spirit."
 
 Wine has been also taken in large quantities for the destruction of pain, for the drowning of misery, for support in the agony of a cruel death. Solomon says, "Give strong drink unto him that is ready to perish and wine unto those that are of heavy hearts. Let him drink and forget his poverty and remember his misery no more." It was an old custom, that when a man was doomed and about to die, they gave him some narcotic cup that he might be somewhat stupefied and suffer less.
 
@@ -99,24 +93,23 @@ Sad are the effects of evil fellowship. The fellowship in which people indulge, 
 
 I do not wonder that it is added immediately after, "Speaking to yourselves in Psalms and hymns and spiritual songs, singing and making melody in your heart to the Lord; giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ." See the effect of being filled with the Spirit? It brings a fellowship of holy music, sacred gratitude and heavenly thanksgiving. It makes us feel concerning the House of Prayer:
 
-"I have been there and still would go,
+> I have been there and still would go,  
+> It is like a little Heaven below.  
 
-It is like a little Heaven below." It makes us sing with rapture:
+It makes us sing with rapture:
 
-> Hail, you days of solemn meeting!   
-> Hail, you days of praise and prayer!   
-> Far from earthly scenes retreating,   
-> In your blessings we would share.   
-> Sacred seasons,   
-> In your blessings we would share.   
+> Hail, you days of solemn meeting!  
+> Hail, you days of praise and prayer!  
+> Far from earthly scenes retreating,  
+> In your blessings we would share.  
+> Sacred seasons,  
+> In your blessings we would share.  
 
 The Lord grant us Divine Grace to seek our fellowship where He finds it, with holy men and holy women. That among them in joyous fellowship we may rejoice and praise His name.
 
 I cannot stay longer on this parallel, I have already been too long; now, let me point out the contrast. I do not think that Paul was running the parallel only, for it would dishonor the work of the Holy Spirit to think that His operations could be in all things likened to the influence of alcohol. No, the Divine inspiration far excels anything that earthly excitements can produce.
 
-"Be not drunk with wine, wherein is riot. But be filled with the Spirit." The contrast is at the very beginning. For it is written, "Be filled with the Spirit." Wine does not fill. No man is satisfied with all that he drinks. He is still thirsty. His thirst is often increased by that which was supposed to quench it. The Spirit of God has a satisfying, satiating, never
-
-nauseating influence upon the heart. It fills it to the very brim, until the man delights himself in God and cries, "My cup runs over."
+"Be not drunk with wine, wherein is riot. But be filled with the Spirit." The contrast is at the very beginning. For it is written, "Be filled with the Spirit." Wine does not fill. No man is satisfied with all that he drinks. He is still thirsty. His thirst is often increased by that which was supposed to quench it. The Spirit of God has a satisfying, satiating, never nauseating influence upon the heart. It fills it to the very brim, until the man delights himself in God and cries, "My cup runs over."
 
 Then the saint becomes like the tribe of which we read, "O Naphtali, satisfied with favor and full with the blessing of the Lord." Wine ministers to lust and lust is a burning sense of want. But the Spirit of the Lord brings fullness with it and a perfect rest of heart.
 
@@ -134,9 +127,7 @@ Furthermore, drunkenness makes men foolish. But the Spirit of God makes them wis
 
 Drunkenness wastes time. But the Spirit of God, when we are filled with Him, makes us save it. Read the sixteenth verse: "Redeeming the time, because the days are evil. Therefore be you not unwise but understanding what the will of the Lord is. And be not drunk with wine, wherein is riot." How much of time is wasted over the unholy cup! But the child of God, when the Spirit of God enters into him, makes a conscience of his odd moments and leisure minutes. As goldsmiths sweep up the very dust of their shops, that no filings of the precious metal may be lost, so does the Christian man, when filled with the Spirit, use his brief intervals. It is wonderful what may be done in odd minutes. Little spaces of time may be made to yield a great harvest of usefulness and a rich revenue of glory to God. May we be filled with the Spirit in that respect!
 
-In the next place, drunkenness makes men forget their relationships, but the Holy Spirit makes us remember them. The rest of the chapter goes on to mention our domestic conditions as wives, husbands, children, fathers, servants, masters. The drunken man is bad in every relation and the drunken woman is, if possible, worse. The drunken man ought
-
-never to be a husband, but he sometimes wears that name, and then he has a power to inflict misery which he is sure to use to the utmost. The drunken man will often do towards his wife what I will not trust my lips to speak of; it would be a libel on the brutes of the stall, or the beasts of the jungle, to liken him to them.
+In the next place, drunkenness makes men forget their relationships, but the Holy Spirit makes us remember them. The rest of the chapter goes on to mention our domestic conditions as wives, husbands, children, fathers, servants, masters. The drunken man is bad in every relation and the drunken woman is, if possible, worse. The drunken man ought never to be a husband, but he sometimes wears that name, and then he has a power to inflict misery which he is sure to use to the utmost. The drunken man will often do towards his wife what I will not trust my lips to speak of; it would be a libel on the brutes of the stall, or the beasts of the jungle, to liken him to them.
 
 A drunken father! Is he worth calling "father?" And it is even worse, if worse can be, when it is a drunken wife or a drunken mother. A special infamy hovers around womanhood soaked in liquor; relationships, in such instances, are quite forgotten under the influence of the accursed drink. Selfishness eats up the very heart of those who otherwise might have been the objects of reverence and love. The contrast to this is the fact that when filled with the Spirit, the husband is the most tender of husbands, the wife the best of wives.
 
@@ -150,19 +141,18 @@ I shall keep you no longer except to say this. My beloved Christian Friends, our
 
 Next, do not grieve Him. If there is anything that would grieve the Holy Spirit, let it grieve you, so that you may keep clear of it. Put away every thought, idea, principle and act that is not agreeable to His mind. Neither live in sin, nor trifle with evil, nor fall into error, nor neglect the reading of the Word of God, nor fail to obey the commands of the Lord. Do not grieve the Comforter but welcome Him as your best Friend. Open your heart to His influences. Watch each day to hear His monitions. Pray every morning, "Holy Spirit, speak with me, bedew me, enlighten me, set me on fire, dwell in me." And during the day lament to yourself if you do not feel the Spirit of God moving in you and ask why it is. "Has He left me? Is He grieved with me?" Say:
 
-"Return, O holy Dove! return,
+> Return, O holy Dove! return,  
+> Sweet Messenger of rest!  
+> I hate the sins that made You mourn,  
+> And drove You from my breast.  
 
-Sweet Messenger of rest!
-
-I hate the sins that made You mourn,
-
-And drove You from my breast." As you welcome Him when He comes, so be fit for Him to come to you and dwell in you. Be clean, for He is pure. Do not expect the Holy Spirit to dwell in a foul chamber. You cannot make that chamber like Solomon's temple, wherein the cedar wood was overlaid with pure gold. But you can take care that it is well cleansed. Only the pure in heart shall see God. Oh, for a clean life, a clean tongue, a clean hand, a clean ear, a clean eye, a clean heart! God give you these and then you shall be ready for the Spirit of God to dwell in you.
+As you welcome Him when He comes, so be fit for Him to come to you and dwell in you. Be clean, for He is pure. Do not expect the Holy Spirit to dwell in a foul chamber. You cannot make that chamber like Solomon's temple, wherein the cedar wood was overlaid with pure gold. But you can take care that it is well cleansed. Only the pure in heart shall see God. Oh, for a clean life, a clean tongue, a clean hand, a clean ear, a clean eye, a clean heart! God give you these and then you shall be ready for the Spirit of God to dwell in you.
 
 And when He does come, learn this thing. If you would have Him fill you, obey Him. If you believe that an impulse is from the Spirit of God, follow it out. Never trifle with conscience, especially you that are beginning life. Mind you set the tune for the whole of your life by the tenderness of your consciences at the first. When I was a lad I learned a certain Truth of God, which my friends and relatives did not know, but I had to follow my conscience. It looked very egotistical and wayward for a lad to set up his opinion against older people. But I could not help it.
 
 I saw Believer's Baptism in the Bible and therefore the highest Law compelled me to be obedient to that ordinance. I looked over the matter again and again, to see if it was not so, and I became more and more assured as to the mind of the Lord. Therefore I was not disobedient. It is true that it was suggested to me that if I did follow out my views, I should have to cut out quite another career for myself from the one anticipated. But I could not help that. I must do the Lord's will, whatever might be the consequences.
 
-From that day to this I have never had cause to regret my youthful decision. The trial was severe at the time, but it was beneficial to my whole character. It taught me to follow the Truth of God wherever it might lead me and to expect the Spirit of God to abide with me in so doing Since then I have often come to a place where interest has gone one way and principle has gone another. But it has not cost me half-a-minute's thought which way should be my way. I must follow what I believe to be right and true, and preach what I believe to be God's Word. And I will, by God's Grace, do so, whether men hear or whether they ignore.
+From that day to this I have never had cause to regret my youthful decision. The trial was severe at the time, but it was beneficial to my whole character. It taught me to follow the Truth of God wherever it might lead me and to expect the Spirit of God to abide with me in so doing. Since then I have often come to a place where interest has gone one way and principle has gone another. But it has not cost me half-a-minute's thought which way should be my way. I must follow what I believe to be right and true, and preach what I believe to be God's Word. And I will, by God's Grace, do so, whether men hear or whether they ignore.
 
 Young Men, young Women, mind you begin straight. Do not begin with truckling and making compromises. If you take your hats off to the devil today, you will have to take your shoes off to him soon. And by-and-by you will become utterly his slaves. Be strong for the Truth of God. Quit yourselves like men. Stand fast for God and holiness. You will be filled with the Spirit if you are obedient to Him.
 

@@ -11,13 +11,13 @@ The like valuation of the Word of the Lord is seen in our Lord's Apostles. They 
 
 You and I belong to a school which will continue to do the same; let others adopt what behavior they please. As for us and for our house, this priceless Book shall remain the standard of our faith and the ground of our hope so long as we live. Others may choose what gods they will and follow what authorities they prefer. But, as for us, the glorious Jehovah is our God and we believe concerning each doctrine of the entire Bible, that "The mouth of the Lord has spoken it."
 
-Coming closely, then, to our text, "The mouth of the Lord has spoken it," our first head shall be: this is our warrant for teaching scriptural truth. We preach because, "The mouth of the Lord has spoken it." It would not be worth our while to speak what Isaiah had spoken, if in it there were nothing more than Isaiah's thoughts;  neither should we care to meditate hour after hour upon the writings of Paul, if there were nothing more than Paul in them. We feel no imperative call to expound and to enforce what has been spoken by men. But, since "The mouth of the Lord has spoken it, "it is woe unto us if we preach not the Gospel! We come to you with, "Thus says the Lord," and we should have no justifiable motive for preaching our lives away, if we have not this message.
+Coming closely, then, to our text, "The mouth of the Lord has spoken it," our first head shall be: this is our warrant for teaching scriptural truth. We preach because, "The mouth of the Lord has spoken it." It would not be worth our while to speak what Isaiah had spoken, if in it there were nothing more than Isaiah's thoughts; neither should we care to meditate hour after hour upon the writings of Paul, if there were nothing more than Paul in them. We feel no imperative call to expound and to enforce what has been spoken by men. But, since "The mouth of the Lord has spoken it," it is woe unto us if we preach not the Gospel! We come to you with, "Thus says the Lord," and we should have no justifiable motive for preaching our lives away, if we have not this message.
 
 The true preacher, the man whom God has commissioned, delivers his message with awe and trembling because, "The mouth of the Lord has spoken it." He bears the burden of the Lord and bows under it. Ours is no trifling theme but one which moves our whole soul. They called George Fox a Quaker, because when he spoke he would quake exceedingly through the force of the Truth of God which he so thoroughly apprehended. Perhaps if you and I had a clearer sight and a closer grip of God's Word, and felt more of its majesty, we should quake also. Martin Luther, who never feared the face of man, yet declared that when he stood up to preach he often felt his knees knock together under a sense of his great responsibility.
 
 Woe unto us if we dare to speak the Word of the Lord with less than our whole heart and soul and strength! Woe unto us if we handle the Word as if it were an occasion for display! If it were our own word, we might be studious of the graces of oratory. But if it is God's Word, we cannot afford to think of ourselves; we are bound to speak it, "not with wisdom of words, lest the Cross of Christ should be made of no effect." If we reverence the Word, it will not occur to us that we can improve upon it by our own skill in language. Oh, it were far better to break stones on the road than to be a preacher, unless one had God's Holy Spirit to sustain him; our charge is solemn and our burden is heavy.
 
-The heart and soul of the man who speaks for God will know no ease, for he hears in his ears that warning admonition:  "If the watchman warn them not they shall perish. But their blood will I require at the watchman's hands." If we were commissioned to repeat the language of a king we should be bound to do it decorously lest the king suffer damage. But if we rehearse the Revelation of God, a profound awe should take hold upon us and a godly fear lest we mar the message of God in the telling of it. No work is so important or honorable as the proclamation of the Gospel of our Lord Jesus, and for that very reason it is weighted with a responsibility so solemn that none may venture upon it lightly, nor proceed in it without an overwhelming sense of his need of great Divine Grace to perform his office aright.
+The heart and soul of the man who speaks for God will know no ease, for he hears in his ears that warning admonition: "If the watchman warn them not they shall perish. But their blood will I require at the watchman's hands." If we were commissioned to repeat the language of a king we should be bound to do it decorously lest the king suffer damage. But if we rehearse the Revelation of God, a profound awe should take hold upon us and a godly fear lest we mar the message of God in the telling of it. No work is so important or honorable as the proclamation of the Gospel of our Lord Jesus, and for that very reason it is weighted with a responsibility so solemn that none may venture upon it lightly, nor proceed in it without an overwhelming sense of his need of great Divine Grace to perform his office aright.
 
 We live under intense pressure, who preach a Gospel, of which we can assuredly say, "The mouth of the Lord has spoken it." We live rather in eternity than in time; we speak to you as though we saw the Great White Throne and the Divine Judge before whom we must give an account of not only what we say but how we say it.
 
@@ -43,34 +43,29 @@ So they helped the old man into the pulpit again, that he might once more speak 
 
 We shall not drone the Gospel to a slumbering handful. Many of you are not preachers but you are teachers of the young, or in some other way you try to publish the Word of the Lord; do it, I pray you, with much fervor of Spirit. Enthusiasm should be conspicuous in every servant of the Lord. Let those who hear you know that you are all there, that you are not merely speaking from the lips outwardly, but that from the depths of your soul your very heart is welling up with a good matter when you speak of things which you have made, touching the King.
 
-The everlasting Gospel is worth preaching even if one stood on a burning pyre and addressed the crowd from a pulpit of flames. The Truths of God revealed in Scripture are worth living for and dying for. I count myself thrice happy to bear reproach for the sake of the old faith. It is an honor of which I feel myself to be unworthy. And yet most truly can I use the words of our hymn:  "Shall I, to soothe the unholy throng,
+The everlasting Gospel is worth preaching even if one stood on a burning pyre and addressed the crowd from a pulpit of flames. The Truths of God revealed in Scripture are worth living for and dying for. I count myself thrice happy to bear reproach for the sake of the old faith. It is an honor of which I feel myself to be unworthy. And yet most truly can I use the words of our hymn:
 
-Soften Your Truths and smooth my tongue?
+> Shall I, to soothe the unholy throng,  
+> Soften Your Truths and smooth my tongue?  
+> To gain earth's gilded toys, or flee  
+> The Cross endured, my God, by You?  
+> The love of Christ does me constrain  
+> To seek the wandering souls of men;  
+> With cries, entreaties, tears, to save,  
+> To snatch them from the fiery wave.  
+> My life, my blood I here present,  
+> If for Your Truth they may be spent.  
+> Fulfill Your sovereign counsel, Lord!  
+> Your will be done, Your name adored!  
 
-To gain earth's gilded toys, or flee
-
-The Cross endured, my God, by You?
-
-The love of Christ does me constrain
-
-To seek the wandering souls of men;
-
-With cries, entreaties, tears, to save,
-
-To snatch them from the fiery wave.
-
-My life, my blood I here present,
-
-If for Your Truth they may be spent.  Fulfill Your sovereign counsel, Lord!
-
-Your will be done, Your name adored!" I cannot speak out my whole heart upon this theme which is so dear to me but I would stir you all up to be instant in season and out of season in telling out the Gospel message. Specially repeat such a word as this: "God so loved the world, that He gave His only begotten Son, that whosoever believes in Him should not perish but have everlasting life." And this: "Him that comes to Me I will in no wise cast out." Proclaim boldly, proclaim in every place, proclaim to every creature, "For the mouth of the Lord has spoken it." How can you keep back the heavenly news? "The mouth of the Lord has spoken it," shall not your mouth rejoice to repeat it?
+I cannot speak out my whole heart upon this theme which is so dear to me but I would stir you all up to be instant in season and out of season in telling out the Gospel message. Specially repeat such a word as this: "God so loved the world, that He gave His only begotten Son, that whosoever believes in Him should not perish but have everlasting life." And this: "Him that comes to Me I will in no wise cast out." Proclaim boldly, proclaim in every place, proclaim to every creature, "For the mouth of the Lord has spoken it." How can you keep back the heavenly news? "The mouth of the Lord has spoken it," shall not your mouth rejoice to repeat it?
 
 Whisper it in the ear of the sick. Shout it in the corner of the streets. Write it on your stationery. Send it forth from the press, but everywhere let this be your great motive and warrant; preach the Gospel because, "The mouth of the Lord has spoken it." Let nothing be silent that has a voice when the Lord has given the Word by His own dear Son. 
 
-> Float, float, you winds His story,   
-> And you, you waters, roll,   
-> Till like a sea of glory   
-> It spreads from pole to pole.   
+> Float, float, you winds His story,  
+> And you, you waters, roll,  
+> Till like a sea of glory  
+> It spreads from pole to pole.  
 
 Let us now row in another direction for a moment or two. In the second place, "The mouth of the Lord has spoken it." This is the claim of God's Word upon your attention.
 
@@ -110,7 +105,12 @@ Again, if, "The mouth of the Lord has spoken it," we have in this utterance the 
 
 The great scientists live by killing those who went before them. They know nothing for certain except that their predecessors were wrong. Even in one short life we have seen system after system, the mushrooms, or rather the toadstools, of thought: rise and perish. We cannot adapt our religious belief to that which is more changeful than the moon. Try it who will, as for me, if "The mouth of the Lord has spoken it," it is the Truth of God to me in this year of Divine Grace, 1888. And if I stand among you a gray-headed old man, Lord willing, somewhere in 1908, you will find me making no advance upon the Divine ultimatum. If "The mouth of the Lord has spoken it," we behold in His Revelation a Gospel which is without variableness, revealing "Jesus Christ, the same yesterday, today and forever."
 
-Brothers and Sisters, we hope to be together forever before the eternal Throne where bow the blazing Seraphim and even then we shall not be ashamed to avow that same Truth of God which this day we feed upon from the hand of our God:  "For He's the Lord, supremely good, His mercy is forever sure; His Truth, which always firmly stood, To endless ages shall endure."
+Brothers and Sisters, we hope to be together forever before the eternal Throne where bow the blazing Seraphim and even then we shall not be ashamed to avow that same Truth of God which this day we feed upon from the hand of our God:
+
+> For He's the Lord, supremely good,  
+> His mercy is forever sure;  
+> His Truth, which always firmly stood,  
+> To endless ages shall endure.  
 
 Here let me add that there is something unique about God's Word because of the almighty power which attends it. "Where the word of a king is, there is power." Where the Word of a God is, there is omnipotence. If we dealt more largely in God's own Word as, "The mouth of the Lord has spoken it," we should see far greater results from our preaching. It is God's Word, not our comment on God's Word, that saves souls. Souls are slain by the sword, not by the scabbard, nor by the tassels which adorn the hilt of it.
 
@@ -140,6 +140,6 @@ I think I hear some child of God saying, "God has said, 'I will never leave you,
 
 I think I have come to this pass with myself, at any rate for the time present, that when circumstances deny the promise, I believe it none the less. When friends forsake me and foes belie me and my own spirit goes down below zero and I am depressed almost to despair, I am resolved to hang to the bare Word of the Lord and prove it to be in itself an all-sufficient stay and support. I will believe God against all the devils in Hell, God against Ahithophel and Judas and Demas and all the rest of the turncoats. Yes, and God against my own evil heart. His purpose shall stand, "For the mouth of the Lord has spoken it." Away, you that contradict it; ours is a well-grounded confidence, "For the mouth of the Lord has spoken it."
 
-By-and-by we shall come to die. The death-sweat shall gather on our brow and perhaps our tongue will scarcely serve us. Oh that then, like the grand old German Emperor, we may say, "My eyes have seen Your salvation," and, "He has helped me with His name." When we pass through the rivers He will be with us, the floods shall not overflow us: "For the mouth of the Lord has spoken it." When we walk through the valley of the shadow of death we shall fear no evil, for He will be with us,  His rod and His staff shall comfort us: "The mouth of the Lord has spoken it." Ah, what will it be to break loose from these bonds and rise into the glory? We shall soon see the King in His beauty and be ourselves glorified in His glory. For "the mouth of the Lord has spoken it." "He that believes has everlasting life." Therefore a glad eternity is ours.
+By-and-by we shall come to die. The death-sweat shall gather on our brow and perhaps our tongue will scarcely serve us. Oh that then, like the grand old German Emperor, we may say, "My eyes have seen Your salvation," and, "He has helped me with His name." When we pass through the rivers He will be with us, the floods shall not overflow us: "For the mouth of the Lord has spoken it." When we walk through the valley of the shadow of death we shall fear no evil, for He will be with us, His rod and His staff shall comfort us: "The mouth of the Lord has spoken it." Ah, what will it be to break loose from these bonds and rise into the glory? We shall soon see the King in His beauty and be ourselves glorified in His glory. For "the mouth of the Lord has spoken it." "He that believes has everlasting life." Therefore a glad eternity is ours.
 
 Brethren, we have not followed cunningly devised fables. We are not "wanton boys that swim on floats," which will soon burst under us. But we are resting on firm ground. We abide where Heaven and earth are resting, where the whole universe depends, where even eternal things have their foundation; we rest on God Himself. If God shall fail us, we gloriously fail with the whole universe. But there is no fear. Therefore let us trust and not be afraid. His promise must stand: "The mouth of the Lord has spoken it." O Lord, it is enough! Glory be to Your name, through Christ Jesus! Amen.
