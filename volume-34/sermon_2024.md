@@ -7,7 +7,7 @@ Two Sabbath mornings ago I preached from this parable and I trust many were enco
 
 Those who will one day be cast out of the wedding feast are feeding themselves without fear, while those who have the most right to enjoy the banquet are full of gracious anxiety. Solomon says, "Happy is the man that fears always," he will cling closely to his God and that will make him happy. He will not run risks like the presumptuous and so he will be happy. Holy fear spreads few banquets but it takes care that when there is a feast we go to it in a wedding garment.
 
-My chief object this morning will be to allay the fears of gracious ones. If they understand what the wedding garment really is, they will probably discover that they are wearing it. And, if not, they will know in whose wardrobe that garment ofjoy is to be found and they will gladly ask to be arrayed therein. May the Holy Spirit, the Comforter, give a wedding joy this morning to each wedding guest, by causing him to see for certain that he is clothed in the wedding robe.
+My chief object this morning will be to allay the fears of gracious ones. If they understand what the wedding garment really is, they will probably discover that they are wearing it. And, if not, they will know in whose wardrobe that garment of joy is to be found and they will gladly ask to be arrayed therein. May the Holy Spirit, the Comforter, give a wedding joy this morning to each wedding guest, by causing him to see for certain that he is clothed in the wedding robe.
 
 Immediately after our text, we find these solemn words: "Many are called, but few are chosen." This is a conclusion drawn from the whole parable in which we see processes at work which separate the chosen few from the many who are called. A distinction was made by the summoning of the invited guests. The simple delivery of the invitation set a difference between the loyal and the rebellious, a distinction most marked and decisive. So it is in the preaching of the Gospel; we preach it to every creature within our reach. Lovingly, tenderly, earnestly. Not so well as we would, but still with all our heart we call men to the royal feast of Divine Grace.
 
@@ -21,7 +21,7 @@ In our text we see a man who has hearkened to the invitation and has come into t
 
 I shall endeavor to answer four questions naturally arising out of the parable. First, what is meant by the king's coming in? "when the king came in to see the guests." Secondly, what is the wedding garment? Thirdly, who is he that has it not? And fourthly, why did he stand speechless when he was asked, "How came you in here not having a wedding garment?"
 
-May the Holy Spirit help us while we consider, first, What is meant by the king is coming in.
+May the Holy Spirit help us while we consider, first, what is meant by the king is coming in.
 
 "The king came in to see the guests." They were all reclining at the tables, for "the wedding was furnished with guests." They gathered while the sun was up but darkness covered the world outside when "the king came in to see the guests." They had feasted and now the king came to honor the assembly.
 
@@ -31,22 +31,30 @@ When the glorious Father reveals Himself in Christ Jesus, then the Sabbath is a 
 
 These are seasons of gracious visitation; times of refreshing from the presence of the Lord. When the King comes into the assembly, the preaching of the Word is in demonstration of the Spirit and in power. Then the day of Pentecost has fully come, the Spirit is abundantly outpoured, souls are saved, saints are edified and Christ is glorified. The spiritual soon detect the Divine Presence and the shout of a King is heard in the camp. When I think of it, my heart cries out with Isaiah, "Oh that You would rend the heavens, that You would come down, that the mountains might flow down at Your presence!"
 
-The presence of our God brings with it heavenly happiness, solemn content and overflowing joy. Well does Dr. Watts sing:  "The King Himself comes near, And feasts His saints today; Here we may sit and see Him here, And love and praise and pray."
+The presence of our God brings with it heavenly happiness, solemn content and overflowing joy. Well does Dr. Watts sing:
 
-> One day amidst the place Where my dear God has been Is sweeter than ten thousand days   
-> Of pleasurable sin.   
+> The King Himself comes near,  
+> And feasts His saints today;  
+> Here we may sit and see Him here,  
+> And love and praise and pray.  
+
+> One day amidst the place  
+> Where my dear God has been  
+> Is sweeter than ten thousand days  
+> Of pleasurable sin.  
 
 Beloved Friends, you know better than I can tell you when the King is near and you know sorrowfully when He is not in the assembly. Alas, from how many congregations is He absent and that absence not mourned! When the Lord is gone we spread our sails but there is no wind; we bring the sacrifice but there is no fire. The wedding would have been a failure without guests. But what would the feast have been if the host had refused to come in and see the guests? But the King came in due time. Yes, came in among that crowd of wayfarers gathered from the highways at a moment's notice and His presence crowned the festival with honor and rapture.
 
 This coming in to see the guests indicates a glorious Revelation of Himself. When the King saw the guests, the guests saw Him. But, inasmuch as His sight of them was the more important sight of the two, the chief thing is mentioned while the minor matter is implied. Do we know what it is to see God? This is the special privilege of the pure in heart. When the Lord's way is in the sanctuary, then His sanctified ones behold Him. Spiritual eyes have looked to Jesus by faith and He says, "He that has seen Me has seen the Father." Have you ever been like John in Patmos, ready to swoon away because of the Revelation of the Father in Christ?
 
-When Jesus has been set forth evidently crucified among us, we have in Him beheld the face of the great King and our hearts have leaped for joy so that we have been ready to leap into Heaven itself if the word had been given. When Augustine read those words, "You can not see My face and live," he was bold enough to answer, "Let me die to see Your face." Blessed vision!  "Lord, let me see Your beauteous face!
+When Jesus has been set forth evidently crucified among us, we have in Him beheld the face of the great King and our hearts have leaped for joy so that we have been ready to leap into Heaven itself if the word had been given. When Augustine read those words, "You can not see My face and live," he was bold enough to answer, "Let me die to see Your face." Blessed vision!
 
-It yields a Heaven below;
+> Lord, let me see Your beauteous face!  
+> It yields a Heaven below;  
+> And angels round the throne will say,  
+> It is all the Heaven they know.  
 
-And angels round the throne will say,
-
-It is all the Heaven they know." The King delights to see His guests and His guests delight to see Him. Then is our worship full of bliss and no place out of Heaven is so like to Heaven as the place of our assemblies. We read in the Gospel of John: "Then were the disciples glad when they saw the Lord." And well they might be. Then are we glad, also, when we distinctly discern Him as our Lord and our God. My own soul knows this joy unspeakable but because it is unspeakable, I say no more.
+The King delights to see His guests and His guests delight to see Him. Then is our worship full of bliss and no place out of Heaven is so like to Heaven as the place of our assemblies. We read in the Gospel of John: "Then were the disciples glad when they saw the Lord." And well they might be. Then are we glad, also, when we distinctly discern Him as our Lord and our God. My own soul knows this joy unspeakable but because it is unspeakable, I say no more.
 
 For the King to come in and see the guests includes a manifestation of special favor. He comes in, not to judge the guests but to look upon them. You that were here last Thursday might will remember my text: "Look You upon me and be merciful unto me, as You used to do unto those that love Your name". The Lord is accustomed to look with favor upon those who love His name, for He is pleased with them. O Brothers and Sisters, when the love of God is shed abroad in our hearts by the Holy Spirit, when the Father lifts upon us the light of His countenance; then our summer weather is come! Can anything be compared with the favor of God? The smiles of kings, the friendships of emperors; do not mention them in the same breath.
 
@@ -58,7 +66,7 @@ But here is the solemn point to which I call your attention; this visitation bri
 
 The dead will remain quiet till the Lord sounds the trumpet of resurrection; mere professors will not know that they are making a false profession but will remain at ease in our solemn feasts. But when the King comes in, all things are changed. "Who may abide the day of His coming? And who shall stand when He appears? For He is like a refiner's fire and like fullers' soap." You cannot receive abundant spiritual life into the Church without the discernment of the unworthy and the expulsion of the spiritually dead. One goes away because he is offended at the doctrine, another is grieved at the heart-searching experience, and a third feels himself too sternly rebuked as to his life.
 
-Thus the Lord's visitation of Divine Grace becomes an assize ofjudgment and the finger of the Lord writes upon the wall, "You are weighed in the balances and are found wanting." If the Lord our God were to come into His Church today there would be an awful shrinkage among the number of His guests. A panic would seize the assembly and the door would be blocked with men hastening to escape His eye.
+Thus the Lord's visitation of Divine Grace becomes an assize of judgment and the finger of the Lord writes upon the wall, "You are weighed in the balances and are found wanting." If the Lord our God were to come into His Church today there would be an awful shrinkage among the number of His guests. A panic would seize the assembly and the door would be blocked with men hastening to escape His eye.
 
 Look how the king's discernment is recorded in the text. One man, only, had refused to put on a wedding garment. But the king at once fixed His eye upon him. The Savior, by a kind of heavenly charity, mentions only one intruder but I fear we must regard the one as the type of many. If the King should come in at the time of our communion, I am afraid He would detect more than one. Still, if there were but one, he would concentrate His gaze upon that one and speak to him by himself. If you are the only person who has dared to enter the Church knowing that you are not converted, the King will spy you out.
 
@@ -94,13 +102,16 @@ Now, Beloved, one of the requirements of the feast is that you, with your heart,
 
 Those who came unto the feast were, when they came, both bad and good, so that the wedding garment does not relate to their past character but relates to something with which they were invested when they came to the banquet. The putting on of a wedding robe cannot refer to an elaborate ceremony, or a feat of the intellect, or to a deep experience of the heart. And yet it involved joining in the wedding, or not joining in it. It involved reverence for the King and homage to the Prince and sympathy with the whole matter. Look well to yourselves and see whether you truly yield yourselves to the Lord and agree with Him in the whole matter.
 
-Thirdly, Who is the man that has not on the wedding garment?
+Thirdly, who is the man that has not on the wedding garment?
 
 I should say, first, he is the man who rejects God's revealed Gospel that he may follow his own thought and his own wisdom. He says that he is loyal to Christ and he expects all his fellow guests to be firm friends with him, for is he not in the banquet as much as they are? But he does not mean by loyalty what they mean by it. He is among Believers but he is not truly of them. He talks about atonement. He does not mean substitution. He talks about the divinity of Christ. He does not mean the Godhead of Christ. He talks about justification by faith. But he does not mean the old-fashioned doctrine.
 
 He speaks of regeneration but means evolution. He girds himself with the garment of philosophy but he refuses the robe of Revelation, for the cut of it is too old-fashioned for him. He is no more a wedding guest than he is a clown; perhaps, not as much so. He wears raiment in which the robe of righteousness and the garments of gladness are not to be seen. The looms of Free Grace and dying love have never woven him a wedding dress. His robe is not of God's provision. It is from his own wardrobe. He glories in his own culture and not in the Revelation of God, nor yet in the work of Divine Grace upon the heart. He is in the Church but he is not in Christ. He has a name to live but he is dead.
 
-The next person who has not on the wedding garment is the man who refuses the righteousness of God because he has a righteousness of his own. He thinks his work-day dress good enough for Christ's own wedding. What does he want with imputed righteousness? He thinks it immoral; he who is himself immoral! What does he want with the precious blood of Jesus? He does not need to be washed from crimson stains. He writes a paper against the sensuousness of those persons who sing:  "There is a fountain filled with blood Drawn from Immanuel's veins."
+The next person who has not on the wedding garment is the man who refuses the righteousness of God because he has a righteousness of his own. He thinks his work-day dress good enough for Christ's own wedding. What does he want with imputed righteousness? He thinks it immoral; he who is himself immoral! What does he want with the precious blood of Jesus? He does not need to be washed from crimson stains. He writes a paper against the sensuousness of those persons who sing:
+
+> There is a fountain filled with blood  
+> Drawn from Immanuel's veins.  
 
 His own righteousness, though it be of the Law and such as Paul rejected, he esteems so highly that he counts the blood of the Covenant an unholy thing! Ah me, the insolence of self-righteousness! Its pride is the very chief of sins, for it slights the righteousness of God. Practically, the self-righteous man does not see any wedding in the Gospel system. He does not see anything in the Gospel to make him glad, nothing for him to sing about, nothing to make him shout for joy of heart. He will not praise the Prince. Not he! He is under the Law and he is content to be a slave. He is trying to save himself by his own works and Law knows no holidays. He is not a wedding guest but a mere drudge.
 
@@ -118,7 +129,7 @@ I do not see how that man can be said to have on a wedding garment who takes no 
 
 Sad and wretched business this! If members of the Church only distribute tracts or attend meetings for prayer, if they are doing this and show an interest, thus, in the wedding; they have on the wedding garment. But if all they do is simply listen, either to criticize or to enjoy, but never work for Christ, nor pray for Christ, they have no sympathy in the wedding feast and therefore they have not on a wedding garment.
 
-To close, Why was this man speechless? We do not often meet with people who have no excuse. Excuse-making is the easiest trade out. A man can make an excuse out of nothing at all, or out of what is less than nothing; out of a direct lie. But here was a man who could not speak? Why was that?
+To close, why was this man speechless? We do not often meet with people who have no excuse. Excuse-making is the easiest trade out. A man can make an excuse out of nothing at all, or out of what is less than nothing; out of a direct lie. But here was a man who could not speak? Why was that?
 
 Well, I think, first, the affront was too bare-faced. "How came you in here?" If he did not like the King he should have stayed outside. There was no need why he should come in at all and there, display his malice. If any of you are resolved to be lost, you need not add to your eternal ruin by making a profession of religion, for hypocrisy is a superfluity of naughtiness. But this man willfully refused the wedding garment. Now those dear souls I mentioned at the beginning of the sermon do not willfully refuse the Lord's Grace. I am sure they do not. Oh no, they are afraid they are not right but they do not wish to be wrong. Such are not among those whom this parable condemns.
 
