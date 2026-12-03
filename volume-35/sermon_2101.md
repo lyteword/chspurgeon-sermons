@@ -17,9 +17,7 @@ A man may be spiritually alive so as to be groaning under the pollution and the 
 
 Following the line of experience, we shall notice, concerning the favored ones of God, first, what they were: "You, being dead in your sins and the uncircumcision of your flesh." Secondly, we shall note what has been done in them: "Has He quickened together with Him." And then, thirdly, what He has done for them: "Having forgiven you all trespasses." May the Holy Spirit lead us into these Truths of God and give us the life of God, and the rest of faith!
 
-First, then, consider what they were. Beloved, they were all by nature children of wrath, even as others. There is no distinction in the condition of natural men before the Law. We all fell in Adam. We are all gone out of the
-
-way and have all become unprofitable. Any difference which now exists has been made by Divine Grace. But by nature we are all in the same condemnation and all tainted by the same depravity.
+First, then, consider what they were. Beloved, they were all by nature children of wrath, even as others. There is no distinction in the condition of natural men before the Law. We all fell in Adam. We are all gone out of the way and have all become unprofitable. Any difference which now exists has been made by Divine Grace. But by nature we are all in the same condemnation and all tainted by the same depravity.
 
 Where were we when the Lord first looked on us? Answer: we were dead according to the sentence of the Law. The Lord had said, "In the day that you eat thereof you shall surely die." And Adam did die the moment that he ate of the forbidden fruit, and his posterity died in him. What is natural death? It is the separation of the body from the soul, which is its life. What is spiritual death? It is the separation of the soul from God, who is its life. It had been the very life of Adam to be united to God. And when he lost his union of heart with God, his spirit underwent a dreadful death.
 
@@ -37,9 +35,7 @@ One point must be noticed here, which makes this spiritual death the more terrib
 
 If we say of a certain man, as we have had to do, "He is a rogue ingrained. He is so tricky that he cannot deal honestly but must always be cheating," do you, therefore, excuse his fraud and pity him? Far from it. His inability is not physical, but moral inability, and is the consequence of his own persistence in evil. The Law is as much binding upon the morally incapable as upon the most sanctified in nature. If, through a man's own perversity, he wills to reject good and love evil, the blame is with himself. He is said to be dead in sin, not in the sense that he is irresponsible, but in the sense that he is so evil that he will not keep the Law of God.
 
-If a man were brought tomorrow before the Lord Mayor and he were accused of theft, suppose he should say, "My Lord, I ought to be set free, for I am such a rascal that I cannot see an article in a shop but what my fingers itch to lay hold upon it!" Would not the judge give such a worthless person all the more punishment? O Sinners, dead in sin, you are
-
-not so dead as thereby to be free from the guilt of breaking God's Commandments and rejecting Christ. Rather you heap upon yourselves mountains of guilt every day that you abide in this condition.
+If a man were brought tomorrow before the Lord Mayor and he were accused of theft, suppose he should say, "My Lord, I ought to be set free, for I am such a rascal that I cannot see an article in a shop but what my fingers itch to lay hold upon it!" Would not the judge give such a worthless person all the more punishment? O Sinners, dead in sin, you are not so dead as thereby to be free from the guilt of breaking God's Commandments and rejecting Christ. Rather you heap upon yourselves mountains of guilt every day that you abide in this condition.
 
 The ungodly are so dead as to be careless as to their state. Indeed, all gracious things are despised of them. Sometimes they attend religious services. But they get angry if the preacher presses them too hard. I have known them vow that they will never hear the man again because he is so personal. Pray, Sirs, what is a preacher to be, but personal? If he shoots, is he to have no target and take no aim? What is our very office and business but to deal personally with you about your sins?
 
@@ -57,9 +53,7 @@ Yet to such, even to such, does Sovereign Grace approach. Unbought, unsought, it
 
 Again, spiritually, the ungodly are dead and utterly incapable of obtaining life for themselves. Could any of you, with the utmost diligence, create life, even the lowest form of it? To a man who is dead, could you impart life? You might galvanize his limbs into a kind of motion. But real life, the pulsing of the heart, the heaving of the lungs, could you create it? You know you cannot! Much less can the dead man himself create life within himself. The man without Christ is utterly unable to quicken himself. We are "without strength," unable to do anything as of ourselves and while we are in this condition, Divine Grace comes to us.
 
-Alas, there remains one more point! Man may be described as dead and becoming corrupt. After a while the dead body shows symptoms of decay; this is vice in its beginning. Leave the corpse where it is, and it will become putrid, polluting the air and disgusting every sense of the living. "Bury my dead out of my sight," is the cry of the most affectionate
-
-mother or wife. And so it is with many ungodly men. Some of them are restrained from the grosser vices, just as Egyptian bodies were, by spices, preserved from rottenness. By example, by instruction, by fear, by surroundings, many are kept from the more putrid sins, and therefore are not so obnoxious to society.
+Alas, there remains one more point! Man may be described as dead and becoming corrupt. After a while the dead body shows symptoms of decay; this is vice in its beginning. Leave the corpse where it is, and it will become putrid, polluting the air and disgusting every sense of the living. "Bury my dead out of my sight," is the cry of the most affectionate mother or wife. And so it is with many ungodly men. Some of them are restrained from the grosser vices, just as Egyptian bodies were, by spices, preserved from rottenness. By example, by instruction, by fear, by surroundings, many are kept from the more putrid sins, and therefore are not so obnoxious to society.
 
 Towards God they are dead as ever. But towards man they are no more objectionable than the mummies in yonder cases in the British Museum. But this embalming of the dead with spices of morality has not been carried out with hosts of those around us. They rot above ground; their blasphemies pollute the air, their lewdness infects our streets, their revelry makes nights hideous. The tendency of dead flesh is towards the corruption which shows itself in loathsome actions. The mercy is, that where even this has taken place, where the foul worm of vice has begun its awful work in drunkenness, in blasphemy, in dishonesty, or in uncleanness of life, even there the quickening Spirit can come!
 
@@ -77,11 +71,9 @@ Their struggles have proved that the heavenly germ was alive and was painfully r
 
 In the biography of a man of God, who in his early days was a terrible drunkard, we find that, in struggling against intoxication, he was frequently beaten. And there appears in his diary a long blank of which he says, "Four years and a half elapsed and no account rendered! What can have been the cause of this chasm? Sin! Yes, sin of the blackest dye, of the deepest ingratitude to the Father of mercies!" The wanderer was restless and unhappy in sin. The life within was, like Jonah, thrown into the depths of the sea. But it hated its condition and struggled to rise out of it. God will not leave the life He has given, even under the worst conditions.
 
-But quickening leads to far more than this. By-and-by the new life exercises its holy senses and is more clearly seen to be life. The man begins to see that his only hope is in Christ and he tries humbly to hide himself beneath the merit of the Lord Jesus. He does not dare to say, "I am saved," but he deeply feels that if ever he is saved, it must be through the blood
+But quickening leads to far more than this. By-and-by the new life exercises its holy senses and is more clearly seen to be life. The man begins to see that his only hope is in Christ and he tries humbly to hide himself beneath the merit of the Lord Jesus. He does not dare to say, "I am saved," but he deeply feels that if ever he is saved, it must be through the blood and righteousness of the Lord Jesus. Now, also, he begins to pray, pleading the precious blood. Now he hopes and his hope looks only through the windows of his Lord's wounds. He looks for mercy only through the atoning sacrifice.
 
-and righteousness of the Lord Jesus. Now, also, he begins to pray, pleading the precious blood. Now he hopes and his hope looks only through the windows of his Lord's wounds. He looks for mercy only through the atoning sacrifice.
-
-By-and-by he comes to trust that this mercy has really come to him and that Jesus had him on His heart when He suffered on the tree. By a desperate effort he throws himself on Christ and determines to lie at His feet and, if he must perish, to perish looking unto Jesus. This is a glorious resolve. See him after a while, as he rises up into peace and joy and consecration! His life now being joined to that of his Lord, he rejoices that he is never to be separated from Him. I think I hear him say, "I see it all now. The Lord Jesus bore my sin and carried it away. I died because He died. I live because He lives. The Lord accepts me, because He accepts His Son and thus I am 'accepted in the Beloved.' "
+By-and-by he comes to trust that this mercy has really come to him and that Jesus had him on His heart when He suffered on the tree. By a desperate effort he throws himself on Christ and determines to lie at His feet and, if he must perish, to perish looking unto Jesus. This is a glorious resolve. See him after a while, as he rises up into peace and joy and consecration! His life now being joined to that of his Lord, he rejoices that he is never to be separated from Him. I think I hear him say, "I see it all now. The Lord Jesus bore my sin and carried it away. I died because He died. I live because He lives. The Lord accepts me, because He accepts His Son and thus I am 'accepted in the Beloved.'"
 
 From now on the quickened man tries to live for Christ, out of gratitude. This is the nature of the life he has received. He strives to grow up into Christ, and to become like his Lord in all things. From now on he and his Lord are linked together in an everlasting union and the cause of Jesus is the one thing for which he lives and for which he would be content to die. Blessed be God, I am not talking any new things to you; you know what I mean! For these forty years have I felt these things and many of you have felt them longer, still. At first the struggling light within you revealed to you nothing but your darkness, but now you see Jesus and see yourselves alive in Him with a life eternal and heavenly. Blessed be the Lord who has raised Jesus from the dead and has quickened us in Him and with Him!
 
@@ -127,15 +119,18 @@ Behold the costly system by which this was effected. He Himself came here in the
 
 To finish transgression and make an end of sin was a labor worthy of His Godhead, and Christ has perfectly achieved it by His sufferings and death. You had no fiction before you when, just now, you sang concerning Him:
 
-"Jesus was punished in my place, Without the gate my Surety bled To expiate my stain; On earth the Godhead deigned to dwell, And made of infinite a veil The sufferings of the man."
+> Jesus was punished in my place,  
+> Without the gate my Surety bled  
+> To expiate my stain;  
+> On earth the Godhead deigned to dwell,  
+> And made of infinite a veil  
+> The sufferings of the man.  
 
 Now are we justly forgiven. And the Throne of God is established. By His death as our Substitute, our Lord Jesus has set forth the righteous severity of God as well as His boundless mercy.
 
 To us Justice and Mercy seemed opposed, but in Jesus we see them blended. We bless the Lord for His atoning sacrifice. We feel an infinite satisfaction in the fact that none can dispute the validity of a pardon which comes to us signed by the hand of the eternal King, and countersigned by the pierced hand of Him who bore our sins in His own body on the tree, and gave for those sins a complete vindication of the Law which we had broken.
 
-Note well the last consideration upon this point of the forgiveness of all trespasses. It ought to make you feel unutterably happy. From now on your pardon is bound up with the glory of Christ. If your pardon does not save you, then Christ is no Savior. If, resting in Him, your sins are not forgiven, then He undertook a fruitless errand when He came to save His people from their sins. Every drop of Christ's blood demands the eternal salvation of every soul that is washed in
-
-it. The Godhead and Manhood of Christ and all the glory of His Mediatorship, stand up and claim for every Believer that he shall be delivered from sin. What? Did He bear sin and shall we bear it, too?
+Note well the last consideration upon this point of the forgiveness of all trespasses. It ought to make you feel unutterably happy. From now on your pardon is bound up with the glory of Christ. If your pardon does not save you, then Christ is no Savior. If, resting in Him, your sins are not forgiven, then He undertook a fruitless errand when He came to save His people from their sins. Every drop of Christ's blood demands the eternal salvation of every soul that is washed in it. The Godhead and Manhood of Christ and all the glory of His Mediatorship, stand up and claim for every Believer that he shall be delivered from sin. What? Did He bear sin and shall we bear it, too?
 
 No; if the Lord has found in Him a ransom, His redeemed are free. Since to save me, who was once dead in sin, and in the uncircumcision of my flesh, and now has become the glory of Christ, I am sure I shall be saved, for He will not tarnish His own name. O Believer, to bring you home without spot, or wrinkle, or any such thing, has become the ambition of your Savior and He will not fail, or be discouraged. He will neither lose His lifework, nor His death throes. God forbid! And yet this must be, unless you, who are quickened together with Him, shall be found at the last without fault before the Throne of God.
 
@@ -145,4 +140,7 @@ Now, today, Child of God, you begin anew; you are clean; for He has washed you a
 
 Some have dropped in here this morning from all parts of the country and from America. And we may never meet again on earth. Let us meet around the Throne in Heaven and sing, "unto Him that loved us and washed us from our sins in His own blood." God grant that we may. Who wants to be left out? Is there one person here who would like to be shut out in that day? I pray you, enter in at once:
 
-"Come guilty souls and flee away Like doves to Jesus' wounds; This is the welcome Gospel-day, Wherein Free Grace abounds."
+> Come guilty souls and flee away  
+> Like doves to Jesus' wounds;  
+> This is the welcome Gospel-day,  
+> Wherein Free Grace abounds.  
