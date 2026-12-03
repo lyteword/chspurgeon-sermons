@@ -9,9 +9,11 @@ And not only is it a common thing for men who profess godliness and, for a while
 
 Alas, that it should be so! Had it not been for the interposition of God's Grace, in many an instance, backslidings that have been healed might have been backslidings unhealed, and the gaping wound might have bled to the dreadful weakness of those who suffered from it. May God, in infinite mercy, help those of us who have been kept by His power until now, to rest in faith in Him, and may we be very careful that we slip not with our feet and decline not with our hearts! Nor let our earnestness end with self, but let us pray with all our might for those who have wandered upon the dark mountains, that they may not wander for another hour, but that at once, before this service is ended, they may be restored to the Shepherd and Bishop of their souls, and may find rest as once they used to find it, at the feet of Jesus Christ.
 
-Pray for me, that I may speak in the power of the Holy Spirit, so as to lead back benighted ones who are now stumbling upon the dark mountains. I feel deeply my need of such help and would breathe my own desire to God in the language of our sweet poetess
+Pray for me, that I may speak in the power of the Holy Spirit, so as to lead back benighted ones who are now stumbling upon the dark mountains. I feel deeply my need of such help and would breathe my own desire to God in the language of our sweet poetess:
 
-> O strengthen me, that while I stand Firm on the Rock, and strong in Thee, I may stretch out a loving hand  
+> O strengthen me, that while I stand  
+> Firm on the Rock, and strong in Thee,  
+> I may stretch out a loving hand  
 > To wrestlers within the troubled sea.  
 
 I shall keep to the passage before us and we will commence with it at once and notice, first, in the text: The proclamation. The Prophet receives this message, "Go and proclaim these words toward the north, and say, Return, you backsliding Israel, says the Lord."
@@ -40,9 +42,7 @@ Here is a huge world that "lies in the Wicked One" and we need all our time to t
 
 So far concerning the proclamation.
 
-But now, secondly, in our text we find a precept. It is a very simple one and as short as it is clear. It is given in the proclamation, "Return, you backsliding Israel." Return, be as you were. Come back, repent and do your first works. O Wanderer, return to your God! You have forgotten Him. You have transgressed against Him and you have
-
-grieved Him exceedingly. For these months you have not sought Him, nor called upon Him. You have not trusted Him nor confided in Him. You have not loved Him, nor sought His honor. Return! You can never be right if you stay where you are! All ills attend the man who forsakes His God. Come back, back to the old place of humiliation in His Presence, of confession, of childlike faith, of holy consecration, come back to the happy place which was yours when you were in your best estate! Yes, further back than that, back nearer to God than ever you were before! Return unto your God!
+But now, secondly, in our text we find a precept. It is a very simple one and as short as it is clear. It is given in the proclamation, "Return, you backsliding Israel." Return, be as you were. Come back, repent and do your first works. O Wanderer, return to your God! You have forgotten Him. You have transgressed against Him and you have grieved Him exceedingly. For these months you have not sought Him, nor called upon Him. You have not trusted Him nor confided in Him. You have not loved Him, nor sought His honor. Return! You can never be right if you stay where you are! All ills attend the man who forsakes His God. Come back, back to the old place of humiliation in His Presence, of confession, of childlike faith, of holy consecration, come back to the happy place which was yours when you were in your best estate! Yes, further back than that, back nearer to God than ever you were before! Return unto your God!
 
 Listen! This is the precept, return to your Savior! Just as you are, come back to Him. Come back as you came at first, with your sin acknowledged, looking to His Cross for pardon! Did you grow too great and think you could live without your Savior? Return! Did you dream of being so perfect that you did not need His righteousness, for your own would suffice? Away with that glittering bauble, that idle notion of your perfection, and come back and beat upon your breast, and say, "God be merciful to me, a sinner!" Repent of your pride and return, again, to your Lord Jesus Christ. He will as gladly receive you as a mother presses to her bosom a lost child. The road is paved for your return, the stumbling blocks have been removed, the door of the Father's House is open wide!
 
@@ -54,13 +54,11 @@ But listen while I make this proclamation, again, in God's name. Return at once.
 
 And mind that you return practically. That is, that your life shall be changed, your idols broken, your omitted duties fulfilled with eagerness, neglected means of Grace pursued with fervor, that done which you have left undone and that evil forsaken into which you have gone with such headlong folly. When the Lord says, "Return," He does not mean, "Think about returning; promise to return; talk about your wandering" and all that: He means that you should practically come back to Him with weeping and with supplication, with a true heart believing in the Lord Jesus Christ and beginning again.
 
-"Alas," says one, "I do not know whether I am a backslider, or whether I have been a hypocrite up till now!" Do not argue that question at all. I am constantly asked to decide for people whether they ever were true Christians or were in error about their condition. It is a difficult enquiry and of small practical value. I say to myself, sometimes, "Well if I never was a child of God, I know that I am a sinner, and Jesus Christ came into the world to save sinners, and so I will at once trust in Him." Thus I recover confidence. If ever I was a child of God, then I am a child of God and He will bring
+"Alas," says one, "I do not know whether I am a backslider, or whether I have been a hypocrite up till now!" Do not argue that question at all. I am constantly asked to decide for people whether they ever were true Christians or were in error about their condition. It is a difficult enquiry and of small practical value. I say to myself, sometimes, "Well if I never was a child of God, I know that I am a sinner, and Jesus Christ came into the world to save sinners, and so I will at once trust in Him." Thus I recover confidence. If ever I was a child of God, then I am a child of God and He will bring me back. But if I never was a child of God and my profession was all a mistake, yet still the free salvation sounds out its silver trumpet,
 
-me back. But if I never was a child of God and my profession was all a mistake, yet still the free salvation sounds out its silver trumpet,
+> Come, and welcome, Sinner, come,  
 
-"Come, and welcome, Sinner, come,"
-
-and I hasten to accept the invitation! You can discuss the question of your previous character after you get back into the fold. But while you are out of it, it does not matter much to you. You had better leave such discussions till you are out of the reach of the wolf. In all probability it would be impossible for you to discover your precise condition, but, O poor Soul, this is clear enough, that the Lord cries to you, "Return, you backsliding Israel!"
+And I hasten to accept the invitation! You can discuss the question of your previous character after you get back into the fold. But while you are out of it, it does not matter much to you. You had better leave such discussions till you are out of the reach of the wolf. In all probability it would be impossible for you to discover your precise condition, but, O poor Soul, this is clear enough, that the Lord cries to you, "Return, you backsliding Israel!"
 
 This precept is clear as noon-day, and it is sent to you. Come back with the whole of your nature, in all ways and respects, back to your God and back to your Savior, and back to prayer, and back to holy living, and back to the people of God, back to the very Church from which you have wandered! It will be wise to do that before another sun has risen. Come back to the Lord's Supper, back to feeding spiritually upon His flesh and upon His blood and living only in Him, and by Him, and to Him, and with Him! God help you to hear this precept and to turn it into practical effect!
 
@@ -70,9 +68,9 @@ But here is the fair promise, "Return, and I will not cause My anger to fall upo
 
 I know that your doubts and fears ask the question again and again, "Can it be possible?" All things are possible with God and especially all deeds of mercy! His mercy endures forever and He delights in it! I know that you say, "Oh, but does the promise mean me, even me?" It means you, even you! You are a backslider! You plead guilty to the charge and, therefore, it is to you that the promise is given. Accept the mercy! The man that is condemned by that description, the "backslider": is the man who is commanded to return and he is the man to whom the promise is made, "I will not cause My anger to fall upon you." In all this you can see yourself as in a mirror!
 
-I find that the passage might be read, "I will not cause My face to fall upon you," meaning this, that if the child of God comes back, God will not look angry at him any more. This is a very great blessing, for when the Lord does not lay chastisement upon His people by way of judgment and wrath, yet He does often hide His face from them, or frowns upon them like a cruel one. If you have sinned, God cannot smile upon you! He must chasten you. His own words are, "you only have I known of all the families of the earth: therefore I will punish you for all your iniquities." You are a child and, therefore, you must be whipped if you do wrong, love ensures you the chastisement. "As many as I love, I rebuke and chasten."
+I find that the passage might be read, "I will not cause My face to fall upon you," meaning this, that if the child of God comes back, God will not look angry at him any more. This is a very great blessing, for when the Lord does not lay chastisement upon His people by way of judgment and wrath, yet He does often hide His face from them, or frowns upon them like a cruel one. If you have sinned, God cannot smile upon you! He must chasten you. His own words are, "You only have I known of all the families of the earth: therefore I will punish you for all your iniquities." You are a child and, therefore, you must be whipped if you do wrong, love ensures you the chastisement. "As many as I love, I rebuke and chasten."
 
-But the great Father, here, shows that He will not continue to frown on you: He will not make His face to fall at the mention of you. He has said, "I will heal their backsliding, I will love them freely: for My anger is turned away from them." He might justly say, "you are My child, but I cannot speak comfortably to you, for you are so disobedient that I must send you to a distance and make you feel the evil of disobedience." But, instead of that, He says, "I will not cause My anger to fall upon you. I will not even cause my face to fall at the sight of you; but I will receive you graciously; I will, in tender mercy, put away your transgressions and reveal My love to you." "Come now, and let us reason together, says the Lord: though your sins are as scarlet, they shall be as white as snow; though they are red like crimson, they shall be as wool." Will you not come to Him, when He speaks thus?
+But the great Father, here, shows that He will not continue to frown on you: He will not make His face to fall at the mention of you. He has said, "I will heal their backsliding, I will love them freely: for My anger is turned away from them." He might justly say, "You are My child, but I cannot speak comfortably to you, for you are so disobedient that I must send you to a distance and make you feel the evil of disobedience." But, instead of that, He says, "I will not cause My anger to fall upon you. I will not even cause my face to fall at the sight of you; but I will receive you graciously; I will, in tender mercy, put away your transgressions and reveal My love to you." "Come now, and let us reason together, says the Lord: though your sins are as scarlet, they shall be as white as snow; though they are red like crimson, they shall be as wool." Will you not come to Him, when He speaks thus?
 
 > Return! O erring, yet beloved!  
 > I wait to bind your bleeding feet, for keen  
@@ -90,57 +88,48 @@ I pass on, in the next place, fourthly, to notice the argument. The argument her
 
 Here is, first, God's mercy. Nothing delights God more than to forgive sin: He is at home in this blessed work! To some men it is a hard task to forgive an injury. They do it with a squeeze, a twist and a wrench, and even then it is questionable if it is done at all, for forced forgiveness is no forgiveness. Some are not unlike the dying man who said to the priest, "If I die, you will remember that I forgive Pat Maloney, but if I live, I'll pay him back as soon as I can." Many forgive because they cannot revenge, their virtue is the result of their inability to be vicious. But, with God, it is His nature to forgive, He is Love, and mercy is a drop from the honeycomb of love. God must be just, but to punish is His left-handed labor, while to forgive is His right-handed work. He is happy at it! He finds pleasure in man's turning to Him and finding life.
 
-Mercy was His last-born attribute. Until sin came there was no room for mercy, the mercy that forgives and, therefore, mercy is God's Benjamin, the son of His right hand and He delights to give to it 10 times as much as to His other attributes when they feast together. It is written, "He delights in mercy," but I never read that He delights in justice, or delights in wisdom, or delights in power: He delights in mercy! God is charmed when He can wash a scarlet sinner white. It is the Heaven of His Heaven to receive a Hell-black sinner to His heart and put away his sin. "I am merciful," says the Lord.
+Mercy was His last-born attribute. Until sin came there was no room for mercy, the mercy that forgives and, therefore, mercy is God's Benjamin, the son of His right hand and He delights to give to it ten times as much as to His other attributes when they feast together. It is written, "He delights in mercy," but I never read that He delights in justice, or delights in wisdom, or delights in power: He delights in mercy! God is charmed when He can wash a scarlet sinner white. It is the Heaven of His Heaven to receive a Hell-black sinner to His heart and put away his sin. "I am merciful," says the Lord.
 
 Did I hear a trembling voice exclaim, "Oh, but you do not know what I have done, Sir?" No, and, "Sir," does not want to know! But then I do know that the Lord delights in mercy! Perhaps you had better not tell those midnight deeds, those sins that have defiled you through and through, the confessional is by no means a healthy place, the smell of it is putrid! Confess to God, not to me! You have lain in the dye till you are soaked and saturated in sin. You are ingrained with the scarlet of iniquity, but the Lord delights to take out these glaring stains! Things which are impossible with man are the joy of God. Therefore come to Him and believe in His mercy! Doubt no longer, but lovingly receive what He lovingly gives.
 
 As for you who once knew Him, loved Him and rejoiced in Him, I want you just to dwell on that second argument, namely, marriage. "For I am married unto you, says the Lord." Oh, those were blessed days when you used to sing,
 
-"'Tis done, the great transaction's done! I am my Lord's, and He is mine. He drew me, and I followed on
+> 'Tis done, the great transaction's done!  
+> I am my Lord's, and He is mine.  
+> He drew me, and I followed on  
+> Charmed to confess the voice Divine.  
 
-Charmed to confess the voice Divine." And then you used to join with all of us in singing,
+And then you used to join with all of us in singing,
 
-"Happy day! Happy day!
+> Happy day! Happy day!  
+> When Jesus washed my sins away!  
 
-When Jesus washed my sins away " Ah, poor Soul, where have you been since then? You have been where you ought not to have been and now your Bridegroom says, "Return, for I am married unto you. You may have put off the ring, but you are Mine for all that, and I will have you come back to Me. Return." The bonds that Christ makes are not to be broken. The favor that Christ has shown is not to be removed. Stronger than death and Hell is the love of Christ and who shall separate us from it? Notwithstanding all your sins and iniquities, He says, "Return, for I am married unto you, says the Lord." It is done and though you do not stand to it, He does! The great transaction still stands on His part, though you believe not, He abides faithful!
+Ah, poor Soul, where have you been since then? You have been where you ought not to have been and now your Bridegroom says, "Return, for I am married unto you. You may have put off the ring, but you are Mine for all that, and I will have you come back to Me. Return." The bonds that Christ makes are not to be broken. The favor that Christ has shown is not to be removed. Stronger than death and Hell is the love of Christ and who shall separate us from it? Notwithstanding all your sins and iniquities, He says, "Return, for I am married unto you, says the Lord." It is done and though you do not stand to it, He does! The great transaction still stands on His part, though you believe not, He abides faithful!
 
 He has bought you with His blood and the price will never return into His veins. He has loved you with an everlasting love and, therefore, it cannot cease! In that love He will always rest, nor from His oath return. Come back to Him!
 
-"Return! O fallen, yet not lost!
+> Return! O fallen, yet not lost!  
+> Can you forget the life for you laid down,  
+> The taunts, the scourging, and the crown of thorns?  
+> When over you first My spotless robe I spread  
+> And poured the oil of joy upon your head,  
+> How did your wakening heart within you burn!  
+> Can you remember all, and will you not return?  
+> Return! O chosen of My love!  
+> Fear not to meet your beckoning Savior's view;  
+> Long before I called you by your name, I knew  
+> That very treacherously you would deal;  
+> Now I have seen your ways, yet I will heal.  
+> Return! Will you yet linger far from Me?  
+> My wrath is turned away, I have redeemed thee.  
 
-Can you forget the life for you laid down,
-
-The taunts, the scourging, and the crown of thorns?
-
-When o ver you first My spotless robe I spread
-
-And poured the oil of joy upon your head,
-
-How did your wakening heart within you burn!
-
-Can you remember all, and will you not return?
-
-Return! O chosen of My lo ve!
-
-Fear not to meet your beckoning Savior's view;
-
-Long before I called you by your name, I knew
-
-That very treacherously you would deal;
-
-Now I have seen your ways, yet I will heal.
-
-Return! Will you yet linger far from Me?
-
-My wrath is turned away, I have redeemed thee." And I finish (for time has failed me) by noticing the advice that He here gives as to how we are to return. He says, "Only acknowledge your iniquity." "Oh," you have said, "I cannot get back to God, it is such a long way back to Him. I feel that I have to set myself right and in that process to pass through a world of sorrow." Yet the Lord says, "Only acknowledge." I rejoice in those blessed, "onlys" of the Bible! "Only acknowledge your iniquity." "Alas, I have so wandered!" Acknowledge it! "But I have done it so many times!" Acknowledge it! "But I have wandered against light and knowledge!" Acknowledge it! It is not a hard thing to do, to get to your chamber and, before God, confess your fault. You have, first of all, to have a knowledge of it and then to acknowledge it. Feel your sin and then confess it. Be convinced of it and then plead guilty at the Judgment Seat. Do not attempt to excuse it, or to make apologies for it. As long as you do so, you will never get peace, but let this perilous stuff be purged from your soul by a clear, plain acknowledgment, such as David made when he said, "Deliver me from blood-guiltiness." He had tried to call his crime by other names, but his forgiveness came when he admitted that it was murder! When we know our sin, God will make us to know His Grace, but if we are self-righteous, our pride will be our ruin.
+And I finish (for time has failed me) by noticing the advice that He here gives as to how we are to return. He says, "Only acknowledge your iniquity." "Oh," you have said, "I cannot get back to God, it is such a long way back to Him. I feel that I have to set myself right and in that process to pass through a world of sorrow." Yet the Lord says, "Only acknowledge." I rejoice in those blessed, "onlys" of the Bible! "Only acknowledge your iniquity." "Alas, I have so wandered!" Acknowledge it! "But I have done it so many times!" Acknowledge it! "But I have wandered against light and knowledge!" Acknowledge it! It is not a hard thing to do, to get to your chamber and, before God, confess your fault. You have, first of all, to have a knowledge of it and then to acknowledge it. Feel your sin and then confess it. Be convinced of it and then plead guilty at the Judgment Seat. Do not attempt to excuse it, or to make apologies for it. As long as you do so, you will never get peace, but let this perilous stuff be purged from your soul by a clear, plain acknowledgment, such as David made when he said, "Deliver me from blood-guiltiness." He had tried to call his crime by other names, but his forgiveness came when he admitted that it was murder! When we know our sin, God will make us to know His Grace, but if we are self-righteous, our pride will be our ruin.
 
 "What am I to acknowledge?" Acknowledge chiefly three things. Your breach of covenant, that you have transgressed against Jehovah your God. You professed to be a child of God, a member of Christ, a temple of the Holy Spirit and you have been false to all these avowals. You have broken your vows, you have been false to your Baptism, false to your communion at the Lord's Supper, false to your Church membership, false to your prayers. Go and tell the Lord all this and acknowledge that you have transgressed against Jehovah your God.
 
-Next acknowledge your greedy sin, that you "have scattered your ways to the strangers under every green tree." Israel had sinned wherever she had an opportunity, sinned openly. You would not have thought that she would have dared to do it, sinned again and again till as many as there were trees in the grove were her adulteries with idol gods! Confess this crime if it is, indeed, true, "Lord, I have sinned with both hands since I have departed from You. I have committed sins of the eyes, sins of the feet, sins of the hands, sins of the head and sins of the heart, sins against Your holy Law, sins against Your love and blood, sins immense and innumerable. I might as well hope to count the drops that make the ocean as to tell the number of my sins." Make this confession heartily and explicitly. Do not stutter over it and
+Next acknowledge your greedy sin, that you "have scattered your ways to the strangers under every green tree." Israel had sinned wherever she had an opportunity, sinned openly. You would not have thought that she would have dared to do it, sinned again and again till as many as there were trees in the grove were her adulteries with idol gods! Confess this crime if it is, indeed, true, "Lord, I have sinned with both hands since I have departed from You. I have committed sins of the eyes, sins of the feet, sins of the hands, sins of the head and sins of the heart, sins against Your holy Law, sins against Your love and blood, sins immense and innumerable. I might as well hope to count the drops that make the ocean as to tell the number of my sins." Make this confession heartily and explicitly. Do not stutter over it and try to lessen it, but bring it straight out in deep humility. As a backslider you have done far more evil than you know and there is no fear of your exaggerating your guilt!
 
-try to lessen it, but bring it straight out in deep humility. As a backslider you have done far more evil than you know and there is no fear of your exaggerating your guilt!
-
-And I finish with this, "You have not obeyed My voice, says the Lord.''" That is to say, you have been guilty of sins of omission. This is sufficient to swamp any one of us! Our sins of commission may be few, but as for our omissions, these would sink me, I know, past all hope, were it not for the blood and righteousness of Jesus Christ. Dear Friend, hasten to acknowledge your omissions.
+And I finish with this, "You have not obeyed My voice, says the Lord." That is to say, you have been guilty of sins of omission. This is sufficient to swamp any one of us! Our sins of commission may be few, but as for our omissions, these would sink me, I know, past all hope, were it not for the blood and righteousness of Jesus Christ. Dear Friend, hasten to acknowledge your omissions.
 
 Confess also your hardness of heart. God has spoken and you would not hear. He has entreated and you would not regard Him. He has come very near to you and you have turned your back on Him. Thus He complains of you, "I have spoken and you would not hear. You have not obeyed My voice."
 
