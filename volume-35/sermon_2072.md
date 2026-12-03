@@ -21,7 +21,10 @@ They were to be questioned, rebuked, instructed, commissioned, warned. But they 
 
 Now, if it was so with the body, how much more is it so with the soul? I want you, therefore, this morning, to ask the Lord to spread a table for you in the wilderness. May your song at this time be:
 
-"The Lord's my Shepherd, I'll not want, He makes me to lie down In pastures green. He leads me There by quiet waters."
+> The Lord's my Shepherd, I'll not want,  
+> He makes me to lie down  
+> In pastures green. He leads me  
+> There by quiet waters.  
 
 Many things call for your earnest attention. But it will be poor haste if you rush to work without refreshing the inner man. Pause a while and feast with your Lord in order that you may be able to attend to your pressing duties.
 
@@ -45,11 +48,15 @@ Again, dear Friends, I think it was a very necessary thing that they should brea
 
 Prepare your soul for the hour of trial when the business of the hour will be to answer the question, "Simon, son of Jonas, do you love Me?" Ah, dear Friends, if heart-searching trials come upon us when we are lean and famished, they pull us down dreadfully, for we are out of condition. But the same measure of heart-searching administered to us when soundly nourished by communion with Christ will do us much good:
 
-"Though cares like a wild deluge come, And storms of sorrow fall; When I have fed with Christ at home, My soul defies them all."
+> Though cares like a wild deluge come,  
+> And storms of sorrow fall;  
+> When I have fed with Christ at home,  
+> My soul defies them all.  
 
 He that is right with God can bear to be questioned. He that is nourished and built up with heavenly food can bear to examine the grounds of his faith and to test the foundations of his hope. Such a man can face the inquiry:
 
-"Do I love the Lord or no? Am I His, or am I not?"
+> Do I love the Lord or no?  
+> Am I His, or am I not?  
 
 So, therefore, because heart-searching times will come before long, I entreat you to comfort your souls with a morsel of bread.
 
@@ -129,10 +136,10 @@ They ate the bread and fish that morning, I doubt not, in silent self-humiliatio
 
 Did you ever feel the bliss of dying to self? As you near the vanishing point of self, the glory of the Lord dawns on you with immeasurable splendor! To grow bigger and bigger and bigger until you fill the halls of fame and your name echoes round the world, is the ambition of the vain and it is an abomination. But to grow less and less, till the Lord God is All in All; that is the joy of saints and it is a sweet smelling offering:
 
-> The more Your glories strike mine eyes,   
-> The humbler I shall lie.   
-> Thus, while I sink, my joys shall rise   
-> Immeasurably high.   
+> The more Your glories strike mine eyes,  
+> The humbler I shall lie.  
+> Thus, while I sink, my joys shall rise  
+> Immeasurably high.  
 
 They were silent in wonder as they gazed on the risen One. He was all over wonder to them, a world of beauties and of miracles. When He fed them, when He gave them the bread, when He gave them the fish, it was a melting season. They remembered how He washed their feet. But then He was in His state of humiliation. And they marveled yet more that now He was risen He would still be among them "as One that serves." They were dumb with surprise and gratitude and love.
 
@@ -140,13 +147,14 @@ I suppose they could not speak because they felt such deep, unutterable reverenc
 
 Communion with Christ will teach you a reverence which words cannot express. There is an exceeding weight of glory which would break the backs of all the words of all languages should we essay to load them therewith:
 
-"Come, then, expressive silence, Muse His praise."
+> Come, then, expressive silence,  
+> Muse His praise.  
 
 "Praise waits for You, O God, in Sion: and unto You shall the vow be performed."
 
 Brethren, have you fed? Have you had breakfast with Jesus? If so, I am well content. But I would remind you that when you come here again, you must hear what your Lord has to say by way of question and command. For, "when they had dined," solemn business began. It must not be with us as with Israel: "The people sat down to eat and to drink and rose up to play." But we rise to work and suffer and to go far towards Heaven in the strength of the meat we have enjoyed.
 
-Someone will ask, "Have you not a word for the unconverted this morning?" Indeed, I have something better than words. When we set forth the provisions of Divine Grace before the godly, we are really inviting poor hungry sinners. The sight of food is a fine creator of appetite. When the prodigal returned to his father they brought forth the best robe and put it on him. And they put a ring on his hand and shoes on his feet. But when it came to the eating, what was done? The father did not say, "Bring forth the fatted calf and feed my son with it. His words were: "Let us eat and be merry."
+Someone will ask, "Have you not a word for the unconverted this morning?" Indeed, I have something better than words. When we set forth the provisions of Divine Grace before the godly, we are really inviting poor hungry sinners. The sight of food is a fine creator of appetite. When the prodigal returned to his father they brought forth the best robe and put it on him. And they put a ring on his hand and shoes on his feet. But when it came to the eating, what was done? The father did not say, "Bring forth the fatted calf and feed my son with it." His words were: "Let us eat and be merry."
 
 Why, I thought he was caring most for his returning child? Yes, but he was faint and sick at heart and needed to have his appetite aroused. One sure way to induce another to eat, is to eat, yourself. If he stands there and his sadness has taken away his appetite, you eat and be merry and you will soon find that his mouth will begin to water and he will be ready to feed with you. I do hope some people will feel an appetite coming to them this morning and will cry, "I long to feed on heavenly bread and to have my heart refreshed in the Presence of the Lord Jesus."
 
