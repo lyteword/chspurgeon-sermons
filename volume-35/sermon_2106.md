@@ -35,13 +35,12 @@ The large proportion of the friends present tonight have been associated with hi
 
 But there may they stand until that day when the Church Rolls of earth shall all be swallowed up in the muster roll of the redeemed above! It is no small thing, to my mind, to have my name in the family register of God:
 
-"Recorded in some humble place Beneath my Lord the Lamb."
+> Recorded in some humble place  
+> Beneath my Lord the Lamb.  
 
 Yes, so far as the Church is concerned, we have been "in the garden with Him." For the Church is the garden wherein He walks and takes delight.
 
-In consequence of this, we have been associated with our Lord in fellowship of worship. When His name has been praised, we have praised it. When solemn prayer has been offered in His name, we have said, "Amen." How many times have those of us who are in the period of middle life been gathered in His name in the great congregation! We have thousands of times expressed by word of mouth and, I trust, with our inmost hearts, our solemn union with our Divine Lord. This we have testified at the footstool of Grace, when we have been adoring the Most High in private, at the family altar,
-
-and in the more public assemblies of Believers. Several thousands of times we have been "in the garden with Him" in the early morning and in the cool of the day and on happy Sabbaths without number.
+In consequence of this, we have been associated with our Lord in fellowship of worship. When His name has been praised, we have praised it. When solemn prayer has been offered in His name, we have said, "Amen." How many times have those of us who are in the period of middle life been gathered in His name in the great congregation! We have thousands of times expressed by word of mouth and, I trust, with our inmost hearts, our solemn union with our Divine Lord. This we have testified at the footstool of Grace, when we have been adoring the Most High in private, at the family altar, and in the more public assemblies of Believers. Several thousands of times we have been "in the garden with Him" in the early morning and in the cool of the day and on happy Sabbaths without number.
 
 Many of us have gone further than this. We have been baptized into His death and thus we have solemnly declared that we are dead with Him and have also risen with Him. Even more solemn still, if anything can be more solemn, we have eaten and drunk at His Table and the viands have been nothing less than His flesh and blood, representatively set forth in broken bread and the fruit of the vine. What sweet communion we have had with our blessed Lord at His Table! I am sure I could not tell you, and I think you could not tell me, how very near our Well-Beloved has been to us.
 
@@ -59,7 +58,10 @@ Yes, and to go further still, you have not only been associated with Him in serv
 
 Some of us know what it is to have our name cast out as evil and to have come down, in some men's esteem, from the brightest heights to the darkest depths, solely and only because we will follow the Lamb wherever He goes and will shake ourselves clear of the infidelity of the present age, which is defiling the visible Church with its filthy leprosy. It is very sweet to be accounted a fool for Jesus! It is most joyful when one can go into his chamber and sing:
 
-"If on my face, for Your dear name, Shame and reproaches be, All hail reproach and welcome shame, For You'll remember me!"
+> If on my face, for Your dear name,  
+> Shame and reproaches be,  
+> All hail reproach and welcome shame,  
+> For You'll remember me!  
 
 This is no small fellowship. And in this we have, many of us, possessed our full share. Yes, we can say that we have been in the garden with Him.
 
@@ -83,9 +85,7 @@ You were observed at private prayer. You were noticed reading the Scriptures. At
 
 And you, dear Friends, have been found out by certain curious people that are always prying about. We do not admire them, but we can never get rid of them, certain persons from whom no secret can ever be hid. They seem to know things by instinct, and they tell them by compulsion, whispering them with the preface that nobody must repeat what they say, though they, themselves, take license to communicate the secret to everybody they meet. These tattlers soon find out that a man is a Christian and they speedily spread the intelligence, not always with pleasure, in some instances with malicious sarcasm.
 
-They ferret out the fact of your change and when they see you, they sneeringly ask, "Did not I see you in the garden with Him?" We have been found out, especially by those whom our holy faith opposes. Here was one that had come to
-
-take the Savior as a prisoner and he was the man to pitch upon Peter. "Did not I see you in the garden with Him?" Just so. And when you come out and bear witness against an error, or when your life bears hard upon evil conduct, you will assuredly be found out. Those who are on the other side will know you.
+They ferret out the fact of your change and when they see you, they sneeringly ask, "Did not I see you in the garden with Him?" We have been found out, especially by those whom our holy faith opposes. Here was one that had come to take the Savior as a prisoner and he was the man to pitch upon Peter. "Did not I see you in the garden with Him?" Just so. And when you come out and bear witness against an error, or when your life bears hard upon evil conduct, you will assuredly be found out. Those who are on the other side will know you.
 
 I hope that they will have good reason for knowing you. I hope that they will oppose you very much, and thus effectually drive you out of their fellowship. There are two seeds in the world, the seed of the woman and the seed of the serpent. And if the seed of the serpent never hisses at you, you may be afraid that you do not belong to the seed of the woman. God has put an enmity between the serpent and the woman, between the serpent's seed and the woman's seed, and so it must be till the end of time.
 
@@ -103,9 +103,7 @@ There are some of us, and a very considerable number of friends here tonight, wh
 
 I sat with a good Brother minister one day in the midst of a pine plantation, on the top of a hill, which is quite a ways from the usual haunts of men. We were talking together about the things of God and I was saying, if we deserted our Master where could we flee, so as not to be known? I said, "If we sat long enough even in this lone spot, I dare say some person would come along who would know us." Almost immediately I saw the head of a man moving among the pine trees and watched him coming up the hill. I said, "I should not wonder if a friend of ours is coming now."
 
-It was a Brother who sits in the right-hand gallery, come to search for a secluded spot for a picnic. Yes, he had found us out. We could not get anywhere without being known. You and I had better keep our regimentals on and go through with the war and never be ashamed; for we cannot go away incognito. The day is past in which we can be hidden. If you are a Christian and have declared yourself out-and-out for Christ, never think of going back. For you cannot, without having the finger of shame pointed at you. In the district where you live you have become enthusiastic for the conversion
-
-of souls, you have lifted high the banner of Truth. You have declared that for Christ and Him crucified you desire to live and die.
+It was a Brother who sits in the right-hand gallery, come to search for a secluded spot for a picnic. Yes, he had found us out. We could not get anywhere without being known. You and I had better keep our regimentals on and go through with the war and never be ashamed; for we cannot go away incognito. The day is past in which we can be hidden. If you are a Christian and have declared yourself out-and-out for Christ, never think of going back. For you cannot, without having the finger of shame pointed at you. In the district where you live you have become enthusiastic for the conversion of souls, you have lifted high the banner of Truth. You have declared that for Christ and Him crucified you desire to live and die.
 
 Well, then, my dear Brothers and Sisters, you are bound to go forward even to the end. Else many a man and maid will point their fingers at you and say, "Did not we see you in the garden with Him?" And how will you answer, if, afterwards, you are seen serving self and this present evil world?
 
@@ -123,9 +121,7 @@ Do you know how to turn a dirty penny in your business? That is no credit to the
 
 They have a right to expect a good deal from our sacred profession. What is our religion? Is it a semi-moral religion, like Mohammedanism? No, it is a holy religion, that would make you perfect if, by the Grace of God, you followed it to its ultimate issue. For it sets before you this as the object of ambition: "Be you perfect, even as your Father which is in Heaven is perfect." Such a faith as ours ought to bring forth the noblest form of character. And when it does not, I do not wonder that the world is disappointed, and in its indignation speaks sharp things of us and of our faith. They have a right to expect a great deal from the disciples of such a Lord. Such a Leader! What ought not the followers to be? Such a Savior! What should the saved ones be? What manner of persons ought we to be who serve the holy, harmless, undefiled One?
 
-Beloved, they may well expect great things on account of our comrades, with whom we are proud to be numbered. Consider who they were that went before us, those holy men and women who counted not their lives dear unto them. How faithfully they lived and served the Lord Jesus! Many of them went in a chariot of fire to Heaven, burnt quickly to death for Christ's sake. We are bound by our associations, bound by our Master, bound by the Truth of God we believe. We are bound by the profession we have made, to live, not as other men, but as men who are of noble lineage. Men lifted
-
-up by a second birth, twice born, the elect of God, redeemed from among men, that we may be a kind of first fruits of His creatures.
+Beloved, they may well expect great things on account of our comrades, with whom we are proud to be numbered. Consider who they were that went before us, those holy men and women who counted not their lives dear unto them. How faithfully they lived and served the Lord Jesus! Many of them went in a chariot of fire to Heaven, burnt quickly to death for Christ's sake. We are bound by our associations, bound by our Master, bound by the Truth of God we believe. We are bound by the profession we have made, to live, not as other men, but as men who are of noble lineage. Men lifted up by a second birth, twice born, the elect of God, redeemed from among men, that we may be a kind of first fruits of His creatures.
 
 So, you see, we are brought where the world expects a good deal of us and when the world does not get it (that is the fourth point), if we disappoint such expectations, the question may be very properly put to us, "Did not I see you in the garden with Him?"
 
@@ -137,9 +133,7 @@ Such a question as this should effectually recall us to holiness, to deep repent
 
 And I should like some venerable minister, some saint of God, to meet him in the street as he comes out, and say to him, "Did not I see you in the garden with Him?" What a rebuke! How it would cut him to the heart! I have heard that even professing Christians, when they go over to Paris, will go where they ought not to go. And they have pleaded, as an excuse, that they wanted to see the manners and customs of the Continent. To put it in plain English, they want to join in with the manners and customs of Satan.
 
-You have no more right to go into wrong places in Paris than in London. I should quite as soon be seen in a theater or a music hall in London as in Paris. Indeed, I am told that our home production is by far the safer of the two. You have no right to go anywhere where you are ashamed to be seen by Christian people, or by the whole world. We are surrounded by a cloud of witnesses in Heaven and in Hell and we should mind how we act. Take that to yourself, if you have crept into the devil's dominions on the sly. Someone will catch you there and say, "Did not I see you in the garden with
-
-Him?"
+You have no more right to go into wrong places in Paris than in London. I should quite as soon be seen in a theater or a music hall in London as in Paris. Indeed, I am told that our home production is by far the safer of the two. You have no right to go anywhere where you are ashamed to be seen by Christian people, or by the whole world. We are surrounded by a cloud of witnesses in Heaven and in Hell and we should mind how we act. Take that to yourself, if you have crept into the devil's dominions on the sly. Someone will catch you there and say, "Did not I see you in the garden with Him?"
 
 And if you are ever tempted to conceal your religion, then I hope that this question will come whistling in your ears, "Did not I see you in the garden with Him?" I have sometimes been obliged to a wicked world for what it has done to inconsistent professors of religion. I remember a young man, in my early pastorate, going to a certain place of doubtful fame and in the midst of a dance, somebody cried out, "That is one of Spurgeon's people. Fling him out of the window." And out he went.
 
