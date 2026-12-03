@@ -71,8 +71,8 @@ Often it causes anxious thought." I do not give much for the man who has not som
 
 Am I His or am I not?" I am inclined to say with a good experimental writer. 
 
-> He that never doubted of his state,   
-> He may; perhaps he may too late.   
+> He that never doubted of his state,  
+> He may; perhaps he may too late.  
 
 It is not an ill thing to try yourselves and see whether your faith is gold or dross. To have a question about your position in the heavenly family is a very painful thing and should not be endured one moment if it is in our power to solve the doubt. But if the Lord has brought you back as His child, you now know that you belong to the family and it will be suggested at once to you to do something for the Brethren. Naturally, you will look around to see whether there is any child of God to whom you can show favor for his Father's sake. You have injured all by your backsliding. And hence it is your duty, when restored to the family, to benefit them all by special consecration and double earnestness.
 
@@ -104,9 +104,9 @@ And could not Peter fully describe the joy of restoration? "Oh," he would say, "
 
 Communion with Christ is the happiest life. If you gained all the world and did not lose your soul but only lost the light of Christ's countenance for a few days, you would have made a poor bargain. There is Heaven in every glance of His eye. There is infinite joy in every word of His mouth when He speaks comfortably to His servants. Go not away from Him. Be like Milton's angel, who lived in the sun. Abide in Christ and let His Words abide in you. Closer, closer, closer; this is the way to spiritual wealth. To follow afar off and live at a distance from Christ, even if it does not make your soul perish, yet it will wither up your joys and make you feel an unhappy man, an unhappy woman. Therefore, all those who have tried it should bear their witness and put their experience into the scale as they thus strengthen their Brethren.
 
-And now, lastly, the restored Believer should strengthen his Brethren, because It will be such a benefit to himself. He will derive great personal benefit from endeavoring to cherish and assist the weak ones in the family of God.
+And now, lastly, the restored Believer should strengthen his Brethren, because it will be such a benefit to himself. He will derive great personal benefit from endeavoring to cherish and assist the weak ones in the family of God.
 
-Brother, do this continually and heartily, for thus you will be made to see your own weakness. You will see it in those whom you succor. As you see how they doubt, or grow cold, or become lukewarm, you will say to yourself, "These are men of like passions with myself. I see which way I shall drift unless the Grace of God sustains me." It will lead you to throw out another anchor and get a fresh hold as you see how they yield to the tide. One man is wonderfully like another man, only that other men are better than we are. And when we are trying to strengthen them, we are not to look upon ourselves as superior beings but rather as inferior beings and say, " He fell yesterday, I may fall today. And if I do not fall today, I may tomorrow."
+Brother, do this continually and heartily, for thus you will be made to see your own weakness. You will see it in those whom you succor. As you see how they doubt, or grow cold, or become lukewarm, you will say to yourself, "These are men of like passions with myself. I see which way I shall drift unless the Grace of God sustains me." It will lead you to throw out another anchor and get a fresh hold as you see how they yield to the tide. One man is wonderfully like another man, only that other men are better than we are. And when we are trying to strengthen them, we are not to look upon ourselves as superior beings but rather as inferior beings and say, "He fell yesterday, I may fall today. And if I do not fall today, I may tomorrow."
 
 All the weaknesses and follies you see in others, believe that they are in yourself and that will tend to humble you. I think that a true minister is often excited to better work by what he sees of weakness in his people, because he says to himself, "Am I feeding this flock well?" Perhaps he thinks to himself, "If I had properly tended them they would not have shown all these weaknesses." And then he will begin to blame his own ministry and look to his own heart and that is a good thing for us all. We very seldom, I think, blame ourselves too, much and it is a benefit to us to see our own failings in others.
 
