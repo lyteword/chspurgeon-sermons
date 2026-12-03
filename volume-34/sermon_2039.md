@@ -7,20 +7,24 @@ The story of the passage of the Jordan might instructively be used in many ways.
 
 I am going to use the passage of the Jordan as our forefathers used to employ it, namely, as a type of our passage out of this world into the place appointed for our rest. Canaan is only measurably a type of that better land, for the Canaan-ite was still in the land and Israel had to fight many a battle to obtain possession of the country. In our more perfect Canaan there are no enemies to encounter, no sins to struggle with, and no powers of darkness to conquer. Still, I think the type, if imperfect, has been so long established in the Christian Church and has yielded so much of edification to godly people, that I may safely use it.
 
-We cannot afford to give up such a hymn as:  "On Jordan's stormy banks I stand,
+We cannot afford to give up such a hymn as:
 
-And cast a wishful eye
+> On Jordan's stormy banks I stand,  
+> And cast a wishful eye  
+> To Canaan's fair and happy land,  
+> Where my possessions lie.  
 
-To Canaan's fair and happy land,
+Nor can we cease to sing with Watts:
 
-Where my possessions lie." Nor can we cease to sing with Watts. 
+> Sweet fields beyond the swelling flood  
+> Stand dressed in living green;  
+> So to the Jews old Canaan stood  
+> While Jordan rolled between.  
 
-> Sweet fields beyond the swelling flood   
-> Stand dressed in living green;   
-> So to the Jews old Canaan stood   
-> While Jordan rolled between.   
+The Israelites, before they crossed the Jordan, had notice given them. The officers went through the host with the message, "Prepare you victuals. For within three days you shall pass over this Jordan." The Lord often favors His people with notice that the time of their departure is at hand. He has fixed the hour of our entrance into rest and it can neither be postponed by skill of physician nor hastened by malice of foe. No Satanic force can hurl us to the grave before our time:
 
-The Israelites, before they crossed the Jordan, had notice given them. The officers went through the host with the message, "Prepare you victuals. For within three days you shall pass over this Jordan." The Lord often favors His people with notice that the time of their departure is at hand. He has fixed the hour of our entrance into rest and it can neither be postponed by skill of physician nor hastened by malice of foe. No Satanic force can hurl us to the grave before our time:  "Plagues and death around us fly, Till He bids we cannot die."
+> Plagues and death around us fly,  
+> Till He bids we cannot die.  
 
 In due time there comes a whisper in the ear of the Believer, "Rise up and come away." Mr. Bunyan describes the pilgrims as tarrying on the shore of that river which parted them from the celestial country until a post came to one and another, announcing that the silver cord must be loosed and the golden bowl be broken. Father Honest and Mr. Ready-to-Halt and Christiana and the rest of them received each one a call from the hill country and passed over the black water to the golden strand, where the shining ones stood to meet them.
 
@@ -32,9 +36,7 @@ Let Him call us at cockcrowing, or at midnight, or midday, we will answer Him, "
 
 May the Holy Spirit make our meditation profitable in view of our end! We shall observe the tenor of this notice. And then observe the sequel of this notice. May we have Divine Grace given us to understand what we speak and hear and to make use of it for our everlasting benefit.
 
-First, Observe the tenor of this notice. Notice that there are three leading words in it: "prepare,"
-
-"pass over," "possess." "Prepare you victuals. For within three days you shall pass over this Jordan, to go in to possess the land."
+First, observe the tenor of this notice. Notice that there are three leading words in it: "prepare," "pass over," "possess." "Prepare you victuals. For within three days you shall pass over this Jordan, to go in to possess the land."
 
 The first word that came to them was, "Prepare." Be in journeying order. The soldier carries his rations with him when he has to make a quick march: "Prepare you victuals." Children of God, be ready to go from this world. Let not your roots strike deep into this earthly soil for you must in due time be transplanted. And the more roothold you get to this world, the worse it will be for you. Hold everything with a loose hand. The soldier in a foreign land must not settle down and begin to gather surroundings about him which would naturalize him in the country. He is an alien, tarrying till his prince shall call him back to the home country.
 
@@ -88,7 +90,7 @@ You are not going to a land of toil and poverty, sorrow and death. You are going
 
 Thus I have spoken to you upon the tenor of this notice. But I hear the bell strike the quarter and therefore the voice of time bids me hasten on to a second most important matter.
 
-I want you now to Observe the sequel of this notice, or what followed upon the summons. I shall try to show what will follow to you who are in Christ, when you receive your notice to depart; what will happen to you?
+I want you now to observe the sequel of this notice, or what followed upon the summons. I shall try to show what will follow to you who are in Christ, when you receive your notice to depart; what will happen to you?
 
 The first thing that happened to Israel was this, a singular faith was bestowed. I can hardly believe that the people under Joshua were the children of those unbelieving Jews whose carcasses fell in the wilderness. Throughout the early chapters of Joshua, it is recorded that they believed Joshua, whatever he said to them. He had strange and strong things to utter but they did not doubt or demur. What pleases me most is that when he spoke to the Reubenites and told them what they had to do, they said, "Whosoever he is that does rebel against your commandment and will not hearken unto your words in all that you command him, he shall be put to death; only be strong and of a good courage."
 
@@ -104,13 +106,18 @@ You shall have such wonders revealed to you and in you, both of grace and glory,
 
 Next, note that the people had with them a conquering leader. Joshua was at their head to encourage and direct them. When you and I shall pass over Jordan we shall have Jesus with us. Joshua is but another form of that dear name in which we triumph. He says, "Be of good cheer. Because I live, you shall live also." He it is who cries, "When you pass through the waters, I will be with you. And through the rivers, they shall not overflow you." If our Joshua should seem to leave us, it will be on the flowery hill-side, or in the gardens of delight. But He will not even appear to do so when the dark waters flow at our feet and we are called upon to pass through the stream.
 
-Blessed be our Lord Jesus Christ, He never forgets His own. He is always with us but He is most clearly so when our last trouble is upon us. He is gone away into the hill country to make ready the house where we shall shortly be at home. But He will surely come again and receive us unto Himself, that where He is, there we may be, also. Therefore, be not afraid, for Jesus is with you. Did I hear you say,  "Oh, if my Lord would come and meet, My soul would stretch her wings in haste, Fly fearless through death's iron gate, Nor fear the terror as she passed"?
+Blessed be our Lord Jesus Christ, He never forgets His own. He is always with us but He is most clearly so when our last trouble is upon us. He is gone away into the hill country to make ready the house where we shall shortly be at home. But He will surely come again and receive us unto Himself, that where He is, there we may be, also. Therefore, be not afraid, for Jesus is with you. Did I hear you say,
+
+> Oh, if my Lord would come and meet,  
+> My soul would stretch her wings in haste,  
+> Fly fearless through death's iron gate,  
+> Nor fear the terror as she passed?  
 
 Yes, Jesus will come and meet you and you shall forget that you are dying for the eternal life shall come streaming into your soul. The candle of your mortal existence shall expire without much note, for the glory of the Lord shall have risen upon you. The moans of expiring will be swallowed up in the harmonies of the celestial choirs.
 
 But what next? The Israelites had a clear guidance afforded them. Read the fourth verse of the third chapter. The Ark of the Covenant of the Lord went before them and a distance was set between them and the priests bearing the ark so that they might show reverence to it and might clearly see it as their guide. Thus said Joshua to them, "When you see the Ark of the Covenant of the Lord your God and the priests, the Levites, bearing it, then you shall remove from your place and go after it. Yet there shall be a space between you and it, about two thousand cubits by measure: come not near unto it, that you may know the way by which you must go: for you have not passed this way heretofore."
 
-You have been through many experiences but to die will be a new one. You have traversed certain roads more than once or twice but this road is new to you and can only be trod once. Once and for all you must cross this Jordan;  therefore the Divine Presence shall go before you and show you the way. The Lord will surely direct your steps. Do not begin saying to yourself,. "What shall I do in sickness?" You will be guided by Him who bore our sorrows and infirmities. "But what shall I do when the pulse is faint and low and the death-sweat beads the brow?"
+You have been through many experiences but to die will be a new one. You have traversed certain roads more than once or twice but this road is new to you and can only be trod once. Once and for all you must cross this Jordan; therefore the Divine Presence shall go before you and show you the way. The Lord will surely direct your steps. Do not begin saying to yourself, "What shall I do in sickness?" You will be guided by Him who bore our sorrows and infirmities. "But what shall I do when the pulse is faint and low and the death-sweat beads the brow?"
 
 Jesus will show you what to do, for He also died. He knows what faintness, pain, thirst and fever mean, for He has felt the same. In death, Divine Grace will be magnified to the uttermost. Some children of God are always delighted at the idea that Christ may come and that they shall never die. I would be delighted if the Lord would come at once. But as to dying or not dying I do not care a jot. I think that of the two, it might be preferable to die, because those who die will have a kind of fellowship with Christ in His death which will not be experienced by those who never sleep in the tomb.
 
@@ -122,7 +129,13 @@ Nor did the Forerunner quit the scene, for the Divine Presence remained. The pri
 
 There stood the emblem of a Covenant God, with its Mercy Seat, its sacred Law and the rod of government. The Lord Jesus will go before you as your great High Priest, your Propitiation and your Covenant. And He will abide with you in the last solemn article until you are safely on the shore of the land of promise. The feeblest and least of all the host shall climb the celestial hills on the other side and sing of everlasting love.
 
-O Lord, my God, when my last hours shall come, let my eyes behold the Lord Jesus and the Covenant ordered in all things and sure:  "When I tread the verge of Jordan, Bid my anxious fears subside. Death of death and Hell's destruction, Land me safe on Canaan's side! Songs of praises I will ever give to You."
+O Lord, my God, when my last hours shall come, let my eyes behold the Lord Jesus and the Covenant ordered in all things and sure:
+
+> When I tread the verge of Jordan,  
+> Bid my anxious fears subside.  
+> Death of death and Hell's destruction,  
+> Land me safe on Canaan's side!  
+> Songs of praises I will ever give to You.  
 
 In consequence of the priests going down into the river the stream was dried up. Wonderful sight it must have been to behold the waters roll back, and stand in a congealed heap! No less so if, as some think, the torrent rolled back some thirty miles so that the Israelites could look right up a long roadway of dry river-bed. At the place where the great crystalline heap was piled up what an extraordinary wonder met the eye! Thus there was a broad passageway for the multitudes of Israel to go marching through and to effect the crossing rapidly.
 
@@ -132,7 +145,12 @@ How many sing themselves into glory! And some, who could not sing themselves, ha
 
 Then notice, the people were very quick in crossing. Death is short work. According to the tenth verse of the fourth chapter, we read: "And the people hasted and passed over." They did not hurry because they were afraid but they hasted because they were many and would desire be all over before the sun went down. They were eager to take possession of their country and confident in marching upon Jericho where the first of their foes were entrenched. They went through the river at a quick march and came upon the other side at the same rate. Of course it would take a considerable time with so vast a number to cross, but they were all moving on in an orderly and rapid manner.
 
-After all, what is the act of death? "What?" cries one, "is there not a terrible amount of pain connected with death?" I answer. No. It is life that has the pain. Death is the end of all pain. You blame death for a disease of which he is the cure. You imagine a thing called death which does not really exist. In the twinkling of an eye we shall be up and away!  "One gentle sigh, the fetter breaks.  We scarce can say, 'He's gone,' Before the ransomed spirit takes Its mansion near the Throne."
+After all, what is the act of death? "What?" cries one, "is there not a terrible amount of pain connected with death?" I answer. No. It is life that has the pain. Death is the end of all pain. You blame death for a disease of which he is the cure. You imagine a thing called death which does not really exist. In the twinkling of an eye we shall be up and away!
+
+> One gentle sigh, the fetter breaks.  
+> We scarce can say, 'He's gone,'  
+> Before the ransomed spirit takes  
+> Its mansion near the Throne.  
 
 Therefore, because you will hasten to pass over, you need not be alarmed at so short a trial, which will actually turn out to be no trial at all.
 
@@ -144,9 +162,7 @@ But mark how the Lord worked! They buried their father and when they were met to
 
 One thing more; they also raised a memorial on the other shore. Twelve men took from the river twelve stones and bore them on their shoulders before the ark. Can you not see them with their loads and the ark coming up after them from the riverbed? They piled these twelve stones upon each other in Canaan. You and I, when we get to Heaven, shall take our memorials with us and pile them up. We will make known to angels and principalities and powers the manifold wisdom and goodness of God to us in life and death.
 
-I hope to begin to preach before long, not to this little congregation of six thousand but to countless multitudes of the redeemed in Heaven. Myriads of angels will come together to hear how God made a worm to thresh the mountains and helped a sinner to declare his love. You will stand with your groups about you and shining ones will linger to hear of your salvation, your trials, your joys and your achievements, or rather of what the Lord has worked for you and by you. And so God will be glorified and the other side of Jordan will be adorned with memorials to the measureless Grace of
-
-God.
+I hope to begin to preach before long, not to this little congregation of six thousand but to countless multitudes of the redeemed in Heaven. Myriads of angels will come together to hear how God made a worm to thresh the mountains and helped a sinner to declare his love. You will stand with your groups about you and shining ones will linger to hear of your salvation, your trials, your joys and your achievements, or rather of what the Lord has worked for you and by you. And so God will be glorified and the other side of Jordan will be adorned with memorials to the measureless Grace of God.
 
 You will have to turn this subject over in your meditations. I have only been able to give you the rough outline of a sermon. Read the whole narrative with care and may God bless it to you!
 
