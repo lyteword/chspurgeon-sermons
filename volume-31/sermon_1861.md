@@ -73,7 +73,3 @@ Do you complain with shamed face that you are such a sinner? You are not the fir
 
 God bless you, by leading you all to love this lowly and loving Lord! Even at this present moment I pray that you may take that step which will secure our meeting in heaven to adore eternally our King, so meek and lowly, who will then dwell in the midst of us, and lead us to living fountains of water!
 
-Portion of Scripture Read Before Sermon: Matthew 11.
-
-Hymns from Our Own Hymn Book: 878, 765, 384.
-
