@@ -41,9 +41,7 @@ If you live a blundering, careless, godless life, you will have much tossing to 
 
 Do I hear anyone saying, "Alas, I could not venture to be classed with saints?" Listen one minute; these people, though they are now God's people, and though they are now made saintly by His Grace, were once given over to folly. How do I know this? Because the text says, "Let them not turn again to folly," which shows that once they did follow after folly. Once they followed sin with all their hearts. They knew not God, neither served Him. But they have been turned away from folly, sin and shame; a change, a conversion has taken place in them, by the Grace of God.
 
-Therefore, dear Hearer, let not your past foolishness dismay you, if you would now come to God. Fool as you may have been, the Lord is turning you from folly. And if He brings you to be numbered among His people and His holy ones, He will speak peace to you. I think I hear one say, "I have turned away from folly but I feel that there is in my heart a
-
-tendency to return to it!" I know it. I, too, have felt the old Adam pulling at my sleeve, to draw me back to the old way, if possible.
+Therefore, dear Hearer, let not your past foolishness dismay you, if you would now come to God. Fool as you may have been, the Lord is turning you from folly. And if He brings you to be numbered among His people and His holy ones, He will speak peace to you. I think I hear one say, "I have turned away from folly but I feel that there is in my heart a tendency to return to it!" I know it. I, too, have felt the old Adam pulling at my sleeve, to draw me back to the old way, if possible.
 
 So it was with these people, or else the Lord would not have needed to say, "Let them not turn again to folly." They were His people, they were His saints, too, and He spoke peace to them. But the old nature lurked within, and made the heart in danger of turning again to folly. If you find the old leaven working within you, fermenting unto evil and making you feel sick at heart to think that you should be so base, then bow low at your Savior's feet and cry to Him in the language of the publican, "God be merciful to me a sinner."
 
@@ -61,9 +59,7 @@ Around us are persons who have a peace which Satan preserves. "When a strong man
 
 And some have a peace of sullenness, an awful peace of despair, in which the man steels himself against that which he calls his fate. A man says, "I know I am to be lost. I have sinned myself beyond all hope of mercy. And why should I trouble myself further?" Like a condemned criminal, who hears the hammers fitting up the scaffold and gives himself up to silent despair, he feels, "I am doomed; it is all over with me." O my Friend, it is not so! This is a lie of Satan's own invention. While you live, there is hope! While you are yet in the land where Christ is preached, you may come to Him and live.
 
-But deadness, sullenness, and obstinacy are your worst enemies. Waters of enmity to God often run silently because they are so deep. The man has a settled enmity against God and this makes him set his teeth and defy the Almighty in
-
-grim determination to perish. God save you from this! May you be driven out of every peace except that peace which comes from God! To that I now come.
+But deadness, sullenness, and obstinacy are your worst enemies. Waters of enmity to God often run silently because they are so deep. The man has a settled enmity against God and this makes him set his teeth and defy the Almighty in grim determination to perish. God save you from this! May you be driven out of every peace except that peace which comes from God! To that I now come.
 
 God alone can speak true peace to the soul. When once a soul begins to feel its sinfulness and to tremble at the wrath to come, none but God can speak peace to it. Ministers cannot. I have often failed, when I have desired to bring comfort to troubled hearts. Books cannot do it, not even the most wise and gracious of them. The Bible itself cannot do it, apart from the Spirit of God. The ordinances of God's House, whether they are Baptism, or the Lord's Supper, or prayer, or preaching; none of these can bring peace to a heart apart from the still small voice of the Lord.
 
@@ -81,9 +77,7 @@ I have seen some of the Lord's true people terribly harassed year after year. On
 
 The Lord will not put His child to bed in the dark; He will light his candle before he sleeps the sleep of death. Sickness of body and weakness of mind, or some other cause, may be a terrible kill-joy. But in the end, "The Lord will speak peace unto His people." He cannot finally leave a soul that trusts in Him. No Believer shall die of despair. You may sink very low, but underneath are the everlasting arms and these will bring you up again. Many women of a sorrowful spirit have a hard time of it, but yet the Lord has set a day in which He will give beauty for ashes. O captive Daughter, your chains last not forever! Hold on to your hope; the night is very dark but the morning will surely come; for as God is Light, so shall His children be.
 
-Beloved, when the Lord does speak peace to His people, what a peace it is! It is sound and safe. You may have as much of it as you will and suffer no harm. The peace of God is never presumptuous. It is a holy peace. And the more you
-
-have of it, the more you will strive to be like your Lord and Master, Jesus Christ. It is a peace which rules the heart and mind and not merely the face and the tongue. It is a peace that will rise superior to circumstances. You may be very poor, but you shall find an inward wealth of contentment. You may be lonely, but communion with God will bring you company. You may be very sick in body, but peace of soul enables a man to bear pain without complaining.
+Beloved, when the Lord does speak peace to His people, what a peace it is! It is sound and safe. You may have as much of it as you will and suffer no harm. The peace of God is never presumptuous. It is a holy peace. And the more you have of it, the more you will strive to be like your Lord and Master, Jesus Christ. It is a peace which rules the heart and mind and not merely the face and the tongue. It is a peace that will rise superior to circumstances. You may be very poor, but you shall find an inward wealth of contentment. You may be lonely, but communion with God will bring you company. You may be very sick in body, but peace of soul enables a man to bear pain without complaining.
 
 There may even be a measure of depression of spirit about you and yet an inward peace will enable you to reason with yourself and say, "Why are you cast down, O my Soul? And why are you disquieted in me?" If God gives you peace, the devil cannot take it away. If God breathes peace into your soul, the roughest winds of earth or Hell cannot blow that peace from you. They that have enjoyed this peace will tell you that it is the dawn of Heaven. They that walk in the light of God's countenance, at this moment, are as the courtiers of a king, and for them there is a Paradise restored. Perfect peace brings a joy of which no tongue can fully tell.
 
@@ -91,9 +85,7 @@ There is no war above; Father, Son and Holy Spirit are all reconciled to us. The
 
 "Who shall lay anything to the charge of God's elect? It is God that justifies. Who is he that condemns? It is Christ that died, yes, rather, that is risen again, who is even at the right hand of God, who also makes intercession for us." "Therefore being justified by faith, we have," in the most emphatic and unlimited sense, "peace with God through our Lord Jesus Christ." Beloved Friends, do not be satisfied without the constant possession of unbroken peace. You may have it. You ought to have it. It will make you greater than princes and richer than misers. This peace will shoe your feet for ways of obedience or suffering. "May the peace of God keep your hearts and minds through Christ Jesus!"
 
-Now we must come down from our elevation, to talk about a more humbling theme: what we fear may mar this blessing of peace. "He will speak peace unto His people and to His saints: but let them not turn again
-
-to folly."
+Now we must come down from our elevation, to talk about a more humbling theme: what we fear may mar this blessing of peace. "He will speak peace unto His people and to His saints: but let them not turn again to folly."
 
 The grounds of a Believer's peace are always the same, but a Believer's enjoyment of that peace varies very greatly. I always have a right to the Divine inheritance but I do not always enjoy the fruits of that inheritance. Peace may be broken with the Christian, through great trouble, if his faith is not very strong. It need not be so. For some of those who have had the greatest fight of affliction have had the sweetest peace in Christ Jesus.
 
@@ -111,7 +103,8 @@ There is the folly of hasty judgment. Have you ever judged without knowing and c
 
 What? Will you measure the infinite wisdom of God by the rule of your short-sighted policy? Are eternal purposes to be judged of according to the ticking of the clock? There can be no peace when we assume the throne of judgment and dare accuse our Sovereign of unkindness or mistakes:
 
-"Judge not the Lord by feeble sense, But trust Him for His Grace."
+> Judge not the Lord by feeble sense,  
+> But trust Him for His Grace.  
 
 Consider things in the long run when you would estimate the ways of God. Behold, He dwells in eternity and His measures are only to be seen in the light of the endless future. Oh, that we could either judge the Lord's ways upon eternal principles, or leave off judging altogether! My Soul, be as a little child before the Lord and you will find peace!
 
@@ -127,9 +120,7 @@ You would read another book tomorrow, and come to me with another set of doubts.
 
 It is just the same with these intellectual difficulties. You may, by overcoming some of them, make room for more of a worse kind. No fact, however certain, is beyond a critic's questioning. I have done with the whole band of quibblers. People say, "Have you seen the new book? It is terribly unsettling." It will not unsettle me; first, because I know what I know. And secondly, because I do not care one atom what the unbeliever has to say. I care, indeed, so little, that I am not curious even to know what his craze may happen to be. "I know whom I have believed."
 
-I am going no further than that which the Holy Spirit has taught me through the infallible Word of God. What is more, I am not going to waste my time by reading what every doubter may please to write. I have had enough of these
-
-poisonous drugs, and will have no more. Does anyone say, "We ought to read everything?" No! No! If I go out to dinner and there should happen to come to table a steak that is far gone, I let it alone. When the knife goes into it, the perfume betrays it and I do not pass my plate up for a portion.
+I am going no further than that which the Holy Spirit has taught me through the infallible Word of God. What is more, I am not going to waste my time by reading what every doubter may please to write. I have had enough of these poisonous drugs, and will have no more. Does anyone say, "We ought to read everything?" No! No! If I go out to dinner and there should happen to come to table a steak that is far gone, I let it alone. When the knife goes into it, the perfume betrays it and I do not pass my plate up for a portion.
 
 Others may carve slices from the carrion of unbelief. But having long eaten sweet Gospel food, I cannot bring my soul to feed on that which is unholy and only fit for dogs. That which denies Scripture and dishonors the blood of the Lord Jesus is more fit for burning than reading. If you have once been staggered by modern thought, do not turn again to that folly. Be not like silly people, who seem to fall down in the mud for the sake of being brushed. Why desire to be befogged and bewildered for the sake of getting set in the right way after long straying?
 
