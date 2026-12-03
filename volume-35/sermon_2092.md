@@ -15,9 +15,7 @@ If there are any who feel timorous in the Presence of such astounding Grace and 
 
 Furthermore, lest anyone should say, "I am a poor Gentile but the Old Testament was written for the chosen people, the Jews." The Father speaks to His dear Son, and cries, "Behold, You shall call a nation that You know not and nations that knew not You shall run unto You because of the Lord Your God and for the Holy One of Israel. For He has glorified You." To whatever race or nation you may belong, Christ calls you to run to Him and the likes of you shall run to Him. May that promise be fulfilled this very day in all the unconverted who hear these words!
 
-Beloved, I have no need to preach this morning. I have only to follow the line of God's own Word. I do so with much confidence in the power of that Word. Gladly will I simply enlarge on what the Lord says and give you none of my own suggestions. My word? Ah, it is weakness itself! But the Lord's Word is potent as when it said, "Let there be light," and
-
-light flamed forth and scattered primeval night. It is as potent as when He made this dead, dull earth to teem with grass and afterwards with cattle and placed man over all. Speak, Lord, Your fiat. Where Your Word is, there is power.
+Beloved, I have no need to preach this morning. I have only to follow the line of God's own Word. I do so with much confidence in the power of that Word. Gladly will I simply enlarge on what the Lord says and give you none of my own suggestions. My word? Ah, it is weakness itself! But the Lord's Word is potent as when it said, "Let there be light," and light flamed forth and scattered primeval night. It is as potent as when He made this dead, dull earth to teem with grass and afterwards with cattle and placed man over all. Speak, Lord, Your fiat. Where Your Word is, there is power.
 
 Still, there may be some who say, "We feel ourselves to be with no strength and incapable." The gracious Lord meets you there by laying upon you no heavy yoke, the precepts which He puts before you are simple and easy. He has given you ears and He bids you use them, saying, "Incline your ear and come unto Me. Hear and your soul shall live."
 
@@ -55,9 +53,7 @@ You are bid, in the first precept, to hearken and incline your ear and the promi
 
 Some sit down and say, "I cannot believe." Of course you cannot believe until you know what you have to believe. But while you are hearing what it is, the inspired Word acts upon you with a self-evidencing power and your conscience and mind and heart are affected thereby. The Holy Spirit quickens through the Word and fulfils the promise, "Hear and your soul shall live."
 
-There is such a power about the Word of God, that when it comes into contact with the heart which is seeking eternal life, it breathes eternal life into it. I will try to sketch the manner of its operation. The man is an earnest hearer and he
-
-says to himself, "How I wish I could meet with the salvation of God!" While listening he feels a tenderness stealing over him. Perhaps a tear trickles down his cheek. He gets absorbed in the Truth of God to which he listens and becomes serious, anxious and impressible. The Word of God is like a fire which melts. Attended by the Holy Spirit, the influence of the Word upon the soul acts for the removing of the stony heart and the creation of a heart of flesh.
+There is such a power about the Word of God, that when it comes into contact with the heart which is seeking eternal life, it breathes eternal life into it. I will try to sketch the manner of its operation. The man is an earnest hearer and he says to himself, "How I wish I could meet with the salvation of God!" While listening he feels a tenderness stealing over him. Perhaps a tear trickles down his cheek. He gets absorbed in the Truth of God to which he listens and becomes serious, anxious and impressible. The Word of God is like a fire which melts. Attended by the Holy Spirit, the influence of the Word upon the soul acts for the removing of the stony heart and the creation of a heart of flesh.
 
 Be much in the hearing of God's Word and in thinking upon it and a better feeling will steal over you. There will follow upon this feeling a measure of hope in the Lord. At first it will be as a mere spark. You will whisper to yourself, "I think, after all, I may be forgiven and accepted." This little hope will be like the first drop of a shower. This trembling hope will be the egg of a great joy, or the mustard seed of the tree of holy confidence. Hope that comes by hearing the Word attentively is a living and growing thing and will increase to a blessed rest.
 
@@ -67,19 +63,20 @@ I do not know the manner in which faith is created by the Spirit in the human mi
 
 My Hearers, I want you, while hearing the Word, to be praying:
 
-"While I see You wounded, bleeding, Dying on the accursed tree, Gladly I'd feel my heart believing That you suffered thus for me."
+> While I see You wounded, bleeding,  
+> Dying on the accursed tree,  
+> Gladly I'd feel my heart believing  
+> That you suffered thus for me.  
 
 Thus, by the light of the Word, the man becomes a Believer before he knows it. Is it not so in other matters? We feel that a thing is true and we believe it without effort.
 
 With that little faith will come gleams of joy. Or if the faith is stronger, a full day will burst in upon the soul, lighting up the whole nature with heavenly brightness, Oh, that the Lord would give you joy and peace through believing at this very moment! I pray it may be so! I am glad that you are hearing the Word. "Hear and your soul shall live."
 
-1 remember when I sought the Lord, I said to myself, "If the Lord is to be found by hearing, I will always be hearing." Three times on the Sabbath you might have found me, as a lad, in some place of worship or other. And I never lost a word. I gave earnest heed to all that was spoken. As Gideon's fleece drank in the dew, so did I receive the Word. The Divine life came to me at last, though not at the first. So will it be with you, for there is the promise, the promise of God, that cannot lie: "Hear and your soul shall live." May you understand that first promise by having it fulfilled within yourself!
+I remember when I sought the Lord, I said to myself, "If the Lord is to be found by hearing, I will always be hearing." Three times on the Sabbath you might have found me, as a lad, in some place of worship or other. And I never lost a word. I gave earnest heed to all that was spoken. As Gideon's fleece drank in the dew, so did I receive the Word. The Divine life came to me at last, though not at the first. So will it be with you, for there is the promise, the promise of God, that cannot lie: "Hear and your soul shall live." May you understand that first promise by having it fulfilled within yourself!
 
 Now consider the second promise, which is something very wonderful: "I will make an Everlasting Covenant with you." This joins on to the second precept: "Come unto Me." The soul cries, "Lord, if I were to come, would You receive me?" "Receive you?" says the Lord, "I would enter into a covenant with you." If you come to God, simple as that coming seems, it shall involve infinite results. For the Lord will do for you exceedingly abundantly above what you ask or even think. Listen to this promise, you that are willing to hear God's Word, and pray the Lord to fulfill it to you at once.
 
-First, observe how He promises condescending intercourse: "I will make a covenant with you." It is in the Hebrew, "I will cut a covenant." Covenants were made by cutting a victim in two and they who made a covenant passed between the two halves of the sacrifice to make the covenant sure. The Lord in effect says, "Poor, wretched Sinner, you that have not a penny to buy water with. If you will come to Me, I will enter into a sacred agreement and covenant with you!" "Covenant with me?" says one, "What? God and I become contracting parties?" Yes. He will make a covenant with you. O my Heart, how can you stay away? This means life! This means sure mercies! This means eternal blessedness! "I will
-
-make a covenant with you," with you, an obscure nobody, who can only look on yourself as a heap of dirt and filth. "I will make an Everlasting Covenant with you."
+First, observe how He promises condescending intercourse: "I will make a covenant with you." It is in the Hebrew, "I will cut a covenant." Covenants were made by cutting a victim in two and they who made a covenant passed between the two halves of the sacrifice to make the covenant sure. The Lord in effect says, "Poor, wretched Sinner, you that have not a penny to buy water with. If you will come to Me, I will enter into a sacred agreement and covenant with you!" "Covenant with me?" says one, "What? God and I become contracting parties?" Yes. He will make a covenant with you. O my Heart, how can you stay away? This means life! This means sure mercies! This means eternal blessedness! "I will make a covenant with you," with you, an obscure nobody, who can only look on yourself as a heap of dirt and filth. "I will make an Everlasting Covenant with you."
 
 God is ready to enter into a binding contract with you. He will bind you to Himself and Himself to you. "I will make a covenant with you." If once you come to Him, He will put His fear in your heart so that you shall not depart from Him. He will cast about you the bands of His love and will betroth you unto Himself in a marriage union which shall never be dissolved. Do you enquire into the tenor of that contract? Well, I cannot tell you all about it this morning, for time would fail me. But it runs somewhat in this fashion: "I will be their God and they shall be My people. Their sins and their iniquities will I remember no more forever.
 
@@ -87,7 +84,10 @@ God is ready to enter into a binding contract with you. He will bind you to Hims
 
 This is a covenant of mercy. Yes, of "mercies" in the plural, as the text has it. God will enter into a contract with you to supply you with all manner of mercies between here and Heaven and to land you safely at His right hand. Oh, what a promise this! God will thus enter into an unending alliance with you. "I will make an Everlasting Covenant with you." I do remember how this attracted me to Christ. When I saw that His Grace was everlasting, I longed to enjoy it. If I once got to the Lord Jesus, He would never let me go away from Him. This created in me a vehement desire after Him:
 
-"Once in Christ, in Christ forever; Nothing from His love can sever." The eternity of the mercy is an essential ingredient in the preciousness of it. I should not care to preach to you a trumpery, temporary Gospel, which would only yield hope for a short season. But I delight to proclaim my Lord's Everlasting Covenant. Come, poor Sinner, come to Jesus and you shall have life eternal. We do not offer you a ticket halfway from here to Heaven. But a ticket all the way through, with no return to it. If you get into this covenant train, it is running all the way and will never break down. Yield yourself to the Lord, to be His forever and He will make with you an Everlasting Covenant.
+> Once in Christ, in Christ forever;  
+> Nothing from His love can sever.  
+
+The eternity of the mercy is an essential ingredient in the preciousness of it. I should not care to preach to you a trumpery, temporary Gospel, which would only yield hope for a short season. But I delight to proclaim my Lord's Everlasting Covenant. Come, poor Sinner, come to Jesus and you shall have life eternal. We do not offer you a ticket halfway from here to Heaven. But a ticket all the way through, with no return to it. If you get into this covenant train, it is running all the way and will never break down. Yield yourself to the Lord, to be His forever and He will make with you an Everlasting Covenant.
 
 "Oh," you say, "but suppose I go to God and trust Him and yet these things should fail?" They cannot fail, for He calls them "the sure mercies of David." If you believe in Jesus, you are now forgiven. As sure as God is God, if you come to Him through Christ Jesus you are saved, not for time only, but for eternity. The covenant is ordered in all things and sure. God has said, "I will never leave you, nor forsake you." Oh, the mercy of God in this!
 
@@ -105,12 +105,12 @@ I am afraid the sole result would be that you would be startled rather than savi
 
 You would hear your mother. Ah, how you wish that she were on earth to plead with you, though you despised her admonitions when she was yet alive! Soul, will you not hear your God, your Benefactor? Turn, I pray you, at His entreaty. Accept His tender invitation! Come now, without delay. Say, at once:
 
-> Lord, you have won, at length I yield;   
-> My heart, by mighty grace compelled,   
-> Surrenders all to You.   
-> Against Your terrors long I strove,   
-> But who can stand against Your love?   
-> Love conquers even me.   
+> Lord, you have won, at length I yield;  
+> My heart, by mighty grace compelled,  
+> Surrenders all to You.  
+> Against Your terrors long I strove,  
+> But who can stand against Your love?  
+> Love conquers even me.  
 
 Furthermore, the Lord pleads with you by the fact that your day of mercy is not ended. Read the sixth verse: "Seek you the Lord while He may be found, call you upon Him while He is near." God may be found. What a blessed fact! Have you been a drunkard? Yet God may be found. Were you last night in evil company? Yet you are not yet shut up in Hell and the Lord of Love may yet be found. Are you very old and have you long despised your Savior? He has not yet closed the gate of mercy; He may be found. Seek Him at once, while the search can be successful.
 
@@ -124,19 +124,18 @@ Come, you chief of sinners. For He is the chief of all Benefactors and He can so
 
 Then comes in the great persuasive of the magnanimity of God. Hear the words: "For My thoughts are not your thoughts, neither are your ways My ways, says the Lord. For as the heavens are higher than the earth, so are My ways higher than your ways and My thoughts than your thoughts." No man here knows what great things God designs for him. You poor sinners who will incline your ears and come to your God; little do you know what great blessings and honors the Lord has decreed for you, nor what is His mind concerning you!
 
-Shall I tell you a secret? Before you were born and before this round world was made, the Lord thought ofyou. Your name was in His book, your person was on His heart. The Lord loved you and chose you unto Himself from of old. Do you hear that? You are His elect; He ordained you to eternal life and that life He freely gives. Shall I tell you more of that secret? He gave you to His Son, to be His portion, His reward, His Bride. And that Divine Son undertook to redeem you, to save you and to bring you safely to His eternal glory.
+Shall I tell you a secret? Before you were born and before this round world was made, the Lord thought of you. Your name was in His book, your person was on His heart. The Lord loved you and chose you unto Himself from of old. Do you hear that? You are His elect; He ordained you to eternal life and that life He freely gives. Shall I tell you more of that secret? He gave you to His Son, to be His portion, His reward, His Bride. And that Divine Son undertook to redeem you, to save you and to bring you safely to His eternal glory.
 
 At this moment God ordains for you His service here below and His Presence in the world to come. If you indeed hearken to His voice, He will make you His child. And, as a child, you shall be an heir of God, a joint-heir with Jesus Christ. You think yourself to be the meanest of the mean and least deserving of men and so you may be. But the infinite Grace of God will put you among the royal seed. For He takes the beggar from the dunghill and sets him among princes, even the princes of His people. Hear his gracious word: "Since you were precious in My sight, you have been honorable and I have loved you."
 
 "Honorable? Why, I have lost my character!" Be it so, He is able to ennoble the fallen and it is He that says, "Since you were precious in My sight you have been honorable." The Lord determines to do nothing less for you than to set you on His Throne, in the image of Christ, without spot or wrinkle, or any such thing. Is it not true that His thoughts are high and His ways heavenly?
 
-"You shall see My glory soon,
+> You shall see My glory soon,  
+> When the work of Divine Grace is done.  
+> Partner of my throne shall be.  
+> Say, poor Sinner, do you love Me?  
 
-When the work of Divine Grace is done.
-
-Partner of my throne shall be.
-
-Say, poor Sinner, do you love Me?" Your answer must be, "O Lord, I must come to You. For You do draw me with such soft but mighty bonds." Oh, the glory of Divine Grace! Oh that you would come and learn how deep the mines of Jehovah's love, how high the blessings of His favor!
+Your answer must be, "O Lord, I must come to You. For You do draw me with such soft but mighty bonds." Oh, the glory of Divine Grace! Oh that you would come and learn how deep the mines of Jehovah's love, how high the blessings of His favor!
 
 Did I hear one cry, "I feel so dull and stupid. I cannot come as I could wish?" Very well, come back to that first precept: "Hear and your soul shall live." "I have long been a hearer," says one. Have you been an earnest, attentive hearer? Have you heard the Word of God as sure and infallible Truth? Then be a more believing hearer. Expect the Word to bless you. Hear how the Lord pleads the power of His Gospel: "My Word shall not return unto Me void but it shall accomplish that which I please and it shall prosper in that thing whereunto I sent it."
 
@@ -154,7 +153,10 @@ That thorny temper of yours shall become gentle and generous. That briery malice
 
 Mercy, in Bunyan's "Pilgrim's Progress," laughed when she saw what the Lord was going to do for her. And if some of you could see what the Lord is about to make of you, you would laugh, too. You would not laugh like Sarah, who could not believe what was told her. But like Abraham, who felt the joy of the coming blessing by the realizations of faith. Beloved, at this moment I rejoice that I, an unworthy sinner, shall dwell with the Lord God in glory:
 
-"I shall behold His face, I shall His love adore; And sing the wonders of His Grace Forevermore."
+> I shall behold His face,  
+> I shall His love adore;  
+> And sing the wonders of His Grace  
+> Forevermore.  
 
 Yes, I shall do it, by His Grace. And so shall all of you who now believe the promise of our faithful God. May His sweet Spirit gently lead you to Himself! And if it is so, "it shall be to the Lord for a name." He will get a great reputation out of His great Grace. Even as a doctor wins a name by curing grievous diseases, they will tell it in Heaven that you are saved and throughout eternity angels and principalities in the heavenly places shall see in you a monument of Divine Grace, a trophy of all-conquering love.
 
