@@ -71,11 +71,7 @@ Now, secondly, the Apostle mentions two essential points of faith.
 
 He begins by saying, "He that comes to God must believe that He is." Note the keyword "must:" it is an immovable, insatiable necessity. Before we can walk with God, it is clear that we must come to God. Naturally, we are at a distance from Him and we must end that distance by coming to Him, or else we cannot walk with Him, nor be pleasing to Him. That we may come to Him, we must first believe that there is a God to come to. More; we must not only believe that there is a God, for only a fool doubts that: "The fool has said in his heart, There is no God;" but we must believe that Jehovah is God and God alone.
 
-This was Enoch's faith: he believed that Jehovah was the living and true God. You are to believe, and must believe, in order to be pleasing with God, that He is God, that He is the only God, and that there can be none other than He. You must also accept Jehovah as He reveals Himself. You are not to have a God of your own making, nor a God reasoned out,
-
-but a God such as He has been pleased to reveal Himself to you. Believe that Jehovah is, whoever else may be or may not
-
-be.
+This was Enoch's faith: he believed that Jehovah was the living and true God. You are to believe, and must believe, in order to be pleasing with God, that He is God, that He is the only God, and that there can be none other than He. You must also accept Jehovah as He reveals Himself. You are not to have a God of your own making, nor a God reasoned out, but a God such as He has been pleased to reveal Himself to you. Believe that Jehovah is, whoever else may be or may not be.
 
 But the devils believe, and tremble, and yet they are not pleasing to God, for more is wanted. Believe that God is, in reference to yourself. That He has to do with your life and your ways. Many believe that there is a hazy, imaginary power which they call God. But they never think of Him as a Person, nor do they suspect that He thinks of them, or that His existence is of any consequence to them one way or another. Believe that God is as truly as you are. And let Him be real to you. Let the consideration of Him enter into everything that concerns you.
 
@@ -99,9 +95,7 @@ It is glory to us to make Him glorious among the sons of men. For us to live is 
 
 God is not displeased with those who, by faith, live to please Him and are content to take their reward from His hand. He must be pleased with the work of His own Grace. The desire to come to God, the way to come to God, the power to come to God, the actual coming to God, these are all gifts of Sovereign Grace. Coming to God, however feebly we come, and seeking Him, however much else we miss, must be well-pleasing in His sight. For it is the result of His own purpose and Grace which He gave us in Christ Jesus before the world began. But all this hangs upon faith. Without faith there is no coming to God who is and no seeking of God who is a Rewarder. And therefore without faith it is impossible to please God.
 
-We will now gather a few lessons from what the Apostle has taught us. Help us, O
-
-gracious Spirit!
+We will now gather a few lessons from what the Apostle has taught us. Help us, O gracious Spirit!
 
 First, then, the Apostle teaches us here, by implication, that God is pleased with those that have faith. The negative is often the most plain way of suggesting the positive. If we are so carefully warned that without faith it is impossible to please God, we infer that with faith it is possible to please God. If you believe that He is and that He is a Rewarder of them that diligently seek Him. If you are willing to believe all that He teaches you because He teaches it, and are really a believer in Himself and in all that He is pleased to reveal, then are you pleasing to Him.
 
@@ -127,7 +121,7 @@ Come! Come on! You have been coming, keep on coming forever. There is a gentle, 
 
 Sometimes the Believer could not tell whether he was in the body or out of the body but had to leave that question with God. He will soon be able to answer the question for himself, and know that he is absent from the body and present with the Lord. O Beloved, please God, please God! And as you please Him by your simple confidence and child-like trust, you are coming nearer to Him.
 
-The next lesson is one I have already spoken of: God will see that those who practice faith in Him shall have a reward. I say, God will see to it, for the text says, "He is a Rewarder of them that diligently seek Him." The Lord will not leave the reward of faith to the choicest angel; He Himself will adjudge the recompense. Here we may get but scant reward from those whom we benefit; indeed, they usually return us base ingratitude. Joseph was a faithful servant to Po-tiphar. But Potiphar put him in prison on a groundless charge. Joseph helped the butler and interpreted his dream, yet he remembered not Joseph, but forgot him.
+The next lesson is one I have already spoken of: God will see that those who practice faith in Him shall have a reward. I say, God will see to it, for the text says, "He is a Rewarder of them that diligently seek Him." The Lord will not leave the reward of faith to the choicest angel; He Himself will adjudge the recompense. Here we may get but scant reward from those whom we benefit; indeed, they usually return us base ingratitude. Joseph was a faithful servant to Potiphar. But Potiphar put him in prison on a groundless charge. Joseph helped the butler and interpreted his dream, yet he remembered not Joseph, but forgot him.
 
 You may not reckon upon due returns from your fellow men, or you will be disappointed. Like David, you may guard Nabal's sheep and when the sheep-shearing comes you may hope to be remembered and he will insult you with a churlish answer. Expect little from men, but much from God, for by nature and by office, He is a Rewarder. No work done for Him will go unrewarded. In His service the wages are sure. Rise into the Abrahamic life which stays itself upon the Lord's word, "Fear not, Abraham: I am your shield and your exceedingly great reward."
 
