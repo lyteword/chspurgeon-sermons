@@ -22,7 +22,7 @@ Alas for life if this were all and there were not a higher and better state of e
 
 What position should religion occupy in your life and mine? The answer must depend very much upon another question: What is religion and what does religion, itself, demand? What are the requirements of the great God and of the soul and of eternity? This question has suggested to me the text upon which I shall speak this afternoon:
 
-> Seek you first the Kingdom of God, and His righteousness; and all these things shall be added unto you.
+> Seek you first the Kingdom of God, and His righteousness; and all these things shall be added unto you.  
 
 I shall not trespass beyond the appointed time. However prosy I may be during the time allotted to me, I shall stop when the hour is complete.
 
@@ -83,7 +83,7 @@ Seek, also, the Kingdom of God first in order of preference. If it should ever b
 
 We have lifted our hands unto the Lord and we cannot go back.
 
-"Well," cries one, "But, you know, we must live." I am not sure about that. There are occasions when it would be better not to live. An old heraldic motto says, "Better death than false of faith." I am, however, quite clear about another necessity, we must die, and we had better take that, "must," into consideration and not quite so often repeat the cant phrase, "We must live."
+"Well," cries one, "but, you know, we must live." I am not sure about that. There are occasions when it would be better not to live. An old heraldic motto says, "Better death than false of faith." I am, however, quite clear about another necessity, we must die, and we had better take that, "must," into consideration and not quite so often repeat the cant phrase, "We must live."
 
 But we shall live, Brothers! We shall live without grinding the poor, or stooping to questionable finance, or lying to the public by a false prospectus. We shall live without dishonor. We young men, we shall live without lowering our colors to please those who jest at godliness. Here stands one who has run the gauntlet of public criticism for more than thirty years and he has not suffered thereby, certainly he has not been forced to hide his faith, or recant his teachings. Silly stories, jests and sarcasms, have not killed us, nor even robbed us of our sleep! Younger Brethren, never fear, if you are right, nothing can harm you! Stand your ground and keep it. Say, "I shall do what I feel it right to do, God helping me." Any little difficulties which now arise will soon come to an end if you are firmly conscientious. Never be a coward:
 
