@@ -15,9 +15,7 @@ But He that came to take away the sin of the world now appears to take away the 
 
 Before the Lamb appeared, while as yet no one was found worthy to look upon that book which was held in the hand of Him that sits on the throne, John wept much. By weeping eyes the Lamb of God is best seen. Certain ministers of this age, who make so little of the doctrine of substitutionary sacrifice, would have been of another mind if they had known more contrition of heart and exercise of soul. Eyes washed by repentance are best able to see those blessed Truths of God which shine forth from our incarnate God, the bearer of our sins. Free Grace and dying love are most appreciated by the mourners in Zion.
 
-If tears are good for the eyes, the Lord send us to be weepers and lead us round by Bochim to Bethel. I have heard the old proverb, "There is no going to Heaven but by the Weeping Cross." And there seems no way of even seeing Heaven and the Heavenly One, except by eyes that have wept. Weeping makes the eyes quick to see if there is any hope. And while
-
-it dims them to all false confidences, it makes them sensitive to the faintest beam of Divine light. "They looked unto Him and were lightened, and their faces were not ashamed." Those who have laid eternal matters to heart so much as to weep over their own need and that of their fellow men, shall be the first to see in the Lamb of God the answer to their desires.
+If tears are good for the eyes, the Lord send us to be weepers and lead us round by Bochim to Bethel. I have heard the old proverb, "There is no going to Heaven but by the Weeping Cross." And there seems no way of even seeing Heaven and the Heavenly One, except by eyes that have wept. Weeping makes the eyes quick to see if there is any hope. And while it dims them to all false confidences, it makes them sensitive to the faintest beam of Divine light. "They looked unto Him and were lightened, and their faces were not ashamed." Those who have laid eternal matters to heart so much as to weep over their own need and that of their fellow men, shall be the first to see in the Lamb of God the answer to their desires.
 
 Yet observe, that even in this case human instrumentality was permitted, for it is written, "One of the elders said unto me, Weep not." John the Apostle was greater than an elder. Among them that are born of women, in the Church of God we put none before John, who leaned his head upon his Master's bosom. And yet a mere elder of the Church reproves and instructs the beloved Apostle! He cheers him with the news that the Lion of the tribe of Judah had prevailed to open the book and to loose the seven seals.
 
@@ -35,7 +33,8 @@ We read that he is the Lion of the tribe of Judah, by which is signified the dig
 
 He has the lion's heart and the lion's strength. And He comes forth conquering and to conquer. This it is that makes it the more wonderful that He should become a lamb:
 
-"A lowly man before His foes, a weary man and full of woes."
+> A lowly man before His foes,  
+> A weary man and full of woes.  
 
 It is wonderful that He should yield Himself up to the indignities of the Cross, to be mocked with a crown of thorns by the soldiers and to be spit upon by subjects. O wonder, wonder, wonder, that the Lion of Judah, the offshoot of David's royal house, should become as a lamb led forth to the slaughter!
 
@@ -51,16 +50,14 @@ To Him there is no danger in a close approach to the infinite glory, for that gl
 
 We observe, in addition to all this, that He is the Prophet of God. He it was that had the seven eyes to see all things and discern all mysteries. He it is that opened the seven seals and thus unfolded the parts of the Book one after another; not merely that they might be read but might be actually fulfilled. And yet He had been our Substitute. Jesus explains everything; the Lamb is the open sesame of every secret. Nothing was ever a secret to Him. He foresaw His own sufferings. They came not upon Him as a surprise:
 
-> This was compassion like a God,   
-> That when the Savior knew   
-> The price of pardon was His blood,   
-> His pity never withdrew.   
+> This was compassion like a God,  
+> That when the Savior knew  
+> The price of pardon was His blood,  
+> His pity never withdrew.  
 
 Since then He has not been ignorant of our unworthiness, or of the treachery of our hearts. He knows all about us. He knows what we cost Him and He knows how ill we have repaid Him. With all that knowledge of God and of man, He is not ashamed to call us Brothers and Sisters. Nor does He reject that truth, so simple, yet so full of hope to us, that He is our sacrifice and our Substitute. "He who unveils the eternal will of the Highest, is the Lamb of God which takes away the sin of the world."
 
-Our Lord always was, and is now acknowledged, to be Lord and God. All the Church does worship Him. All the myriads of angels cry aloud in praises unto Him. And to Him every creature bows, of things in Heaven and things on earth and things that are under the earth. When you call Him King of kings and Lord of lords, lofty as these titles are, they fall far below His Glory and majesty. If we all stood up with all the millions of the human race and with one voice
-
-lifted up a shout of praise to Him, loud as the noise of many waters and as great thunders, yet would our highest honors scarcely reach the lowest step of His all-glorious Throne.
+Our Lord always was, and is now acknowledged, to be Lord and God. All the Church does worship Him. All the myriads of angels cry aloud in praises unto Him. And to Him every creature bows, of things in Heaven and things on earth and things that are under the earth. When you call Him King of kings and Lord of lords, lofty as these titles are, they fall far below His Glory and majesty. If we all stood up with all the millions of the human race and with one voice lifted up a shout of praise to Him, loud as the noise of many waters and as great thunders, yet would our highest honors scarcely reach the lowest step of His all-glorious Throne.
 
 Yet, in the glory of His Deity, He disdains not to appear as the Lamb that has been slain. This still is His chosen Character. I have heard of a great warrior, that on the anniversary of his most renowned victory, he would always put on the coat in which he fought the fight, adorned, as it was, with marks of shot. I understand his choice. Our Lord today and every day, wears still the human flesh in which He overthrew our enemies and He appears as one that has but newly died, since by death He overcame Satan. Always and forever, He is the Lamb. Even as God's Prophet and Revealer, He remains the Lamb.
 
@@ -72,14 +69,14 @@ The Lamb is the center of the wonderful circle which makes up the fellowship of 
 
 The man who knows the incarnate God, slain for human sins, stands in the center of the Truth of God. Now he sees God in His place, man in his place, angels in their place, lost souls in their place and the saved ones in their place. Know Him whom to know is life eternal and you are in the position of vantage from which you may rightly judge of all things. The proper bearings and relationships of this to that and that to the next and so on, can only be ascertained by a firm and full belief in Jesus Christ as the atoning Sacrifice:
 
-> Till God in human flesh I see,   
-> My thoughts no comfort find.   
-> The Holy, Just and sacred Three,   
-> Are terrors to my mind.   
-> But if Immanuel's face appears,   
-> My hope, my joy begins;   
-> His name forbids my slavish fears,   
-> His Grace removes my sins.   
+> Till God in human flesh I see,  
+> My thoughts no comfort find.  
+> The Holy, Just and sacred Three,  
+> Are terrors to my mind.  
+> But if Immanuel's face appears,  
+> My hope, my joy begins;  
+> His name forbids my slavish fears,  
+> His Grace removes my sins.  
 
 In Christ you are in the right position to understand the past, the present, and the future. The deep mysteries of eternity and even the secret of the Lord are all with you when once you are with Jesus. Think of this and make the Lamb your central thought; the soul of your soul, the heart of your heart's best life.
 
@@ -105,8 +102,10 @@ Does His love fill your heart? In the old days of Napoleon, a soldier was wounde
 
 We have not lost our Calais but hold still our treasure. For Christ is ours. We have no other name engraved on our heart but that of Jesus. Truly can we say:
 
-> Happy if with my last breath I may but gasp His name; Preach Him to all and cry in death,   
-> Behold, behold the Lamb!'   
+> Happy if with my last breath  
+> I may but gasp His name;  
+> Preach Him to all and cry in death,  
+> Behold, behold the Lamb!  
 
 Thirdly, our Lord is seen in Heaven as the Lamb slain and in this character He exhibits peculiar marks. None of those marks derogate from His Glory as the sacrifice for sin. But they tend to instruct us therein.
 
@@ -148,12 +147,14 @@ The Lord is adored by the Church in all forms of worship. They worship Him in pr
 
 No, it is not merely the Church and angels, but all creation, east, west, north, south, highest, lowest, all adore Him. All life, all space, all time, immensity, eternity, all these become one mouth for song and all the song is, "Worthy is the Lamb."
 
-Now, then, dear Friends, if this is so, shall we ever allow anybody in our presence to lower the dignity of Christ, our Sacrifice?  a friend says, emphatically, No. And we must say, No. As with a voice of thunder, we say, No, to all attempts to lower the supreme glories of the Lamb. We cannot have it; our loyalty to Him will not permit it. Besides, no man will willingly lose his all. Take the Lamb away and you take all away. "Who steals my purse, steals trash;" who steals my Christ, steals myself and more than myself, my hopes that are to be my future joys.
+Now, then, dear Friends, if this is so, shall we ever allow anybody in our presence to lower the dignity of Christ, our Sacrifice? A friend says, emphatically, No. And we must say, No. As with a voice of thunder, we say, No, to all attempts to lower the supreme glories of the Lamb. We cannot have it; our loyalty to Him will not permit it. Besides, no man will willingly lose his all. Take the Lamb away and you take all away. "Who steals my purse, steals trash;" who steals my Christ, steals myself and more than myself, my hopes that are to be my future joys.
 
 Life is gone when His death is rejected, His blood despised. Our souls burn with indignation when this vital Truth of God is assailed:
 
-> Stand up, stand up for Jesus,   
-> You soldiers of the Cross! Lift high His royal banner, It must not suffer loss!   
+> Stand up, stand up for Jesus,  
+> You soldiers of the Cross!  
+> Lift high His royal banner,  
+> It must not suffer loss!  
 
 Wherever you are, to whatever Church you belong, do not associate with those who decry the atonement. Enter not into confederacy with those who, even by a breath, would disparage His precious blood. Do not bear that which assails the Lamb; grow indignant at the foul lie! The wrath of the Lamb may with safety be copied by yourself in this case; you will be angry and sin not. Once more, if this is so, if the glorious sacrifice of our Lord Jesus is so much thought of in Heaven, cannot you trust it here below? O you that are burdened with sin, here is your Deliverance; come to the sin-bearing Lamb. You that are perplexed with doubts, here is your Guide; the Lamb can open the sealed books for you. You that have lost your comfort, come back to the Lamb, who is slain for you and put your trust in Him anew. You that are hungering for heavenly food, come to the Lamb, for He shall feed you.
 
