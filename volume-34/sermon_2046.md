@@ -11,7 +11,7 @@ The fourteenth chapter is all of love and mercy: "O Israel, return unto the Lord
 
 Israel was coming to its very worst. The people were to be carried to Babylon and from there to be scattered to the ends of the earth. Yet the Lord, in His great love, lets them know that this was not to be a final and entire destruction. He would not utterly cast away the people whom He did foreknow, nor allow death to hold them in bondage forever. He would open their graves and bring them out and make them to know Jehovah. Therefore, He drops in this Word of promise when it was least expected.
 
-I shall ask you this morning, first, to Consider the fact which is here used as a figure. The resurrection of the dead is here employed as a figure of that which the Lord was about to do for His people. At one time salvation from sin is called a creation and creation is a fact. Here it is resurrection from the dead and that also is sure to be accomplished in due time; we have the first fruits of it already. Brethren, there will be a special resurrection for those who are in Christ Jesus. "There shall be a resurrection of the dead, both of the just and unjust."
+I shall ask you this morning, first, to consider the fact which is here used as a figure. The resurrection of the dead is here employed as a figure of that which the Lord was about to do for His people. At one time salvation from sin is called a creation and creation is a fact. Here it is resurrection from the dead and that also is sure to be accomplished in due time; we have the first fruits of it already. Brethren, there will be a special resurrection for those who are in Christ Jesus. "There shall be a resurrection of the dead, both of the just and unjust."
 
 But for the members of the body of Christ there is a resurrection from among the dead. These are the many that sleep in the dust of the earth who shall awake to everlasting life (Daniel 12:2). They rise because they are one with Christ in His resurrection. His resurrection is the proof and the guarantee that they also shall rise in the day of His appearing. "If Christ is in you, the body is dead because of sin. But the Spirit is life because of righteousness" (Rom. 8:10). Their bodies, which were redeemed as truly as their souls, is left during this life under mortgage to nature.
 
@@ -47,13 +47,13 @@ To do honor to their own intellect, they would sacrifice the eternal blessedness
 
 To this the Lord sets His seal. Do you want to see the red wax and the Divine impression on it? Look at the close of the text, "Repentance shall be hid from My eyes." There does Jehovah declare His unalterable decree; it must and shall be even so. That His saints shall rise from the dead is the immutable decree of God. In all this, let us rejoice. Our future is bright with glory. These things are revealed to faith but they are not to be seen of the eye, nor even conceived in the heart, nor pictured by the imagination. 
 
-> I know not, oh,   
-> I know not, what joys await us there!   
-> What radiance of glory! What bliss beyond compare!   
+> I know not, oh,  
+> I know not, what joys await us there!  
+> What radiance of glory! What bliss beyond compare!  
 
 This much, however, we do know, that there is to be a rising for us, even as our Lord has risen and we shall be satisfied when we awake in His likeness. Constantly in Scripture is this resurrection used as the figure of God's delivering and blessing His people. And especially as the figure of regeneration or the giving of a new and spiritual life to those who were by nature dead in trespasses and sins. I intend to use it so in our next line of thought.
 
-In the second place, In these words lie an encouragement to look for deliverance out of great troubles. The encouragement comes in this way. God, who will surely raise His people from the dead by His own power, can and will as surely raise them from every kind of trouble and apparent destruction. If there can be any comparison of ease with omnipotence, it must be easier to raise Job from his dunghill, than to raise Job from his grave. If God, therefore, shall restore us from the sepulcher, He can certainly restore us from sickness, from poverty, from slander, from depression of spirit, from despair. That is clear, who shall doubt it?
+In the second place, in these words lie an encouragement to look for deliverance out of great troubles. The encouragement comes in this way. God, who will surely raise His people from the dead by His own power, can and will as surely raise them from every kind of trouble and apparent destruction. If there can be any comparison of ease with omnipotence, it must be easier to raise Job from his dunghill, than to raise Job from his grave. If God, therefore, shall restore us from the sepulcher, He can certainly restore us from sickness, from poverty, from slander, from depression of spirit, from despair. That is clear, who shall doubt it?
 
 God will delight to work the work of our deliverance. If He takes pleasure in raising a dead body, He will assuredly take pleasure in raising from their distresses those in whom He delights. The Lord rejoices in our joy. He does not afflict willingly but He blesses us joyfully. Therefore, we may rest assured that He will turn again, and have compassion, and raise us up from our despondency.
 
