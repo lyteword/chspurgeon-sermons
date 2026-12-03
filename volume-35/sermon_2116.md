@@ -15,9 +15,7 @@ But blessed be God, we are Israels with God when we cease to be Jacobs among men
 
 Turning to the text, we have a lesson to learn from it. We find that Jacob, on his way down to Egypt, came to Beer-sheba, the border place, and this marked a distinct stage in his journey. He came to Beersheba, the place of many memories, where God had spoken to his father Abraham by the well. This was the place, I suppose, where Abraham was when the Lord said to him, "Take now your son, your only son Isaac, whom you love, and offer him for a burnt offering." It was, therefore, a memorable spot in the history of his family, and it was just then a turning point in his own career. And therefore it called for special waiting upon the Lord.
 
-He was to break new ground and enter upon a way which he had not trod up to now. And so we read that he offered sacrifices to the God of his father Isaac. Herein is wisdom. In commencing a new era, let there be new devotion. It is well
-
-to begin everything with God, who is the Beginner of all things. When young people begin housekeeping they should consecrate an altar as soon as ever they have set up a tent. When you begin business, this thought should be upon you: "Except the Lord build the house, they labor in vain that build it."
+He was to break new ground and enter upon a way which he had not trod up to now. And so we read that he offered sacrifices to the God of his father Isaac. Herein is wisdom. In commencing a new era, let there be new devotion. It is well to begin everything with God, who is the Beginner of all things. When young people begin housekeeping they should consecrate an altar as soon as ever they have set up a tent. When you begin business, this thought should be upon you: "Except the Lord build the house, they labor in vain that build it."
 
 Therefore, wait upon Him for guidance and help. In starting upon every journey, whether long or short, and entering upon every day, however commonplace the day may be, it is always well to begin it with God. Remember the old and gracious Proverb, that "prayer and provender hinder no man's journey." The offering of sacrifices unto God did not hinder Jacob's journey; on the contrary, it was the making of him as a traveler. For now he began his journey outside of Canaan under the special convoy of the Lord, his God. Now the angels of God took up their places around the wayfarers and day and night they led the van and brought up the rear of the patriarchal caravan.
 
@@ -79,9 +77,7 @@ It appears to God to be an important matter to chase away fear, even though it i
 
 The Lord would drive away your fears because, in the first place, fear makes you unhappy. It is an unhappy thing for a father when he comes home from business and finds his child in distress of mind. He likes to see him run cheerfully to meet him and smile and sing a welcome. Our heavenly Father would have His people rejoice in Him. Do you want any proof of it? Does He not command you, "Rejoice in the Lord always: and again I say, Rejoice?" The Lord puts it thus, "Delight yourself also in the Lord. And He shall give you the desires of your heart." The Spirit made the Prophet exclaim, "Happy are you, O Israel." God takes it ill if His people find no joy in Him. He is our portion and it is sad if we are not delighted with such an inheritance.
 
-But, next, the Lord would not have His people vexed with fear, because it is sadly weakening in its effects. Jacob had a difficult task enough, to go down into Egypt and bear witness for the true God in that region, and he needed more,
-
-rather than less, strength. In the midst of Canaan, his path had been a very difficult one, to stand fast for God in the midst of that wicked and perverse generation. He had sadly failed even in that lesser task, for his family had grossly transgressed and fallen into the ways of the world around them.
+But, next, the Lord would not have His people vexed with fear, because it is sadly weakening in its effects. Jacob had a difficult task enough, to go down into Egypt and bear witness for the true God in that region, and he needed more, rather than less, strength. In the midst of Canaan, his path had been a very difficult one, to stand fast for God in the midst of that wicked and perverse generation. He had sadly failed even in that lesser task, for his family had grossly transgressed and fallen into the ways of the world around them.
 
 In Egypt his work would be more severe. For he would have the wisdom of the Egyptians to battle with, a wisdom proudly conservative of errors which had become hoary with antiquity. He must not go down to such a battlefield with his hands hanging down and his knees feeble. Before we begin a new enterprise, fear may be seasonable; we ought to be cautious as to whether our way is right in the sight of God. And therefore Jacob had that fear. But when we once begin and intend going through with an enterprise, we must say farewell to fear, for fear will be fatal to success.
 
@@ -95,17 +91,13 @@ If you treat the Lord as you should, you will become incapable of fear. You will
 
 Are you going across the sea directly and are you afraid of the journey and the foreign land? Hasten to the Lord and ask Him to drive all this fear far from you. Are you undertaking some new service in the Church and are you trembling at the responsibility? Cry to the Lord at once to strengthen your weak hands and confirm your feeble knees. For, at this moment, though the Lord does not appear to you in vision, yet He speaks to you out of this grand old Book and by the mouth of His servant, saying unto you, "Fear not to go down into Egypt." Surely, a "fear not" from the mouth of the Lord will make you bold as a lion!
 
-And now I shall need to show you how his fear was removed most sweetly. Who can cheer the
-
-heart so effectually as the Lord our God? Fears must depart when the Lord forbids them.
+And now I shall need to show you how his fear was removed most sweetly. Who can cheer the heart so effectually as the Lord our God? Fears must depart when the Lord forbids them.
 
 First, the Lord removed his fears by showing that He knew him by his name. He said "Jacob, Jacob." "Oh," says one, "if the Lord were to speak to me by my name I should not be afraid any longer." I am not sure of that, for you might be even more fearful than you now are. But do you think that God does not know your name? Do you dream that if you have sought His face and cried to Him for mercy He does not know your name? Why Beloved, He knows all things. He knows your secret thoughts. He knows the way that you have taken and the way that you are about to take.
 
 He knows you infinitely better than you know yourself. Rest in the fact that your heavenly Father knows what you have need of. O poor troubled One, you that are cast down on account of sin, remember that the Lord knew this Patriarch by his weak and sinful name of Jacob, as well as by his bright and princely name of Israel. He knew him by his worse name as well as by his better. God knows you by your old name, for He knows your old nature. And He knows your new name and your new nature. He calls you tonight and tells you: "I know you. I know you. I know all about you. Your name is engraved on the palms of My hands.
 
-"Dream not that I have forgotten you. If you can not spell out your own case, I can read it. If you do not know your own griefs so as to interpret them to another, I understand all your sorrows, your burdens and your failures. I know your
-
-despondencies and your despairs. I know you, Jacob." Therefore, since the Lord knows us altogether, let us trust Him and He will make even our weaknesses to magnify the power of His Grace.
+"Dream not that I have forgotten you. If you can not spell out your own case, I can read it. If you do not know your own griefs so as to interpret them to another, I understand all your sorrows, your burdens and your failures. I know your despondencies and your despairs. I know you, Jacob." Therefore, since the Lord knows us altogether, let us trust Him and He will make even our weaknesses to magnify the power of His Grace.
 
 Next, the Lord told him that he was on communion terms with God. The Lord said to him, "Jacob, Jacob," and he answered, "Here am I." God had to call out to Adam, "Adam, where are you?" But Jacob could say, "Here am I." Oh, it is a blessed thing to be on such terms with God that you can truly say, "Here am I, my Lord; I have nothing to hide. I stand forth before Your presence and have no desire to conceal myself from Your eyes, neither have I anything to reserve from Your notice. Tell me what I am to do. For I am willing and eager to do it. Take me and make what You will of me. For I am Yours and rejoice to be so. Break me up and melt me and pour me out into Your mold, if You see fit. For 'Here am I.'"
 
@@ -129,7 +121,7 @@ Then the Lord added that which is the richest comfort of all: "I will go down wi
 
 Egypt, with Jehovah, is as Canaan. Even Hades and the land of death-shades have nothing to make us fear evil, if the Comforter sustains us. "For You are with me," is the joyful song of the pilgrim when he passes through the valley of the shadow of death. Therefore, let us dismiss our fears. We will go down into loneliness, poverty, sickness, sorrow, and the grave, if the Lord will be with us.
 
-The Lord goes on to say, "And I "will also surely bring you up again;" which meant that Jacob should not lose his inheritance in Canaan, nor be forever in banishment in a strange land. Jacob's heart dwelt in the Canaan which the Lord had bestowed on him and had entailed upon his seed by a covenant of salt. But Jacob's going down into Egypt was not to alter that deed of gift. Jacob would not have accepted Egypt, with all its treasures, in exchange for the land that God had promised to himself and to his seed. But no such change was proposed; the chosen seed would leave Egypt in due course and come back to its old quarters and so the Lord said, "I will surely bring you up again."
+The Lord goes on to say, "And I will also surely bring you up again;" which meant that Jacob should not lose his inheritance in Canaan, nor be forever in banishment in a strange land. Jacob's heart dwelt in the Canaan which the Lord had bestowed on him and had entailed upon his seed by a covenant of salt. But Jacob's going down into Egypt was not to alter that deed of gift. Jacob would not have accepted Egypt, with all its treasures, in exchange for the land that God had promised to himself and to his seed. But no such change was proposed; the chosen seed would leave Egypt in due course and come back to its old quarters and so the Lord said, "I will surely bring you up again."
 
 Go down as we may, the Lord will bring us up again. Dear Friend, you may lose husband, or wife, or father, or child, or property, or health, or even life. But you shall rise out of every loss and you shall never lose your share in the sure mercies of David. "Who shall separate us from the love of God which is in Christ Jesus our Lord?" Esau might sell the heritage for a mess of pottage but Jesus would not sell His portion for all Egypt's glories. Nor shall He be called on to make the exchange. Blessed be God, we shall never be driven down so low that we cannot rise again, for the Lord says of every member of the chosen family, "I will surely bring you up again!"
 
@@ -139,18 +131,18 @@ Death is a Covenant blessing to a child of God. For "so He gives His beloved sle
 
 By this time, every fear ought to be removed from us, even as it was from Jacob. We may now set up our banners and go forward. Put away the sackbut and sound the silver trumpet. Let the vanguard advance and follow the leader through the wilderness, or through the sea. If Jehovah leads the way, let no man's heart tremble. Let the weakest among us be strong; for thus says the Lord, "Fear not to go down into Egypt." Rejoice and be glad. All is well:
 
-> What cheering words are these!   
-> Their sweetness who can tell?   
-> In time and to eternal days,   
-> It is with the righteous well.   
-> It is well when joys arise,   
-> It is well when sorrows flow,   
-> It is well when darkness veils the skies,   
-> And strong temptations blow.   
-> It is well when on the mount   
-> We feast on dying love;   
-> And 'tis as well, in God's account,   
-> When we the furnace prove.   
+> What cheering words are these!  
+> Their sweetness who can tell?  
+> In time and to eternal days,  
+> It is with the righteous well.  
+> It is well when joys arise,  
+> It is well when sorrows flow,  
+> It is well when darkness veils the skies,  
+> And strong temptations blow.  
+> It is well when on the mount  
+> We feast on dying love;  
+> And 'tis as well, in God's account,  
+> When we the furnace prove.  
 
 The pillar of fire by night and the pillar of cloud by day, we see at all times. Thus Jehovah leads the way in every march through the desert. With glad footstep, follow Him. Behold, He says to you, "Fear not to go down into Egypt. For I will go down with you and I will surely bring you up again." Surely, this passage is very applicable to all who are removing from one place to another. "Fear not to go down into Egypt. I will go down with you into Egypt." Take your journey in peace.
 
