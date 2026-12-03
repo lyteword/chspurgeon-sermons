@@ -17,9 +17,7 @@ First, I invite your attention to the antecedents of this marriage. What will ha
 
 Where the blood is precious, there is life. Where atonement by the sacrifice is preached and loved, there will the Spirit of God bear effectual testimony. But where human priests are put in the place of Jesus, where pardons can be purchased, where there is an unbloody sacrifice instead of the great propitiation, and sacraments are exalted as the means of regeneration; there the Church is no longer a chaste virgin unto Christ; she has turned aside from her purity.
 
-The Antichristian system is to be utterly extirpated and burnt with fire. For you will perceive, in the fourteenth verse of the seventeenth chapter, that those who were associated with this false Church, "shall make war with the Lamb and the
-
-Lamb shall overcome them, for He is Lord of lords and King of kings." And there has been no more wicked nor more determined war with the Lamb than that which has been waged by superstition supported by unbelief. The harlot Church and the beast of infidelity are in real league against the simple faith of Christ.
+The Antichristian system is to be utterly extirpated and burnt with fire. For you will perceive, in the fourteenth verse of the seventeenth chapter, that those who were associated with this false Church, "shall make war with the Lamb and the Lamb shall overcome them, for He is Lord of lords and King of kings." And there has been no more wicked nor more determined war with the Lamb than that which has been waged by superstition supported by unbelief. The harlot Church and the beast of infidelity are in real league against the simple faith of Christ.
 
 If you point men, no matter where, if you point them away from Christ, you point them to Antichrist. If you teach them what you may, no matter how philosophical it may seem, if in any way it takes them off from building upon the one foundation of Christ's glorious and finished work, you have laid an Antichristian foundation and all that is built thereon will be destroyed. Everything which sets up itself in opposition to the sacrifice of Christ is to be hurled down and made to sink like a millstone in the flood. I would God the hour were come! Oh, that the Lord's own right arm were bare and that we heard the cry, "Babylon the great is fallen, is fallen."
 
@@ -33,15 +31,14 @@ The voice from the Throne is a very remarkable one. It shows how near akin the e
 
 Since I know not how to set it out to you, I must leave you to think over it. He who has gone triumphantly up to the Throne, the Savior whose conflicts are all over, who has gained the everlasting reward of sitting with the Father upon His Throne, still joins with us in praise and says, "Praise our God, all you His servants." He is not even ashamed to have fellowship with the least of His people. For He adds, "And you that fear Him, both small and great." Truly "the man is near of kin to us, He is our next kinsman":
 
-"In ties of blood, with sinners one, Our Jesus has to Glory gone."
+> In ties of blood, with sinners one,  
+> Our Jesus has to Glory gone.  
 
 In that Glory He still owns His dear relationship and in the midst of the Church He sings praise unto God (Heb. 2:11, 12).
 
 Next, notice the response to this voice. For this also precedes the marriage. No sooner did that one august voice summon them to praise, than immediately, "I heard as it were the voice of a great multitude." He heard the mingled sound as of an innumerable host all joining in the song. For the redeemed of the Lord are not a few. No man can count them. "Out of every kindred and tongue and people and nation," they respond in that day to the voice of the Lamb, saying, "Alleluia: for the Lord God omnipotent reigns."
 
-So loud was the sound of all those commingled voices, that it sounded like "many waters." Like cataracts in their roar, or like oceans in their fullness. It was as though all the billows of the Atlantic, the Pacific and the Northern and Southern oceans lifted up their voices and deep answered unto deep. Nor was the figure too strong. For John heaps upon
-
-it another comparison and says, "As the voice of mighty thunderings." We have lately heard the thunder above the deafening din of our streets and we have trembled at the dread artillery of Heaven. Such was the sound of the mingled voices of the redeemed when they all united to give honor to God, because the marriage of the Lamb had come.
+So loud was the sound of all those commingled voices, that it sounded like "many waters." Like cataracts in their roar, or like oceans in their fullness. It was as though all the billows of the Atlantic, the Pacific and the Northern and Southern oceans lifted up their voices and deep answered unto deep. Nor was the figure too strong. For John heaps upon it another comparison and says, "As the voice of mighty thunderings." We have lately heard the thunder above the deafening din of our streets and we have trembled at the dread artillery of Heaven. Such was the sound of the mingled voices of the redeemed when they all united to give honor to God, because the marriage of the Lamb had come.
 
 Who can imagine the acclamations of that glorious day? We now preach the Gospel, as it were, in a corner and few there are that will applaud the King of kings. Still, the Christ wends His way through the world as an unknown or forgotten man. And His Church, following behind Him, seems as a forlorn and forsaken woman; few there are that care for her. But in that day when her Lord is seen as the King of kings and she is openly acknowledged as His spouse, what welcomes will be heard, what bursts of adoring praise unto the Lord God omnipotent!
 
@@ -49,17 +46,21 @@ Observe that this tremendous volume of sound will be full of rejoicing and of de
 
 Heaven is always Heaven and unspeakably full of blessedness, but even Heaven has its holidays, even bliss has its overflowing. And on that day when the springtide of the infinite ocean of joy shall have come, what a measureless flood of delight shall overflow the souls of all glorified spirits as they perceive that the consummation of love's great design is come: "The marriage of the Lamb is come and His wife has made herself ready"! We do not know yet, Beloved, of what happiness we are capable. We have sometimes wished that we could:
 
-"Sit and sing ourselves away To everlasting bliss."
+> Sit and sing ourselves away  
+> To everlasting bliss.  
 
 But then we were only feeling the spray of the ocean of blessedness. What must it be to bathe in it? Here we drink from cups of consolation. But what draughts we shall have when we lie down at the wellhead and drink in our joy immediately from God! If you and I enter glory soon without our bodies, we shall not even then know to the utmost degree what will be the bliss of our perfected manhood, when the body shall be raised incorruptible from among the dead and joined to the sinless soul. Nor would this give us more than a bare idea of the infinite blessedness of myriads of such perfected manhood united in a perfected Church, from which no one single member shall be missing, nor one member maimed, or sick, or stained.
 
 Praise the Lord Jesus as you sing:
 
-"You the whole body shall present Before Your Father's face. Nor shall a wrinkle, or a spot, The beauteous form deface."
+> You the whole body shall present  
+> Before Your Father's face.  
+> Nor shall a wrinkle, or a spot,  
+> The beauteous form deface.  
 
 Oh, what joy! I feel as if I could not preach to you; I want to get away to think it over and chew the cud of meditation for myself. You must just sit where you are and muse. Here we have the essence of heavenly music in a few plain words. "The marriage of the Lamb is come." Oh, may I be there! May I be a part of the perfected body of the Church of God! Oh, that I might be but part of the soles of her feet, or the least hair of her head! If I may but see the King in His beauty, in the fullness of His joy, when He shall take by the right hand her for whom He shed His precious blood and shall know the joy which was set before Him, for which He endured the Cross, despising the shame; I shall be blest indeed!
 
-Thus, I have given you a hint of what will precede the marriage of the Lamb, in all of which you may observe that Jesus wears His Character of the Lamb. The harlot Church has fought against the Lamb and the Lamb has overcome her forces. He it is that, on the Throne, speaks to His people as His Brethren. It is to Him that the response is given. For the joy and the delight all spring from the fact that the marriage is that of the Lamb whom the Father glorifies and who glo-rifles the Father. The voice said, "Let us rejoice and give honor to Him." Was not that His prayer of old, "Father, glorify Your Son, that Your Son also may glorify You?" To glorify the Father, Jesus died as a sacrifice. And to glorify Jesus, the Father gives Him His Church, which is redeemed by the blood of the Lamb.
+Thus, I have given you a hint of what will precede the marriage of the Lamb, in all of which you may observe that Jesus wears His Character of the Lamb. The harlot Church has fought against the Lamb and the Lamb has overcome her forces. He it is that, on the Throne, speaks to His people as His Brethren. It is to Him that the response is given. For the joy and the delight all spring from the fact that the marriage is that of the Lamb whom the Father glorifies and who glorifies the Father. The voice said, "Let us rejoice and give honor to Him." Was not that His prayer of old, "Father, glorify Your Son, that Your Son also may glorify You?" To glorify the Father, Jesus died as a sacrifice. And to glorify Jesus, the Father gives Him His Church, which is redeemed by the blood of the Lamb.
 
 Now may I be helped by the Spirit of God, while I lead you on to the marriage itself. "The marriage of the Lamb is come." Often as you hear about this marriage of the Lamb, I greatly question whether any here have any precise idea what it means. Dean Alford says, "This figure of a marriage between the Lord and His people is too frequent and familiar to need explanation."
 
@@ -75,7 +76,10 @@ This may be illustrated by the Oriental custom, by which, when the bride is betr
 
 Well, then, you and I are betrothed to our Lord today and He is joined to us by inseparable bonds. He does not wish to part with us, nor could we part from Him. He is the delight of our souls and He rejoices over us with singing. Rejoice that He has chosen you and called you and through the betrothal look forward to the marriage. Feel even now, that though in the world, you are not of it; your destiny does not lie here among these frivolous sons of men. Our home is from now on High:
 
-"My heart is with Him on His Throne, And ill can bear delay. Each moment listening for the voice, 'Rise up and come away.'"
+> My heart is with Him on His Throne,  
+> And ill can bear delay.  
+> Each moment listening for the voice,  
+> 'Rise up and come away.'  
 
 The marriage day indicates the perfecting of the Body of the Church. I have already told you that the Church will then be completed and it is not so now. Adam lay asleep and the Lord took out of his side a rib and fashioned thereof a helpmeet for him. Adam saw her not when she was in the forming but he opened his eyes and before him was the perfect form of his helpmeet. Beloved, the true Church is now in the forming and is therefore not visible. There are many Churches. But as to the one Church of Christ, we see it neither here nor there.
 
@@ -83,9 +87,7 @@ We speak of the visible Church. But the term is not correct. The thing which we 
 
 The Church is not perfected as yet. We read of that part of it which is in Heaven, that, "They without us should not be made perfect." Unless you and I get there, if we are true Believers, there cannot be a perfect Church in Glory. The music of the heavenly harmonies as yet lacks certain voices. Some of its needful notes are too bass for those already and others are too high for them. It will not be complete till the singers come who are ordained to give the choir its fullest range.
 
-At the Crystal Palace you have seen the singers come trooping in. The conductor is all anxiety if they seem to linger. Still, some are away. The time is nearly up and you see seats up there on the right and a vacant block down there on the left. Even so with the heavenly choir; they are streaming in; the orchestra is filling up but yet there is room and yet
-
-there is demand for other voices to complete the heavenly harmony. Beloved, in the day of the marriage of the Lamb, the chosen shall all be there, the great and the small, even all the Believers who are wrestling hard this day with sins and doubts and fears. Every living member of the living Church shall be there to be married to the Lamb.
+At the Crystal Palace you have seen the singers come trooping in. The conductor is all anxiety if they seem to linger. Still, some are away. The time is nearly up and you see seats up there on the right and a vacant block down there on the left. Even so with the heavenly choir; they are streaming in; the orchestra is filling up but yet there is room and yet there is demand for other voices to complete the heavenly harmony. Beloved, in the day of the marriage of the Lamb, the chosen shall all be there, the great and the small, even all the Believers who are wrestling hard this day with sins and doubts and fears. Every living member of the living Church shall be there to be married to the Lamb.
 
 By this marriage is meant more than I have told you. There is the home-bringing. You are not to live here forever in these tents of Kedar, among a people of a strange tongue. But the blessed Bridegroom comes to take you to the happy country, where you shall no longer say, "My soul is among lions." All the faithful shall soon be away to Your land, O Emmanuel! We shall dwell in the land that flows with milk and honey, the land of the unclouded and unsetting sun, the home of the blessed of the Lord. Happy, indeed, will be the home-bringing of the perfect Church!
 
@@ -115,29 +117,31 @@ I cannot conceive of closer union than that of Christ and souls redeemed by bloo
 
 Once more, we never feel so one with Jesus as when we see Him as the Lamb. I shall again appeal to your experience. When have you had the sweetest fellowship with Christ in all your lives? I answer on my own account; it has been when I have sung:
 
-"Oh, how sweet to view the flowing
+> Oh, how sweet to view the flowing  
+> Of His soul-redeeming blood,  
+> With Divine assurance knowing  
+> He has made my peace with God!  
 
-Of His soul-redeeming blood,
-
-With Divine assurance knowing
-
-He has made my peace with God!" If I had my choice today, while abiding in this present state, to see my Lord in His Glory, or on His Cross, I should choose the latter. Of course, I would prefer to see His Glory and be away with Him. But, while dwelling here, surrounded with sin and sorrow, a sight of His griefs has the most effect upon me.
+If I had my choice today, while abiding in this present state, to see my Lord in His Glory, or on His Cross, I should choose the latter. Of course, I would prefer to see His Glory and be away with Him. But, while dwelling here, surrounded with sin and sorrow, a sight of His griefs has the most effect upon me.
 
 "O sacred head once wounded," I long to behold You! I never feel so close to my Lord as when I survey His wondrous Cross and see Him pouring out His blood for me. I have been melted down when we have sung together those sweet lines:
 
-"See from His head, His hands, His feet, Sorrow and love flow mingled down! Did ever such love and sorrow meet? Or thorns compose so rich a crown?" I have almost felt myself in His arms, and like John I have leaned on His bosom when I have beheld His passion. I do not wonder, therefore, that since He comes closest to us as the Lamb and since we come closest to Him when we behold Him in that Character, He is pleased to call His highest eternal union with His Church, "the marriage of the Lamb."
+> See from His head, His hands, His feet,  
+> Sorrow and love flow mingled down!  
+> Did ever such love and sorrow meet?  
+> Or thorns compose so rich a crown?  
+
+I have almost felt myself in His arms, and like John I have leaned on His bosom when I have beheld His passion. I do not wonder, therefore, that since He comes closest to us as the Lamb and since we come closest to Him when we behold Him in that Character, He is pleased to call His highest eternal union with His Church, "the marriage of the Lamb."
 
 And O, Beloved, when you come to think of it, to be married to Him, to be one with Him, to have no thought, no object, no desire, no glory but that which dwells in Him that lives and was dead; will not this be Heaven, indeed, where the Lamb is the light thereof? Forever to contemplate and adore Him who offered up Himself without spot unto God, as our sacrifice and propitiation! This shall be an endless feast of grateful love. We shall never weary of this subject.
 
 If you see the Lord coming from Edom, with dyed garments from Bozrah, from the winepress wherein He has trampled on His foes, you are overawed and overcome by the terror of that dread display of justice. But when you see Him clad in a vesture dipped in no blood but His own, you will sing aloud evermore, "You were slain and have redeemed us to God by Your blood. To You be glory forever and ever." I could go on singing, "Worthy is the Lamb that was slain" throughout all eternity. The theme has an inexhaustible interest about it; there is everything in it; justice, mercy, power, patience, love, condescension, grace and glory.
 
-All over glorious is my Lord when I behold Him as a Lamb. And this shall make Heaven seven times Heaven to me to think that even then I shall be joined to Him in everlasting bonds as the Lamb.  Yes, my Friend, we will praise the Lord. "Praise you the Lord" is the command which was heard
-
-coming out of the throne: "Praise our God, all you His servants and you that fear Him, both small and great: for the marriage of the Lamb is come and His wife has made herself ready."
+All over glorious is my Lord when I behold Him as a Lamb. And this shall make Heaven seven times Heaven to me to think that even then I shall be joined to Him in everlasting bonds as the Lamb.  Yes, my Friend, we will praise the Lord. "Praise you the Lord" is the command which was heard coming out of the throne: "Praise our God, all you His servants and you that fear Him, both small and great: for the marriage of the Lamb is come and His wife has made herself ready."
 
 Now we come to the last point, the preparedness of the bride: "His wife has made herself ready."
 
-Up till now the Church has always been spoken of as His bride, now she is "His wife," that is a deeper, dearer, more matured word than "bride:" "His wife has made herself ready." The Church has now come to the fullness of her joy and has taken possession of her status and power as "His wife." What does it mean, "Has made herself ready"?"
+Up till now the Church has always been spoken of as His bride, now she is "His wife," that is a deeper, dearer, more matured word than "bride:" "His wife has made herself ready." The Church has now come to the fullness of her joy and has taken possession of her status and power as "His wife." What does it mean, "Has made herself ready?"
 
 It signifies, first, that she willingly and of her own accord comes to her Lord, to be His and to be with Him forever. This she does with all her heart: "she has made herself ready."
 
@@ -153,9 +157,7 @@ She will be ready when she has washed out these stains, when all her members hav
 
 This was a gift of Sovereign Grace, the free gift of her own Beloved: "To her was granted." She had a grant from the Throne, a royal grant, an indisputable right. We also go to Heaven by royal grant. We have nothing of our own to carry us there by right, nothing of boasted merit. But to us also is granted acceptance in the Beloved. Oh, it is a glorious thing to hold your own by letters patent, under the Great Seal of Heaven! When we shall be united to Jesus, the ever blessed Lamb, in endless wedlock, all our fitness to be there will be ours by free grant.
 
-Look at the apparel of the wife, "To her was granted that she should be arrayed in fine linen, clean and white." How simple her raiment! Only fine linen, clean and white! The more simple our worship, the better. The true Church of Christ is content with white linen and no more. She asked not for those fine things we read about in connection with the harlot. She envied not the unchaste one her harpers and musicians and pipers and trumpeters; she was content with her simple harp and joyful song. She did not need all manner of vessels of ivory and precious wood, brass and iron, and marble. She
-
-did not seek for cinnamon and odors and ointments, nor anything else of that finery with which people nowadays try to adorn their worship.
+Look at the apparel of the wife, "To her was granted that she should be arrayed in fine linen, clean and white." How simple her raiment! Only fine linen, clean and white! The more simple our worship, the better. The true Church of Christ is content with white linen and no more. She asked not for those fine things we read about in connection with the harlot. She envied not the unchaste one her harpers and musicians and pipers and trumpeters; she was content with her simple harp and joyful song. She did not need all manner of vessels of ivory and precious wood, brass and iron, and marble. She did not seek for cinnamon and odors and ointments, nor anything else of that finery with which people nowadays try to adorn their worship.
 
 The simpler the better. When in worship you cannot hear the voices of the people beyond the noise which might be made by the twitter of half-a-dozen sparrows, because a flood of noise from a huge organ is drowning all the praise; I think we have lost our way. The simpler the worship the better, whether in prayer or praise, or anything else. The harlot Church bedecks herself with her architecture and her millinery and her perfumery and her oratory and her music. But those who would follow the Lamb wherever He goes will keep their worship, their practice, and their doctrine, pure and simple, avoiding all the blandishments of carnal policy and human wisdom, content with the Truth of God as it is in Jesus. What more beautiful than pure white linen?
 
@@ -163,7 +165,7 @@ In the Greek, our text runs thus: "Fine linen, clean and white, for fine linen i
 
 What righteousnesses we have! Righteousness imparted by the power of the Spirit. Righteousness imputed by the decree of God. Every form of righteousness will go to make up the Believer's outfit, but remember, all of it is granted and none of it is of our own purchasing. We shall not have Christ's righteousness to cover up our sin, as some blasphemously say; for we shall have no sin to cover. We shall not want Christ's righteousness to make an evil heart seem pure; we shall be as perfect as our Father in Heaven is perfect. Washed in the blood of the Lamb, we shall have no spot upon us or within us. We shall have a complete righteousness. And thus arrayed, we shall be covered with the beauty of holiness. This garment is most befitting, for it is, "The righteousness of saints." Saints ought to have righteousness. They are themselves made holy and therefore they ought to be adorned in visible holiness. And so they shall be.
 
-Best of all, we shall be arrayed in that day with that which pleases the Bridegroom. Do I not remember how He said, "I counsel you to buy of Me white raiment?" Yes, she has remembered His bidding. She has nothing else but that "fine linen" which is the "The righteousness of saints." And this He delights in. She comes to the Lamb bearing about her the result of His own passion and of His own Spirit. And she is well pleasing in His eyes. The Lord sees in her of the travail of His soul and He is satisfied.
+Best of all, we shall be arrayed in that day with that which pleases the Bridegroom. Do I not remember how He said, "I counsel you to buy of Me white raiment?" Yes, she has remembered His bidding. She has nothing else but that "fine linen" which is "The righteousness of saints." And this He delights in. She comes to the Lamb bearing about her the result of His own passion and of His own Spirit. And she is well pleasing in His eyes. The Lord sees in her of the travail of His soul and He is satisfied.
 
 I have done when I have again put this question: Do you trust the Lamb? I warn you, if you have a religion which has no blood of Christ in it, it is not worth a thought; you had better be rid of it, it will be of no use to you. I warn you, also, that unless you love the Lamb you cannot be married to the Lamb. For He will never be married to those who have no love to Him. You must take Jesus as a Sacrifice, or not at all. It is useless to say, "I will follow Christ's example." You will not do anything of the sort. It is idle to say, "He shall be my Teacher." He will not own you for a disciple unless you will own Him as a Sacrifice.
 
