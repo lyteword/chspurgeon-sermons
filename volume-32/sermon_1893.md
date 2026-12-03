@@ -63,7 +63,12 @@ Next, let us feel an intense desire to submit ourselves unto the Lord Jesus. If 
 
 Let us be careful to keep away from all hardening influences, whether of books, or men, or habits, or pleasures. If there be any company which deadens us as to spiritual things, which hinders our prayers, shakes our faith, or damps our zeal, let us get out of it, and keep out of it. If any amusement lessens our hatred of sin, let us never go near it; if any book clouds our view of Jesus, let us never read it. We grow hard soon enough through the needful contact with the world which arises out of work-day life and business pursuits; let us not increase these evils. Shun the idler's talk, the scorner's seat, and the way of the ungodly. Shun false doctrine, worldliness, and strife. Keep clear of frivolity and trifling. Be in earnest, and be pure; live near to God, and remove far off from the throne of iniquity.
 
-Lastly, use all softening influences. Ask to have your heart daily rendered sensitive by the indwelling of the quickening Spirit. Go often to hear the word: it is like a fire, and like a hammer breaking the rock in pieces. Dwell at the foot of the cross it is there that tenderness is born into human hearts. Jesus makes all hearts soft, and then stamps his image on them. Entreat the Holy Ghost to give you a very vivid sense of sin, and a very intense dread of it. Pray often according to the tenor of Charles Wesley's hymn, in which he cries: "Quick as the apple of an eye, O God, my conscience make! Awake my soul when sin is nigh, And keep it still awake.
+Lastly, use all softening influences. Ask to have your heart daily rendered sensitive by the indwelling of the quickening Spirit. Go often to hear the word: it is like a fire, and like a hammer breaking the rock in pieces. Dwell at the foot of the cross it is there that tenderness is born into human hearts. Jesus makes all hearts soft, and then stamps his image on them. Entreat the Holy Ghost to give you a very vivid sense of sin, and a very intense dread of it. Pray often according to the tenor of Charles Wesley's hymn, in which he cries:
+
+> Quick as the apple of an eye,  
+> O God, my conscience make!  
+> Awake my soul when sin is nigh,  
+> And keep it still awake.  
 
 > Oh, may the least omission pain  
 > My well-instructed soul  
@@ -72,7 +77,8 @@ Lastly, use all softening influences. Ask to have your heart daily rendered sens
 
 If such be the condition of our heart our Lord will not be angry with us. He will look round upon us with joy, and take a delight in us.
 
-So far I have kept to the text, bearing all the while the burden of the Lord. If it be not heavy hearing to you, it is certainly painful preaching to me. That same love which made the loving Jesus grieved has driven me to speak after this fashion. Not that I love men as much as he did; but a spark from his fire has kindled in my soul, and is burning there according to the measure of grace given. But now, my dear hearers, let me indulge myself with a word of gospel. Surely there are some among you who desire to lose your hardness. You are crying to yourselves: 
+So far I have kept to the text, bearing all the while the burden of the Lord. If it be not heavy hearing to you, it is certainly painful preaching to me. That same love which made the loving Jesus grieved has driven me to speak after this fashion. Not that I love men as much as he did; but a spark from his fire has kindled in my soul, and is burning there according to the measure of grace given. But now, my dear hearers, let me indulge myself with a word of gospel. Surely there are some among you who desire to lose your hardness. You are crying to yourselves:
+
 > Heart of stone, relent! relent!  
 > Melt by Jesus' love subdued!  
 
