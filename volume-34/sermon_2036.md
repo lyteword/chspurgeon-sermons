@@ -7,7 +7,12 @@ We cannot help looking for the restoration of the scattered Israelites to the la
 
 God has, therefore, supplied our faith with encouragements larger than we have in almost any other direction of service. Let those who believe work on! Those who believe not may give it up. They shall not have the honor of having helped to gather together the ancient nation to which our Lord Himself belonged. For be it never forgotten that Jesus was a Jew. If we, who are branches of the wild olive, have been engrafted into the good olive, how much more easy shall it be, when God wills it, that the natural branches, which for a while were cut off because of unbelief, should be again grafted into their own native stock?
 
-God send it speedily! Oh, that it were so even now! May the house of Israel look on Him whom they have pierced and turn unto Him with all their hearts. At present we have to say and sing:  "You chosen seed of Israel's race, a remnant weak and small; Hail Him who saves you by His Grace, And crown Him Lord of all."
+God send it speedily! Oh, that it were so even now! May the house of Israel look on Him whom they have pierced and turn unto Him with all their hearts. At present we have to say and sing:
+
+> You chosen seed of Israel's race,  
+> A remnant weak and small;  
+> Hail Him who saves you by His Grace,  
+> And crown Him Lord of all.  
 
 It is a rule, in interpreting the Word of God, that the promises made to the natural Israel, so far as they are spiritual, belong to the spiritual Israel.
 
@@ -33,7 +38,10 @@ He determined to undo by the second Adam the mischief worked by the first. He sa
 
 If you would learn God's wisdom to the full, as far as a human mind can grasp it, you should study the marvelous system of redemption, that whole scheme which begins in election and which will never cease
 
-"Till all the chosen race Shall meet around the Throne; Shall bless the conduct of His Grace, And make His Glory known."
+> Till all the chosen race  
+> Shall meet around the Throne;  
+> Shall bless the conduct of His Grace,  
+> And make His Glory known.  
 
 Can you catch the thought that all the affections of God go out to His chosen and that all the thoughts of God concentrate themselves upon them?
 
@@ -49,11 +57,9 @@ But stop, there is something more than all that! It was little for God to give e
 
 You have not kept back Your wisdom or immutability. For we see both of these in their attaining to eternal glory! You have laid out Your own boundless all-sufficiency, that You might bring Your many sons to glory. Oh for a well-tuned harp! My soul does magnify the Lord. But how can I fitly praise Him?
 
-The Lord subordinates all other works to that of His love. When a man is absorbed by a mighty purpose, he may be doing other things; it may be needful that he should. But you will see him bend all other matters towards his chief end. He will bring home the sheaves from all the fields he tills and lay them up in the garner of his main purpose. Now see what God has done. When He made the heavens and the earth, His infinite wisdom thought of His people. And when He came to order the nations in Providence, "He set the bounds of the people according to the number of the children of
+The Lord subordinates all other works to that of His love. When a man is absorbed by a mighty purpose, he may be doing other things; it may be needful that he should. But you will see him bend all other matters towards his chief end. He will bring home the sheaves from all the fields he tills and lay them up in the garner of his main purpose. Now see what God has done. When He made the heavens and the earth, His infinite wisdom thought of His people. And when He came to order the nations in Providence, "He set the bounds of the people according to the number of the children of Israel."
 
-Israel."
-
-At this hour no king ascends the throne and no dynasty vacates it, without reference in God's mind to His ultimate object. Pestilence, famine, earthquake, wars; all have some relation to the Church of God. All that happens, all that is yet to happen-whether it is the falling of the star Wormwood, or the pouring out of the vials, or whatever else we dimly see in the mystery of prophecy; all shall move toward the grand purpose of almighty love. These events are the bow but His love purposes are the arrows. Everything, from the first opening of the seals to the complete unfolding of the Book, shall have to do with the calling, cleansing, training, preserving and perfecting of those chosen ones whom He has given unto His Son.
+At this hour no king ascends the throne and no dynasty vacates it, without reference in God's mind to His ultimate object. Pestilence, famine, earthquake, wars; all have some relation to the Church of God. All that happens, all that is yet to happen, whether it is the falling of the star Wormwood, or the pouring out of the vials, or whatever else we dimly see in the mystery of prophecy; all shall move toward the grand purpose of almighty love. These events are the bow but His love purposes are the arrows. Everything, from the first opening of the seals to the complete unfolding of the Book, shall have to do with the calling, cleansing, training, preserving and perfecting of those chosen ones whom He has given unto His Son.
 
 In the end, the heavens and the earth that now are shall be rolled up, like a worn-out vesture and pass away. But in that day the Lord will have respect unto His chosen and for them shall be prepared a new Heaven and a new earth wherein dwells righteousness. For the Bride of Christ, who shall have made herself ready for the marriage supper, there shall be a fit dwelling. Everything, whether of creation or destruction, mercy or judgment, shall work, like the wheels of some vast machinery, to produce good to those who are the people of the living God.
 
@@ -67,7 +73,12 @@ He lays eternity under contribution to provide for the needs, no, for the desire
 
 Read in the Revelation how every course is jasper, or sapphire, or chalcedony, or emerald. The walls of His temple of Grace are of all manner of precious stones, from the foundation to the top stone. But even jewels are mere toys compared with the infinite wealth of the Divine liberality towards His own chosen. There is no stint supposable when the infinite Jehovah gives with His whole heart. How narrow are my expressions when I would set forth His illimitable goodness!
 
-Beloved, another point sets forth most plainly that the Lord blesses His people with His whole heart and with His whole soul, for He perseveres in it. When did He begin with us?  "Before His hands had made The sun to rule the day, Or earth's foundations laid, Or fashioned Adam's clay."
+Beloved, another point sets forth most plainly that the Lord blesses His people with His whole heart and with His whole soul, for He perseveres in it. When did He begin with us?
+
+> Before His hands had made  
+> The sun to rule the day,  
+> Or earth's foundations laid,  
+> Or fashioned Adam's clay.  
 
 When will He end with us? Never. For our souls are bound up in the bundle of life with the soul of the Lord our God. Truly, if He had been mindful of our shortcomings He might have found abundant cause for casting us off. But He has not dealt with us after our sins.
 
@@ -81,11 +92,11 @@ As the Lord perseveres in His work, so He succeeds in it. God is determined to m
 
 The Lord has done for you already that which should make you thunder out His praise forever. But the Lord is going on to do far more for you. He has taken off some of the coarsest surface but He will polish you yet to an exceeding beauty. I verily believe, if we could see ourselves as we shall be, it would make us laugh for very joy. If we could look in some magic glass in which a man could see himself in the glorified state, we should sit down and look at it with amazement, till we should cry, "Can that be I? Is it possible that I shall ever come to such glory and beauty?"
 
-my Brothers and Sisters, you are only in the egg as yet. You have chipped a little bit of it and you have looked out. But the most that you have seen is your own shell. Know you not that you have wings? Yes, wings which you cannot stretch as yet, for they are bound down by the shell. But you shall spread them soon and mount aloft into that clear blue where eagles are at home. You shall rise above all visible things and reach the serene abodes of the blessed. There shall you. 
+My Brothers and Sisters, you are only in the egg as yet. You have chipped a little bit of it and you have looked out. But the most that you have seen is your own shell. Know you not that you have wings? Yes, wings which you cannot stretch as yet, for they are bound down by the shell. But you shall spread them soon and mount aloft into that clear blue where eagles are at home. You shall rise above all visible things and reach the serene abodes of the blessed. There shall you. 
 
-> From all this earthly grossness quit,   
-> With glory crowned forever sit;   
-> And triumph over death and you, O Time!   
+> From all this earthly grossness quit,  
+> With glory crowned forever sit;  
+> And triumph over death and you, O Time!  
 
 1 suppose that God's great purpose was to multiply the glory of His only begotten Son. For the second Adam there was not found a helpmeet and the Lord resolved to fashion for Him a bride, a dear companion. The glorious Son rejoiced in the thought and henceforth His delights were with the sons of men. To this end the Word was made flesh and dwelt among us and we beheld His Glory and for the same purpose we are to be made like He. He is the image of the invisible God. But He is also the first-born among many Brethren who are all to bear the same likeness. "It does not yet appear what we shall be: but we know that, when He shall appear, we shall be like He. For we shall see Him as He is."
 
