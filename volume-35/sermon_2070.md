@@ -61,7 +61,10 @@ He was numbered with the transgressors in the earthly courts of justice. He stoo
 
 To go a little farther, our Lord Jesus Christ on earth was treated, in the Providence of God, as transgressors are treated. Transgression sometimes brings on men poverty, sickness, reproach and desertion. And Jesus Christ had to take His share of all these with sinful men. No wind was tempered for this shorn Lamb. No winter's frost was stayed, no night dews dried to comfort His secret agonies:
 
-"Cold mountains and the midnight air Witnessed the fervor of His prayer." All things in this world that are so keen and terrible to man, because man has become so guilty, were just as keen and terrible to Him. The sun shone on Him till His tongue was dried up like a potsherd and did cleave to His jaws and He cried, "I thirst."
+> Cold mountains and the midnight air  
+> Witnessed the fervor of His prayer.  
+
+All things in this world that are so keen and terrible to man, because man has become so guilty, were just as keen and terrible to Him. The sun shone on Him till His tongue was dried up like a potsherd and did cleave to His jaws and He cried, "I thirst."
 
 The nails that pierced Him tore His tender flesh as they would have torn that of the sinful. Fever parched Him till His tongue cleaved to His jaws. There was no softening of the laws of nature for this Man because He had never offended. But He had to stand as a sinner where we sinners stand, to suffer from the common laws of a sin-cursed world, though He was not, and could not, be a sinner. "In Him was no sin." Yet He was numbered with the transgressors.
 
@@ -99,7 +102,10 @@ The last thing is this: "He made intercession for the transgressors." You see, a
 
 If there had been no sinners, there could not have been a Savior. If no sin, no pouring out of the soul unto death. And if no pouring out of the soul unto death, no dividing a portion with the great. If there had been no guilt, there had been no act of expiation. In the wondrous act of expiation by our great Substitute, the Godhead is more gloriously revealed than in all the creations and Providences of the Divine power and wisdom:
 
-"Sin, which strove that love to quell, Woke yet more its wondrous blaze; Eden, Bethlehem, Calvary, tell, More than all beside, His praise."
+> Sin, which strove that love to quell,  
+> Woke yet more its wondrous blaze;  
+> Eden, Bethlehem, Calvary, tell,  
+> More than all beside, His praise.  
 
 In the person of His dying Son, bleeding for human guilt, the Lord God has focused the splendor of His infinity. If you would see God, you must look to Calvary. God in Christ Jesus, this is God, indeed. God in Christ Jesus, bearing sin and putting it away, here you see what a God can do in boundless love! "God forbid that I should glory, save in the Cross of our Lord Jesus Christ."
 
