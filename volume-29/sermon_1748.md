@@ -15,9 +15,7 @@ I would take up the Prophet's strain, by the help of the Lord, praying to be a p
 
 We will enter upon our subject at once, for there is much to speak of. The first head will be this, listen, O my Hearers, with deep attention, for there is a Revelation. Read the text: "Hear you, and give ear; be not proud: for the Lord has spoken." If the Lord had not spoken, the silence would have deepened and established your natural darkness. And if you had been inquiring after God, your heart would have cried, "Oh, that He would break this dreadful silence!" How sad would have been our state if the only way to find God depended upon our seeking Him! Shall man, by searching, find God? Who among us could reason ourselves into the knowledge of the Lord? Or imagine the thoughts of His mind?
 
-But here you have the great source of comfort and instruction: "Jehovah has spoken." Is not this a just call for the attention of all His creatures? The voice which we are bid to hear is a Divine voice! It is the voice of Him that made the heavens and the earth, whose creatures we are! Jehovah has spoken! If it were but the voice of Prophets apart from their Master, it might be but a slight sin to refuse what they say. But since Jehovah has spoken, shall men dare to be deaf to
-
-Him? Shall they turn away from Him that speaks from Heaven? He that spoke us into being has spoken to our being! He by whose Word the heavens stand and at whose word both Heaven and earth shall pass away, has spoken, and His voice is to the sons of men! It is God who says, "I have written to him the great things of My Law." The sacred Scriptures are the record of what God has spoken, receive them with the reverence which they deserve as coming from God, and as being, therefore, pure truth, fixed certainty, and unerring right.
+But here you have the great source of comfort and instruction: "Jehovah has spoken." Is not this a just call for the attention of all His creatures? The voice which we are bid to hear is a Divine voice! It is the voice of Him that made the heavens and the earth, whose creatures we are! Jehovah has spoken! If it were but the voice of Prophets apart from their Master, it might be but a slight sin to refuse what they say. But since Jehovah has spoken, shall men dare to be deaf to Him? Shall they turn away from Him that speaks from Heaven? He that spoke us into being has spoken to our being! He by whose Word the heavens stand and at whose word both Heaven and earth shall pass away, has spoken, and His voice is to the sons of men! It is God who says, "I have written to him the great things of My Law." The sacred Scriptures are the record of what God has spoken, receive them with the reverence which they deserve as coming from God, and as being, therefore, pure truth, fixed certainty, and unerring right.
 
 It is a Word most clear and plain, for Jehovah has spoken. He might have taught us only by the works of His hands, in which the invisible things of God, even His eternal power and Godhead are clearly seen. What is all creation but a hieroglyphic scroll in which the Lord has written out His Character as Creator and Provider? But since He knew that we were dim of sight and dull of comprehension, the Lord has gone beyond the symbols and hieroglyphs and used articulate speech such as a man uses with his fellows, Jehovah has spoken! A man may act before us his mind in symbols and we may fail to perceive his meaning. But when he speaks, we understand his communications by language, since such modes of expression are suitable to the human intellect.
 
@@ -51,7 +49,7 @@ But we must go further than repentance and the acceptance of the Truth of God as
 
 If this is the heavenly Word of God, how can we refuse to hear it with our whole hearts? Give glory to the Lord by answering, "Lord, I joyfully obey Your call! I am glad of a Savior, glad of the atoning blood, glad to cast myself at those dear feet that were nailed to the Cross for me, and to find, in the Lord Jesus my salvation and my all." This is the way in which we ought to receive this Revelation and we ought to go on to complete obedience. We should humbly inquire, "Lord, what further would You have me know; what further would You have me do? Is there still left in me a part of my nature unsubdued? I would humble myself under Your mighty hand. Is there in me anything unrenewed, of pride revolting, or of the flesh rebelling? Then conquer it in me, for I desire Your Word to be my rule, my law, my guide. O that my ways were directed to keep Your statutes! I wish in all things to be obedient to Your gracious will."
 
-There is no part of God's Word at which the human mind should kick. If our hearts were in a right state we would fling open all the doors of our mind and say, "Come in, O sacred Truth, come in! You are welcome to my heart of hearts since you come from my God." If Jehovah speaks, ought we not, instead of quibbling, questioning, disputing and raising difficulties, just say, "Speak, Lord, for Your servant hears?" When the Lord says to us, "Seek you My face," our heart should at once reply," Your face, Lord, will I seek."
+There is no part of God's Word at which the human mind should kick. If our hearts were in a right state we would fling open all the doors of our mind and say, "Come in, O sacred Truth, come in! You are welcome to my heart of hearts since you come from my God." If Jehovah speaks, ought we not, instead of quibbling, questioning, disputing and raising difficulties, just say, "Speak, Lord, for Your servant hears?" When the Lord says to us, "Seek you My face," our heart should at once reply, "Your face, Lord, will I seek."
 
 I think that point is clear. There is a Revelation and that Revelation ought to be suitably received.
 
@@ -67,15 +65,13 @@ Some have a pride of self-righteousness. They are good. They have kept the Comma
 
 In some, too, it is the pride of self-love. They cannot deny their lusts. To cut off right-hand sins and pluck out right-eye iniquities cannot be endured by them. Their hearts are set upon a certain evil pleasure and they cannot give it up. The Gospel of Jesus Christ demands of those who receive it that they shall be saved not in their sins, but from their sins! It comes to give us renewal as well as rest, purity as well as pardon, sanctity as well as safety. But there are many who, because of their foolish self-indulgence, cannot deny themselves any seeming joy, but must fill themselves with the poisoned sweets which delight the flesh. O Friend, I wish that this pride were taken from you and that it seemed wisdom to you to deny yourself life, itself, for the present, rather than miss the hope of eternal life!
 
-the pride of self-will also works its share of ruin among men. "Who is the Lord, that I should obey His voice?" is the cry of many beside Pharaoh! The unrenewed heart virtually says, "I shall not mind these commands. Why should I be tied hand and foot and ruled, and governed? I intend to be a free thinker and a free liver, I will not submit myself." Just so, and you are free to lose all hope of Heaven, my Friend! Free to destroy yourself. If this is your choice, then who is to hinder you in it? I know that I cannot. Oh, that the Lord will lead you to a better mind. Would God that the Lord would change your will and renew your heart! But if you are so proud that you reject the testimony of God against yourself, then who is to blame when you fall into eternal destruction? Who is to blame but yourself?
+The pride of self-will also works its share of ruin among men. "Who is the Lord, that I should obey His voice?" is the cry of many beside Pharaoh! The unrenewed heart virtually says, "I shall not mind these commands. Why should I be tied hand and foot and ruled, and governed? I intend to be a free thinker and a free liver, I will not submit myself." Just so, and you are free to lose all hope of Heaven, my Friend! Free to destroy yourself. If this is your choice, then who is to hinder you in it? I know that I cannot. Oh, that the Lord will lead you to a better mind. Would God that the Lord would change your will and renew your heart! But if you are so proud that you reject the testimony of God against yourself, then who is to blame when you fall into eternal destruction? Who is to blame but yourself?
 
 And so I pass from mournfully considering this great evil which prevents the Revelation of God from being properly received.
 
 Fourthly, there comes an earnest warning. The Prophet has put it, "Give glory to the Lord your God, before He cause darkness, and before your feet stumble upon the dark mountains." I desire to explain this with deep humiliation of spirit on my own part, and with much trembling lest anyone of you should ever, by experience, know the truth of these words. Listen, my Friend, you who have rejected God and His Christ till now! You are already out of the way, among the dark mountains! There is a King's highway of faith and you have refused it. You have turned aside to the right hand or to the left, according to your own imagination. Being out of the way of safety, you are in the path of danger even now.
 
-Though the sunlight shines about you and the flowers spring up profusely under your feet, yet you are in danger, for there is no safety off the King's road. If you will walk according to His bidding, you shall be quiet from fear of danger, for no lion shall be there, but, inasmuch as you are now your own keeper and your own law and you follow in your own ways, you are in great peril. The unbeliever is condemned already, because he has not believed on the Son of God. Escape,
-
-I pray you, while you may, and enter upon that one road which is strait and narrow, but leads to eternal life, the way of faith in Jesus! If you will still pursue your headlong career and choose a path for yourself, I pray you remember that darkness is hovering around you. The day is far spent! Around your soul there are already hanging mists and glooms, and these will thicken into the night-damps of bewilderment!
+Though the sunlight shines about you and the flowers spring up profusely under your feet, yet you are in danger, for there is no safety off the King's road. If you will walk according to His bidding, you shall be quiet from fear of danger, for no lion shall be there, but, inasmuch as you are now your own keeper and your own law and you follow in your own ways, you are in great peril. The unbeliever is condemned already, because he has not believed on the Son of God. Escape, I pray you, while you may, and enter upon that one road which is strait and narrow, but leads to eternal life, the way of faith in Jesus! If you will still pursue your headlong career and choose a path for yourself, I pray you remember that darkness is hovering around you. The day is far spent! Around your soul there are already hanging mists and glooms, and these will thicken into the night-damps of bewilderment!
 
 Thinking, but not believing, you will soon think yourself into a horror of great darkness. Refusing to hear what Jehovah has spoken, you will follow other voices which shall allure you into an Egyptian night of confusion. You will go on meditating and carefully thinking, or criticizing and trifling till you are enveloped in a cloud of doubts, wrapped as in a dense smoke of speculation and well near smothered in exhalations of unbelief! You shall not know what to do, nor what to think, nor what to say, nor what to do with yourself, for you will have renounced your Guide and quenched your torch. At the same time, it may be there will come upon you a darkness of distress, you will be sick and sorry; you will be faint and weary; you will be tried and troubled, and your soul will see no help or deliverance.
 
@@ -103,27 +99,29 @@ Observe that he does not say in the first clause, "my eyes shall weep," but, "my
 
 If they refused to hear, he does not speak to them of a "larger hope" yet to be revealed. He speaks not of "purgatory" and another season of probation, or a future Revelation which would override the present Word of God. Ah no, he loved men too well to invent for them fools' paradises! He dared not imitate the old serpent in the garden by insinuating, "You shall not surely die." I fear that the garments of many modern divines are steeped in the blood of souls whom they are deluding with their, "larger hope," which is but a larger snare of Satan! Jeremiah had a brave, though tender heart, he did not bow to men and sing pretty ditties to them, as preachers, nowadays, are prone to do.
 
-He told them they would stumble in the darkness and that nothing remained for him but to sigh out his soul over their ruin. Let us each one learn to sympathize with this holy man, "Arise, my tender thoughts, arise,
+He told them they would stumble in the darkness and that nothing remained for him but to sigh out his soul over their ruin. Let us each one learn to sympathize with this holy man:
 
-Though torrents melt my streaming eyes!
+> Arise, my tender thoughts, arise,  
+> Though torrents melt my streaming eyes!  
+> And you, my heart, with anguish feel  
+> Those evils which you cannot heal!  
 
-And you, my heart, with anguish feel
+> See human nature sunk in shame,  
+> See scandals poured on Jesus' name!  
+> The Father wounded through the Son;  
+> The world abused and souls undone!  
 
-Those evils which you cannot heal!
+> See the short course of vain delight  
+> Closing in everlasting night  
+> In flames that no abatement know,  
+> Though briny tears forever flow.  
 
-See human nature sunk in shame, See scandals poured on Jesus 'name!
+Observe that the Prophet did not expect to obtain sympathy in this sorrow of his. He says, "My soul shall weep in secret places for your pride." He would get quite alone, hide himself away and become a recluse. Alas, that so few even now care for the souls of men! Many ignore their danger, forgetting or else denying it. And few mourn over the ungodly and seek,
 
-The Father wounded through the Son;
+> With cries, entreaties, tears to save,  
+> To snatch them from the fiery wave.  
 
-The world abused and souls undone!
-
-See the short course of vain delight
-
-Closing in everlasting night
-
-In flames that no abatement know,
-
-Though briny tears forever flow." Observe that the Prophet did not expect to obtain sympathy in this sorrow of his. He says, "My soul shall weep in secret places for your pride." He would get quite alone, hide himself away and become a recluse. Alas, that so few even now care for the souls of men! Many ignore their danger, forgetting or else denying it. And few mourn over the ungodly and seek, "With cries, entreaties, tears to save, To snatch them from the fiery wave." Hearts are hardened, pride is flattered, falsehoods are cried up! And what can the faithful do but seek their God and weep in secret places? Solitude and weeping are a poor solace, and yet there is no other.
+Hearts are hardened, pride is flattered, falsehoods are cried up! And what can the faithful do but seek their God and weep in secret places? Solitude and weeping are a poor solace, and yet there is no other.
 
 This also puts a pungent salt into the tears of the godly, that the weeping can do no good, since the people refuse the one and only Remedy. Jehovah has spoken and if they will not hear Him, they must die in their sins! O Sirs, if you will not have Christ, if all the saints in the world prayed for you, yes, all the saints that ever lived, or ever shall live, if they all prayed for you and if in one great river, the tears of the whole Church flowed on forever, they could not help you nor bring you hope of salvation! You must have Christ or die! You must believe in the Lamb of God or perish forever! Does it stand so according to the Scriptures? Then none can change it! Do not dash yourselves against this rock! Fall not upon this stone!
 
