@@ -45,7 +45,7 @@ Notice, next, that this faith is believing on a Person: "He that believes on; it
 
 The text refers to the truth of the trusting. The Apostle does not say, "Whoever believes on Him with full assurance, or with a high degree of confidence shall not be ashamed." No, it is not the measure of our faith, but the sincerity of our faith which is the great question! If we believe on Him at all we shall not be ashamed. Our faith may be very trembling and this will cause us sorrow, but a trembling faith will save. The greater your faith, the more comfortable for you. But if your faith is small as a grain of mustard seed, it will save you. If your faith can only touch the hem of the Savior's garment behind Him, it will heal your soul, for, "Whoever believes on Him shall not be ashamed." Is there not blessed comfort about this assurance?
 
-Observe, again, that all depends upon the presence of this trusting and not upon the age of it. "He that believes on Him"; this relates to the immediate present. Perhaps the truster has only believed on Jesus during the last five minutes. Very well, he does believe on Him and he shall not be ashamed! Some of us are glad to remember that we were built on the sure Foundation more than 40 years ago. But the length of years during which we have believed does not enter into the essence of the matter; Believers are saved whether their faith has lasted through half a century or half an hour. "Whoever believes on Him," takes in the convert of this morning as well as the hero of a thousand fights. My newly believing Friend, I am sorry you have put off faith so long but, still, I am greatly glad that you have believed at all; for your faith shall not be put to shame!
+Observe, again, that all depends upon the presence of this trusting and not upon the age of it. "He that believes on Him"; this relates to the immediate present. Perhaps the truster has only believed on Jesus during the last five minutes. Very well, he does believe on Him and he shall not be ashamed! Some of us are glad to remember that we were built on the sure Foundation more than forty years ago. But the length of years during which we have believed does not enter into the essence of the matter; Believers are saved whether their faith has lasted through half a century or half an hour. "Whoever believes on Him," takes in the convert of this morning as well as the hero of a thousand fights. My newly believing Friend, I am sorry you have put off faith so long but, still, I am greatly glad that you have believed at all; for your faith shall not be put to shame!
 
 One other remark needs to be made before I leave this point. Note the Object of faith. "Whoever believes on Him." Nothing else is mentioned in connection with the Lord Jesus, who is the sole Foundation. It is not written, "He that believes on Jesus nine parts out of ten and on himself for the other tenth." No! "Whoever believes on Him"; on Him alone. Jesus will never be a part Savior! We must not rest in part upon what we hope to do in the future, nor in part upon the efficacy of an outward ceremony. No! The faith must be "on Him." Both feet must be on the Rock of Ages. The whole stone must rest on the Foundation. Take Christ to be the sole Savior of your soul!
 
@@ -55,7 +55,10 @@ What more can I do? I can bring the horse to water but I cannot make him drink! 
 
 So I pass on to the third point; the glorious promise to those who obey the gospel. "The Scripture says, Whoever believes on Him shall not be ashamed." Take the Hebrew form of it first: "shall not make haste." When a man builds his hope upon the Lord Christ he is not driven into worry and hurry. He quietly walks with God and does not hasten through fear.
 
-They say that the floods are out, that the winds are howling, that the rains are descending; he that trusts in a refuge of lies may well make haste to flee, but he that has built his house upon the rock, quietly answers, "The flood is coming. I supposed it would. The rains are falling. I expected that they would. The winds are blowing. I was forewarned of the tempest and I am prepared for it by being on the rock!" His house will stand. He will never be ashamed of its foundation. In patience he possesses his soul: "Calm 'mid the bewildering cry; Confident of victory."
+They say that the floods are out, that the winds are howling, that the rains are descending; he that trusts in a refuge of lies may well make haste to flee, but he that has built his house upon the rock, quietly answers, "The flood is coming. I supposed it would. The rains are falling. I expected that they would. The winds are blowing. I was forewarned of the tempest and I am prepared for it by being on the rock!" His house will stand. He will never be ashamed of its foundation. In patience he possesses his soul:
+
+> Calm 'mid the bewildering cry;  
+> Confident of victory.  
 
 The Holy Spirit's reading of the Holy Spirit's Word in the Old Testament is, "He shall not be ashamed," and this means that he shall not be ashamed at any time by discovering that he has been deluded. Men are ashamed when their hopes fail. If a man has an expectation of eternal life and all of a sudden he sees his hope dashed to shivers, is he not ashamed? If on his dying bed his confidence should turn out to be based on a falsehood, how ashamed he will be! He will then say, "I am ashamed to think I did not take more care. I am ashamed that I followed my own judgment instead of God's Word." They shall lie down in sorrow who find their hope to be as a spider's web. It will be an awful thing in our last moments, when we most need comfort, to be driven to despair by the wreck of our confidence!
 
@@ -65,7 +68,19 @@ You will never have this vexation of spirit if you take Christ Jesus to be your 
 
 If they are in ungodly company, they do with their faith as they do with their dog when a friend comes in; they say, "Lie down, Sir." Because it is inconvenient to be known to be a Believer they treat the Lord Christ as they would treat a dog. Some of you have never made a confession of your Lord; what will become of you? "Oh," you say, "do not say hard things!" I do not say them out of my own head; let me read the passage to you from verse ten: "For with the heart man believes unto righteousness; and with the mouth confession is made unto salvation. For the Scripture says, Whoever believes on him shall not be ashamed."
 
-What is the meaning of the whole passage? I cannot shut my eyes to the Truth of God; that it speaks of confessing Christ, and declares that he who really believes on him will not be ashamed of it. If you, my Hearer, are ashamed of your Lord, your faith is not real! Or, to say the least of it, you have cause to suspect that it is not. If you are ashamed, you are an unbeliever for, "Whoever believes on Him shall not be ashamed." The Christian's song is: "I'm not ashamed to own my Lord, Or to defend His cause; Maintain the honor of His Word, The glory of His Cross." For my own part, I have often said and I cannot help repeating it yet again: "Ever since by faith I saw the stream His flowing wounds supply, Redeeming love has been my theme, And shall be tiil I die."
+What is the meaning of the whole passage? I cannot shut my eyes to the Truth of God; that it speaks of confessing Christ, and declares that he who really believes on him will not be ashamed of it. If you, my Hearer, are ashamed of your Lord, your faith is not real! Or, to say the least of it, you have cause to suspect that it is not. If you are ashamed, you are an unbeliever for, "Whoever believes on Him shall not be ashamed." The Christian's song is:
+
+> I'm not ashamed to own my Lord,  
+> Or to defend His cause;  
+> Maintain the honor of His Word,  
+> The glory of His Cross.  
+
+For my own part, I have often said and I cannot help repeating it yet again:
+
+> Ever since by faith I saw the stream  
+> His flowing wounds supply,  
+> Redeeming love has been my theme,  
+> And shall be till I die.  
 
 I am not ashamed of my hope! I love to state it, to glory in it and to make it widely known.
 

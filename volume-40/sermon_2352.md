@@ -67,7 +67,19 @@ Why, there are some men whom I have known, whose wives would hardly recognize th
 
 Now you suppose that I am speaking only to the poor, but I am doing nothing of the kind! Why, there are some men who are rolling in riches, yet they are grumpy, stingy and quarrelling with everybody in the house; from the youngest servant right up to the wife! They make everybody unhappy by their wicked ways. The Lord have mercy upon you poor rich people who do not know what you want, but are always wanting something or other! May God give you new hearts and right spirits, and teach you the sacred art of living according to the law of love! When you once get that word, "love," thoroughly worked into your nature, and into your lives, there will be joy in your house and, as houses make up a city, by-and-by, this wondrous work of Grace will make great joy in this city! The practical effect of Christianity is happiness, therefore let it be spread abroad everywhere! Let men begin to think about one another and care for one another and minister to one another's comfort and, before long, the sure result of the Gospel, faithfully preached, and cheerfully accepted, and lovingly manifested, will be great joy in the city!
 
-Oh, but what great joy there is because of the heavenly hopes which true religion creates within the soul! The man who is a believer in the Lord Jesus Christ has many joys even now, for: "'Tis religion that can give Sweetest pleasures while we live," but he has much more bliss in reversion, for it is also true that: "'Tis religion must supply Solid comfort when we die. After death its joys will be Lasting as eternity. Be the living God my Friend, Then my bliss shall never end."
+Oh, but what great joy there is because of the heavenly hopes which true religion creates within the soul! The man who is a believer in the Lord Jesus Christ has many joys even now, for:
+
+> 'Tis religion that can give  
+> Sweetest pleasures while we live,  
+
+But he has much more bliss in reversion, for it is also true that:
+
+> 'Tis religion must supply  
+> Solid comfort when we die.  
+> After death its joys will be  
+> Lasting as eternity.  
+> Be the living God my Friend,  
+> Then my bliss shall never end.  
 
 What a number of Christian people there are who are very poor and, what is worse, perhaps, very sick and often suffering great pain. But they say to themselves, "It is not for long. We shall soon see the face of the Well-Beloved." I do not suppose that there is a man in London suffering more than our dear brother and deacon, William Olney. His pain is such that if I were in his place, I would prefer death to life, yet, if there is a happy man anywhere, he is to be found down the New Kent Road! If there is one Brother whom I envy more than another, I do not think I envy anybody, it is that one man. Even in the midst of his pain, he is always peaceful, always joyful, always as merry as a cricket because he is looking for the coming of his Lord, abiding His will, and expecting to be with Him, soon, where He is!
 

@@ -57,13 +57,29 @@ I love this prayer, also, because of the indistinctness of it. It is, "Father, f
 
 Notice, also, what it was that Jesus asked for, to omit that would be to leave out the very essence of His prayer. He asked for full absolution for His enemies: "Father, forgive them. Do not punish them. Forgive them. Do not remember their sin. Forgive it, blot it out, throw it into the depths of the sea. Remember it not, My Father. Mention it not against them any more forever. Father, forgive them." Oh, blessed prayer, for the forgiveness of God is broad and deep! When man forgives, he leaves the remembrance of the wrong behind. But when God pardons, He says, "I will forgive their iniquity and I will remember their sin no more." It is this that Christ asked for you and me long before we had any repentance, or any faith, and in answer to that prayer we were brought to feel our sin! We were brought to confess it and to believe in Him! And now, glory be to His name, we can bless Him for having pleaded for us and obtained the forgiveness of all our sins!
 
-I come now to my last remark, which is this; we now rejoice in the pardon we have obtained. Have you obtained pardon? Is this your song? Now, oh joy! My sins are pardoned, Now I can, and do believe.
+I come now to my last remark, which is this; we now rejoice in the pardon we have obtained. Have you obtained pardon? Is this your song?
+
+> Now, oh joy! My sins are pardoned,  
+> Now I can, and do believe.  
 
 I have a letter, in my pocket, from a man of education and standing, who has been an agnostic. He says that he was a sarcastic agnostic and he writes praising God and invoking every blessing upon my head for bringing him to the Savior's feet. He says, "I was without happiness for this life and without hope for the next." I believe that that is a truthful description of many an unbeliever. What hope is there for the world to come apart from the Cross of Christ? The best hope such a man has is that he may die the death of a dog and that may be the end of him. What is the hope of the Roman Catholic when he comes to die? I feel so sorry for many devout and earnest friends, for I do not know what their hope is. They do not hope to go to Heaven; not for some time, at any rate; they believe some "purgatorial" pains must be first endured. Ah, this is a poor, poor faith to die on, to have such a hope as that to trouble your last thoughts! I do not know of any religion but that of Christ Jesus which tells us of sin pardoned, absolutely pardoned!
 
 Now, listen. Our teaching is not that, when you come to die, you may, perhaps, find out that it is all right, but, "Beloved, now we are the sons of God." "He that believes on the Son has everlasting life." He has it now and he knows it, and he rejoices in it! So I come back to the last head of my discourse; we rejoice in the pardon Christ has obtained for us. We are pardoned! I hope that the larger portion of this audience can say, "By the Grace of God, we know that we are washed in the blood of the Lamb."
 
-Pardon has come to us through Christ's plea. Our hope lies in the plea of Christ and especially in His death. If Jesus paid my debt, and He did it if I am a believer in Him, then I am out of debt. If Jesus bore the penalty of my sin, and He did it if I am a Believer, then there is no penalty for me to pay, for we can say to Him; Complete Atonement You have made, And to the utmost farthing paid Whatever Your people owed. Nor can His wrath on me take place, If sheltered in Your Righteousness, And sprinkled with Your blood. If You have my discharge procured, And freely in my place endured The whole of wrath Divine; Payment God can't twice demand, First of my bleeding Surety's hand, And then, again, at mine.
+Pardon has come to us through Christ's plea. Our hope lies in the plea of Christ and especially in His death. If Jesus paid my debt, and He did it if I am a believer in Him, then I am out of debt. If Jesus bore the penalty of my sin, and He did it if I am a Believer, then there is no penalty for me to pay, for we can say to Him:
+
+> Complete Atonement You have made,  
+> And to the utmost farthing paid  
+> Whatever Your people owed.  
+> Nor can His wrath on me take place,  
+> If sheltered in Your Righteousness,  
+> And sprinkled with Your blood.  
+> If You have my discharge procured,  
+> And freely in my place endured  
+> The whole of wrath Divine;  
+> Payment God can't twice demand,  
+> First of my bleeding Surety's hand,  
+> And then, again, at mine.  
 
 If Christ has borne my punishment, I shall never bear it! Oh, what joy there is in this blessed assurance! Your hope that you are pardoned lies in this, that Jesus died. Those dear wounds of His bled for you!
 
@@ -81,7 +97,14 @@ If there are any unconverted people here, and I know that there are some, we wil
 
 ## Exposition by C. H. Spurgeon: Luke 23:33-46; John 19:25-30
 
-We have often read the story of our Savior's sufferings, but we cannot read it too often. Let us, therefore, once again repair to "the place which is called Calvary." As we just now sang: "Come, let us stand beneath the Cross, so may the blood from out His side Fall gently on us, drop by drop. Jesus, our Lord is crucified." We will read, first, Luke's account of our Lord's crucifixion and death.
+We have often read the story of our Savior's sufferings, but we cannot read it too often. Let us, therefore, once again repair to "the place which is called Calvary." As we just now sang:
+
+> Come, let us stand beneath the Cross,  
+> So may the blood from out His side  
+> Fall gently on us, drop by drop.  
+> Jesus, our Lord is crucified.  
+
+We will read, first, Luke's account of our Lord's crucifixion and death.
 
 And when they were come to the place which is called Calvary, there they crucified Him, and the malefactors, one on the right hand, and the other on the left. They gave Jesus the place of dishonor. Reckoning Him to be the worst criminal of the three, they put Him between the other two. They heaped upon Him the utmost scorn which they could give to a malefactor, and in so doing they unconsciously honored Him. Jesus always deserves the chief place wherever He is. In all things He must have the pre-eminence. He is King of sufferers as well as King of saints.
 
@@ -93,7 +116,7 @@ And the rulers also with them derided Him. Laughed at Him, made Him the object o
 
 Saying, He saved others; let Him save Himself, if He is Christ, the Chosen of God. And the soldiers also mocked Him, coming to Him, and offering Him vinegar. In mockery, not giving it to Him, as they did later in mercy, but in mockery, pretending to present Him with weak wine, such as they drank.
 
-And saying, If You are the King of the Jews, save Yourself. I fancy the scorn that they threw into their taunt: "If You are the King of the Jews," that was a bit of their own. "Save yourself, that they borrowed from the rulers. Sometimes a scoffer or a mocker cannot exhibit all the bitterness that is in his heart except by using borrowed terms, as these soldiers did.
+And saying, If You are the King of the Jews, save Yourself. I fancy the scorn that they threw into their taunt: "If You are the King of the Jews," that was a bit of their own. "Save yourself," that they borrowed from the rulers. Sometimes a scoffer or a mocker cannot exhibit all the bitterness that is in his heart except by using borrowed terms, as these soldiers did.
 
 And a superscription also was written over Him in the letters of Greek, Latin and Hebrew; this is the king of the Jews. John tells us that Pilate wrote this title and that the chief priests tried in vain to get him to alter it. It was written in the three current languages of the time, so that the Greek, the Roman and the Jew might, alike, understand who He was who was thus put to death. Pilate did not know as much about Christ as we do, or He might have written, this is the king of the Jews and of the Gentiles, too.
 
@@ -113,7 +136,7 @@ And from that hour that Disciple took her into his own home. You expected him to
 
 After this, Jesus, knowing that all things were now accomplished, that the Scripture might be fulfilled, said, I thirst. There was a prophecy to that effect in the Psalms, and He must fulfill it. Think of our dying Savior prayerfully going through the whole of the Scriptures and carefully fulfilling all that is there written concerning Him: "That the Scripture might be fulfilled, Jesus said, I thirst."
 
-Now there was set a vessel full of vinegar: and they filled a sponge with vinegar, and put it upon hyssop, and put it to His mouth. When Jesus therefore had received the vinegar, For He did receive it. It was a weak kind of wine, commonly drunk by the soldiers. This is not that mixed potion which He refused, wine mingled with myrrh, which was intended to stupefy the dying in their pains: "When He had tasted thereof, He would not drink," for He would not be stupefied. He came to suffer to the bitter end the penalty of sin and He would not have His sorrow mitigated. But when this slight refreshment was offered to Him, He received it. Having just expressed His human weakness by saying, "I thirst," He now manifests His all-sufficient strength by crying, with a loud voice as Matthew, Mark and Luke all testify.
+Now there was set a vessel full of vinegar: and they filled a sponge with vinegar, and put it upon hyssop, and put it to His mouth. When Jesus therefore had received the vinegar, for He did receive it. It was a weak kind of wine, commonly drunk by the soldiers. This is not that mixed potion which He refused, wine mingled with myrrh, which was intended to stupefy the dying in their pains: "When He had tasted thereof, He would not drink," for He would not be stupefied. He came to suffer to the bitter end the penalty of sin and He would not have His sorrow mitigated. But when this slight refreshment was offered to Him, He received it. Having just expressed His human weakness by saying, "I thirst," He now manifests His all-sufficient strength by crying, with a loud voice as Matthew, Mark and Luke all testify.
 
 He said, It is finished. What, "it," was it that was finished? I will not attempt to expound it. It is the biggest, "it," that ever was! Turn it over and you will see that it will grow, and grow, and grow, and grow till it fills the whole earth: "It is finished."
 

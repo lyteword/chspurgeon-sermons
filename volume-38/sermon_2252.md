@@ -29,9 +29,21 @@ And yet, perhaps, another says, "I have not labored with my hands, but I am a ma
 
 We therefore settle it in our hearts as true, once and for all, that God is the Giver of the corn, and the wine, and the oil, and the silver, and the gold, and whatever temporal blessings we enjoy! If honestly gained, we trace them to His hands and we should thank Him now and always for every good gift that we have received from Him.
 
-I need not make a list of spiritual blessings, nor need I remind you that they all come from God. You know how dependent you are upon Him for them. By nature you are dead. What spiritual life can you get for yourselves without God? Can the dead make themselves live? When you have been made alive, you are pardoned; can you pardon yourselves? From where can forgiveness come but from God? You have more than pardon if you are a child of God; you are possessed of righteousness; how shall you ever have it but as God arrays you in the righteousness of Christ? Joy and peace are our portion, but both come by believing; they are the gifts of God! Holiness, too, and everything else that prepares us for Heaven and helps us to reach that blessed place, is the gift of God freely bestowed upon unworthy men. We were unworthy when He began to bless us and we are still unworthy, yet the hand that at first bestowed the gift upon us continues to enrich us every day in all bountifulness! Shall we not praise Him, lifting high our grateful song? "Come You fount of every blessing, tune my heart to sing Your Grace!
+I need not make a list of spiritual blessings, nor need I remind you that they all come from God. You know how dependent you are upon Him for them. By nature you are dead. What spiritual life can you get for yourselves without God? Can the dead make themselves live? When you have been made alive, you are pardoned; can you pardon yourselves? From where can forgiveness come but from God? You have more than pardon if you are a child of God; you are possessed of righteousness; how shall you ever have it but as God arrays you in the righteousness of Christ? Joy and peace are our portion, but both come by believing; they are the gifts of God! Holiness, too, and everything else that prepares us for Heaven and helps us to reach that blessed place, is the gift of God freely bestowed upon unworthy men. We were unworthy when He began to bless us and we are still unworthy, yet the hand that at first bestowed the gift upon us continues to enrich us every day in all bountifulness! Shall we not praise Him, lifting high our grateful song?
 
-Streams of mercy, never ceasing, call for songs of loudest praise! We will not withhold our thanks for such abounding goodness; Oh, to Grace how great a debtor Daily I'm constrained to be! Let that Grace, now, like a fetter, Bind my wandering heart to Thee." So much for the first point.
+> Come You fount of every blessing,  
+> tune my heart to sing Your Grace!  
+> Streams of mercy, never ceasing,  
+> call for songs of loudest praise!  
+
+We will not withhold our thanks for such abounding goodness;
+
+> Oh, to Grace how great a debtor  
+> Daily I'm constrained to be!  
+> Let that Grace, now, like a fetter,  
+> Bind my wandering heart to Thee.  
+
+So much for the first point.
 
 Now, secondly, and we come closer to our text, many seem not to know this. "She did not know that I gave her corn, and wine, and oil, and multiplied her silver and gold." She did not know and in this lack of knowledge she stands not alone. There are great numbers in the world who do not know this elementary Truth of God, that all good gifts, of any kind whatever; come from the hand of God. Why is this?
 
@@ -89,7 +101,12 @@ How often have I seen something of this sort take place! The Lord has taken weal
 
 But why do you want to be whipped to Christ? Why not come willingly? Why do you need to have these Truths of God burnt into you as with a hot iron? Why not learn them easily. "Be you not as the horse, or as the mule, which have no understanding, whose mouth must be held in with bit and bridle." Be not hard-mouthed with God, for He will master you if He once takes you by the hand! If He means to bless you, He will conquer you, though He may have to use rough measures with you. By-and-by, when He has broken you in, He will deal with you in all the infinite tenderness of His compassion, and you will acknowledge that even His roughness was all the result of His love for you!
 
-Now, I close by saying that the Lord may take these things away from us justly. He sometimes withdraws His bounty without intending mercy. The sufferings of guilty men here are like the first days of a horrible tempest that will continue forever and ever. If they will not turn to Him when He calls in mercy, but continue to reject His love, then He will begin to speak in thunder; the first storm of His righteous wrath shall only be the beginning of an endless hurricane: "You sinners, seek His Grace, Whose wrath you cannot bear. Fly to the shelter of His Cross, And find salvation there."
+Now, I close by saying that the Lord may take these things away from us justly. He sometimes withdraws His bounty without intending mercy. The sufferings of guilty men here are like the first days of a horrible tempest that will continue forever and ever. If they will not turn to Him when He calls in mercy, but continue to reject His love, then He will begin to speak in thunder; the first storm of His righteous wrath shall only be the beginning of an endless hurricane:
+
+> You sinners, seek His Grace,  
+> Whose wrath you cannot bear.  
+> Fly to the shelter of His Cross,  
+> And find salvation there.  
 
 I have tried to speak very earnestly, but if I have failed to speak as tenderly as I would, may the great Master forgive me! Oh, that you would acknowledge your indebtedness to God! Oh, that you would cast away your idols! "As though God did beseech you by us: we pray you in Christ's stead, be reconciled to God."
 

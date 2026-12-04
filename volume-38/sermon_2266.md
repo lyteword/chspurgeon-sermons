@@ -1,9 +1,14 @@
 # Sermon 2266 | Blessing for Blessing
 
-> Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with all spiritual blessings in heavenlyplaces in Christ: according as He has chosen us in Him before the foundation of the world, that we should be holy and without blame before Him in love.  
+> Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with all spiritual blessings in heavenly places in Christ: according as He has chosen us in Him before the foundation of the world, that we should be holy and without blame before Him in love.  
 > Ephesians 1:3, 4  
 
-God blesses us; let us bless Him! I pray that every heart here may take its own part in this service of praise: "O you, my Soul, bless God the Lord, And all that in me is! Be stirred up His holy name To magnify and bless!"
+God blesses us; let us bless Him! I pray that every heart here may take its own part in this service of praise:
+
+> O you, my Soul, bless God the Lord,  
+> And all that in me is!  
+> Be stirred up His holy name  
+> To magnify and bless!  
 
 Sit in your seats and keep on blessing God from the first word of the sermon to the last. And then go on blessing God till the last hour of life and enter into Heaven into the eternal Glory, still blessing God! It should be our life to bless Him who gave us our life. It should be our delight to bless Him who gives us all our delights. So says the text and so let us say, too: "Blessed be the God and Father of our Lord Jesus Christ."
 
@@ -19,7 +24,10 @@ We also bless God in the spreading of His Kingdom. We can win hearts to Him thro
 
 There is also another way of blessing God which, I trust, we shall all endeavor to practice, and that is by the doing good to His children. When they are sick, visit them. When they are downcast, comfort them. When they are poor, relieve them. When they are hard pressed by outward adversaries, stand at their side and help them! You cannot bless the Head, but you can bless the feet, and when you have refreshed the feet, you have refreshed the Head! He will say, "Inasmuch as you have done it unto one of the least of these, My brethren, you have done it unto Me." If they are naked and you clothe them. If they are sick and you visit them. If they are hungry and you feed them; you do, in this respect, bless God!
 
-David not only said, "You are my Lord: my goodness extends not to You," but added, "but to the saints that are in the earth, and to the excellent in whom is all my delight." You can be good to them and in that respect you may be blessing God! He has done so much for us that we would gladly do something for Him and when we have reached the limit of our possibilities, we long to do more! We wish that we had more money to give, more talent to use, more time that we could devote to His cause. We wish that we had more heart and more brain! Sometimes we wish that we had more tongue and we sing: "Oh, for a thousand tongues to sing My great Redeemer's praise!"
+David not only said, "You are my Lord: my goodness extends not to You," but added, "but to the saints that are in the earth, and to the excellent in whom is all my delight." You can be good to them and in that respect you may be blessing God! He has done so much for us that we would gladly do something for Him and when we have reached the limit of our possibilities, we long to do more! We wish that we had more money to give, more talent to use, more time that we could devote to His cause. We wish that we had more heart and more brain! Sometimes we wish that we had more tongue and we sing:
+
+> Oh, for a thousand tongues to sing  
+> My great Redeemer's praise!  
 
 This word, "blessed," is an attempt to break the narrow circle of our capacity. It is an earnest endeavor of a burning heart to lay at God's feet crowns of glory which it cannot find: "Blessed be the God and Father of our Lord Jesus Christ."
 
@@ -39,7 +47,13 @@ Our third occupation, at this time, is that of recounting His great mercies. I w
 
 This recapitulation of mercies is written with full assurance and you will not bless God unless you have a touch of that same experience. Paul does not say, "Who has, we hope and trust, blessed us," but he writes, "Who has blessed us." Ah, Beloved, if you have a full assurance that God has blessed you in Christ, and that now His smile rests upon you, and all the benisons of the Covenant are stored there for you, I think that you cannot help saying, "Blessed, blessed be the name of the Most High!" That doubt, that trembling; this it is that empties out the marrow from the bone of our blessedness. If you have suspicions about the Truth of this precious Book. If you have questions about the Truth of the Doctrines of Grace. If you have doubts about your own interest in these things, I do not wonder that you do not praise God, for a blessing which is only mine by perhaps, well, perhaps I shall be grateful for it, but perhaps I shall not. But if I know whom I have believed. If I have a firm grip of spiritual mercies. If all heavenly things are mine in Christ, my Lord, I can sing, "Wake up, my Glory! Awake psaltery and harp! I myself will awake right early." "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with all spiritual blessings."
 
-With this full assurance should come intense delight: "Who has blessed us." God has blessed us. Come, Brothers and Sisters, He has not done some trifle for us which we can afford to ignore! He has not merely given us some absolutely necessary blessings which we must have, for we could not live without them! But He has, in Grace, dealt still more abundantly with us! He has gone beyond workhouse fare and made us a feast with saints and princes! He has given us more than home-spun garments; He has put upon us robes of beauty and of glory; even His own spotless Righteousness! He has blessed us; we are blessed; we feel that we are. Each Believer can say: "I feel like singing all the time, For my tears are wiped away! For Jesus is a Friend of mine, I'll praise Him every day. I'll praise Him! Praise Him! Praise Him all the time!"
+With this full assurance should come intense delight: "Who has blessed us." God has blessed us. Come, Brothers and Sisters, He has not done some trifle for us which we can afford to ignore! He has not merely given us some absolutely necessary blessings which we must have, for we could not live without them! But He has, in Grace, dealt still more abundantly with us! He has gone beyond workhouse fare and made us a feast with saints and princes! He has given us more than home-spun garments; He has put upon us robes of beauty and of glory; even His own spotless Righteousness! He has blessed us; we are blessed; we feel that we are. Each Believer can say:
+
+> I feel like singing all the time,  
+> For my tears are wiped away!  
+> For Jesus is a Friend of mine,  
+> I'll praise Him every day.  
+> I'll praise Him! Praise Him! Praise Him all the time!  
 
 We are not sitting here groaning and crying; fretting and worrying, and questioning our own salvation. He has blessed us and, therefore, we will bless Him! If you think little of what God has done for you, you will do very little for Him. But if you have a great notion of His great mercy to you, you will be greatly grateful to you gracious God.
 
@@ -61,7 +75,14 @@ Now, Brothers and Sisters, we are to praise God because all spiritual blessings 
 
 Next, we have to bless God that all His gifts come to us in Christ. Notice Paul's words, "according as He has chosen us in Him." God called us in Christ. He justified us in Christ. He sanctified us in Christ. He will perfect us in Christ. He will glorify us in Christ. We have everything in Christ and we have nothing apart from Christ. Let us praise and bless the name of the Lord that this sacred channel of His Grace is as glorious as the Grace itself! There is as much Grace in the gift of Christ to save us as there is in the salvation which Christ has worked out for us. "Blessed be the God and Father of our Lord Jesus Christ."
 
-Again, all our blessings come from the Divine purpose. Listen: "Who has blessed us with all spiritual blessings in heavenly places in Christ: according as He has chosen us in Him." No spiritual blessing comes to any man by chance. No man gets a blessing from God through his "good luck;" it all comes according to the eternal purpose of God which He purposed before the earth was: "Long before the sun's refulgent ray Primeval shades of darkness drove, They on His sacred bosom lay, Loved with an everlasting love." "Before the foundation of the world," says the text; there was a purpose in the heart of God, and in that purpose we were chosen! And by that same purpose God continues to bless us. Look, Beloved, God never gives His people either a gift or a Grace without His purpose. Has God given you a clear brain, quick, capacious? Think for Him! Has God given you a tongue fluent, eloquent? Speak for Him! He does not give you these gifts without purpose. Has God given you influence among your fellow men? Use it for Him! Your election came according to His purpose and so have all your gifts, and much more, all your Graces. Have you a strong, bright-eyed faith? Have you burning zeal? Have you vehement love? Have you any of these gifts of the Covenant? Use them for a purpose! God has given them for a purpose; find out what that purpose is and glorify God thereby!
+Again, all our blessings come from the Divine purpose. Listen: "Who has blessed us with all spiritual blessings in heavenly places in Christ: according as He has chosen us in Him." No spiritual blessing comes to any man by chance. No man gets a blessing from God through his "good luck;" it all comes according to the eternal purpose of God which He purposed before the earth was:
+
+> Long before the sun's refulgent ray  
+> Primeval shades of darkness drove,  
+> They on His sacred bosom lay,  
+> Loved with an everlasting love.  
+
+"Before the foundation of the world," says the text; there was a purpose in the heart of God, and in that purpose we were chosen! And by that same purpose God continues to bless us. Look, Beloved, God never gives His people either a gift or a Grace without His purpose. Has God given you a clear brain, quick, capacious? Think for Him! Has God given you a tongue fluent, eloquent? Speak for Him! He does not give you these gifts without purpose. Has God given you influence among your fellow men? Use it for Him! Your election came according to His purpose and so have all your gifts, and much more, all your Graces. Have you a strong, bright-eyed faith? Have you burning zeal? Have you vehement love? Have you any of these gifts of the Covenant? Use them for a purpose! God has given them for a purpose; find out what that purpose is and glorify God thereby!
 
 Lastly, the text tells us that God blesses us with all spiritual blessings in heavenly places in Christ, according as He has chosen us in Him before the foundation of the world: "that we should be holy and without blame before Him in love." God's choice of us was not because we were holy, but to make us holy, and God's purpose will not be fulfilled unless we are made holy. Some people, when they talk about salvation, mean escaping from Hell and getting into Heaven by the skin of their teeth. We never mean any such thing! We mean deliverance from evil, deliverance from sin!
 

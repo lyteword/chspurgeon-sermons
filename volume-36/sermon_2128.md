@@ -60,7 +60,12 @@ Corn can fill the barn, but not the heart. Of the wells of earth we may say, "Wh
 
 The second cause is passed over and the first cause, alone, is seen. In the Home Country souls have no need of the means of Grace, for they have reached the God of Grace. The means of Grace are like pipes which bring down the living water to us, but we have found them fail us, and at times we have used them in so faulty a way that the water has lost its freshness, or has even been made to taste of the pipe through which it flowed. Fruit is best when gathered fresh from the garden; the handling of the market destroys the bloom. We have too much of this in our ministries. Brethren, we shall soon drink living water at the wellhead and gather the golden fruit from Him who is "as the apple tree among the trees of the wood."
 
-We shall have no need of Baptisms and breakings of bread, nor of churches and pastors. We shall not need the golden chalices or the earthen vessels which now serve us so well, but we shall come to the river's Source and drink our full. "He shall lead them unto living fountains of water." At times, alas, we know what it is to come to the pits and find no water, and then we try to live on happy memories. We sing, and sigh, or sigh, and sing: "What peaceful hours I once enjoyed, How sweet their memory still! But they have left an aching void The world can never fill."
+We shall have no need of Baptisms and breakings of bread, nor of churches and pastors. We shall not need the golden chalices or the earthen vessels which now serve us so well, but we shall come to the river's Source and drink our full. "He shall lead them unto living fountains of water." At times, alas, we know what it is to come to the pits and find no water, and then we try to live on happy memories. We sing, and sigh, or sigh, and sing:
+
+> What peaceful hours I once enjoyed,  
+> How sweet their memory still!  
+> But they have left an aching void  
+> The world can never fill.  
 
 A cake made of memories will do for a bite now and then, but it makes poor daily bread. We need the present enjoyment of God. We need, still, to go to the fountain for new supplies; for water which stands long in the pitcher loses its cool and refreshing excellence.
 

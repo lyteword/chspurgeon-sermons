@@ -91,7 +91,10 @@ His mercy is everlasting; and His Truth endures to all generations. "His Truth,"
 
 Psalm 101. The last Psalm was a Hymn of Thanksgiving, this one is a Psalm of Thanksgiving. I suppose it to have been written by David just when he assumed the throne, when he was about to become king over all Israel and Judah. Its title is, "A Psalm of David." This is what he said to himself, I will sing, That is right, David. In the one hundredth Psalm, he had exhorted other people to sing. Now, in the one hundred and first he declares what he, himself, will do. "I will sing"; Of mercy and judgement. It is a mingled theme. There are the treble and the bass notes: "mercy and judgment." There are some dear friends who, if they sing at all, will have to sing this way, for they have a heavy sorrow on their heart and yet great mercy is mixed with it. Oh, you who are troubled and bow your head in grief, say, "I will sing of mercy and judgment." Mix the two together!
 
-Unto You, O Lord, will I sing. A second time the Psalmist says, "I will sing." It is well to make this firm resolve. "Unto You, O Lord, will I sing." Winter or summer, "I will sing." Poverty or riches, "I will sing." Sickness or health, "I will sing." Life or death, "I will sing" "I will love You in life, I will love You in death And praise You as long as You lend me breath."
+Unto You, O Lord, will I sing. A second time the Psalmist says, "I will sing." It is well to make this firm resolve. "Unto You, O Lord, will I sing." Winter or summer, "I will sing." Poverty or riches, "I will sing." Sickness or health, "I will sing." Life or death, "I will sing."
+
+> I will love You in life, I will love You in death  
+> And praise You as long as You lend me breath.  
 
 "I will sing of mercy and judgment: unto you, O Lord, will I sing."
 

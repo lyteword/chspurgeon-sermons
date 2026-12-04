@@ -39,7 +39,10 @@ During the past year, many of you now present have had a place in the assembly o
 
 I do not quite like to put the question about how often David's place in the congregation of the righteous has been empty. I have very little need to ever say anything to you, dear Friends, about any lack of regular attendance upon the means of Grace. I think no people I have ever heard of are more commonly found listening to the preaching of the Word, or joining in religious service. Yet there may be some of you who have absented yourselves when you should have been present. Or there may be members of other congregations who have fallen into lax and loose habits with regard to forsaking the assembling of themselves together, "as the manner of some is," even as it was in Paul's day. Let any such who may be with us check those habits as soon as they begin. They are very detrimental to all spiritual growth. I do not think you will find a man in good health if he takes his meals at all sorts of irregular hours. As a rule, the body needs its regular periods of receiving nourishment and sustenance, and it is the same with the soul. You will scarcely find a Christian to be in sound health if he neglects the appointed time for being fed with spiritual meat.
 
-You who are unconverted should take special notice of this part of my theme. I think that I need not say very much to the Christian about attending the Lord's House, for he loves the place where God's honor dwells. He can say: "I have been there and still would go, 'Tis like a little Heaven below."
+You who are unconverted should take special notice of this part of my theme. I think that I need not say very much to the Christian about attending the Lord's House, for he loves the place where God's honor dwells. He can say:
+
+> I have been there and still would go,  
+> 'Tis like a little Heaven below.  
 
 But as for you who are not converted, I delight to see you in the House of God, willing and even anxious to listen to His Word, for who can tell, who can tell, but what God may bless it to you? "Faith comes by hearing, and hearing by the Word of God." When you are away from the sound of the preacher's voice, there seems less probability that Grace will meet you to awaken your conscience and turn you to Christ. While you are gathered with the Lord's people, I would hope that God will bless to your soul's salvation the Truth of God that is preached. Be often, then, in that place of worship where Jesus Christ is lifted up, and seek to obtain a personal interest in His great salvation.
 
@@ -115,7 +118,7 @@ He made known His ways unto Moses, His acts unto the children of Israel. Bless H
 
 The Lord is merciful and gracious. Bless Him, O my soul! Bless Him for this, for where would you have been if He had not been merciful? Where would you be if He were not gracious, giving Grace to keep you what you are, and to make you better?
 
-Slow to anger, and plenteous in mercy. Blessed words! Any who are under a sense of sin will suck honey out of these choice expressions. "Slow to anger." God does get angry, finally, when Grace has had her day, but He is "plenteous in mercy.
+Slow to anger, and plenteous in mercy. Blessed words! Any who are under a sense of sin will suck honey out of these choice expressions. "Slow to anger." God does get angry, finally, when Grace has had her day, but He is "plenteous in mercy."
 
 He will not always chide. He will chide sometimes. He would not be a kind Father if He did not. That is a cruel father to His children who never chides them. This was Eli's sin and you know how it brought destruction upon him and his house. Our Father takes care to chide us when we need it, but, "He will not always chide."
 
@@ -135,4 +138,9 @@ And His righteousness unto children's children; to such as keep His Covenant, an
 
 The Lord has prepared His Throne in the heavens; and His Kingdom rules over all. Bless Him for His sovereignty! A God who did not reign would be no God to us! But "the Lord reigns, let the earth rejoice," and let His people be glad because He "has prepared His Throne in the heavens," beyond the reach of all man's attacks or assaults. Beyond all time and change, the Lord reigns on forever and ever, "and His Kingdom rules over all." It extends over all things that are on the earth, and above it, and beneath it; angels and men and devils are all subject to His sway.
 
-Bless the Lord, you His angels, that excel in strength, that do His Commandments, hearkening unto the voice of His Word. Bless you the Lord, all you His hosts; you ministers of His, that do His pleasure. Bless the Lord, all His works in all places of His dominion: bless the Lord, O my soul. I think, before we pray, we must bless and magnify the Lord by singing Milton's version of Psalm 136: "Let us with a gladsome mind, Praise the Lord, for He is kind: For His mercies shall endure, Ever faithful, ever sure."
+Bless the Lord, you His angels, that excel in strength, that do His Commandments, hearkening unto the voice of His Word. Bless you the Lord, all you His hosts; you ministers of His, that do His pleasure. Bless the Lord, all His works in all places of His dominion: bless the Lord, O my soul. I think, before we pray, we must bless and magnify the Lord by singing Milton's version of Psalm 136:
+
+> Let us with a gladsome mind,  
+> Praise the Lord, for He is kind:  
+> For His mercies shall endure,  
+> Ever faithful, ever sure.  

@@ -51,7 +51,12 @@ Think of His death. There have been many heroic and martyr deaths, but there is 
 
 Think of our Lord's Resurrection. If this is one of the things that are taken and shown to you by the Holy Spirit, it will fill you with holy delight! I am sure that I could go into that sepulcher, where John and Peter went, and spend a lifetime in reverencing Him who broke down the barriers of the tomb and made it a passageway to Heaven. Instead of being a dungeon and a cul-de-sac into which all men seemed to go, but none could ever come out, Christ has, by His Resurrection, made a tunnel right through the grave! Jesus, by dying, has killed death for all Believers!
 
-Then think of His Ascension. But why need I take you over all these scenes with which you are blessedly familiar? What a wondrous fact that when the cloud received Him out of the disciples' sight, the angels came to convoy Him to His heavenly Home! "They brought His chariot from above To bear Him to His Throne! Clapped their triumphant wings and cried, 'The glorious work is done.'"
+Then think of His Ascension. But why need I take you over all these scenes with which you are blessedly familiar? What a wondrous fact that when the cloud received Him out of the disciples' sight, the angels came to convoy Him to His heavenly Home!
+
+> They brought His chariot from above  
+> To bear Him to His Throne!  
+> Clapped their triumphant wings and cried,  
+> 'The glorious work is done.'  
 
 Think of Him, now, at His Father's right hand, adored of all the heavenly host, and then let your mind fly forward to the glory of His Second Advent, the final judgment with its terrible terrors, the millennium with its indescribable bliss and the Heaven of heavens, with its endless and unparalleled splendor! If these things are shown to you by the Holy Spirit, the beatific visions will, indeed, glorify Christ, and you will sit down and sing with the blessed Virgin, "My soul does magnify the Lord, and my spirit has rejoiced in God, my Savior."
 
@@ -61,9 +66,7 @@ Notice, next, that these things of Christ are too bright for us to see till the 
 
 What does this mean? Does it not mean, first, that He enlightens our understandings? It is wonderful how the Holy Spirit can take a fool and make him know the wonders of Christ's dying love. And He does make him know it very quickly when He begins to teach him. Some of us have been very slow learners, yet the Holy Spirit has been able to teach something, even, to us! He opens the Scriptures and He also opens our minds, and when there are these two openings, together, what a wonderful opening it is! It becomes like a new revelation, the first is the revelation of the letter, which we have in the Book, the second is the revelation of the Spirit, which we get in our own spirit. O my dear Friend, if the Holy Spirit has ever enlightened your understanding, you know what it is for Him to show the things of Christ to you!
 
-But next, He does this by a work upon the whole soul. I mean this. When the Holy Spirit convinces us of sin, we become fitted to see Christ and so the blessed Spirit shows Christ to us. When we are conscious of our feebleness, then we see
-
-Christ's strength, and thus the Holy Spirit shows Him to us. Often, the operations of the Spirit of God may seem not to be directly the showing of Christ to us, but as they prepare us for seeing Him, they are a part of the work.
+But next, He does this by a work upon the whole soul. I mean this. When the Holy Spirit convinces us of sin, we become fitted to see Christ and so the blessed Spirit shows Christ to us. When we are conscious of our feebleness, then we see Christ's strength, and thus the Holy Spirit shows Him to us. Often, the operations of the Spirit of God may seem not to be directly the showing of Christ to us, but as they prepare us for seeing Him, they are a part of the work.
 
 The Holy Spirit sometimes shows Christ to us by His power of vivifying the Truth of God. I do not know whether I can quite tell you what I mean, but I have, sometimes, seen a Truth of God differently from what I have ever seen it before. I knew it long ago, I acknowledged it as part of the Divine Revelation, but now I realize it, grip it, grasp it, or, what is better, it seems to get a grip of me and hold me in its mighty hands! Have you not, sometimes, been overjoyed with a promise which never seemed anything to you before? Or a doctrine which you believed, but never fully appreciated, has suddenly become to you a gem of the first water, a very Kohinoor, or, "Fountain of Light"?
 
@@ -91,11 +94,18 @@ An old lady, of whom I have heard, made a mistake in what she said, yet there wa
 
 And you, poor Sinners, who think that you cannot glorify Christ at all, come and trust Him: "Come naked, come filthy come just as you are," and believe that He will receive you, for that will glorify Him! Believe, even now, O Sinner at death's door, that Christ can make you live, and your faith will glorify Him! Look up out of the awful depths of Hell into which conscience has cast you and believe that He can pluck you out of the horrible pit, and out of the miry clay and set your feet upon a rock, and your trust will glorify Him! It is in the power of the sinner to give Christ the greatest Glory, if the Holy Spirit enables him to believe in the Lord Jesus Christ. You may come, you who are more leprous, more diseased, more corrupt than any other! And if you look to Him and He saves you, oh, then you will praise Him!
 
-You will be of the mind of the one I have spoken of many times, who said to me, "Sir, you say that Christ can save me? Well, if He does, He shall never hear the last of it." No, and He never will hear the last of it! Blessed Jesus: "I will love You in life, I will love You in death And praise You as long as You lend me breath; And say when the death-dew lies cold on my brow, If ever I loved You, my Jesus, 'tis now!
+You will be of the mind of the one I have spoken of many times, who said to me, "Sir, you say that Christ can save me? Well, if He does, He shall never hear the last of it." No, and He never will hear the last of it! Blessed Jesus:
 
-In mansions of glory and endless delight, I'll ever adore You in Heaven so bright.
+> I will love You in life, I will love You in death  
+> And praise You as long as You lend me breath;  
+> And say when the death-dew lies cold on my brow,  
+> If ever I loved You, my Jesus, 'tis now!  
+> In mansions of glory and endless delight,  
+> I'll ever adore You in Heaven so bright.  
+> I'll sing with the glittering crown on my brow,  
+> If ever I loved You, my Jesus, 'tis now.  
 
-I'll sing with the glittering crown on my brow, If ever I loved You, my Jesus, 'tis now." We will do nothing else but praise Christ and glorify Him, if He will but save us from sin! God grant that it may be so with all of us, for the Lord Jesus Christ's sake! Amen.
+We will do nothing else but praise Christ and glorify Him, if He will but save us from sin! God grant that it may be so with all of us, for the Lord Jesus Christ's sake! Amen.
 
 ## Exposition by C. H. Spurgeon: John 16:1-16
 
@@ -103,7 +113,12 @@ These things have I spoken unto you, that you should not be offended. Or, "made 
 
 They shall put you out of the synagogues: yes, the time comes, that whoever kills you will think that he does God service. Christ's disciples were to expect opposition of the most cruel kind. They were to be put away from those with whom they had long worshipped. They were even to run the risk of losing their lives, but Jesus foretold what would happen to them, that they might not be stumbled at it. Such was their Lord's love to them that He would not have them attacked unawares. By His Grace they would hold on and hold out; they would persevere to the end, but there would have to be a struggle, and to help them in the fight, Jesus tells them all about it before it begins. We say, "Forewarned, forearmed." So the disciples were, and so are you. Your Lord tells you that you will not get to Heaven without trials: "In the world you shall have tribulation." And He tells you this that it may not surprise you when it comes, that it may not act upon you like a sudden gust of wind that would upset a little ship, but that you may just keep everything in trim looking for the storm to come. "These things have I spoken unto you, that you should not be caused to stumble."
 
-And these things will they do unto you because they have not known the Father, nor Me. The persecuting Jews professed to be worshippers of Jehovah, but they did not know the Christ, whom He sent and, therefore, in very truth they did not know the Father, either. How can you expect that those who do not know the Father will know the Son, or any of the other children of the Divine family? As they rejected the Elder Brother, will they not, also, reject the younger ones? Is the disciple to be above his Master, or the servant to be treated better than his Lord? Think not so and, therefore, expect that you will not be known, even as the Father and the Son were not known: "'Tis no surprising thing That we should be unknown! The Jewish world knew not their King, God's everlasting Son."
+And these things will they do unto you because they have not known the Father, nor Me. The persecuting Jews professed to be worshippers of Jehovah, but they did not know the Christ, whom He sent and, therefore, in very truth they did not know the Father, either. How can you expect that those who do not know the Father will know the Son, or any of the other children of the Divine family? As they rejected the Elder Brother, will they not, also, reject the younger ones? Is the disciple to be above his Master, or the servant to be treated better than his Lord? Think not so and, therefore, expect that you will not be known, even as the Father and the Son were not known:
+
+> 'Tis no surprising thing  
+> That we should be unknown!  
+> The Jewish world knew not their King,  
+> God's everlasting Son.  
 
 But these things have I told you, that when the time shall come, you may remember that I told you of them. And these things I said not unto you at the beginning, because I was with you. Our Lord did tell His disciples something about, "these things." He warned them to expect opposition, but He did not dwell upon that theme. He did not expatiate upon it. He did not, at first, give that prominence to it which He was about to do, and He explains to His disciples why He had not talked much upon that topic: "because I was with you." It did not matter how they were opposed so long as He was with them. His society more than made up for anything they might have to suffer and, dear child of God, if you now enjoy the Presence of Christ, and the power of His Spirit, you need not mind what happens to you!
 

@@ -35,21 +35,45 @@ I pray that we may not look in at the windows of the banqueting hall, but may si
 
 Why do you not drink the blood of the grapes? He answers, "I can scarcely tell you why, but so it is; I walk through the vineyards and I admire the clusters, but I never taste them. I gather the harvest and I thrash it on the barn floor, but I never grind it into corn, nor comfort my heart with a morsel of bread." Surely this is wretched work! Is it not folly carried to an extreme? I trust the children of God will not copy this madness! Let our prayer be that we may use and enjoy to the utmost all that the Lord has given us by His Grace and so possess our possessions!
 
-Go a step further. We possess our possessions when we hold firmly what we enjoy. Too many Christians hold their blessings with a feeble hand; they expect where they ought to enjoy, and think where they ought to know. They are never sure and thus they do not "possess their possessions." They are not sufficiently at home with spiritual things to be said to possess them. At times they rise into rapturous joy; I think I heard one of them sing the other day: "My willing soul would stay In such a frame as this And sit and sing herself away To everlasting bliss."
+Go a step further. We possess our possessions when we hold firmly what we enjoy. Too many Christians hold their blessings with a feeble hand; they expect where they ought to enjoy, and think where they ought to know. They are never sure and thus they do not "possess their possessions." They are not sufficiently at home with spiritual things to be said to possess them. At times they rise into rapturous joy; I think I heard one of them sing the other day:
+
+> My willing soul would stay  
+> In such a frame as this  
+> And sit and sing herself away  
+> To everlasting bliss.  
 
 But the Brother very soon came down from that mountain; the Sister soon quit Tabor and made her way to the place of Wailing. Why this fickleness? Some do not stay long enough in the garden of Assurance to see a single fruit ripen; they do not possess their possessions.
 
 It is a grand thing when the Grace of God enables a man to say, "I know whom I have believed and am persuaded that He is able to keep that which I have committed unto Him." When happy feelings vanish, faith abides the same. Be it night or be it day, our soul waits only upon God, for our expectation is from Him! When you have such a grip of the Everlasting Covenant that if all the devils in Hell were to try to drag it from you, you would defy their efforts, it is well with you! We know, then, that we have passed from death unto life! We know that Christ is ours and that we are His. We are resting in Him and are saved in Him with an everlasting salvation. Who shall separate us from the love of God which is in Jesus Christ our Lord?
 
-When we are thus assured, we then really possess our possessions; our title deeds are before us, and the inheritance is within sight of our faith. If a man is living in a house which does not belong to him, he can hardly be said to possess it. He may be at any moment disturbed, if not ejected altogether. If one who can prove his claim comes that way, out he must go! Beloved, our God has given us a Covenant right in Christ Jesus to the blessings of His Grace; we cannot be ejected! Justice is on our side as well as Grace since Jesus died. Our tenure is not uncertain; because Jesus lives we shall live, also. Blessed is he who, having believed in the Lord Jesus, is able to sing: "Now I can read my title clear To mansions in the skies, I bid farewell to every fear, And wipe my weeping eyes." May this be the lot of all the members of this Church and of all my Lord's servants in every place!
+When we are thus assured, we then really possess our possessions; our title deeds are before us, and the inheritance is within sight of our faith. If a man is living in a house which does not belong to him, he can hardly be said to possess it. He may be at any moment disturbed, if not ejected altogether. If one who can prove his claim comes that way, out he must go! Beloved, our God has given us a Covenant right in Christ Jesus to the blessings of His Grace; we cannot be ejected! Justice is on our side as well as Grace since Jesus died. Our tenure is not uncertain; because Jesus lives we shall live, also. Blessed is he who, having believed in the Lord Jesus, is able to sing:
 
-I have not come to the end of my tether yet. I will fix another meaning upon these words and apply them to souls realizing things to come. Brothers and Sisters, we have possessions which we have not yet seen and cannot as yet enter upon: "I have a heritage of joy Which yet I must not see. The hand that bled to make it mine Is keeping it for me."
+> Now I can read my title clear  
+> To mansions in the skies,  
+> I bid farewell to every fear,  
+> And wipe my weeping eyes.  
+
+May this be the lot of all the members of this Church and of all my Lord's servants in every place!
+
+I have not come to the end of my tether yet. I will fix another meaning upon these words and apply them to souls realizing things to come. Brothers and Sisters, we have possessions which we have not yet seen and cannot as yet enter upon:
+
+> I have a heritage of joy  
+> Which yet I must not see.  
+> The hand that bled to make it mine  
+> Is keeping it for me.  
 
 We believe in the Second Coming of our Lord from Heaven and in the Glory that shall follow. We believe in the resurrection of the dead and the eternal bliss of the godly in Heaven. We believe that we shall dwell with Christ forever and ever. Can we possess these possessions even now? We cannot now rise from the dead, for we are not yet buried. We cannot yet walk the golden streets, for we have not passed through the gate of pearl. Yet, by the realizations of faith, we may make these things to be so near that we may measurably enjoy them even now, and so already possess our possessions!
 
 "He has raised us up together and made us sit together in heavenly places in Christ Jesus." Though we are not actually in Heaven, yet in union with our Lord we are virtually there. We have been buried and risen with Him in Baptism. We have been raised from spiritual death into newness of life and we have gone up above all earthly things into the heavenlies, where we dwell. Yes, Beloved, faith has a strange realizing faculty; imagination can do much in this direction, but faith can do far more. By imagination a man can make fiction appear fact; faith has nothing to do with fiction, but it makes the sure hopes of the future to be the pleasures of the present.
 
-Earth can become the vestibule of Heaven! Life here may be the rehearsal of the Glory-Life above. Even here we may possess our possessions by enjoying a period of rest, "as the days of Heaven upon the earth." Already we have the earnest of the inheritance in the indwelling of the Holy Spirit and we have obtained that inheritance in Christ: "The men of grace have found Glory begun below Celestial fruits on earthly ground From faith and hope do grow." More and more may we enjoy the peace, the rest, the purity, the victory of Heaven, and thus possess our possessions!
+Earth can become the vestibule of Heaven! Life here may be the rehearsal of the Glory-Life above. Even here we may possess our possessions by enjoying a period of rest, "as the days of Heaven upon the earth." Already we have the earnest of the inheritance in the indwelling of the Holy Spirit and we have obtained that inheritance in Christ:
+
+> The men of grace have found  
+> Glory begun below  
+> Celestial fruits on earthly ground  
+> From faith and hope do grow.  
+
+More and more may we enjoy the peace, the rest, the purity, the victory of Heaven, and thus possess our possessions!
 
 One other meaning and upon this I am going to lay emphasis; we long to see souls winning others for Jesus. I think when it says, "The house of Jacob shall possess their possessions," it may also mean the possessions of their enemies, for, in the nineteenth and twentieth verses, we read: "They of the south shall possess the Mount of Esau and they of the plain the Philistines: and they shall possess the fields of Ephraim, and the fields of Samaria: and Benjamin shall possess Gilead. And the captivity of this host of the children of Israel shall possess that of the Canaanites, even unto Zarephath; and the captivity of Jerusalem, which is in Zarephath, shall possess the cities of the south."
 
@@ -69,7 +93,7 @@ We are daily saved, for the text says, "Upon Mount Zion shall be deliverance." S
 
 We are few, comparatively. I reminded you of that reading of the text: "Upon Mount Zion shall be an escaped remnant." I will not make guesses as to what the number of God's chosen will be in the end. But at present, taking the most charitable view of things, the saved ones are as a handful of corn on the top of the mountains, or as the gleanings of the vintage. The world lies in the Wicked One, and those who are in Christ Jesus are a small remnant. That cheering word, "Fear not, little flock, it is your Father's good pleasure to give you the kingdom," is still applicable to the Church. When we accept the most enlarged notion of the numbers making up the Church of God at the present day and compare that slender company with the population of the globe, it is like comparing a drop in a bucket to the favor of the temple.
 
-Ah, me! Let us not despair; if God has saved us, though we are but few, He will accomplish His purposes by us. He saves not by many nor by few; His own right arm gets unto Him the victory. You are able to possess the land, few as you are! Only go forth in the same spirit as the 12 did when the Holy Spirit rested upon them at Pentecost, and few as you may be; you can yet subdue the nations for Christ.
+Ah, me! Let us not despair; if God has saved us, though we are but few, He will accomplish His purposes by us. He saves not by many nor by few; His own right arm gets unto Him the victory. You are able to possess the land, few as you are! Only go forth in the same spirit as the twelve did when the Holy Spirit rested upon them at Pentecost, and few as you may be; you can yet subdue the nations for Christ.
 
 We are chosen by Divine Grace. In Mount Zion the escaped remnant are men chosen by Grace and ordained unto this deliverance. If you believe that God has chosen you, nothing should daunt you. More courage comes into the heart through a grip of the doctrine of election than by any other Truth of God. Let a man believe that God has ordained him to this or that and he goes forward with irresistible resolve! The man impressed with his election crashes through every difficulty as though he were a bolt of iron shot from some tremendous cannon by a master marksman. Who shall hinder my accomplishing that to which God has appointed me? I shall fulfill my destiny! Who shall hinder me? In this there is a mighty motive for pressing on to possess our possessions and win for Christ the purchase of His blood. "The remnant has obtained it." The victory remains with the people whom the Lord has chosen!
 
@@ -93,7 +117,12 @@ There must be holiness in the form of holy pleading. If every member of this Chu
 
 One thing more; there must be holy living. Prayer Meetings; what are they if they are held by a number of people who do not serve the Lord at home? Preaching; what is that if the preacher preaches what he has never experienced and is not prepared to practice? Teaching in Sunday schools; what is that if the children are taught by frivolous persons whose lives are destitute of piety? God will not bless us to the effecting of His purposes of salvation unless we are clothed with holiness as with a garment. Zion's priests must put on their snow-white garments of holy living if they are to offer an acceptable sacrifice before Jehovah!
 
-If I might plead on my knees with tears in my eyes, I would beseech every Brother and Sister here to be holy! Hear how the Lord says, "Be you holy, for I am holy." "Be you imitators of God as dear children." "Put you on the Lord Jesus Christ and make not provision for the flesh." "Let your conversation be as it becomes the Gospel of Christ." You cannot possess your possessions to your own joy unless your lives are holiness unto the Lord! You cannot have full assurance; you cannot rise to close communion with Christ; you cannot anticipate the joys of Heaven; you cannot be useful to men unless you carefully obey the Lord and walk in holiness before Him. Our hearts can truly pray: "Yet one thing we need, More holiness grant, For more of Your mind And Your Spirit we pant."
+If I might plead on my knees with tears in my eyes, I would beseech every Brother and Sister here to be holy! Hear how the Lord says, "Be you holy, for I am holy." "Be you imitators of God as dear children." "Put you on the Lord Jesus Christ and make not provision for the flesh." "Let your conversation be as it becomes the Gospel of Christ." You cannot possess your possessions to your own joy unless your lives are holiness unto the Lord! You cannot have full assurance; you cannot rise to close communion with Christ; you cannot anticipate the joys of Heaven; you cannot be useful to men unless you carefully obey the Lord and walk in holiness before Him. Our hearts can truly pray:
+
+> Yet one thing we need,  
+> More holiness grant,  
+> For more of Your mind  
+> And Your Spirit we pant.  
 
 If this panting is fulfilled, all things will go well with us. Suffer the word of exhortation. As we so eagerly desire that we may have a great increase to this Church through numerous conversions, let us lay this to our hearts that we must be holy; for if we are not holy we shall not be fit to be blessed.
 

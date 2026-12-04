@@ -1,6 +1,6 @@
 # Sermon 2390 | A Royal Funeral
 
-> And after this, Joseph of Arimathea, being a disciple of Jesus, but secretly, for fear of the Jews, asked Pilate that he might take away the body of Jesus: and Pilate ga ve him leave. He came, therefore, and took the body of Jesus. And there came, also, Nicodemus, which at the first came to Jesus by night, and brought a mixture of myrrh and aloes, about an hundred pounds weight. Then took they the body of Jesus and wound it in linen strips with the spices, as the manner of the Jews is to bury. Nowin theplace where He was crucified there was a garden; and in the garden a new sepulcher, wherein was never man yet laid. There laid they Jesus, therefore, because of the Jews'preparation day; for the sepulcher was near at hand.  
+> And after this, Joseph of Arimathea, being a disciple of Jesus, but secretly, for fear of the Jews, asked Pilate that he might take away the body of Jesus: and Pilate gave him leave. He came, therefore, and took the body of Jesus. And there came, also, Nicodemus, which at the first came to Jesus by night, and brought a mixture of myrrh and aloes, about an hundred pounds weight. Then took they the body of Jesus and wound it in linen strips with the spices, as the manner of the Jews is to bury. Now in the place where He was crucified there was a garden; and in the garden a new sepulcher, wherein was never man yet laid. There laid they Jesus, therefore, because of the Jews' preparation day; for the sepulcher was near at hand.  
 > John 19:38-42  
 
 Let us go to this grave, but not to weep there; no, not to shed so much as a single tear! The stone is rolled away, our Lord's precious body is not there, for Christ has risen from the dead! It may be that, like Mary at the sepulcher, we shall see a vision of angels, but if not, we may behold a company of comforting Truths of God which still linger about the empty tomb of our ascended Lord!
@@ -11,7 +11,10 @@ Again, was He not buried to fulfill a type which He had, Himself, chosen? Like a
 
 Further, was not our Lord buried to make His battle with death and His triumph over it more complete? He has conquered death, but He has also burst open the castle of death, that is the grave. He has bearded the lion in his den, the Douglas in his hall. In this matchless duel, He has set Himself to fight not only with death, but with death and the grave combined, and hence the paean of victory is not merely, "O death, where is your sting?" but it is also, "O grave, where is your victory?" Christ's victory is altogether complete. He has led captivity captive, because He became a captive. He has vanquished all death's allies, as well as death, itself, by going down into the grave and rending its bars asunder.
 
-Beside all this, did not our Lord die and condescend to be buried, to sweeten the grave for His people? Rightly did we sing just now concerning the tomb: "There the dear flesh of Jesus lay, And left a long perfume."
+Beside all this, did not our Lord die and condescend to be buried, to sweeten the grave for His people? Rightly did we sing just now concerning the tomb:
+
+> There the dear flesh of Jesus lay,  
+> And left a long perfume.  
 
 Unless the Lord should speedily come, as He may; God grant that He may! We shall fall asleep and these bodies of ours will be committed to the silence of the grave. We must not dare to dread the sepulcher, where Christ has been, we may safely and honorably go. As I told you, the other day, He left the fine linen to be the furniture of our last bed. He left the napkin rolled up by itself, that weeping friends might dry their tears thereon. He also left the myrrh and aloes, about one hundred pounds' weight, which Nicodemus brought. I never heard that they were taken away from the tomb; Jesus left them there and they still shed their sweet fragrance throughout the graves of all His saints! We are not going to a noisome vault, but to a perfumed chamber hung with the fine linen sheets that encompassed the Christ, and odorous with the spices that shed their sweetness upon Him! To die is now our gain; to sleep in Jesus is to be blest, indeed!
 
@@ -93,7 +96,7 @@ Listen again; there is another thing worth mentioning. The incompleteness brough
 
 It was all right and I drew much comfort and joy out of this fact when I was thinking it over. I said to myself, "Sometimes I am so oppressed with the care of the many things entrusted to me that I cannot study my sermon as I would like." Perhaps it is all the better for that; the Master does not need studied sermons. It may also be that it suits the hearer all the better. If you cannot bury Christ as you would like to because there is not time, when you have done the best that you could, and sorrowed over it, you have done the very thing that your Lord wants you to do! Rest content with that and just say to yourself, "He takes the will for the deed, and all my blundering and mistakes He overlooks because I did it all out of love for His dear name."
 
-I have talked thus to you about Christ's dead body. Oh, that I had an opportunity of speaking to you about Him as the living Lord! But as I cannot, for our time is gone, I would ask you to just stoop down and, in faith and love, kiss those wounds, admire that pierced hand, that other hand, that nailed foot, that other foot, that side with the spear gash, that dear face with closed eyes and then say, "He bore all this for me; what have I done for Him? "God bless you! Amen.
+I have talked thus to you about Christ's dead body. Oh, that I had an opportunity of speaking to you about Him as the living Lord! But as I cannot, for our time is gone, I would ask you to just stoop down and, in faith and love, kiss those wounds, admire that pierced hand, that other hand, that nailed foot, that other foot, that side with the spear gash, that dear face with closed eyes and then say, "He bore all this for me; what have I done for Him?" God bless you! Amen.
 
 ## Exposition by C. H. Spurgeon: Mark 15:34-47; John 19:38-42; 1 Corinthians 15:1-9
 
@@ -103,13 +106,18 @@ And at the ninth hour Jesus cried with a loud voice, saying, Eloi, Eloi, Lama Sa
 
 And some of them that stood by, when they heard it, said, Behold, He calls Elijah. Did they misunderstand His bitter cry of woe? Could they mistake what He meant? Was it not, on the part of these people that stood by, a willful wicked witticism upon what our Lord Jesus had said? We fear that it was so.
 
-And one ran and filled a sponge full of vinegar, and put it on a reed, and gave Him to drink, saying, Let Him alone; let us see whether Elijah will come to take Him down. And Jesus cried with a loud voice, and gave up the ghost. His last words were, "It is finished." "It is finished!"; Oh what pleasure Do these charming words afford! Heavenly blessings without measure Flow to us from Christ the Lord; 'It is finished!'
+And one ran and filled a sponge full of vinegar, and put it on a reed, and gave Him to drink, saying, Let Him alone; let us see whether Elijah will come to take Him down. And Jesus cried with a loud voice, and gave up the ghost. His last words were, "It is finished."
 
-Saints, the dying words record."
+> It is finished! Oh what pleasure  
+> Do these charming words afford!  
+> Heavenly blessings without measure  
+> Flow to us from Christ the Lord;  
+> It is finished!  
+> Saints, the dying words record.  
 
-And the veil of the Temple was rent in two from the top to the bottom. And when the Centurion, who stood over against Him. The officer who had charge of the arrangements for the execution, "when the Centurion, who stood over against Him," Saw that He so cried out, and gave up the ghost, he said, Truly this Man was the Son of God. Probably saying a great deal more than he understood! There was something so extraordinary about this central Sufferer that the Centurion could not understand who He could be unless He was truly, "the Son of God."
+And the veil of the Temple was rent in two from the top to the bottom. And when the Centurion, who stood over against Him. The officer who had charge of the arrangements for the execution, "when the Centurion, who stood over against Him," saw that He so cried out, and gave up the ghost, he said, Truly this Man was the Son of God. Probably saying a great deal more than he understood! There was something so extraordinary about this central Sufferer that the Centurion could not understand who He could be unless He was truly, "the Son of God."
 
-There were also women looking on afar off: among whom was Mary Magdalene, and Mary the mother of James the less and of Joses and Salome; (Who also, when He was in Galilee, followed Him, and ministered unto Him), and many other women which came up with Him unto Jerusalem. Where was Peter? We know that John was near the Cross, but James and the rest of the Apostles were apparently hiding away. But the holy women were there!
+There were also women looking on afar off: among whom was Mary Magdalene, and Mary the mother of James the less and of Joses and Salome; (who also, when He was in Galilee, followed Him, and ministered unto Him), and many other women which came up with Him unto Jerusalem. Where was Peter? We know that John was near the Cross, but James and the rest of the Apostles were apparently hiding away. But the holy women were there!
 
 And now when the even was come, because it was the preparation, that is the day before the Sabbath, Joseph of Arimathea, an honorable counselor, which also waited for the Kingdom of God, came, and went in boldly unto Pilate, and craved the body of Jesus. I have no doubt that Pilate was very surprised that a member of the Sanhedrim should come and ask for the body of Jesus, when, a little while before, he had put Him to death, really, by the mandate of that body of men!
 
@@ -129,4 +137,4 @@ Which I preached unto you, which also you have received, and wherein you stand, 
 
 And that He was buried. That is an essential part of the Gospel.
 
-And that He rose again the third day according to the Scriptures. This is the bright light of the Gospel, the Resurrection of our Lord from the dead, And that He was seen of Cephas, then of the twelve: after that, He was seen of above five hundred brethren at once; of whom the greater part remain unto this present, but some are fallen asleep. After that, He was seen of James; then of all the Apostles. And last of all He was seen of me, also, as of one born out of due time. For I am the least of the Apostles, that am not meet to be called an Apostle, because I persecuted the Church of God. Yet He was one among the many testifiers to the fact that Jesus really died, was buried and rose from the dead, of which we will speak more particularly, by-and-by.
+And that He rose again the third day according to the Scriptures. This is the bright light of the Gospel, the Resurrection of our Lord from the dead, and that He was seen of Cephas, then of the twelve: after that, He was seen of above five hundred brethren at once; of whom the greater part remain unto this present, but some are fallen asleep. After that, He was seen of James; then of all the Apostles. And last of all He was seen of me, also, as of one born out of due time. For I am the least of the Apostles, that am not meet to be called an Apostle, because I persecuted the Church of God. Yet He was one among the many testifiers to the fact that Jesus really died, was buried and rose from the dead, of which we will speak more particularly, by-and-by.

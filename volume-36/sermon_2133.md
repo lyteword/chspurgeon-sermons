@@ -35,7 +35,7 @@ The mind of Jesus was left to dwell upon one dark subject and no cheering theme 
 
 His Father, at that time, gave Him no open acknowledgment. On certain other occasions a voice had been heard, saying, "This is My Beloved Son, in whom I am well pleased." But now, when such a testimony seemed most of all required, the oracle was not there! He was hung up as an accursed Thing upon the Cross, for He was "made a curse for us, as it is written, Cursed is everyone that hangs on a tree."
 
-And the Lord His God did not own Him before men. If it had pleased the Father He might have sent Him 12 legions of angels, but not an angel came after Christ had left Gethsemane. His despisers might spit in His face but no swift seraph came to avenge the indignity. They might bind Him and scourge Him, but none of all the heavenly host would interpose to screen His shoulders from the lash. They might fasten him to the tree with nails and lift Him up and scoff at Him, but no cohort of ministering spirits hastened to drive back the rabble and release the Prince of Life. No, He appeared to be forsaken, "smitten of God and afflicted," delivered into the hands of cruel men whose wicked hands worked Him misery without stint. Well might He ask, "My God, My God, why have You forsaken Me?"
+And the Lord His God did not own Him before men. If it had pleased the Father He might have sent Him twelve legions of angels, but not an angel came after Christ had left Gethsemane. His despisers might spit in His face but no swift seraph came to avenge the indignity. They might bind Him and scourge Him, but none of all the heavenly host would interpose to screen His shoulders from the lash. They might fasten him to the tree with nails and lift Him up and scoff at Him, but no cohort of ministering spirits hastened to drive back the rabble and release the Prince of Life. No, He appeared to be forsaken, "smitten of God and afflicted," delivered into the hands of cruel men whose wicked hands worked Him misery without stint. Well might He ask, "My God, My God, why have You forsaken Me?"
 
 But this was not all. His Father now dried up that sacred stream of peaceful communion and loving fellowship which had flowed, up to now, throughout His whole earthly life. He said, Himself, as you remember, "You shall be scattered, every man to His own, and shall leave Me alone: and yet I am not alone, because the Father is with Me." Here was His constant comfort, but all comfort from this Source was to be withdrawn. The Divine Spirit did not minister to His human spirit. No communications with His Father's love poured into His heart. It was not possible that the Judge should smile upon One who represented the prisoner at the bar.
 
@@ -85,7 +85,16 @@ But we must look upon God here as the Judge of all the earth and we must look up
 
 Hoping to be guided by the Holy Spirit, I am coming to the answer concerning which I can only use the few minutes which remain to me. "My God, My God, why have You forsaken Me?" What is the outcome of this suffering? What was the reason for it? Our Savior could answer His own question. If for a moment His Manhood was perplexed, yet His mind soon came to clear apprehension for He said, "It is finished." And as I have already said, He then referred to the work which in His lonely agony He had been performing.
 
-Why, then, did God forsake His Son? I cannot conceive any other answer than this; He stood in our place. There was no reason in Christ why the Father should forsake Him; He was perfect and His life was without spot. God never acts without reason and since there were no reasons in the Character and Person of the Lord Jesus why His Father should forsake Him, we must look elsewhere. I do not know how others answer the question. I can only answer it in this one way: "All the griefs He felt were ours, Ours were the woes He bore. Pang not His own, His spotless soul With bitter anguish bore. We held Him as condemned of Heaven An outcast from His God While for our sins He groaned, He bled, Beneath His Father's rod."
+Why, then, did God forsake His Son? I cannot conceive any other answer than this; He stood in our place. There was no reason in Christ why the Father should forsake Him; He was perfect and His life was without spot. God never acts without reason and since there were no reasons in the Character and Person of the Lord Jesus why His Father should forsake Him, we must look elsewhere. I do not know how others answer the question. I can only answer it in this one way:
+
+> All the griefs He felt were ours,  
+> Ours were the woes He bore.  
+> Pang not His own, His spotless soul  
+> With bitter anguish bore.  
+> We held Him as condemned of Heaven  
+> An outcast from His God  
+> While for our sins He groaned, He bled,  
+> Beneath His Father's rod.  
 
 He bore the sinner's sin and He had to be treated, therefore, as though He were a sinner, though sinner He could never be! With His own full consent He suffered as though He had committed the transgressions which were laid on Him. Our sin and His taking it upon Himself is the answer to the question, "Why have You forsaken Me?"
 
@@ -115,6 +124,11 @@ The last of the three points is this, let us abhor the sin which brought such ag
 
 Surely I, too, must be an accomplice in the crime! Sin murdered Christ; will you be a friend to it? Sin pierced the heart of the Incarnate God; can you love it? Oh that there was an abyss as deep as Christ's misery, that I might at once hurl this dagger of sin into its depths; where it might never be brought to light again! Begone, O Sin! You are banished from the heart where Jesus reigns! Begone, for you have crucified my Lord and made Him cry, "Why have You forsaken Me?"!
 
-O my Hearers, if you did but know yourselves and know the love of Christ, you would each one vow that you would harbor sin no longer! You would be indignant at sin and cry: "The dearest idol I have known, Whatever that idol is, Lord, I will tear it from its throne, And worship only You."
+O my Hearers, if you did but know yourselves and know the love of Christ, you would each one vow that you would harbor sin no longer! You would be indignant at sin and cry:
+
+> The dearest idol I have known,  
+> Whatever that idol is,  
+> Lord, I will tear it from its throne,  
+> And worship only You.  
 
 May that be the issue of my morning's discourse and then I shall be well content. The Lord bless you! May the Christ who suffered for you bless you, and out of His darkness may your light arise! Amen.

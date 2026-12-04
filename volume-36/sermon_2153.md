@@ -9,11 +9,19 @@ But now, here comes the point with which this type concerns itself. They are God
 
 That sacred Person is provided by God in Christ Jesus our Lord and thus the way to present acceptable sacrifice has been made clear for all the blood-washed people of God! Aaron in his glorious attire was the type of the living Christ who presented unto God the sacrifices of His people. Their faults in worship and fellowship he is made to bear and so their gifts and prayers are accepted before a holy God. Remember of what we are now speaking; not about the way of bringing the guilty sinner, at first, near to God, for that is by the blood alone, but the way of rendering the pardoned one continually acceptable to God in his daily service of thanksgiving, prayer, praise, labor and consecrated substance which he gladly brings to the Most High.
 
-Aaron, for this purpose, was set apart beyond all other priests. They wore their plain white raiment of hallowed service, but he wore garments "for glory and for beauty." As I said in the reading of the chapter, how glorious, how beautiful is the Lord Jesus in the eyes of God! Let me now add how beautiful is He in our eyes! The unveiled sight of Him will be our Heaven! Our present view of Him is our salvation, comfort, strength and sanctification. Oh, the glory of Christ! Often have I cried to God in prayer, "I beseech You, look not on me, my God, but look upon the face of Your Anointed! Did You ever see the like of Him? Is He not altogether lovely to You? Even the poor, half-opened eyes of Your servants have seen enough beauty in the Lord Jesus to ravish their hearts and hold every affection in glad captivity. Look You, O God, upon Him, for in Him you are always well-pleased: 'Him and then the sinner see: Look through Jesus' wounds on me.'"
+Aaron, for this purpose, was set apart beyond all other priests. They wore their plain white raiment of hallowed service, but he wore garments "for glory and for beauty." As I said in the reading of the chapter, how glorious, how beautiful is the Lord Jesus in the eyes of God! Let me now add how beautiful is He in our eyes! The unveiled sight of Him will be our Heaven! Our present view of Him is our salvation, comfort, strength and sanctification. Oh, the glory of Christ! Often have I cried to God in prayer, "I beseech You, look not on me, my God, but look upon the face of Your Anointed! Did You ever see the like of Him? Is He not altogether lovely to You? Even the poor, half-opened eyes of Your servants have seen enough beauty in the Lord Jesus to ravish their hearts and hold every affection in glad captivity. Look You, O God, upon Him, for in Him you are always well-pleased:"
+
+> Him and then the sinner see:  
+> Look through Jesus' wounds on me.  
 
 Why was the high priest so adorned for glory and beauty? We need such a high priest, but stop! Paul does not so put it. He says, "Such an High Priest became us" (Heb. 7:26). It was becoming for us to have this glorious High Priest thus splendidly arrayed! When I thought over that saying of the Apostle, it seemed to me that if the High Priest had been covered with ashes; if He had been dressed in rags; He might have seemed such a High Priest as would befit us! But God thinks not so; He has said, "Take away the filthy garments from Him. Let them set a fair miter upon His head." He has covered us with a robe of righteousness and we are comely with His comeliness which He has put upon us. And we are such in God's sight that it is becoming that we should not be represented by a High Priest in sordid garments, but by One who is dressed in "gold, and blue, and purple, and scarlet, and fine linen."
 
-What great things God thinks of His elect! What a high price He puts upon His redeemed! His delight is in His saints. He takes more solace in them that fear Him than in all creation besides. "Unto you that believe Christ is precious", but you that believe are also precious to Him! Does He not say, "Since you were precious in My sight, you have been honorable?" Therefore none but an honorable and glorious Person shall represent the chosen. Let us humbly rejoice in the glory and beauty of Him who takes our place before the Infinite Jehovah: "Jesus, in You our eyes behold A thousand glories more Than the rich gems, and polished gold, The sons of Aaron wore."
+What great things God thinks of His elect! What a high price He puts upon His redeemed! His delight is in His saints. He takes more solace in them that fear Him than in all creation besides. "Unto you that believe Christ is precious", but you that believe are also precious to Him! Does He not say, "Since you were precious in My sight, you have been honorable?" Therefore none but an honorable and glorious Person shall represent the chosen. Let us humbly rejoice in the glory and beauty of Him who takes our place before the Infinite Jehovah:
+
+> Jesus, in You our eyes behold  
+> A thousand glories more  
+> Than the rich gems, and polished gold,  
+> The sons of Aaron wore.  
 
 I thank God that though the meanest and vilest of all His creatures because of my sin, yet He who represents me to God is neither mean in Person nor vile in apparel but He is altogether perfect in Himself and altogether beauteous in His array. Take comfort from this thought to begin with. You will need such consolation for I am going to remind you of very uncomfortable Truths. Let us consider first a sad subject: "The iniquity of the holy things which the children of Israel shall hallow in all their holy gifts." And then, secondly, we shall dwell upon a glad subject: "holiness to the Lord shall be upon Aaron's forehead, that Aaron may bear the iniquity of the holy things. It shall always be upon his forehead, that they may be accepted before the Lord."
 
@@ -25,7 +33,10 @@ Such deeds are holy as to the Divine design, for the sacrifices which the Israel
 
 Our God is so gracious as to call His people's love, His people's faith, His people's labor, His people's patience "holy things" because He sees how truly their hearts desire that they should be! He knows what is holy and what is not holy, and though there is a defilement about our holy things, yet holy things they are if sincerely presented, for the Lord God calls them so! Blessed be His name! But although "holy things," there was iniquity upon all of them and I shall not confine myself to the case of the Israelites, but shall speak of our own case.
 
-Did we ever do anything yet that had not some spot of iniquity upon it? Is not our repentance, after all, but poor stuff compared with what it ought to be? Is not unbelief mixed with our faith? Has not our love a measure of lukewarmness in it? Did you ever sing unto the Lord with pure, reverent praise, and without there being some forgetfulness of the God to whom you sang? I have never prayed a prayer, yet, with which I have felt content. From my first prayer till now I have need of Grace to cover my shortcomings at the Mercy Seat. No act of consecration, no act of self-sacrifice, no rapture of fellowship, no height of spirituality has been without its imperfection! If even the Apostles on the Mount of Transfiguration feared as they entered into the cloud and wandered in their speech, not knowing what they said, it is no strange thing that we are like they! If we ourselves see much to regret, what must the eye of God behold? Sadly do I say, in the language of the hymn: "If I sing, or hear, or pray, Sin is mixed with all I do."
+Did we ever do anything yet that had not some spot of iniquity upon it? Is not our repentance, after all, but poor stuff compared with what it ought to be? Is not unbelief mixed with our faith? Has not our love a measure of lukewarmness in it? Did you ever sing unto the Lord with pure, reverent praise, and without there being some forgetfulness of the God to whom you sang? I have never prayed a prayer, yet, with which I have felt content. From my first prayer till now I have need of Grace to cover my shortcomings at the Mercy Seat. No act of consecration, no act of self-sacrifice, no rapture of fellowship, no height of spirituality has been without its imperfection! If even the Apostles on the Mount of Transfiguration feared as they entered into the cloud and wandered in their speech, not knowing what they said, it is no strange thing that we are like they! If we ourselves see much to regret, what must the eye of God behold? Sadly do I say, in the language of the hymn:
+
+> If I sing, or hear, or pray,  
+> Sin is mixed with all I do.  
 
 Furthermore, some of these sins are apparent; indeed, many of them are painfully before our own eyes. Brothers and Sisters, I need not enlarge upon our omissions; how we omit to pray. How we forget to study the Word with intelligent care. How we are remiss in keeping up daily fellowship with God. How slow we are in serving. How impatient in suffering. How backward in alms-giving. How apt to compromise with the world! If the Lord should mark iniquity, who among us could stand? When you think of what you have not done, who among you can talk about perfection? It is not so much sins of commission that trouble some of us; for by God's Grace we are, for the most part, kept from such transgressions, but sins of omission bear terrible witness against us. Who can number them? Who can escape their accusing voice? You have done well; you ought to have done much better. You have done much; you might have done far more. You have given freely, but have you ever given all that you have like the poor woman with her two mites, which were all her living? O Brothers and Sisters, if we have any idea of what the height of the standard of holiness is, we shall be far more inclined to lament our failures before God than to vaunt our holiness before men!
 
@@ -33,7 +44,10 @@ But I will dwell upon the iniquity of those holy things which we do attend to. T
 
 I dropped a tear when I got away from him, to think that he should have an opinion of me which I could not pretend to deserve. Alas, Beloved, we know what it is to kneel down and feel as if we could not pray though we had then most need to wrestle at the Throne of God! We know what it is to read our Bible, but we might as well have read a newspaper for all the desire of our heart to the Truth of God. Have you ever felt almost unwilling to worship God? I am sure some of you do when you so readily stay away from public worship because of a little rain, or a slight headache, or some other excuse of the kind. Your willing absence is an outward and visible sign of the lack of inward and spiritual Grace.
 
-When we do come to the house of God, do we always find our heart in the Lord's ways? At the hour of prayer are we eager and earnest? Do not our spirits need whipping to devotion? Toward the business of the world we can fly like eagles, but in coming to God we creep like snails: "Our souls, how heavily they go To reach eternal joys!"
+When we do come to the house of God, do we always find our heart in the Lord's ways? At the hour of prayer are we eager and earnest? Do not our spirits need whipping to devotion? Toward the business of the world we can fly like eagles, but in coming to God we creep like snails:
+
+> Our souls, how heavily they go  
+> To reach eternal joys!  
 
 This is one of the common sins of our holy things; lack of life, lack of energy, lack of joy in the Lord. When you get over this, have you not full often to confess a lack of reverence? We pray, my Brethren, and we address God as "Holy! Holy! Holy!" but do we veil our faces with awe in His sacred Presence? If we had a true sense of His holiness and Glory, would not our sense of imperfection humble us in the dust? Alas, we draw near to God with our lips, but in our spirit we are flippant, impertinent and comparatively careless!
 
@@ -55,7 +69,10 @@ But enough of this! These are only a few of the iniquities of our holy things wh
 
 What? Why this is a rough bar of iron which has never been smoothed or polished! This is wretched workmanship! It does not seem fit for delicate work. Such is man's manufacture; the best of it. When God puts your prayers and my sermons under His microscopic eye, they are not at all what we thought they were, but quite the reverse! This ought to humble us as we come before the Presence of the All-Seeing One. These imperfections in our holy things are so grievous that they should prevent any one of our works, or offerings, or prayers being accepted before the thrice-holy God.
 
-He is so pure that He cannot endure that which is defiled! He is so perfect that He cannot enter into fellowship with that which has a blemish! We must bring that which is perfect for it to be accepted in itself, and we have nothing of our own that is perfect. And therefore, were it not for the great High Priest, of whom I am about to speak, we should be cut off from every kind of acceptance or communion with God. We have nothing which God can accept: "Our best is all defiled with sin: Our all is worth nothing."
+He is so pure that He cannot endure that which is defiled! He is so perfect that He cannot enter into fellowship with that which has a blemish! We must bring that which is perfect for it to be accepted in itself, and we have nothing of our own that is perfect. And therefore, were it not for the great High Priest, of whom I am about to speak, we should be cut off from every kind of acceptance or communion with God. We have nothing which God can accept:
+
+> Our best is all defiled with sin:  
+> Our all is worth nothing.  
 
 Secondly, we have now to consider a glad subject; Lord help me to speak of it aright! The glad subject is that a high priest was provided through whom the iniquity of Israel's holy things could be purged and the holy things themselves could be pleasant unto God. What was done in type has also been done in reality. Consider, then, that God provided the high priest. It was ordained that he should be a man perfect in his person. Any defect that could be seen of eye, or hand, or foot disqualified him from being high priest, and secret faults which could not be observed by his fellow men equally disqualified him.
 
@@ -89,6 +106,38 @@ Whenever you get to think that you can stand before God and present your own off
 
 But, dear Friends, we may here find another lesson; learn how you must be dressed as a royal priesthood unto the Lord. I thought I would copy out what George Herbert says about the dress of the Lord's Aarons. You will not understand it all as I read it, but if you have George Herbert's Poems, read the piece entitled, "Aaron," and chew at it till you have masticated its meaning. He speaks of the clergy, but we will understand him as speaking of all Believers who are as assuredly priests and clergy as any ordained ministers can be. We are made kings and priests unto our God. We want to know how we ought to be dressed. One cries, "Wear a surplice!" Another says, "No, keep to the black gown." We are not thinking of such trivialities as garments, black or white. We belong to a spiritual kingdom and our robes are spiritual. "Then," says one, "it is clear that we must be holy." Granted. But it is not our beauty and our glorious dress before the Lord. If you put on your own holiness, to be dressed in it, you will only display your iniquity. "All our righteousnesses are as filthy rags."
 
-The Lord Jesus Himself is our dress; we put on Christ! Let Herbert speak: "Holiness on the head, Light and perfections on the breast, Harmonious bells below, raising the dead, To lead them unto life and rest. Thus are true Aarons dressed. Profaneness in my head, Defects and darkness in my breast, a noise of passions ringing me for dead Unto a place where is no rest. Poor priest, thus am I dressed. Only another head I have, another heart and breast, Another music, making live, not dead, Without whom I could have no rest: In Him I am well dressed. Christ is my only head, My alone only heart and breast My only music, striking me even dead; That to the old man I may rest And be in Him new dressed. So holy in my head Perfect and light in my dear breast, My doctrine tuned by Christ (who is not dead, But lives in me while I do rest) Come, people: Aaron's dressed." When you have Christ's head and breast, and doctrine then you are ready for service and may say, "Come, people: Aaron's dressed." This is how I desire to preach to you, putting off self and putting on Christ as all. Away with him! Jesus! Let that dear name be glorified forever! When you go to Sunday school do not go as pious Mary or thoughtful Thomas; you will make a mess of it if you do. But go as the messenger of the Lord, preaching peace by Jesus Christ; He is Lord of all! Be clothed with the Lord Jesus! Hide yourself away in His glory and beauty, and then you will be a true Aaron; dressed for your holy work.
+The Lord Jesus Himself is our dress; we put on Christ! Let Herbert speak:
+
+> Holiness on the head,  
+> Light and perfections on the breast,  
+> Harmonious bells below, raising the dead,  
+> To lead them unto life and rest.  
+> Thus are true Aarons dressed.  
+>   
+> Profaneness in my head,  
+> Defects and darkness in my breast,  
+> a noise of passions ringing me for dead  
+> Unto a place where is no rest.  
+> Poor priest, thus am I dressed.  
+>   
+> Only another head I have,  
+> another heart and breast,  
+> Another music, making live, not dead,  
+> Without whom I could have no rest:  
+> In Him I am well dressed.  
+>   
+> Christ is my only head,  
+> My alone only heart and breast  
+> My only music, striking me even dead;  
+> That to the old man I may rest  
+> And be in Him new dressed.  
+>   
+> So holy in my head  
+> Perfect and light in my dear breast,  
+> My doctrine tuned by Christ (who is not dead,  
+> But lives in me while I do rest)  
+> Come, people: Aaron's dressed.  
+
+When you have Christ's head and breast, and doctrine then you are ready for service and may say, "Come, people: Aaron's dressed." This is how I desire to preach to you, putting off self and putting on Christ as all. Away with him! Jesus! Let that dear name be glorified forever! When you go to Sunday school do not go as pious Mary or thoughtful Thomas; you will make a mess of it if you do. But go as the messenger of the Lord, preaching peace by Jesus Christ; He is Lord of all! Be clothed with the Lord Jesus! Hide yourself away in His glory and beauty, and then you will be a true Aaron; dressed for your holy work.
 
 Lastly, let sinners gain a store of comfort here. If God's own people have iniquity in their holy things and yet they have Christ to bear it for them, how patient must He be who is our High Priest! You, poor Sinner, you need a Savior very much. Lo! He is here, ready to be a go-between for you and put His righteousness in front of your iniquity and Himself in the place of your poor guilty and condemned person! Come, now, and hide away in Christ! Come, now, and trust my Lord with all His beauteous garments. He wears them, still, and wears them for poor ragged sinners. Come and look up to Jesus and He will stand for you and you shall become the righteousness of God in Him because He is made a curse for you! God bless you, Beloved, for Jesus' sake! Amen.
