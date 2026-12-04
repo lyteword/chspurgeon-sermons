@@ -11,7 +11,14 @@ This case of Manasseh is put in Scripture that it may breed its like, not in its
 
 I can well remember the time when I carefully treasured up every instance of God's mercy to sinners, as a man might store up pearls, for it seemed to me, then, that if I could find a soul like myself; equally sinful and equally convicted of sin, who, nevertheless, found mercy; then I, also, might find mercy, for I believed that God acted upon a certain style and scale and that He would do for me what He had done for others. "Then will I teach transgressors Your ways," said David, as much as if he had said, "If You save me, then I shall know that it is Your way to save great sinners, and I will go and tell other sinners what Your ways are, and my case shall be a proof of how You will act towards them."
 
-I pray that while the door of Divine Mercy is open, some of you may come in. When the door of Noah's Ark was open, you know that it was wide enough to let in the elephant and, consequently, there was plenty of room for the mouse, and where the camel could enter, you may be sure that the sheep could go. If you should not feel that you have sinned after the terrible fashion of Manasseh, yet, if there is room in God's love for such as he, there is room enough for you! And the silver trumpet is ringing out the joyous invitation that we have often sung: "Come, and welcome, to the Savior, He in mercy bids you come! Come be happy in His favor, Longer from Him do not roam. Come, and welcome, Come to Jesus, sinner, come!"
+I pray that while the door of Divine Mercy is open, some of you may come in. When the door of Noah's Ark was open, you know that it was wide enough to let in the elephant and, consequently, there was plenty of room for the mouse, and where the camel could enter, you may be sure that the sheep could go. If you should not feel that you have sinned after the terrible fashion of Manasseh, yet, if there is room in God's love for such as he, there is room enough for you! And the silver trumpet is ringing out the joyous invitation that we have often sung:
+
+> Come, and welcome, to the Savior,  
+> He in mercy bids you come!  
+> Come be happy in His favor,  
+> Longer from Him do not roam.  
+> Come, and welcome,  
+> Come to Jesus, sinner, come!  
 
 The good Brother who prayed, just now, pleaded that God would give us an unusual blessing and your hearts, as well as mine, said, "Amen!" May it come to some of you who did not pray for it! May the Lord be found of them that sought Him not, according to His ancient promise! May He now say, "Behold Me, behold Me," to those who were not His people! And may some be found of Him who never could have been found of Him if His Grace were not most sovereign, most rich, and most free!
 
@@ -43,7 +50,14 @@ And then, to crown all, Manasseh persecuted the people of God. "Manasseh shed ve
 
 He that ridicules and persecutes the people of God, does, as it were, put his finger into God's eye, and it will not be long before Jehovah, Himself, will deal with him. The God of patience may bear long with him, but, in the end, the persecutor shall not go unpunished!
 
-Now, heaping up all that I have said, mountain on mountain, foul sin upon foul sin, I may say of Manasseh that he is a compound of every sort of wickedness! I scarcely know what more of evil he could have done, yet he was pardoned, and if you look straight up there, amidst the glorious band that sing before the Throne of God of Free Grace and dying love, you will see Manasseh in the front rank! And you will hear his voice among the sweetest and the loudest of them all, shouting, as we sang just now: "Oh may this strange, this matchless Grace, This God-like miracle of love, Fill the wide earth with grateful praise, And all the angelic choirs abo ve! Who is a pardoning Godlike Thee? Or who has Grace so rich and free?"
+Now, heaping up all that I have said, mountain on mountain, foul sin upon foul sin, I may say of Manasseh that he is a compound of every sort of wickedness! I scarcely know what more of evil he could have done, yet he was pardoned, and if you look straight up there, amidst the glorious band that sing before the Throne of God of Free Grace and dying love, you will see Manasseh in the front rank! And you will hear his voice among the sweetest and the loudest of them all, shouting, as we sang just now:
+
+> Oh may this strange, this matchless Grace,  
+> This God-like miracle of love,  
+> Fill the wide earth with grateful praise,  
+> And all the angelic choirs above!  
+> Who is a pardoning God like Thee?  
+> Or who has Grace so rich and free?  
 
 When he was pardoned, this is how it came about. Being in great trouble, he turned to Jehovah, his God. Yes, it is by the way of trouble that many are rescued from sin. They are brought to have just a little taste of the fruit of sin and that tree bears very bitter fruit. And when they have a taste of it, then they turn to God. I could not help saying, the other day, of a young man, "Well, if he should have to suffer for his sin, it may be the saving of him." Sometimes the sorrow that follows upon transgression is the only way by which the transgressor can be delivered from it. So Manasseh was brought among the thorns and then he turned to Jehovah.
 
@@ -55,9 +69,7 @@ I am not trying to preach to you with any fine words. I do not need to do that, 
 
 There was more that I had meant to say about Manasseh's case, but I think I have said enough about his sin and his salvation, so now let us turn to the other side of our subject.
 
-I shall spend only a very few minutes upon my second head. Let us consider why there should be
-
-Others like Manasseh. I will give you a very few considerations. Will you please put them away in your hearts, you for whom they are intended, you who are great sinners and have not yet found the Savior? I should say, judging from many probabilities, that God will save other great sinners as He saved Manasseh.
+I shall spend only a very few minutes upon my second head. Let us consider why there should be others like Manasseh. I will give you a very few considerations. Will you please put them away in your hearts, you for whom they are intended, you who are great sinners and have not yet found the Savior? I should say, judging from many probabilities, that God will save other great sinners as He saved Manasseh.
 
 I should say so, first, because He speaks to such great sinners and commands them to repent. I will only give you the one command mentioned in that part of the first chapter of Isaiah which we have read and the other that is recorded in the fifty-fifth Chapter of the same Book. The Lord is speaking to men whose hands were full of blood, that is an awful condition for anyone to be in, yet He says, "Wash you, make you clean." "Come now, and let us reason together: though your sins are as scarlet, they shall be as white as snow; though they are red like crimson, they shall be as wool." Well now, if the Lord bids men repent and turn to Him, He must mean that He will save them! It would be a cruel tantalizing of the human heart to say, "Repent," and yet not to save those who do so! God's calls to repentance are promises of forgiveness. Where He says, in the fifty-fifth of Isaiah, "Let the wicked forsake his ways and the unrighteous man his thoughts: and let him return unto the Lord," you do not wonder that it is added, "and He will have mercy upon him; and to our God, for He will abundantly pardon." The very duty of repentance gives a hope of pardon. Is it not so? Do you not catch this idea? Do you not know that God has commanded even you to repent, great sinner as you are? If so, there is implied in the command a promise to receive you!
 
@@ -80,8 +92,6 @@ As for despair, it is damnable. While the story of Manasseh stands on record, no
 As I shall meet you again in that Great Day when Heaven and earth shall rock and reel beneath the footsteps of the coming Judge, I beseech you, let us meet on good terms on that day! Let me not be there to be a swift witness against anyone for his condemnation, but rather let me say, "We spoke together on that midsummer evening in 1888 and we remember it, for that night we gave our hearts to Christ, and now we meet in Heaven!"
 
 Now, dear Brothers and Sisters in Christ, I have not been talking to you, you see, but you are not like the prodigal's elder brother; you will not fit here and growl because there is nothing for you. I know what many of you have been doing; you have been praying, "Lord, bring Brother Prodigal home!" Perhaps, after all, some of you have been grumbling because you have not had even a kid to feed upon, tonight, that you might make merry with your friends. But if a sinner has come to Jesus, if Brother Prodigal comes home, why, then the calf will get killed and you will have your share of it, and we shall have music and dancing, tonight, over sinners saved! The great Father's joy shall flow over into our hearts and we will rejoice with Him! May He send a blessing! I beseech you, pray for it, for Jesus' sake!
-
-Hymns from "our own hymn book"; 201, 202, 568.
 
 ## Exposition by C. H. Spurgeon: 2 Chronicles 33:1-20; Isaiah 1:2-19
 
