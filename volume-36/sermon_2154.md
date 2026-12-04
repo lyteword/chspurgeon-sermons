@@ -83,7 +83,10 @@ What, then, can we do, if we do not draw near to Him? Our labor must have a cons
 
 Did not Paul begin it? No, no! For if he had begun it he would have to carry it on and that could not be. Did not they begin it themselves? Certainly not! Does the sinner take the first step? How can he? He is dead in sin! If he does take the first step apart from the Spirit of God, he can take all the rest without God. It is with the sinner as with the Romish Saint Denis. You have heard the old fable that when he had his head cut off he picked it up and walked a thousand miles with it in his hand! A scoffer said that the thousand miles' walk was not at all remarkable; it was only the first step that had any difficulty in it.
 
-Just so, when a soul goes to Heaven, if it takes the first step in its own strength, it can walk all the way, and then it will have all the glory. Brothers and Sisters, we may truly sing: "No sinner can be Beforehand with You."
+Just so, when a soul goes to Heaven, if it takes the first step in its own strength, it can walk all the way, and then it will have all the glory. Brothers and Sisters, we may truly sing:
+
+> No sinner can be  
+> Beforehand with You.  
 
 God commences the good work, however faint and feeble the beginning may appear. The tiny brook at the riverhead of repentance is of God as much as the broad river of heavenly character. This is a solemn Truth of God. How deeply it should humble us! We cannot even begin; we cannot dig the foundation; how can we bring forth the top stone? All is of Grace from first to last. While the Apostle is so practical, as I have shown him to be, yet see how sound in doctrine he is! He never quits the grand doctrine of free, Sovereign, effectual Grace: "He which has begun a good work in you will perform it until the day of Jesus Christ."
 
