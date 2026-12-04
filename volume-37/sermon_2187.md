@@ -9,7 +9,16 @@ There is one name that will last when all others shall have died out, and that n
 
 Our Lord's resurrection from the dead brings blessings to mankind. He has won for us redemption from the grave and eternal life. He waited on earth, a while, until He ascended, blessing men as He went up. His last attitude below the skies was that of pronouncing a blessing upon His disciples. He is gone into Glory, but He has not ceased to bless our race. The Holy Spirit came among us soon after the Ascension, because Jesus had received gifts for men; yes, also for the rebellious. The wonderful blessings which are comprised in the work, Person and offices of the Holy Spirit; all these come to us through Jesus Christ, the ever-blessed and ever-blessing One! He still loves to bless. Standing at the helm of all affairs, He guides the tiller of Providence with a view to the blessing of His chosen. He still spends His time in making intercession for transgressors, that the blessing of God may rest upon them, while His Spirit, who is His Vicegerent here below, is always occupied with blessing the sons of men.
 
-Our Lord Jesus will soon come a second time and in that glorious hour, though His left hand must deal out justice, His right hand will lavish blessing! His chief end and bent in His coming will be that He may largely bless those loving hearts that watch for His appearing. Christ is all blessing. When you have written down His name, you have pointed to the Fountain from which all blessings flow; you have named that Sun of Righteousness to whose beams we owe every good and perfect gift! From the beginning, throughout all eternity, the Lord Jesus blesses men: Over every foe victorious, He on His Throne shall rest! From age to age more glorious All blessing and all blessed. The tide of time shall never His covenant remove, His name shall stand forever, That name to us is; Love.
+Our Lord Jesus will soon come a second time and in that glorious hour, though His left hand must deal out justice, His right hand will lavish blessing! His chief end and bent in His coming will be that He may largely bless those loving hearts that watch for His appearing. Christ is all blessing. When you have written down His name, you have pointed to the Fountain from which all blessings flow; you have named that Sun of Righteousness to whose beams we owe every good and perfect gift! From the beginning, throughout all eternity, the Lord Jesus blesses men:
+
+> Over every foe victorious,  
+> He on His Throne shall rest!  
+> From age to age more glorious  
+> All blessing and all blessed.  
+> The tide of time shall never  
+> His covenant remove,  
+> His name shall stand forever,  
+> That name to us is Love.  
 
 I purpose, at this time, if the Lord shall help me, to speak very simply about the fullness of blessing which comes from our Master and Lord. First saying, dear Friends, that we ourselves are living proofs of the statement that men shall be blessed in Him. Then, desiring to say, in the second place, that we have seen it to be true, also, in others. And, thirdly, expressing our conviction that it shall be true, on the largest scale, with the nations: "All nations shall be blessed in Him," and, therefore, they shall call Him blessed.
 
