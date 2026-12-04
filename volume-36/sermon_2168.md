@@ -35,11 +35,23 @@ We have been full of faults, but He has removed them, all for He is gracious. We
 
 The Lord is gracious, for He hears prayer. Our course is set with memorials of the Lord's answering our pleas. That bedside of ours is a witness that the Lord is good. That old armchair, where you are likely to kneel, could tell strange stories of what you have sought and found. Everything has gone cross with you in business, but you have bowed the knee and found Divine Grace to help in time of need. You cried unto the Lord when the child was sick and you were comforted! You sought the Lord when the dear one was dead in the house and you found the living God to be your consolation as you went to the open grave. When your wounds were bleeding through bereavement they were stanched in answer to prayer. When your soul's windows were darkened, Grace was the sun which came shining into your gloom.
 
-You have knelt before the Lord at times when you have been weighed down with a heaviness which you could not explain, and none could remove, but you have not knelt in vain. Dark night seemed settling down upon your spirit and neither moon nor star appeared, but even then: "Prayer made the darkened cloud withdraw, Prayer climbed the ladder Jacob saw." You came forth from the closet rejoicing, for the Lord was gracious to you! He put off your sackcloth and girded you with gladness. Now you can sing: "In all my trials here below I'll humbly kiss His rod, For this, through Grace, I surely know, He's still my gracious God."
+You have knelt before the Lord at times when you have been weighed down with a heaviness which you could not explain, and none could remove, but you have not knelt in vain. Dark night seemed settling down upon your spirit and neither moon nor star appeared, but even then:
+
+> Prayer made the darkened cloud withdraw,  
+> Prayer climbed the ladder Jacob saw.  
+
+You came forth from the closet rejoicing, for the Lord was gracious to you! He put off your sackcloth and girded you with gladness. Now you can sing:
+
+> In all my trials here below I'll humbly kiss His rod,  
+> For this, through Grace, I surely know,  
+> He's still my gracious God.  
 
 I hardly need remind you of these things because they must be ever present with your soul. The Lord has been gracious, very gracious to you.
 
-Beloved, some of you have been favored with choice times, "as the days of Heaven upon the earth." You have climbed the mount and been alone with God, and there you have seen your Lord and heard His voice in your soul. Oh, the rapture of intimate fellowship with God! Those to whom the Lord is gracious often enjoy an experience which they would not dare to tell lest they should seem too familiar. If we were forced to tell our joys, we should have to use expressions like those of Rutherford, or say, rather, those of Solomon's Song which alone can express the high, mysterious joys of those who lean their heads upon the bosom of their Lord: "When in my heart His heavenly love He sweetly sheds abroad, How joyfully He makes me prove He is my gracious God!"
+Beloved, some of you have been favored with choice times, "as the days of Heaven upon the earth." You have climbed the mount and been alone with God, and there you have seen your Lord and heard His voice in your soul. Oh, the rapture of intimate fellowship with God! Those to whom the Lord is gracious often enjoy an experience which they would not dare to tell lest they should seem too familiar. If we were forced to tell our joys, we should have to use expressions like those of Rutherford, or say, rather, those of Solomon's Song which alone can express the high, mysterious joys of those who lean their heads upon the bosom of their Lord:
+
+> When in my heart His heavenly love He sweetly sheds abroad,  
+> How joyfully He makes me prove He is my gracious God!  
 
 Possibly your experience has been of a sadder kind; you have backslidden and He has restored you in His Grace. You grew cold. You took less delight in the things of God. You began to absent yourself from the House of Prayer. Your Bible grew dusty and your closet was forsaken. Perhaps you were almost carried away captive by the world. Though you had tasted of the heavenly gift and the powers of the world to come, you had almost fallen away, and if you had altogether done so, you know how it is written: "It is impossible to renew them again unto repentance." But Jesus held you back from that fatal step, for the Lord is gracious! Your eyes were opened, your heart was broken, you were laid low in the dust of self-abasement and you began to cry unto the Lord: "Return, O Holy Dove, return."
 
