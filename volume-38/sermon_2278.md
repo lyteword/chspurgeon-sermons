@@ -27,13 +27,21 @@ What is this bread? Well, it is the Grace of God. As you read this chapter throu
 
 I ask yet another question, What is the nature of this food? It is good. It is good in every sense of the word, "good." It is satisfying. It is pure. No harm can ever come by eating it. This heavenly food is good and good for you; good for you, tonight, good for you at any time; good for you living, good for you dying. All other foods that men seek after are unsubstantial. They can surfeit, but they cannot satisfy. They can spoil, but they cannot content. The food that has come down from Heaven, if a man does but take it into himself, shall be the best food He ever ate.
 
-Moreover, this food is described, here, as being fatness: "Let your soul delight itself in fatness." Within the Word of God, there are certain choicer Truths. In Christ there are certain choicer joys. In Grace there are certain choicer experiences than men, at first, realize. It is not merely bread and food, but it is marrow and fatness! There are "tidbits" for the Lord's children. "Let your soul delight itself in fatness." "In this mountain shall the Lord of Hosts make unto all people a feast of fat things, a feast of wines on the lees, of fat things full of marrow, of wines on the lees well refined." I hope that before we have done, tonight, we shall have introduced some poor soul to the fatness, the choice special parts of God's most holy Word! It is not lean meat that God gives you; not scrapings from a bone. He feeds us royally! He gives us of the best He has and plenty of it. "He daily loads us with benefits." He gives us meat to eat of which even angels do not know: "Never did angels taste above, Redeeming Grace, and dying love." These things are our soul's daily nourishment.
+Moreover, this food is described, here, as being fatness: "Let your soul delight itself in fatness." Within the Word of God, there are certain choicer Truths. In Christ there are certain choicer joys. In Grace there are certain choicer experiences than men, at first, realize. It is not merely bread and food, but it is marrow and fatness! There are "tidbits" for the Lord's children. "Let your soul delight itself in fatness." "In this mountain shall the Lord of Hosts make unto all people a feast of fat things, a feast of wines on the lees, of fat things full of marrow, of wines on the lees well refined." I hope that before we have done, tonight, we shall have introduced some poor soul to the fatness, the choice special parts of God's most holy Word! It is not lean meat that God gives you; not scrapings from a bone. He feeds us royally! He gives us of the best He has and plenty of it. "He daily loads us with benefits." He gives us meat to eat of which even angels do not know:
+
+> Never did angels taste above,  
+> Redeeming Grace, and dying love.  
+
+These things are our soul's daily nourishment.
 
 But now, secondly, here is feeding. One of the most important words in our text is that little word eat, "Eat."
 
 Food is of no use until it is eaten and here, often, is the crucial question with seeking souls. "I see that Christ is the Bread of Life that I need, but how am I to eat Him?" Well, now, really, you ought not to need any instruction on this point. We take a great many orphans into the Orphanage and some of them are very ignorant. And we have to teach them a great many things, but we have no class for teaching them to eat! They all know how to do that, and to do it pretty heartily, too! If men were hungry, they would know how to eat if they had the bread. It is because men are not really hungry on account of sin that they come and ask us, "What do you mean by this eating?" Yet it may be that some are sincere in asking the question, so I will answer it.
 
-To eat is, first, to believe. To "eat" a Truth of God, you must believe it to be true. To "eat" Christ, you must believe Him to be the Christ of God. To "eat" the Grace of God, you must believe it to be "the Grace of God, which brings salvation." "Artful doubts and reasonings be Nailed with Jesus to the tree."
+To eat is, first, to believe. To "eat" a Truth of God, you must believe it to be true. To "eat" Christ, you must believe Him to be the Christ of God. To "eat" the Grace of God, you must believe it to be "the Grace of God, which brings salvation."
+
+> Artful doubts and reasonings be  
+> Nailed with Jesus to the tree.  
 
 I will gladly lend you a nail or two, and the use of a hammer as well, for I dislike these doubts. They are in the air like gnats; they fly about everywhere and certain Brothers and Sisters endeavor to multiply the pests. But, oh, that you, poor Sinner, would have done with doubts and simply believe! Believe what is certainly true, for God cannot lie and what He reveals is Infallibly sure. Believe it!
 
@@ -81,11 +89,16 @@ Dear Friends, may you get such meals upon the rich things of the Word of God tha
 
 May you also attain to a sense of holy security; not of carnal security, for that is dangerous, that is ruinous, but holy security, so that you can say, "I know whom I have believed, and am persuaded that He is able to keep that which I have committed unto Him against that day." "Of what persuasion are you?" Said one man to another. "Of what persuasion am I? I am of this persuasion, that He is able to keep that which I have committed unto Him." This is a blessed persuasion! May you have it and keep it all your days!
 
-Then, next, may you come into a state of perfect rest! "Rest in the Lord, and wait patiently for Him." "We that have believed enter into rest." "There remains, therefore, a rest to the people of God." But there is a rest which they enjoy even now; may you get it! May you also come into a state of complete resignation to the will of God! If we sang with our hearts that beautiful hymn (Number 691) just now, we are able to leave everything with God and let Him do what He likes with us.
+Then, next, may you come into a state of perfect rest! "Rest in the Lord, and wait patiently for Him." "We that have believed enter into rest." "There remains, therefore, a rest to the people of God." But there is a rest which they enjoy even now; may you get it! May you also come into a state of complete resignation to the will of God! If we sang with our hearts that beautiful hymn (Number six hundred ninety-one) just now, we are able to leave everything with God and let Him do what He likes with us.
 
 May you feel that your will is what God's will would have it to be, and that God's will shall be your will! And then, by God's Grace, you will let your soul delight itself in fatness!
 
-Lastly, may you be filled with a happy expectancy! May you be able to say with our poet; My heart is with Him on His Throne, And ill can brook delay. Each moment listening for the voice, 'Rise up, and come away.'
+Lastly, may you be filled with a happy expectancy! May you be able to say with our poet:
+
+> My heart is with Him on His Throne,  
+> And ill can brook delay.  
+> Each moment listening for the voice,  
+> 'Rise up, and come away.'  
 
 Oh, to live in the suburbs of Heaven! To get into the vestibule of God's great Palace and to stay there and hear the singing of the seraphim inside the walls! There is such a thing as feeling, on the Hill Beulah, the breezes from the distant Celestial City. When the wind blows the right way, you may often smell the spices of the Glory Land where Emmanuel is King, and His beloved lie in His bosom forever! I pray that you may all have this. Do not say, "We cannot." Do not fear that you cannot, but rather listen to the text and carry it out: "Eat what is good, and let your soul delight itself in fatness."
 
