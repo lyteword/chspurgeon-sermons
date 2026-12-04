@@ -53,8 +53,6 @@ And you will be sure to faint, at times, through weariness and depression of spi
 
 I have come to deal with God's people in the close of my subject, but I almost wish I had not, that I could have kept on in the first strain and talked with those who are beginning to pray. Dear friends, do begin tonight, I pray you, with your eye on my Lord on yonder cross, all stained with the streaks of crimson blood flowing down His precious body. Look at Him! There is life in a look at Him. Look at Him as He dies for you and you shall live! God help you to do so, for Christ's sake! And when you have believed in Him, come and be baptized in His name, as these dear friends are about to be. God bless you all! Amen.
 
-Hymns from "Our own hymn book." 145 (part 1), 978, 977.
-
 ## Exposition by C. H. Spurgeon: Psalm 145
 
 I am going to preach about prayer, so we will read "David's Psalm of Praise." Thus we shall have two parts of true worship.

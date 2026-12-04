@@ -91,4 +91,3 @@ He shall judge among the heathen, He shall fill the places with the dead bodies;
 
 He shall drink of the brook in the way. That is, He shall not be wearied with thirst, as Samson was, but He shall hasten on in His mighty achievements, without pausing to rest, until He has fully accomplished the whole of His great task. Therefore shall He lift up the head.
 
-Hymns from "our own hymn book" 317, 382.
