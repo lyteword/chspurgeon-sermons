@@ -65,7 +65,10 @@ Then sin will suggest, "Well, you can soon make up for lost time. Live nearer to
 
 The deceitfulness of sin is seen again in its promises. We shall not go far into sin without finding out how greatly it lies to us. It promises liberty and the man who yields to it becomes a slave. It promises light and the man gives up the old faith to go after the new light and before long the darkness thickens about him into sevenfold midnight! Sin promises elevation of mind and spirit and before long the wretch is worldly, pleasure-loving, groveling, superstitious! Sin keeps none of its promises, save only to the ears. Holiness is truth, but sin is a lie. Sin is false through and through; it promises pleasure and it leads to misery; it feigns a Heaven, but inflicts a real Hell.
 
-Once more, sin is deceitful in the influence which it carries with it. At first sin cultivates a free and easy bearing and it says to the sinner, "Don't think. Leave consideration to older heads." "I count it one of the wisest things To drive dull care away."
+Once more, sin is deceitful in the influence which it carries with it. At first sin cultivates a free and easy bearing and it says to the sinner, "Don't think. Leave consideration to older heads."
+
+> I count it one of the wisest things  
+> To drive dull care away.  
 
 The guilty one goes on day after day without looking to his way. His happiness lies in carelessness. He hurries downward to destruction and it is enough to him that the road is easy. With a laugh and a joke he puts off serious things till tomorrow. He is a free-thinker and, to a large extent, a free actor, too; those who are near him often find him making too free. Yes, but he is being deceived and by-and-by, when conscience wakes up, he will find it so. Out of his own mouth will come the death warrant of his jollity.
 
