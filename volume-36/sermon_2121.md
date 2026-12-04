@@ -7,7 +7,12 @@ Before our friend who leads us in singing begins, we sometimes hear his tuning f
 
 The words before us are the keynote of this Psalm and all the music is set to it and closes with it. Notice that the Psalm begins, "Bless the Lord, O my Soul," and it ends in the same way, "Bless the Lord, O my Soul," as if to show us that praise is the Alpha and the Omega of a Christian life. Praise is the life of life. So we begin; so we continue; so shall we end, world without end.
 
-This Psalm has just as many verses in the original as there are letters in the Hebrew alphabet. It is an alphabetical Psalm as to number and so I may say that the a of it is, "Bless the Lord, O my Soul," and the Z of it is, "Bless the Lord, O my Soul." Oh, that our infancy would bless the Lord and our childhood and our youth bless the Lord, and our manhood and our old age bless the Lord! From the cradle to the tomb one line of sapphire, one streak of sparkling crystal should run through the entire mass of life, and that should be praise unto God. I would begin the music here, And so my soul should rise; Oh, for some heavenly notes to bear My passions to the skies!
+This Psalm has just as many verses in the original as there are letters in the Hebrew alphabet. It is an alphabetical Psalm as to number and so I may say that the a of it is, "Bless the Lord, O my Soul," and the Z of it is, "Bless the Lord, O my Soul." Oh, that our infancy would bless the Lord and our childhood and our youth bless the Lord, and our manhood and our old age bless the Lord! From the cradle to the tomb one line of sapphire, one streak of sparkling crystal should run through the entire mass of life, and that should be praise unto God.
+
+> I would begin the music here,  
+> And so my soul should rise;  
+> Oh, for some heavenly notes to bear  
+> My passions to the skies!  
 
 Oh, to have Heaven's employment and Heaven's enjoyment here below by never-ceasing praise! We need never make a pause in that of which we shall never make an end.
 
@@ -25,7 +30,7 @@ How, then, can we bless God? I answer, first, God blesses us by thinking well of
 
 To think of what God has done for me; why, it makes my heart begin to beat more quickly than usual! My God! The very word is music! My Lord! How pleasant the sound! How sweet it is to speak of our Father who is in Heaven! "How precious also are Your thoughts unto me, O God!" To turn over thoughts of what God is, what He has done, what He has been, how He has dealt with us, how He has revealed Himself unto us, how He has glorified His holy name; why, this is a heavenly pleasure!
 
-Some of the best moments of devotion I have ever been able to enjoy I have spent in entire silence, looking up. I sat still and wondered that God should ever love me and I found a dew gathering about my eyes. I thought of how He loved me and what that love had worked in me and for me, till, not venturing to speak, I have been content to be silent before the Lord in inexpressible rapture. It was not possible for me to see Him, but yet I felt that He was very near and I looked up to Him as my Father, my Friend, my All in All. My heart felt an inward glow under a sense of Divine love and I could not have been happier if I had possessed 10,000 worlds. Oh, this is blessing God, whom your heart, not venturing to use words, has learned with every pulse to beat His praise and with every throb to mean an inward love to Him.
+Some of the best moments of devotion I have ever been able to enjoy I have spent in entire silence, looking up. I sat still and wondered that God should ever love me and I found a dew gathering about my eyes. I thought of how He loved me and what that love had worked in me and for me, till, not venturing to speak, I have been content to be silent before the Lord in inexpressible rapture. It was not possible for me to see Him, but yet I felt that He was very near and I looked up to Him as my Father, my Friend, my All in All. My heart felt an inward glow under a sense of Divine love and I could not have been happier if I had possessed ten thousand worlds. Oh, this is blessing God, whom your heart, not venturing to use words, has learned with every pulse to beat His praise and with every throb to mean an inward love to Him.
 
 Spend some time in that quiet, rapt devotion which gets beyond the use of words into a communion of gratitude and love. Words are weak when Love has to load them with her treasures and therefore she is content to spare them the burden. "Bless the Lord, O my Soul." My soul shall do what my tongue cannot! Think deeply of what the Lord has done. Do not pass His mercies over superficially, but look into them. Pry into their very heart; look into the deep things of God. Do not cease to think of the Covenant of electing love, of everlasting faithfulness, of redeeming blood, of pardoning Grace and all the ways in which Eternal Love has shown Himself since that day when you first heard Him speak in your ear, "I have loved you with an everlasting love; therefore with loving kindness have I drawn you." To think well of God is one of the chief ways in which we can bless Him.
 
@@ -69,7 +74,7 @@ When we bless God, the sacred exercise should be intense. "All that is within me
 
 What we need is a universal suffrage of praise from every member of our manhood's commonwealth. Every faculty within our nature is to praise God; our memory, our hope, our fear, our desire, our imagination; all our capacities and all our Graces. There is not one part of a man's constitution which is really a part of his manhood which should not praise God. Yes, even the sense of humor should be sanctified to the service of the Most High! Whatever faculty God has given you, O my Soul, it has its place in the choir! Summon it to praise! If Nebuchadnezzar praised his idol god with flute, harp, sackbut, dulcimer, psaltery and all kinds of music, mind that you praise your God with every faculty that you have within you so that there is no part or power of your nature which is not used in Jehovah's praise.
 
-What a difference there is between an unconcerned man and a man really awakened! In your own case I can believe you to be bright and intelligent, but your portrait; I will say nothing about it. When the photographer fits that iron rest at the back of your head and keeps you waiting 10 minutes while he gets his plates ready, why, your soul goes out of town and nothing remains but that heavy look! When the work of art is finished it is you and yet it is not you! You were driven out by the touch of that iron! Another time, perhaps, your portrait is taken instantaneously, while you are in an animated attitude; while your whole soul is there, and your friends say, "Yes, that is your very self!" I want you to bless the Lord with your soul at home as in that last portrait!
+What a difference there is between an unconcerned man and a man really awakened! In your own case I can believe you to be bright and intelligent, but your portrait; I will say nothing about it. When the photographer fits that iron rest at the back of your head and keeps you waiting ten minutes while he gets his plates ready, why, your soul goes out of town and nothing remains but that heavy look! When the work of art is finished it is you and yet it is not you! You were driven out by the touch of that iron! Another time, perhaps, your portrait is taken instantaneously, while you are in an animated attitude; while your whole soul is there, and your friends say, "Yes, that is your very self!" I want you to bless the Lord with your soul at home as in that last portrait!
 
 I saw a book today where the writer says in the preface, "We have given a portrait of our mother, but there was a kind of sacred twinkle about her eyes which no photograph could reproduce." Now, it is my heart's desire that you praise God with that sacred twinkle; with that feature or faculty which is most characteristic of you. Let your eyes praise Him! Let your brow praise Him! Let every part of your manhood be aroused and so aroused as to be in fine form. I would have your soul rise to the high-water mark! Give me a man on fire when God is to be praised! Let "all that is within me bless His holy name."
 
@@ -77,7 +82,13 @@ God is not to be half praised. A whole God and a holy God should have the whole 
 
 How you have looked at that dear child at times, you loving mothers! You have pressed him to your bosom and you have said, "Bless him, and bless him, and bless him again." Shall our children enjoy such affectionate repetitions and will we not bless God and bless Him and bless Him, and bless Him again? "Oh," you say, "it is a very little thing to do!" I know it is little in itself, but take care that you do not rob Him of it. If your gratitude can only render a small return, this must not be a reason for withholding it. Thank Him! Praise Him! Bless Him!
 
-Begin your days with blessing Him. Begin your meals with blessing Him. Go not to your beds without blessing Him. Wake not in the morning without blessing Him. Even in the dead of night, if you lie sleepless, still bless Him. Oh, what happy lives we should live if we were always blessing Him! Let us resolve to institute a new era and from this hour commence the age of praise; I will praise Him in life; I will praise Him in death; And praise Him as long as He lends me breath. May this be the holy resolution of every blood-bought one in this assembly! We are all needed for this work. Who among us would like to be excused from so honorable a service?
+Begin your days with blessing Him. Begin your meals with blessing Him. Go not to your beds without blessing Him. Wake not in the morning without blessing Him. Even in the dead of night, if you lie sleepless, still bless Him. Oh, what happy lives we should live if we were always blessing Him! Let us resolve to institute a new era and from this hour commence the age of praise:
+
+> I will praise Him in life;  
+> I will praise Him in death;  
+> And praise Him as long as He lends me breath.  
+
+May this be the holy resolution of every blood-bought one in this assembly! We are all needed for this work. Who among us would like to be excused from so honorable a service?
 
 Thus have I shown you the blessed occupation and the commendable manner of it. May the Holy Spirit help us to love praise and live praise till we perfect praise!
 
@@ -87,7 +98,12 @@ I am afraid that a great many so-called Christians do not worship Jehovah at all
 
 For my own part I know nothing of a new god. I adore the God of Abraham, of Isaac and of Jacob; the God that made the heavens and the earth. I worship the God that cut Rahab and wounded the crocodile at the Red Sea; the God that led His people through the wilderness. I worship the God that gave them the land of Canaan for a heritage. "This God is our God forever and ever. He shall be our guide even unto death." "Bless Jehovah, O my Soul." Let who will worship Baal or Moloch; let who will turn to the gods of Greece or Rome. My Soul, bless Jehovah and adore His sacred name! The gods of evolution and agnosticism are none of mine!
 
-These invented deities, or demons, I leave to those who dote on them. Be it mine to lead this great congregation with such a Psalm as this: "Before Jehovah's awful Throne, You nations bow with sacred joy Know that the Lord is God alone; He can create, and He destroy."
+These invented deities, or demons, I leave to those who dote on them. Be it mine to lead this great congregation with such a Psalm as this:
+
+> Before Jehovah's awful Throne,  
+> You nations bow with sacred joy  
+> Know that the Lord is God alone;  
+> He can create, and He destroy.  
 
 But the text says, "Bless the Lord, O my Soul: and all that is within me, bless His holy name." What is meant by blessing His name? The name of God is that by which He reveals Himself, so that the God we have to worship is the Jehovah of Revelation. Here, again, we fall foul of many. They worship the god of reason; the conception of the cultured mind; the god whom they have invented for themselves by their great wisdom. The god whom men find out for themselves is not the true God. I think that this day it is true as in Paul's day, "The world by wisdom knew not God."
 
@@ -97,7 +113,10 @@ I often hear people say, "They go from Nature up to Nature's God." It is a very 
 
 Do not look around you for another god. Begin with the God with whom the Bible begins. Read its first word: "In the beginning God." Begin with the God with whom the New Testament begins in the Gospel of John: "In the beginning was the Word, and the Word was with God, and the Word was God." Keep to Revelation. There is God's name spelled out in capitals! Believe the inspired Word, for it will never mislead you. O Friends, if I did not believe in the Infallibility of Scripture; the absolute Infallibility of it from cover to cover; I would never enter this pulpit again! If it is left to me to discriminate and to judge how much of this Book is true and how much false, then I must, myself, become Infallible, or what guide do I have?
 
-If my compass always points to the north I know how to use it, but if it veers to other points of the compass, and I am to judge out of my own mind whether it is correct or not; I am as well without the thing as with it. If my Bible is always right, it will lead me right, and as I believe it is so, I shall follow it, God helping me! I will not judge the Book; the Book judges me: "This is the Judge that ends the strife, Where wit and reason fail."
+If my compass always points to the north I know how to use it, but if it veers to other points of the compass, and I am to judge out of my own mind whether it is correct or not; I am as well without the thing as with it. If my Bible is always right, it will lead me right, and as I believe it is so, I shall follow it, God helping me! I will not judge the Book; the Book judges me:
+
+> This is the Judge that ends the strife,  
+> Where wit and reason fail.  
 
 God has revealed Himself in different ways and manners through His Prophets and Apostles, and as such let us bless Him tonight. We rejoice in Him who, in the Person of the Lord Jesus and in the Scriptures of Truth has graciously unveiled His face. "Bless His holy name."
 
