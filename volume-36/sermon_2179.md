@@ -39,7 +39,12 @@ O child of God, do not try to do without God! Do not bring in new inventions to 
 
 The wise man can see beneath the mask and understand that it is because God would not destroy you with the wicked that therefore He now brings you under the discipline of His family and makes you feel that sin and smart must go together in an heir of Heaven. Seek the Lord! Cry unto Him and confess your sin! The parable of the prodigal son belongs much more to you than it does to an unconverted person, for you can call God, "Father," and you may come back to Him as a son; for you are His son, notwithstanding all your riotous living in the far country and all your wasting of your Father's substance.
 
-Arise, and go to Him at once. You know the way. Retrace it. You know your Father; fly to Him immediately. Put your head on His bosom and sob out your confession, "Father, I have sinned", and before this present service is over, you shall receive your Lord's full absolution and you shall feel yourself: "To your Father's bosom pressed, Once again a child confessed. From His house no more to roam, But with God to rest at home."
+Arise, and go to Him at once. You know the way. Retrace it. You know your Father; fly to Him immediately. Put your head on His bosom and sob out your confession, "Father, I have sinned", and before this present service is over, you shall receive your Lord's full absolution and you shall feel yourself:
+
+> To your Father's bosom pressed,  
+> Once again a child confessed.  
+> From His house no more to roam,  
+> But with God to rest at home.  
 
 God will soon put away the rod when you put away the sin. If He does not stay the chastisement, you will patiently bear it and bless Him that He has forgiven you; for that is the chief thing to be thought of. As a rule, the Lord ceases to fight against the man who ceases from sin, but if He does not, prostrate yourself before Him.
 
@@ -55,7 +60,7 @@ It may have been through a sermon, or you were all alone, thinking, and you bega
 
 You formerly boasted, "I can believe in the Lord Jesus Christ whenever I like and it will be all right." You once thought it such an easy thing to believe, but you do not find it so now. You have been thinking about salvation, lately, and it is not quite such a trifling matter as you thought it was. Why, now you cry, "I cannot feel! What is worse, I cannot believe, I cannot remember! I cannot restrain myself from evil, I seem possessed by the devil! God help me, for I cannot help myself!" God does not seem to help you, but He makes you feel more of your weakness than you ever knew before, and the more you labor to be better, the worse you are. "He was turned to be their enemy, and He fought against them."
 
-In the progress of this battle you may have suffered very serious damage. There came a man into this Tabernacle, some years ago, who said, "I got spoiled one Sunday morning. I came into this Tabernacle and I thought that I was as good a man as any tradesman within 50 miles of the place." Said he, "I went out spoiled, for I was made to confess that I was as bad as anybody in Newington, or within a thousand miles of the place." That is what comes to us when God begins to fight against our self-righteousness.
+In the progress of this battle you may have suffered very serious damage. There came a man into this Tabernacle, some years ago, who said, "I got spoiled one Sunday morning. I came into this Tabernacle and I thought that I was as good a man as any tradesman within fifty miles of the place." Said he, "I went out spoiled, for I was made to confess that I was as bad as anybody in Newington, or within a thousand miles of the place." That is what comes to us when God begins to fight against our self-righteousness.
 
 I thought myself, as a child, a good and decent lad till I saw my own heart. I was a fine soldier till God came with His battle-ax, smashed in my shield and hewed away my finery. I stood there, in my own apprehension at that time, the worst youth that had ever lifted his hand against God! God makes great havoc with the trappings of self-righteousness. Our tawdry finery soon goes to pieces when the Truth of God deals with it. At such times, when God is fighting against a man, his inward sorrows seem to increase. His memory shouts at him, "Remember this! Remember that! Remember the other! Remember that night of sin! Remember that day of rebellion!"
 
