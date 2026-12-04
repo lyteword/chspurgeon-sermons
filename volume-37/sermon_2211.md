@@ -21,7 +21,10 @@ I must confess that I think it a most right and excellent thing that you and I s
 
 One of the purest and most innocent of joys, apart from spiritual things, in which a man can indulge, is a joy in the works of God. I confess I have no sympathy with the good man, who, when he went down the Rhine, dived into the cabin that he might not see the river and the mountains lest he should be absorbed in them and forget his Savior. I like to see my Savior on the hills and by the shores of the sea! I hear my Father's voice in the thunder and listen to the whispers of His love in the cadence of the sunlit waves. These are my Father's works and, therefore, I admire them and I seem all the nearer to Him when I am among them. If I were a great artist, I would think it a very small compliment if my son came into my house and said he would not notice the pictures I had painted because he only wanted to think of me. He therein would condemn my paintings, for if they were good for anything, he would be rejoiced to see my hand in them!
 
-Oh, but surely, everything that comes from the hand of such a Master Artist as God has something in it of Himself! The Lord rejoices in His works and shall not His people do so? He said of what He had made, "It is very good." And He cannot be very good, himself, who thinks that which God makes is not very good. In this he contradicts his God! It is a beautiful world we live in: "Every prospect pleases, And only man is vile."
+Oh, but surely, everything that comes from the hand of such a Master Artist as God has something in it of Himself! The Lord rejoices in His works and shall not His people do so? He said of what He had made, "It is very good." And He cannot be very good, himself, who thinks that which God makes is not very good. In this he contradicts his God! It is a beautiful world we live in:
+
+> Every prospect pleases,  
+> And only man is vile.  
 
 There are lovely spots on this fair globe which ought to make even a blasphemer devout. I have said, among the mountains, "He who sees no God here is mad!" There are things that God has made which overwhelm with a sense of His Omnipotence; how can men see them and doubt the existence of the Deity? Whether you consider the anatomy of the body, or the conformation of the mighty heavens, you wonder that the scorner does not bow his head, at least in silence, and acknowledge the infinite supremacy of God!
 
@@ -39,7 +42,24 @@ Well, that is our first point. It is a joy in creation.
 
 And, secondly, it is a joy which will eclipse all that has gone before.
 
-Now, my text is, "And the former shall not be remembered, nor come into mind." God's great new-creating work ought to fill us with such joy as to make us forget the old creation, as though we said to ourselves: "What are the sun and the moon? We shall not have need of these variable lights in the perfection of the new creation, for in Heaven, 'They need no candle, neither light of the sun.'" What is the sea, though it is the very mirror of beauty? In that new creation there will be no more sea; storms and tempests will be all unknown. What are these luxuries of sight and hearing? We shall not need them when our eyes shall behold the King in His beauty in the land that is very far off! The joy of the spiritual is such that, while it admits the joy of the natural, yet, nevertheless, it swallows it up as Aaron's rod swallowed up the rods of the magicians. In those last days we shall be in tune with Dr. Watts when he sang: Lo! what a glorious sight appears To our believing eyes! The earth and seas are passed away, And the old rolling skies. From the third Heaven, where God resides, That holy, happy place, The new Jerusalem comes down, Adorned with shining Grace. The God of Glory down to men Removes His blessed abode, Men the dear objects of His Grace, And He their loving God. His own soft hands shall wipe the tears From every weeping eye, And pains, and groans, and griefs, and fears, And death itself shall die.
+Now, my text is, "And the former shall not be remembered, nor come into mind." God's great new-creating work ought to fill us with such joy as to make us forget the old creation, as though we said to ourselves: "What are the sun and the moon? We shall not have need of these variable lights in the perfection of the new creation, for in Heaven, 'They need no candle, neither light of the sun.'" What is the sea, though it is the very mirror of beauty? In that new creation there will be no more sea; storms and tempests will be all unknown. What are these luxuries of sight and hearing? We shall not need them when our eyes shall behold the King in His beauty in the land that is very far off! The joy of the spiritual is such that, while it admits the joy of the natural, yet, nevertheless, it swallows it up as Aaron's rod swallowed up the rods of the magicians. In those last days we shall be in tune with Dr. Watts when he sang:
+
+> Lo! what a glorious sight appears  
+> To our believing eyes!  
+> The earth and seas are passed away,  
+> And the old rolling skies.  
+> From the third Heaven, where God resides,  
+> That holy, happy place,  
+> The new Jerusalem comes down,  
+> Adorned with shining Grace.  
+> The God of Glory down to men  
+> Removes His blessed abode,  
+> Men the dear objects of His Grace,  
+> And He their loving God.  
+> His own soft hands shall wipe the tears  
+> From every weeping eye,  
+> And pains, and groans, and griefs, and fears,  
+> And death itself shall die.  
 
 As an instance of the expulsive power of a new delight, we all know how the memory of the old dispensation is gone from us. Brothers and Sisters, did any of you ever weep because you did not sit at the Passover? Did you ever regret the Paschal lamb? Oh, never, because you have fed on Christ! Was there ever a man that knows his Lord that ever did lament that he had not the sign of the old Abrahamic Covenant in his flesh? No, he gladly dispenses with the rites of the Old Covenant, since he has the fullness of their meaning in his Lord. The Believer is circumcised in Christ, buried in Christ, risen in Christ and in Christ exalted to the heavenly places! Did you ever regret the absence of the burnt offering, or the red heifer, or any of the sacrifices and rites of the Jews? Did you ever pine for the feast of tabernacles, or the dedication? No, because, though those were like the old heavens and earth to the Jewish believers, they have passed away, and we now live under new heavens and a new earth, so far as the dispensation of Divine teaching is concerned. The Substance is come and the shadow has gone, and we do not remember it.
 
@@ -67,7 +87,14 @@ One wrote to me, some years ago, and said that he came into this congregation an
 
 The very aspect of the Chapel gave him hope; it was so small and so hidden away. He entered, and, to his satisfaction, he found in the congregation less than a score; here were the faithful few! At any rate, he could say of this, "Is it not a little one?" The minister was as doleful as could be desired and the subject was full of lamentation. He tells me that he sat down there in peace, for he found himself at home! I am glad he was suited. Different people have different ways, you know, and some love to be comfortably wretched. But I find myself miserable only when I keep away from my Lord and His work of new-creation. I have always found that when I can get under the shadow of His wings, my soul is at rest and I look upon that restfulness and happiness as the work and fruit of the Spirit: "the fruit of the Spirit is joy and peace."
 
-My impression is that I am not right when I give way to depression and melancholy. I certainly should not go to a place of worship seeking for doubt and despondency! Neither should I conclude that I must be on the way to Heaven because I felt in my own heart some of the miseries of Hell. When I am despondent, I say to myself, "Why are you cast down, O my Soul?" I probably know as much about depression of spirit as any man that lives, but I consider myself foolish and blameworthy, a fool for knowing so much darkness, and I do not want to feel any more of it. I would like to drive myself out of it once and for all if I could, for we ought to be glad and rejoice forever in that which God creates! He has created His people as a rejoicing; yes, His people to be a joy! Ours is a heritage of joy and peace! My dear Brothers and Sisters, if anybody in the world ought to be happy, we are the people! How large our obligations! How boundless our privileges! How brilliant our hopes! Bright the prospect soon that greets us Of that longed-for nuptial day When our heavenly Bridegroom meets us On His kingly, conquering way! In Glory, bride and Bridegroom reign forever.
+My impression is that I am not right when I give way to depression and melancholy. I certainly should not go to a place of worship seeking for doubt and despondency! Neither should I conclude that I must be on the way to Heaven because I felt in my own heart some of the miseries of Hell. When I am despondent, I say to myself, "Why are you cast down, O my Soul?" I probably know as much about depression of spirit as any man that lives, but I consider myself foolish and blameworthy, a fool for knowing so much darkness, and I do not want to feel any more of it. I would like to drive myself out of it once and for all if I could, for we ought to be glad and rejoice forever in that which God creates! He has created His people as a rejoicing; yes, His people to be a joy! Ours is a heritage of joy and peace! My dear Brothers and Sisters, if anybody in the world ought to be happy, we are the people! How large our obligations! How boundless our privileges! How brilliant our hopes!
+
+> Bright the prospect soon that greets us  
+> Of that longed-for nuptial day  
+> When our heavenly Bridegroom meets us  
+> On His kingly, conquering way!  
+
+In Glory, bride and Bridegroom reign forever.
 
 What should make us miserable? Shall the children of the bride chamber mourn while the Bridegroom is with them? Sin? That is forgiven! Affliction? That is working our good! Inward corruptions? They are doomed to die! Satanic temptations? We wear an armor which they cannot penetrate! We have every reason for delight and we have, moreover, this command for it, "Delight yourself also in the Lord, and He will give you the desires of your heart." God bring us into that blessed condition and keep us there!
 
