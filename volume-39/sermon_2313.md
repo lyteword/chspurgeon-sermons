@@ -45,7 +45,10 @@ Thus I have tried very plainly to show that the words in our text indicate separ
 
 Now, in the second place, they impress upon us spotlessness: "To keep ourselves unspotted from the world."
 
-We learn from this, first, that the Christian never expects to get any good from the world. He is to keep himself from the world, specially from the spots of the world. Dr. Watts wisely asks: "Is this vile world a friend to Grace, To help me on to God?"
+We learn from this, first, that the Christian never expects to get any good from the world. He is to keep himself from the world, specially from the spots of the world. Dr. Watts wisely asks:
+
+> Is this vile world a friend to Grace,  
+> To help me on to God?  
 
 No, it never is. It never was. It will never be. There is enmity, today, between the Seed of the woman and the seed of the serpent, and so there will be to the end of the chapter. You will never get anything out of the serpent, even though you stand and listen to his philosophical questions and his new explanations of God's Word. You will get nothing more out of him now than mother Eve did when she got from him a curse to all her posterity. You can get no good out of the world, nor out of the Prince of this world.
 
@@ -83,7 +86,7 @@ Some of you are living within the boundaries of this mortal existence and that i
 
 ## Exposition by C. H. Spurgeon: James 1
 
-James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting. "Where are the lost ten tribes?" asks somebody. They never were lost. That is a mere piece of nonsense! There were, and there still are, 12 tribes of Israel, as much one as the other. Ask any Jew if it is not so. James writes to all his compatriots by nature and to all the fellow citizens of the saints by Grace, and greets them. What a strange greeting it is!
+James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting. "Where are the lost ten tribes?" asks somebody. They never were lost. That is a mere piece of nonsense! There were, and there still are, twelve tribes of Israel, as much one as the other. Ask any Jew if it is not so. James writes to all his compatriots by nature and to all the fellow citizens of the saints by Grace, and greets them. What a strange greeting it is!
 
 My brethren, count it all joy when you fall into divers temptations. Or "trials." Do not be sorry about it, be thankful for it. The gold should be glad to be put into the crucible, the Christian should rejoice to be tested and tried. Not only count it joy, but count it, "all joy when you fall into divers temptations."
 
