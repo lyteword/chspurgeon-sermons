@@ -23,7 +23,10 @@ Further, this seeker sometimes seeks very unwisely. He goes to seek God where he
 
 I will tell you what true seekers do when they act wisely. I notice that they often get alone. When you begin to seek the Lord, my young Friend, you will steal away by yourself. Father and mother will say, "We do not quite know what has come over him, he seems so different from what he used to be. He gets up into his little room; we think he must go there to pray." If his parents are gracious people, they begin to have great hope of him. I remember times when I was never so happy as when I could get alone. Seekers, true seekers, will find some quiet place. That is a difficult thing to find in this noisy London, yet a real seeker will make even a crowded street to be his place of retirement, or he will walk down some back alley and be thinking, and crying, and seeking and groaning! But in the country, how often have I known young lads to get down a sawpit, or up a hayloft, or in the corner of a barn, or anywhere where they could but sit in quiet meditation and try to think their way to Jesus' feet, that they might find Him if they could. That getting alone is a good sign. When a stag is wounded, it delights to hide in the recesses of the forest that it may bleed and die alone. And when God has shot His arrow of conviction into a human heart, one of the first signs of the wounding is that the man likes to get alone.
 
-I will tell you another thing about the true seeker. You will find that he begins to bring out his Bible, that much-neglected Book. Now that he is seeking the Lord, he knows that: "Within this sacred Volume lies, The mystery of mysteries."
+I will tell you another thing about the true seeker. You will find that he begins to bring out his Bible, that much-neglected Book. Now that he is seeking the Lord, he knows that:
+
+> Within this sacred Volume lies,  
+> The mystery of mysteries.  
 
 And he begins to study his Bible as he never did before! It is a blessed sign when the young man or the young woman begins to take an interest in the Word of God and searches the Scriptures, saying, "Lord, bless this Book to me. The Christ is here. He feeds among the lilies of Your revealed Truth. Oh, that I might meet Him, and that I might call Him mine!"
 
@@ -51,7 +54,10 @@ But God is also good to the seeker in giving him some gleams of comfort. Did you
 
 You know what it is, sometimes, when you are very hungry and you cannot get a meal, if you can get just a bite or two of something, it keeps you up till the mealtime comes. Well, it was like that when I was hungering and thirsting for Christ. Many a crumb this poor dog picked up from under the Master's table and so I was encouraged to keep on seeking till I found my Savior. Is it not so with you, dear Friend? Yes, the Lord is good to them that seek Him by just keeping their courage up and preventing them from sinking utterly into despair! Is He not good in keeping back the temptation which might have destroyed you? The foul insinuations of Satan trouble you, but they might be worse than they are! You have been driven almost to despair, but not quite. You have grated against the rock, but you are not shipwrecked yet. "He stays His rough wind in the day of the east wind." Thank God for that! "The Lord is good to the soul that seeks Him."
 
-I think that He is also good in not letting us rest short of Himself. You would have liked to have had comfort long ago, would you not? Yes, but comfort is not the main thing that you require; you need safety. Often the surgeon, when he has a bad case, will not let the wound heal. "No, not yet," he says, "if that wound heals too soon, there will be more mischief coming from it." So he lets in his lancet again and cuts out a bit of proud flesh. And our Lord will not let us close up the wound that sin has made lest it is but a sorry healing that will end in a worse wound than before! I pray God that no one who is really seeking Christ may ever be able to rest till he gets to Him. There is good resting at the foot of the Cross, but you want to rest before you get there! I thank God for not letting you rest until you get to Christ. And I hope you will say: "I will not be comforted Till Jesus comforts me."
+I think that He is also good in not letting us rest short of Himself. You would have liked to have had comfort long ago, would you not? Yes, but comfort is not the main thing that you require; you need safety. Often the surgeon, when he has a bad case, will not let the wound heal. "No, not yet," he says, "if that wound heals too soon, there will be more mischief coming from it." So he lets in his lancet again and cuts out a bit of proud flesh. And our Lord will not let us close up the wound that sin has made lest it is but a sorry healing that will end in a worse wound than before! I pray God that no one who is really seeking Christ may ever be able to rest till he gets to Him. There is good resting at the foot of the Cross, but you want to rest before you get there! I thank God for not letting you rest until you get to Christ. And I hope you will say:
+
+> I will not be comforted  
+> Till Jesus comforts me.  
 
 Make that your resolve and may the Spirit of God keep you up to it! If so, you, too, will also prove that "the Lord is good to the soul that seeks Him."
 
@@ -61,7 +67,14 @@ He is also good to seekers because He has made the way of salvation so plain. Br
 
 Then, once more, is it not very good of the Lord in being found of seekers in due time? There is no true seeker who shall die in his sins. If you are sincerely seeking, you shall find; this is promised in our Lord's own words that we read just now: "For everyone that asks, receives; and he that seeks, finds; and to him that knocks it shall be opened." If I could take you through the whole dread region of Hell. If we could pause at every cell where the finally impenitent are shut up without hope. And if it were possible to interrogate every lost spirit, there would not be found, there, a single one that sincerely sought the Lord through Jesus Christ! No one shall be able to stand up at the Last Great Day and say, "I came to Jesus, but He cast me out. I trusted Him, but He did not keep His promise." No, my dear Hearer, if ever you shall be lost, it will be because you never came to Christ, because you never trusted Him, because you would not have Him as your Savior! But if you come to Christ; poor, ragged, defiled, loathsome, guilty up to the hilt, if you come to Christ, remember that He said, "Him that comes to Me I will in no wise cast out." And that Word of God still stands true! If you seek the Lord with all your heart, you shall surely find Him, for He "is good to the soul that seeks Him."
 
-I try to speak to you very plainly, as if I were talking to you by your own fireside. I do not feel at any great distance from you in standing here to speak to all of you round about me, yet I half wish that I could get a hold of your hands, you unconverted ones, and say to you, "Believe that my Lord is good to them that seek Him! Believe it and seek Him for yourselves!" He is a good Lord. We sang, a few minutes ago: "Oh, hope of every contrite heart! Oh, joy of all the meek! To those who fall, how kind You are! How good to those who seek!" Those are not mere words; they are the very Truth of God! He is, indeed, good to those who seek Him.
+I try to speak to you very plainly, as if I were talking to you by your own fireside. I do not feel at any great distance from you in standing here to speak to all of you round about me, yet I half wish that I could get a hold of your hands, you unconverted ones, and say to you, "Believe that my Lord is good to them that seek Him! Believe it and seek Him for yourselves!" He is a good Lord. We sang, a few minutes ago:
+
+> Oh, hope of every contrite heart!  
+> Oh, joy of all the meek!  
+> To those who fall, how kind You are!  
+> How good to those who seek!  
+
+Those are not mere words; they are the very Truth of God! He is, indeed, good to those who seek Him.
 
 But, lest I weary any seeker where I want to win him, I shall close by further cheering him on in his seeking.
 
@@ -75,7 +88,12 @@ And mark you this, when the blessing comes, it will be worth waiting for! When t
 
 This is my closing thought; you have no need to go about seeking Christ any longer. You have no need to wait even five minutes before you find Him, for it is written, "He that believes on the Son has everlasting life." Do you know what it is to believe on Him, to trust Him? Do so now! "It would be a great venture," says one. Then venture on Him! "Would He save me?" Try Him! You have heard, I dare say, of the African who came over to England. Before he came, the missionary told him that, sometimes, it was so cold in England that the water grew hard and men could walk on it. Now, the man had heard a great many things that were not true which he had believed, but this, he said, he would never believe! It was "one great big lie, for nobody ever could walk on water." When he woke up, one December morning, and the stream was frozen over, he still said that he would not believe it. Even when his friend went on the ice and stood there, and said, "Now you can see that what I told you was true. This is water, yet it is hard, and it bears me up." The African would not believe it, till his friend said to him, "Come along," and he gave him a pull and dragged him on the ice, and then he said, "Yes, it is true, for it bears me up."
 
-I would like to give some of you a bit of a pull like that! I am resting on Christ, on Christ alone, and He bears me up! Come along and try Him for yourselves! May the Lord lead you to do so! There never yet was a heart that truly trusted in Christ that was deceived by Him! Remember that verse which we sang at the beginning of the service, and "Venture on Him, venture wholly Let no other trust intrude! None but Jesus Can do helpless sinners good!"
+I would like to give some of you a bit of a pull like that! I am resting on Christ, on Christ alone, and He bears me up! Come along and try Him for yourselves! May the Lord lead you to do so! There never yet was a heart that truly trusted in Christ that was deceived by Him! Remember that verse which we sang at the beginning of the service:
+
+> Venture on Him, venture wholly  
+> Let no other trust intrude!  
+> None but Jesus  
+> Can do helpless sinners good!  
 
 Then shall you know for certain that "the Lord is good to the soul that seeks Him." God bless and save you, everyone, for Jesus' sake! Amen.
 
