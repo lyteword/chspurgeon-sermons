@@ -37,7 +37,15 @@ But, dear Friends, the Lord does not deal thus with us, for He is, "God, and not
 
 In addition to the points I have mentioned, I must remind you that there are some men who are willing to be reconciled to those who have offended them if the offenders will beg forgiveness. Notice what they say: "That person has done me grievous wrong. I am quite willing to pardon him, but let him ask to be pardoned. I do not think it is my place to go after him. I am the offended person and it cannot be expected that I should humble myself before him. If he comes to me and asks forgiveness, I shall be going a great way if I do heartily forgive him. But as to being the first to move in this matter, well, it is not to be expected of me." No, Friend, it is not to be expected that you should do so, for you are only a man. But the Lord is, "God, and not man" and, therefore, He is the first to move in the direction of the reconciliation that is to end the quarrel.
 
-It is the offended One, the grievously offended One, who comes to the offender and says, "Let us be friends. I will blot out this offense, I will remove this sin. Come to Me. Accept the reconciliation I am prepared to give." I feel half inclined to stop here and to say, "Let us sing, again, the last verse of that grand hymn that we sang before prayer, and roll out the refrain in full thunder of grateful thanksgiving: 'Oh may this strange, this matchless Grace, This God-like miracle of love, Fill the wide earth with grateful praise, And all the angelic choirs above! Who is pardoning God like Thee? Or who has Grace so rich and free?'
+It is the offended One, the grievously offended One, who comes to the offender and says, "Let us be friends. I will blot out this offense, I will remove this sin. Come to Me. Accept the reconciliation I am prepared to give." I feel half inclined to stop here and to say, "Let us sing, again, the last verse of that grand hymn that we sang before prayer, and roll out the refrain in full thunder of grateful thanksgiving:"
+
+> Oh may this strange, this matchless Grace,  
+> This God-like miracle of love,  
+> Fill the wide earth with grateful praise,  
+> And all the angelic choirs above!  
+> Who is a pardoning God like Thee?  
+> Or who has Grace so rich and free?  
+
 It is never the sinner who wants to be reconciled first. It is always God, in the freeness of His Grace, who comes to the sinner, no sinner can ever be premature with God! If you are anxious to be reconciled to God, it is He who has given you that anxiety. It is His own infinite Grace that has begun to work in you to will and to do of His own good pleasure, for here is seen the superiority of the Godhead to the highest and the kindest manhood, that the Lord begins the work of reconciliation by Himself, seeking out those who have offended against Him!
 
 Next, a man may be willing to be reconciled if the offender does not repeat the offense. Suppose that the offending person breaks out again with a new offense just as the reconciliation is about to be given. "There," says the man he has offended, "I was quite willing to have overlooked the past, but look, he is up to his evil ways again! I stood prepared to give him my right hand, but he has added insult to injury! Even while we were talking about reconciliation, look what he has done; he has made a new breach! If there had been nothing between us before, he has now acted in a way that would have commenced a terrible battle between us. I cannot put up with this. You cannot reasonably expect that I should be on terms of amity with one who, again and again and again repeats the grievance, and who, having done me wrong, at the very time that I am inviting him to be reconciled, commits that wrong again! There is a limit to all things and certainly there must be a limit to the pardon that a man will give to an offender."
@@ -80,16 +88,26 @@ I am going another step further. Men would not love, adopt, honor and associate 
 
 The last point is that men would not trust one who had formerly wronged them. I have always felt, in my own mind, that it was one of the clearest proofs that I had God's forgiveness of my many sins when I was trusted to preach the Gospel. I should think that if a prodigal came back to his father, the old gentleman would kiss him and receive him, and rejoice greatly over him, but the next Saturday, market day, the old gentleman would say: "I cannot send young William to market, that would be putting temptation in his way. Here, John, you have always been with me, go to market and buy and sell for me, for all that I have is yours. William, you stay at home with me." He might not let him see all that he meant, but he would say to himself, "Dear boy, he is hardly fit for that great trust. I love him, but still, I hardly dare trust him as much as that."
 
-But see what my Lord did with me, when I came home to Him as a poor prodigal, He said, "Here is My Gospel, I will entrust you with it, go and preach it." I bless His name that I have not preached anything else and I do not mean to begin to do so: "Ever since by faith I saw the stream His flowing wounds supply, Redeeming love has been my theme, And shall be till I die."
+But see what my Lord did with me, when I came home to Him as a poor prodigal, He said, "Here is My Gospel, I will entrust you with it, go and preach it." I bless His name that I have not preached anything else and I do not mean to begin to do so:
+
+> Ever since by faith I saw the stream  
+> His flowing wounds supply,  
+> Redeeming love has been my theme,  
+> And shall be till I die.  
+
 Then the Lord said to me, "I will trust you with those people at Waterbeach, at New Park Street, at the Surrey Gardens, and at the Tabernacle. Go and see what you can do to bring them to Heaven." I do long to see souls saved as one great result of my ministry! But what an instance of my Lord's love it is that He thus trusts me! That was one of the things that made Paul hold up his hands in astonishment; he said that he had been put in trust with the Gospel and he could not make it out. He was a blasphemer, a persecutor and injurious, yet he was put in trust with the Gospel!
 
-O dear Heart, you who have been a drunk, or a swearer, or whatever else you have been, come and trust in Jesus! If you do, I should not wonder but that one of these days you, also, will be put in trust to preach the Gospel of Christ. "Oh," you say, "I could never preach." You do not know what the Grace of God can do for you and through you, and you would, anyhow, be able to tell what a wonderful Savior He was who saved you, would you not? That is the best preaching in the world, telling others what God has done for you! And I know that the burden of your testimony would be, "He is God, and not man," and you would ask them to sing over and over again: "Who is a pardoning God like Thee? Or who has Grace so rich and free?"
-Now trust the Lord Jesus Christ. That is the way of salvation! "Look unto Me and be you saved, all you ends of the earth." Or, if you want the plan of salvation stated in full, here it is, "He that believes and is baptized shall be saved; but he that believes not shall be damned." God grant to all of us Grace to believe in Christ and to confess our faith in Him for his dear name's sake! Amen.
+O dear Heart, you who have been a drunk, or a swearer, or whatever else you have been, come and trust in Jesus! If you do, I should not wonder but that one of these days you, also, will be put in trust to preach the Gospel of Christ. "Oh," you say, "I could never preach." You do not know what the Grace of God can do for you and through you, and you would, anyhow, be able to tell what a wonderful Savior He was who saved you, would you not? That is the best preaching in the world, telling others what God has done for you! And I know that the burden of your testimony would be, "He is God, and not man," and you would ask them to sing over and over again:
 
+> Who is a pardoning God like Thee?  
+> Or who has Grace so rich and free?  
+
+Now trust the Lord Jesus Christ. That is the way of salvation! "Look unto Me and be you saved, all you ends of the earth." Or, if you want the plan of salvation stated in full, here it is, "He that believes and is baptized shall be saved; but he that believes not shall be damned." God grant to all of us Grace to believe in Christ and to confess our faith in Him for his dear name's sake! Amen.
 
 ## Exposition by C. H. Spurgeon: Hosea 11
 
 When Israel was a child. When the nation was yet young and had scarcely started on its march among the peoples of the earth: "When Israel was a child."
+
 Then I loved him and called My son out of Egypt. God's love does not depend upon the standard of our spiritual attainments. While we are yet children in Grace, the Father's love is set upon us, as it was upon Israel in its beginnings as a nation.
 
 As they called them, so they went from them. Such was the perversity of this child-nation which, nevertheless, God loved, that though called by Jehovah, they went away and refused to obey the Divine call. The Israelites in Egypt "hearkened not unto Moses for anguish of spirit, and for cruel bondage" and, even after their great deliverance, they were constantly turning aside from the path pointed out by Moses, who bade them be faithful to their God.
@@ -121,4 +139,3 @@ They shall walk after the Lord. It is a great blessing when men begin to seek th
 He shall roar like a lion: when He shall roar, then the children shall tremble from the west. God's terrible voice often makes men tremble and that is one proof of the working of His Grace in their hearts, for they tremble before Him and flee unto Him.
 
 They shall tremble as a bird out of Egypt, and as a dove out of the land of Assyria: and I will place them in their houses, says the Lord. Ephraim compasses me about with lies, and the house of Israel with deceit: but Judah yet rules with God and is faithful with the saints. There are still some left to serve Jehovah! There is a remnant according to the Election of Grace even in the very worst of times. "Judah yet rules with God and is faithful with the saints." May we be found among the faithful few! Amen.
-
