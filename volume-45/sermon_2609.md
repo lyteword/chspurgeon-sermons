@@ -23,17 +23,22 @@ And they are also very tender. God never thinks of His people in a harsh way. He
 
 But while God's thoughts concerning us have been thus tender, they have also been very wise. To make a glass that should reflect without any color the object placed before it, was long the desire of those who made certain kinds of optical instruments. They worked a long time to no purpose, but, at last, someone discovered how to form an achromatic lens and then, lo and behold, when this man had thought out his plan perfectly in all its details, he was able to make a glass which was exactly like the eyes of an insect which I have often seen. So, when the man thought aright, he thought just as God thought and, after going a long way round about, when he did come to the right conclusion, he came just where God was. And, in like manner, if you and I were to try to work out the problem of our lives, and if we were wise enough to discover the best way in which we could get to Heaven, we would come exactly to the route which God has marked out for us and we would do with ourselves precisely what God does with us! Were we always wise, we would never murmur. Were we to be endowed with infinite wisdom, we would rejoice in the very things which now distress us, and the clouds and darkness which we now seek to avoid, we would willingly pass through if we did but see, as God sees, the end as well as the beginning! His thoughts are wise for the whole of our lives. He does not simply think how He shall make us happiest today, or how He should give us the most enjoyment for a week; that is how fond and foolish mothers think and plan for their boys. They make ducks of them, and they grow up geese. They indulge them and spoil them, but it is never so with God in His thoughts concerning the happiness of His children. He looks far ahead. He takes eternity into the compass of His thoughts and He judges what is best to do for us, not merely under the aspect of an hour, or a week, or a month, or even of a whole life below, but He puts eternity into the scale and orders all things well for everlasting ages!
 
-You and I could not think like that, could we? We soon get puzzled with our little calculations and it is unwise for us to look too far ahead. If we begin considering 50 cares at once, they will prove to be too many for us. Our best way is to take them one by one and live by the day, or, better still, moment by moment. Such a course as that would not be wise for us if it were not that there is Another who, not living by the day, Himself, but filling all eternity, judges for us according to that blessed stanza of the Psalmist, "His mercy endures forever."
+You and I could not think like that, could we? We soon get puzzled with our little calculations and it is unwise for us to look too far ahead. If we begin considering fifty cares at once, they will prove to be too many for us. Our best way is to take them one by one and live by the day, or, better still, moment by moment. Such a course as that would not be wise for us if it were not that there is Another who, not living by the day, Himself, but filling all eternity, judges for us according to that blessed stanza of the Psalmist, "His mercy endures forever."
 
 These, then, are the thoughts of God concerning us: certain, numerous, tender and infinitely wise.
 
-And God's thoughts, too, are very practical. He does not think of us and let it end with thinking, but God's thoughts are really His acts, for, with Him, to will is to do. He utters His thought and, lo, it is accomplished! His fiat has achieved it. God might have thought much of us and the thought would have had no comfort in it if it had not moved His hand to succor and to help us. Think awhile of the practical thoughts of God for us in the eternity when He chose us before the daystar knew its place. Think of the Everlasting Covenant, ordered in all things and sure, made before the sun had shed a single ray of light upon the earth. Think especially of that part of the Covenant in which the Father made His Son to be our Covenant Head and gave Him to stand in our place as our Surety and Substitute. Oh, what a thought was that, how wonderfully practical, that God should take His Beloved Son from His bosom and give Him up to die that we might live! And, ever since, all along our history, God has thought of us. He thought of us when we were babes and we were nourished and cherished. He thought of us when we were children and we learned to lisp His name. He thought of us "When, in the slippery paths of youth, With heedless haste we ran." He has thought of us since we have come to manhood. Yes, and in the case of many of us, He has thought of our children and of our children's children, too. And He is still thinking of us and He will continue to do so when our last thoughts die out in insensibility. Remember His ancient promise to His people: "Even to hoar hairs will I carry you: I have made, and I will bear; even I will carry and will deliver you." And we shall find it to be so! And each Believer may say, with David, "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the Lord forever." These, then, are God's thoughts concerning us: constant, kind, wise, tender, gracious, perfect, Divine, like He in whose infinite mind they are found!
+And God's thoughts, too, are very practical. He does not think of us and let it end with thinking, but God's thoughts are really His acts, for, with Him, to will is to do. He utters His thought and, lo, it is accomplished! His fiat has achieved it. God might have thought much of us and the thought would have had no comfort in it if it had not moved His hand to succor and to help us. Think awhile of the practical thoughts of God for us in the eternity when He chose us before the daystar knew its place. Think of the Everlasting Covenant, ordered in all things and sure, made before the sun had shed a single ray of light upon the earth. Think especially of that part of the Covenant in which the Father made His Son to be our Covenant Head and gave Him to stand in our place as our Surety and Substitute. Oh, what a thought was that, how wonderfully practical, that God should take His Beloved Son from His bosom and give Him up to die that we might live! And, ever since, all along our history, God has thought of us. He thought of us when we were babes and we were nourished and cherished. He thought of us when we were children and we learned to lisp His name. He thought of us
+
+> When, in the slippery paths of youth,  
+> With heedless haste we ran.  
+
+He has thought of us since we have come to manhood. Yes, and in the case of many of us, He has thought of our children and of our children's children, too. And He is still thinking of us and He will continue to do so when our last thoughts die out in insensibility. Remember His ancient promise to His people: "Even to hoar hairs will I carry you: I have made, and I will bear; even I will carry and will deliver you." And we shall find it to be so! And each Believer may say, with David, "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the Lord forever." These, then, are God's thoughts concerning us: constant, kind, wise, tender, gracious, perfect, Divine, like He in whose infinite mind they are found!
 
 Now let us meditate for just a few minutes upon our thoughts about God's thoughts.
 
 What do you say, my Heart, to this wondrous Truth of God, that the Lord thinks upon you? I have been ready to say what would be a very fair translation of the Hebrew, "how rare are Your thoughts!" You know that the word, "rare," was used in a different sense in olden times from what it is now. In Westminster Abbey there is a stone with these words upon it, "O rare Ben Jonson!" meaning strange, special, peculiar, marked. So the thoughts of God are rare thoughts, the like of which cannot be found anywhere else! The thoughts of angels, or the thoughts of perfect spirits above must be something very wonderful, but, oh, the thoughts of God! If I were told that some bright angel was sent to think of me all day and all night long, that he was my Master's servant to watch over me, I would feel pleasure in the thought, yet that would be a poor, poor thing compared with the fact that God thinks upon us and watches over us! The Lord told Moses that His angel would go before the people through the wilderness, but you may have noticed how Moses pleaded against such a decision: "If Your Presence go not with me, carry us not up hence." We do not need angelic presence one hundredth as much as we need the Divine Presence! Here, then, in God's thoughts concerning us, is something rare and wonderful, indeed! And this is our thought about it, that there is no other thought that can, for a moment, be compared with it!
 
-How delightful, too, it is to be thought upon by God! I have already said that to some people, the Truth that God is looking upon them wears an aspect of awe and dread. "Oh," says one, "is it not terrible to think that God's eyes are always upon me?" It is not terrible to me; I am right glad that it should be so, and I pray, with David, 'Search me, O God, and know my heart: try me, and know my thoughts: and see if there is any wicked way in me, and lead me in the way everlasting.' You will see much that will grieve You and much that You will have to amend, but still, I would not wish to hide anything from You, my Lord. Lies not all my hope, my very Heaven, that way? The glances of Your eyes, are they not the very medicine that shall cure my soul-sickness, or, at least, the means by which I shall get the medicine that will heal me of the dire disease of sin?"
+How delightful, too, it is to be thought upon by God! I have already said that to some people, the Truth that God is looking upon them wears an aspect of awe and dread. "Oh," says one, "is it not terrible to think that God's eyes are always upon me?" "It is not terrible to me; I am right glad that it should be so, and I pray, with David, 'Search me, O God, and know my heart: try me, and know my thoughts: and see if there is any wicked way in me, and lead me in the way everlasting.' You will see much that will grieve You and much that You will have to amend, but still, I would not wish to hide anything from You, my Lord. Lies not all my hope, my very Heaven, that way? The glances of Your eyes, are they not the very medicine that shall cure my soul-sickness, or, at least, the means by which I shall get the medicine that will heal me of the dire disease of sin?"
 
 It is even so, and the true child of God wishes to always get more and more closely under the inspection of his Heavenly Father, and the thoughts of God towards him charm and delight him. Does God in very deed think of me, from the moment when I wake in the morning, and all through the day, till I lock up my heart at night and give Him the key? Does He keep on thinking of me while I lie asleep, unable to think of anything except poor wandering thoughts that come in my dreams? If so, blessed be His name that He condescends to do anything of the kind! "How precious are Your thoughts unto me, O God!" How delightful is it to be thus thought of by You! And how consoling it is, also!
 
@@ -43,13 +48,12 @@ We all like to be kindly remembered, but, oh, what is it to be thought of by God
 
 They also have other effects upon us, for the thoughts of God often move the souls of Christians, strengthening them in faith, awakening them to love and stirring them to zeal. There is many a man who has done, under a sense of God's Presence, what he would never have dreamed of doing if he had not realized that the Lord was there. As the Highland chieftain, when he fell and was dying, said to the men of his clan, "I shall watch you, my children, as you rush to the fight," and so made them brave; when we think of God's watching us and of His eyes being upon us, we also become valiant and do exploits in His sight! And each one of us sings:
 
-"I can do all things, or can bear
+> I can do all things, or can bear  
+> All sufferings, if my Lord is there!  
+> Sweet pleasures mingle with the pains,  
+> While His left hand my head sustains.  
 
-All sufferings, if my Lord is there!
-
-Sweet pleasures mingle with the pains,
-
-While His left hand my head sustains." His Presence is all that our heart requires. Indeed, Beloved, when we really drink in the thoughts of God towards us, our spirit is filled with all that it needs and is borne onward as with a mighty rush, a full tide of Grace, up to the Throne of Heaven!
+His Presence is all that our heart requires. Indeed, Beloved, when we really drink in the thoughts of God towards us, our spirit is filled with all that it needs and is borne onward as with a mighty rush, a full tide of Grace, up to the Throne of Heaven!
 
 Now I come to the last part of my discourse, our thoughts upon God Himself. David says, here, "When I awake, I am still with You."
 
@@ -85,7 +89,12 @@ May the all-seeing God, of whom this Psalm speaks, look down upon us and bless u
 
 You know my sitting down and my rising up, You understand my thoughts afar off. Before I think it, while as yet it is not actually my thought, while it is still unformed and far away, You understand it. You not only know what it is, but You understand it, the motive from which it springs, the state of mind out of which it arises, and whereunto it tends. "You understand my thoughts afar off."
 
-You compass my path. "You are all round me, behind, before, above, beneath." "Awake, asleep, at home, abroad, I am surrounded still with God." And my lying down. "When wearied by my journey I lie down to rest, You still bless my lying down."
+You compass my path. "You are all round me, behind, before, above, beneath."
+
+> Awake, asleep, at home, abroad,  
+> I am surrounded still with God.  
+
+And my lying down. "When wearied by my journey I lie down to rest, You still bless my lying down."
 
 And are acquainted with all my ways. I cannot tell you anything which You do not know; nor can I hide anything from You. Whatever I have done, or am doing, or shall do, "You are acquainted with all my ways."
 
@@ -104,17 +113,21 @@ Or, Where shall I flee from Your Presence? You are everywhere and Your far-seein
 
 If I ascend up into Heaven, You are there; if I make my bed in Hell, behold, You are there. If I take the wings of the morning, and dwell in the uttermost parts of the sea, even there shall Your hand lead me, and Your right hand shall hold me. Well did Dr. Watts write:
 
-"If mounted on a morning ray
+> If mounted on a morning ray  
+> I fly beyond the western sea,  
+> Your swifter hand would first arrive,  
+> And there arrest your fugitive.  
 
-I fly beyond the western sea,
-
-Your swifter hand would first arrive,
-
-And there arrest your fugitive." There is no hope of escaping from God by any speed to which we may attain, for if we could fly with the speed of light, yet would Jehovah be before us, His hand would lead us, and His right hand would hold us.
+There is no hope of escaping from God by any speed to which we may attain, for if we could fly with the speed of light, yet would Jehovah be before us, His hand would lead us, and His right hand would hold us.
 
 If I say, Surely the darkness shall cover me; even the night shall be light about me. It shall be light to the eyes of God, for He depends not upon the light in order that He may see. Light is a most welcome aid to our poor eyes, but God sees just as well in the dark! "Even the night shall be light about me."
 
-Yes, the darkness hides not from You; but the night shines as the day: the darkness and the light are both alike to You. This is a very commonplace Truth of God and yet how seldom do men realize it! They still fancy that when the night comes on and they are not perceived by mortal eyes, they may do what they will. But there is no curtain in the night that can hide a deed of guilt from the eyes of the Omniscient Jehovah! "The darkness and the light are both alike to You." "Almighty God, Your piercing eyes Strike through the shades of night And our most secret actions lie All open to Your sight."
+Yes, the darkness hides not from You; but the night shines as the day: the darkness and the light are both alike to You. This is a very commonplace Truth of God and yet how seldom do men realize it! They still fancy that when the night comes on and they are not perceived by mortal eyes, they may do what they will. But there is no curtain in the night that can hide a deed of guilt from the eyes of the Omniscient Jehovah! "The darkness and the light are both alike to You."
+
+> Almighty God, Your piercing eyes  
+> Strike through the shades of night  
+> And our most secret actions lie  
+> All open to Your sight.  
 
 For You have possessed my reins. "The innermost parts of my being, You have possessed them as Your own. You know as much about them as a man knows of the rooms in his own house. 'You have possessed my reins.'"
 
