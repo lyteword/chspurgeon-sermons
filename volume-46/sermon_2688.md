@@ -27,7 +27,12 @@ But he also judged that God had dealt well with him: "You have dealt well with Y
 
 But take our personal experience, for I suppose the Psalmist is here referring to that. How well the Lord has dealt with us in Providence! Adding up all our varied experiences, we can truly say that all things have worked together for our good. Life has been a strange mixture for some of us; our coat of arms might be the checkers, black and white, for we have had sweets and bitters intermingled, bitter sweets and sweet bitters. What strange compounds many of our lives are! The evening and the morning have made the day from the creation and we have had darkness and brightness, but, putting the whole together, the result has been more than well. If we had been the pilot of our own ship, we could not have steered it better than God has done; no, we could not have guided it anything like as well as He has done. We would have been sure to make a spiritual shipwreck long ago if we had been our own pilots. We would have been bankrupts before now if we had been our own managers! But God has managed our affairs so successfully that looking upon the whole of them at this moment, we can truly say that God has dealt well with us.
 
-I may go much further than that and say that if we were to take to pieces the whole of God's dealings with us, there is not one fragment out of it all of which we would not have to say that God has dealt well with us in it. This is especially true of those parts of His dealings with us which have seemed to be the roughest. Oh, how we ought to bless God for the use He has made of the rod! Among all the blessings of the Covenant, surely there is none that, for our present imperfect state, has in it greater immediate virtues than the rod of the Covenant from the strokes of which we have not been spared! How grateful we ought to be for sanctified affliction! Wisely did the poet write, concerning the varied experiences of God's children: "'Tis well when on the mount They feast on dying love, And 'tis as well in God's account, When they the furnace prove."
+I may go much further than that and say that if we were to take to pieces the whole of God's dealings with us, there is not one fragment out of it all of which we would not have to say that God has dealt well with us in it. This is especially true of those parts of His dealings with us which have seemed to be the roughest. Oh, how we ought to bless God for the use He has made of the rod! Among all the blessings of the Covenant, surely there is none that, for our present imperfect state, has in it greater immediate virtues than the rod of the Covenant from the strokes of which we have not been spared! How grateful we ought to be for sanctified affliction! Wisely did the poet write, concerning the varied experiences of God's children:
+
+> 'Tis well when on the mount  
+> They feast on dying love,  
+> And 'tis as well in God's account,  
+> When they the furnace prove.  
 
 I am sure that in looking back upon all the way that the Lord has led you, those of you who are His children will be bound to say that goodness and mercy have followed you all the days of your life! There has not been a single mistake or one unkind act on God's part. He has sometimes cut you with the very sharpest knife He had and it was necessary for Him to cut deeply with it so as to get out the very roots of the cancer that was destroying you. You would have been lost if it had not been that you lost your all, but that loss was your greatest gain! I have heard of one who said that he never saw till he was blind. And of another who said that he never ran in the way of God's Commandments till he lost the use of both his legs. Oftentimes that which has thrown us down has, in the best sense, lifted us up! So each Believer can adopt the language of the text, and say, "You have dealt well with Your servant, O Lord." In every place, and at every time, it has been all well!
 
@@ -73,9 +78,18 @@ Be you, dear Friends, wise enough to stand to the plain Commandments of the Word
 
 ## Exposition by C. H. Spurgeon: Psalm 119:64-72
 
-Verses 64-67. The earth, O Lord, is full of Your mercy: teach me Your statutes. You have dealt well with Your servant, O Lord, according unto Your Word. Teach me good judgment and knowledge: for I have believed Your Commandments. Before I was afflicted I went astray.. Prosperity had been to the Psalmist like the gap in the hedge through which the sheep wander from the shepherd, but affliction had been to him like the prickly bushes that often stop the sheep from wandering still further, so he says, "Before I was afflicted I went astray."
+Verses 64-67. The earth, O Lord, is full of Your mercy: teach me Your statutes. You have dealt well with Your servant, O Lord, according unto Your Word. Teach me good judgment and knowledge: for I have believed Your Commandments. Before I was afflicted I went astray. Prosperity had been to the Psalmist like the gap in the hedge through which the sheep wander from the shepherd, but affliction had been to him like the prickly bushes that often stop the sheep from wandering still further, so he says, "Before I was afflicted I went astray."
 
-But now have I kept Your Word. What a benefit, then, affliction had been to him! And what a blessing it often is to us! So, instead of dreading it, as we usually do, we ought to welcome it and be on the look-out for the blessing which is to come to us through it. Many a child of God has joined with Dr. Watts in singing; "Father, I bless Your gentle hand, How kind was Your chastising rod That forced my conscience to a stand, And brought my wandering soul to God! Foolish and vain, I went astray Ere I had felt Your scourges, Lord. I left my Guide, and lost my way; But now I love and keep Your Word."
+But now have I kept Your Word. What a benefit, then, affliction had been to him! And what a blessing it often is to us! So, instead of dreading it, as we usually do, we ought to welcome it and be on the look-out for the blessing which is to come to us through it. Many a child of God has joined with Dr. Watts in singing:
+
+> Father, I bless Your gentle hand,  
+> How kind was Your chastising rod  
+> That forced my conscience to a stand,  
+> And brought my wandering soul to God!  
+> Foolish and vain, I went astray  
+> Ere I had felt Your scourges, Lord.  
+> I left my Guide, and lost my way;  
+> But now I love and keep Your Word.  
 
 You are good, and do good. What a delightful description this is of God and His works! Who is good? Our Lord Jesus supplies the answer, "There is none good but One, that is, God." And His works are like Himself: "You are good, and do good."
 

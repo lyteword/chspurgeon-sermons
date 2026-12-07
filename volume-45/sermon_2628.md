@@ -56,7 +56,14 @@ Thirdly, when Jesus meets us, it behooves us to get as near to Him as we can. "A
 
 Note that they first stood still. They had been running quickly to carry the angel's message to the disciples, but at the sound of their Lord's voice they stopped, half out of breath, and they seemed to say by their looks, "It is, indeed, our blessed Master! It is the very same Lord whom we saw laid in the tomb, the Best-Beloved of our soul!" Then, next, they approached Him. They did not flee away backward at all, but they came right up to Him "and held Him by the feet." Now, dear Friends, if Jesus is near you, come still closer to Him! If you feel that He is passing by, come near to Him by an act of your will. Be all alive and wide-awake, do not be half asleep in your pew, but say, "If He is here, I will get to Him. If He is anywhere about, I will speak with Him and beg Him to speak to me." If ever our heart was active, it ought to be active in the Presence of Christ! And let us try to be all aglow with joy, for so were these women. They were delighted to behold their risen Lord, so they drew nearer to Him and, all intent with earnest, burning, all-conquering love, they came so close to Him that they could grasp Him, for they felt that they must adore Him.
 
-Now, Beloved, let it be so with you and with me. Do not let us lose a single word that our Lord is ready to speak to us. If this is the time of His appearing to us, let Him not come and find us asleep. If He is knocking at the door, if He is saying to us, "Open to Me, My Sister, My Love, My Dove, My Undefiled," let us not reply that we cannot leave the bed of sloth to let Him in, but now, more than ever, let us breathe a mighty prayer, "Come, O You Blessed One whose voice I know full well, and commune with me." If Jacob held the Angel whom he did not know, if, as our hymn puts it, he said, "Come, O You Traveler unknown, Whom still I hold, but cannot see! My company before is gone, And I am left alone with Thee," let us much more say, "Come, O You Traveler well-known, Whom still I hold, but cannot see. I must have your company. My spirit craves it, sighs for it, pines for it! I must have You. I will hold You. Leave me not, but reveal Yourself to me now!"
+Now, Beloved, let it be so with you and with me. Do not let us lose a single word that our Lord is ready to speak to us. If this is the time of His appearing to us, let Him not come and find us asleep. If He is knocking at the door, if He is saying to us, "Open to Me, My Sister, My Love, My Dove, My Undefiled," let us not reply that we cannot leave the bed of sloth to let Him in, but now, more than ever, let us breathe a mighty prayer, "Come, O You Blessed One whose voice I know full well, and commune with me." If Jacob held the Angel whom he did not know, if, as our hymn puts it, he said,
+
+> Come, O You Traveler unknown,  
+> Whom still I hold, but cannot see!  
+> My company before is gone,  
+> And I am left alone with Thee,  
+
+Let us much more say, "Come, O You Traveler well-known, Whom still I hold, but cannot see. I must have your company. My spirit craves it, sighs for it, pines for it! I must have You. I will hold You. Leave me not, but reveal Yourself to me now!"
 
 That is the third lesson we may learn from our text.
 
@@ -98,7 +105,7 @@ Acts 4:1-4. And as they spoke unto the people, the priests, and the captain of t
 
 This second epistle, Beloved, I now write unto you; in both which I stir up your pure minds by way of remembrance: that you may be mindful of the words which were spoken before by the holy Prophets, and of the commandment of us the Apostles of the Lord and Savior: knowing this first that there shall come in the last days scoffers, walking according to their own lusts. This prophecy is most certainly being fulfilled in these days.
 
-And saying, Where is the promise of His coming? For since the fathers fell asleep, all things continue as they were from the beginning of the creation. Inviolable laws still govern the material creation. Men are still swift to sin. Oppressors are not overthrown and, oftentimes, the good are left to languish in poverty and suffering. 'Where is the promise of His coming?'"
+And saying, Where is the promise of His coming? For since the fathers fell asleep, all things continue as they were from the beginning of the creation. Inviolable laws still govern the material creation. Men are still swift to sin. Oppressors are not overthrown and, oftentimes, the good are left to languish in poverty and suffering. "Where is the promise of His coming?"
 
 For this they willingly are ignorant. Ignorant that there has been one great interposition of God to avenge the insults to His holy Law and to overturn the rule of sin. "For this they willingly are ignorant."
 

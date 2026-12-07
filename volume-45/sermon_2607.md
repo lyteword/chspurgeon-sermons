@@ -3,7 +3,7 @@
 > And they took of the fruit of the land in their hands, and brought it down unto us, and brought us word again, and said, It is a good land which the Lord our God does give us.  
 > Deuteronomy 1:25  
 
-You remember the occasion concerning which these words were written. The children of Israel sent 12 men as spies into the land of Canaan and they brought back with them the fruit of the land, among which was a bunch of grapes from Eshcol too heavy to be borne by one man, and which, therefore, two of them carried on a staff between them. I shall not say much, at this time, concerning the Israelites, but I want to show you that as they learned something of what Canaan was like by the fruit of the land brought to them by the spies, so you and I, even while we are on earth, if we are the Lord's chosen people, may learn something of what Heaven is, the state to which we are to attain hereafter, by certain blessings which are brought to us even while we are here.
+You remember the occasion concerning which these words were written. The children of Israel sent twelve men as spies into the land of Canaan and they brought back with them the fruit of the land, among which was a bunch of grapes from Eshcol too heavy to be borne by one man, and which, therefore, two of them carried on a staff between them. I shall not say much, at this time, concerning the Israelites, but I want to show you that as they learned something of what Canaan was like by the fruit of the land brought to them by the spies, so you and I, even while we are on earth, if we are the Lord's chosen people, may learn something of what Heaven is, the state to which we are to attain hereafter, by certain blessings which are brought to us even while we are here.
 
 The Israelites were sure that Canaan was a fertile land when they saw the fruit of it which was brought by their brothers and when they ate some. Perhaps there was but little for so many and yet those who did eat were made at once to understand that it must have been a goodly soil that produced such fruit. In like manner, Beloved, we who love the Lord Jesus Christ have had clusters of the grapes of a better Eshcol, we have had some of the fruits of Heaven even while we have been on earth and by them we are able to judge of the richness of the soil of Paradise which brings forth such rare and choice delights.
 
@@ -15,21 +15,16 @@ We have been greatly saddened as we have seen some professors dishonoring their 
 
 And, Beloved, have you ever sat down and reflected on the Doctrine of the Perseverance of the Saints? I am sure you have and God has brought home to you a sense of your security in the Person of Christ. He has told you that your name is engraved on His hand. He has whispered in your ear the promise, "Fear you not, for I am with you." You have been led to look upon the great Surety of the Covenant as faithful and true and, therefore, bound and engaged to present you, the weakest of the family, with all the chosen race, before the Throne of God! And in such a sweet contemplation I am sure you have been drinking some of the juice of His spiced pomegranates, you have had some of the choice fruits of Paradise, you have had some of the enjoyments which the perfect saints above have in a sense of your complete and eternal security in Christ Jesus. Oh, how I love that Doctrine of the Perseverance of the Saints! I shall at once renounce the pulpit when I cannot preach it, for any other form of teaching seems to me to be a black desert and a howling wilderness, as unworthy of God as it would be beneath even my acceptance, frail worm as I am! I could never either believe or preach a Gospel which saves me today and rejects me tomorrow, a Gospel which puts me in Christ's family one hour, and makes me a child of the devil the next, a Gospel which first justifies and then condemns me, a Gospel which pardons me and afterwards casts me down to Hell. Such a Gospel is abhorrent to reason, itself! Much more is it contrary to the mind of the God whom we delight to serve. Every true Believer in Jesus can sing, with Toplady:
 
-"My name from the palms of His hand
+> My name from the palms of His hand  
+> Eternity will not erase!  
+> Impressed on His heart it remains  
+> In marks of indelible Grace.  
+> Yes, I to the end shall endure,  
+> As sure as the earnest is given,  
+> More happy, but not more secure,  
+> The glorified spirits in Heaven.  
 
-Eternity will not erase!
-
-Impressed on His heart it remains
-
-In marks of indelible Grace.
-
-Yes, I to the end shall endure,
-
-As sure as the earnest is given,
-
-More happy, but not more secure,
-
-The glorified spirits in Heaven." Yes, Beloved, we enjoy a sense of perfect security even as we dwell in this land of wars and fighting. As the spies brought to their brethren in the wilderness bunches of the grapes of Canaan, so, in the security we enjoy, we have a foretaste and earnest of the bliss of Paradise!
+Yes, Beloved, we enjoy a sense of perfect security even as we dwell in this land of wars and fighting. As the spies brought to their brethren in the wilderness bunches of the grapes of Canaan, so, in the security we enjoy, we have a foretaste and earnest of the bliss of Paradise!
 
 In the next place, most probably the greater part of you love to think of Heaven under another aspect, as a place of perfect rest.
 
@@ -47,7 +42,7 @@ And you, too, dear Christian Friends who have been toiling long to gain an objec
 > Let cares like a wild deluge come,   
 > And storms of sorrow fall,   
 
-you cared not one whit for them? Though wars and tumults were raging around you, you were kept in perfect peace, for you had found a great protecting shield in Christ. You were able to remain restful and calm, for you had looked upon the face of God's Anointed!
+You cared not one whit for them? Though wars and tumults were raging around you, you were kept in perfect peace, for you had found a great protecting shield in Christ. You were able to remain restful and calm, for you had looked upon the face of God's Anointed!
 
 Ah, Christian, that rest, so placid and serene, without a billow of disturbance, which in your deepest troubles you have been enabled to enjoy upon the bosom of Christ, is to you like a bunch from the vintage of Heaven, one grape of the heavenly cluster of which you shall soon partake in the land of the hereafter! Thus, again, you see, we can have a foretaste of Heaven and realize what it is even while we are here upon earth.
 
@@ -63,7 +58,14 @@ But, dear Brothers and Sisters, you and I have foretastes of even that joy. We k
 
 Furthermore, without doubt, one of the best views we can ever give of Heaven is that it is a state of complete acceptance with God, recognized and felt in the conscience. I suppose that a great part of the joy of the blessed saints consists in a knowledge that there is nothing in them to which God is hostile, that their peace with God has not anything to mar it, that they are so completely in union with the principles and thoughts of the Most High that His love is set on them, that their love is set on Him, and they are one with Him in every respect. Well, Beloved, and have we not enjoyed a sense of acceptance here below? Blotted and blurred by many doubts and fears, yet there have been moments when we have known ourselves as truly accepted as we shall know ourselves to be even when we stand before the Throne of God! There have been bright days with some of us, when we could set to our seal that God was true and when, afterwards, feeling that "the Lord knows them that are His," we could say, "And we know that we are His, too." Then have we known the meaning of Dr. Watts when he sang:
 
-"When I can say, 'My God is mine,' When I can feel Your glories shine, I tread the world beneath my feet And all that earth calls good or great. While such a scene of sacred joys Our raptured eyes and souls employ, Here we could sit and gaze away A long, an everlasting day."
+> When I can say, 'My God is mine,'  
+> When I can feel Your glories shine,  
+> I tread the world beneath my feet  
+> And all that earth calls good or great.  
+> While such a scene of sacred joys  
+> Our raptured eyes and souls employ,  
+> Here we could sit and gaze away  
+> A long, an everlasting day.  
 
 We had such a clear view of the perfection of Christ's righteousness that we felt that God had accepted us and we could not be otherwise than happy! We had such a sense of the efficacy of the blood of Christ that we felt sure our sins were all pardoned and could never be mentioned against us forever!
 
@@ -73,29 +75,28 @@ So you see, again, we can have, in that sense, bunches of the grapes of Eshcol. 
 
 And again, Heaven is a state of great and glorious manifestations. As you look forward to your experience in Heaven, you sing:
 
-"Then shall I see, and hear, and know All I desired or wished below. And every power find sweet employ In that eternal world of joy."
+> Then shall I see, and hear, and know  
+> All I desired or wished below.  
+> And every power find sweet employ  
+> In that eternal world of joy.  
 
 You are now looking at it darkly, through a glass, but there you shall see face to face. Christ looks down on the Bible, and the Bible is His looking glass. You look into it and see the face of Christ as in a mirror, darkly. But soon you shall look upon Him face to face. You expect Heaven to be a place of peculiar manifestations. You believe that there Jesus will unveil His face to you, that:
 
-"Millions of years your wondering eyes Shall over your Savior's beauties rove."
+> Millions of years your wondering eyes  
+> Shall over your Savior's beauties rove.  
 
 You are expecting to see His face and never, never sin. You are longing to know the secrets of His heart. You believe that, in that day you shall see Him as He is, and shall be like He in the world of spirits. Well, Beloved, though Christ does not manifest Himself to us as He does to the bright ones there, have we not had blessed manifestations even while we have been in this vale of tears? Speak, Believer! Let your heart speak; have you not had visions of Calvary? Has not your Master sometimes touched your eyes with eye salve and let you see Him on His Cross? Have you not said:
 
-"Sweet the moments, rich in blessing,
+> Sweet the moments, rich in blessing,  
+> Which before the Cross I spend,  
+> Life, and health, and peace possessing,  
+> From the sinner's dying Friend.  
+> Here I'll sit forever viewing  
+> Mercy's streams, in streams of blood,  
+> Precious drops! My soul bedewing,  
+> Plead and claim my peace with God?  
 
-Which before the Cross I spend,
-
-Life, and health, and peace possessing,
-
-From the sinner's dying Friend.
-
-Here I'll sit forever viewing
-
-Mercy's streams, in streams of blood,
-
-Precious drops! My soul bedewing,
-
-Plead and claim my peace with God?" Have you not wept both for joy and for grief when you beheld Him nailed to the tree for your sakes and saw Him bleeding out His life for you? Oh, yes! I know you have had such manifestations of Him! And have you not seen Him in His risen glories? Have you not beheld Him exalted on His Throne? Have you not, by faith, beheld Him as the Judge of the quick and the dead? And as the Prince of the kings of the earth? Have you not looked through the dim future and seen Him with the crown of all kingdoms on His head, with the diadems of all monarchs beneath His feet, and the scepters of all thrones in His hand? Have you not anticipated the moment of His most glorious triumphs, when:
+Have you not wept both for joy and for grief when you beheld Him nailed to the tree for your sakes and saw Him bleeding out His life for you? Oh, yes! I know you have had such manifestations of Him! And have you not seen Him in His risen glories? Have you not beheld Him exalted on His Throne? Have you not, by faith, beheld Him as the Judge of the quick and the dead? And as the Prince of the kings of the earth? Have you not looked through the dim future and seen Him with the crown of all kingdoms on His head, with the diadems of all monarchs beneath His feet, and the scepters of all thrones in His hand? Have you not anticipated the moment of His most glorious triumphs, when:
 
 > He shall reign from pole to pole,   
 > With illimitable sway?   
@@ -116,7 +117,9 @@ Unstable as water, you shall not excel. So it is clear that the greatest strengt
 
 Because you went up to your father's bed, then defiled it: he went up to my couch. Simeon and Levi are brothers; instruments of cruelty are in their habitations. O my soul, come not into their secret; into their assembly, my honor, be not united: for in their anger they slew a man and in their self-will they dug down a wall. Cursed be their anger, for it was fierce; and their wrath, for it was cruel: I will divide them in Jacob, and scatter them in Israel. It is a very remarkable circumstance, well worthy of notice, that this curse was turned into a real blessing, especially in the case of the tribe of Levi. It is true that they were divided and scattered, like handfuls of salt, throughout the whole of Israel, for they were attendants upon the Lord's priests and they had cities appointed to them so that while they dwelt here, and there, and everywhere, it was in order that they might reach the whole of the people and prove a blessing to them. Are any of you laboring under a very serious disadvantage? Does it look to you like a curse? Then pray to God to make it into a blessing! I believe that often the worst thing that can happen to Christian men is really the best thing, for, while Nature would cry out, "The clouds are to be dreaded," Grace can reply:
 
-"The clouds you so much dread Are big with mercy, and shall break In blessings on your head."
+> The clouds you so much dread  
+> Are big with mercy, and shall break  
+> In blessings on your head.  
 
 Judah, you are he whom your brethren shall praise. His name was praise and such was his history to be, for David came of that tribe, and great David's greater Son, whom it is our joy to praise!
 

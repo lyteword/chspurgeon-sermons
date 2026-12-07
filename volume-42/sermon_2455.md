@@ -61,7 +61,7 @@ How does God strengthen men's hearts? Well, sometimes, by gracious Providences. 
 
 The Lord also has a way of strengthening men's hearts by the kindly fellowship of friends. Paul was often much refreshed by Christian associates. The Lord can send someone who, "as iron sharpens iron," may sharpen you and make you ready for service. "A word fitly spoken": "a word upon wheels," as the Hebrew has it, how good it is when it comes in just at the right time! It "is like apples of gold in baskets of silver." Such are goodly words brought to us by men of faith and experience whom God sends to us.
 
-So, too, have I known a man's heart to be mightily strengthened by a precious promise. Who knows the wonderful power of a text of Scripture? We used to have, 30 years ago. I do not know whether you have them now: "poor men's plasters" which we used when we felt weak in the back, but a promise out of the Scripture is a poor man's plaster, indeed! What strength it gives to the loins! How we seem to be braced up when we truly lay hold of a promise of God and it really gets a grip upon our spirit!
+So, too, have I known a man's heart to be mightily strengthened by a precious promise. Who knows the wonderful power of a text of Scripture? We used to have, thirty years ago. I do not know whether you have them now: "poor men's plasters" which we used when we felt weak in the back, but a promise out of the Scripture is a poor man's plaster, indeed! What strength it gives to the loins! How we seem to be braced up when we truly lay hold of a promise of God and it really gets a grip upon our spirit!
 
 Beside all that, God the Holy Spirit has a secret way of strengthening the courage of God's people which none of us can explain. Have you ever felt it? You may have gone to your bed, sick at heart, "weary, and worn, and sad," and you wake in the morning ready for anything! Perhaps in the middle of the night you awake and the visitations of God are manifested to you, and you feel as happy as if everything went the way you would like it to go. No, you shall be more happy that everything should cross you than that everything should please you if it is God's sweet will! You feel a sudden strengthening of your spirit, so that you are perfectly resigned, satisfied, prepared and ready. I have known a man of God in a tight spot. Everything has seemed to be going wrong and he has got worried and troubled till he has stepped aside and retired for a little prayer to his God. He has not been absent five minutes yet he has come back feeling, "Now I am ready for you." All the flurry has gone, all the worry has gone. God has revived his spirit and strengthened his heart!
 
@@ -99,19 +99,25 @@ You have known my soul in adversities. "When others did not know me, You did. Yo
 
 And have not shut me up into the hand of the enemy. "No. I may get into the enemy's prison, but there is no bar to it. 'You have not shut me up.' I may seem to get into my enemy's hand, but he cannot shut that hand." Truly, it must be so because David had already put his soul into the hands of God: "Into Your hands I commit my spirit." How, then, could he be shut up in the hands of the enemy?
 
-You have set my feet in a large room: "Stone walls do not a prison make, Nor iron bars a cage."
+You have set my feet in a large room:
+
+> Stone walls do not a prison make,  
+> Nor iron bars a cage.  
+
 Wherever the child of God is when his faith is in active exercise, his feet are in a large room, by faith he walks at liberty!
 
 Have mercy upon me, O Lord, for I am in trouble. In this short sentence of four words: "I am in trouble." David gives the text of which the next few verses are a kind of sermon with divisions and subdivisions.
 
 My eyes are consumed with grief. "My eyes seem burnt up with scalding tears." The salt of our tears wears out the very strength of our life. "My eyes are consumed with grief."
-Yes, my soul and my belly. Or, "body." The inward part of my being seems washed away with the deluge of my tears."
+
+Yes, my soul and my belly. Or, "body." The inward part of my being seems washed away with the deluge of my tears.
 
 For my life is spent with grief, and my years with sighing. Better spend them in sighing than in sinning! Yet it is a sad case when we seem to measure our days by the bars of our grief.
 
 My strength fails because of my iniquity, and my bones are consumed. Now he sees to the bottom of his sorrow: "My strength fails because of my iniquity." We can bear those sorrows which have no connection with our sins, but, alas, where are they to be found? It may be that David's great sin seemed to him to lie at the very root of all his grief.
 
 I was a reproach among all my enemies. They had found something to fling at him and they were delighted to throw it with all their malicious force! "I was a reproach among all my enemies"
+
 But especially among my neighbors. Those that are nearest can stab the sharpest. Those who knew David the best endeavored to find some silly tale to use against him.
 
 And a fear to my acquaintance: they that did see me outside, fled from me. This Psalm may have been written after Absalom's rebellion, when Shimei cursed the king, and when everybody seemed to be forsaking him. Then was David brought into a low estate, indeed.
@@ -134,9 +140,6 @@ Which You have worked for them that trust in You before the sons of men! Not onl
 
 You shall hide them in the secret of Your Presence from the pride of man: You shall keep them secretly in a pavilion from the strife of tongues. They shall not be wounded by all the malice of their adversaries; they shall be preserved in the King's royal pavilion.
 
-Blessed be the Lord for He has showed me His marvelous kindness in a strong city. For I said in my haste, I am cut off from before Your eyes: nevertheless You heard the voice of my supplications when I cried unto You. O love the Lord, all you His saints. See what a fountain of happiness there is in the Psalmist's heart? He longs for all the saints to love the
-
-Lord!
+Blessed be the Lord for He has showed me His marvelous kindness in a strong city. For I said in my haste, I am cut off from before Your eyes: nevertheless You heard the voice of my supplications when I cried unto You. O love the Lord, all you His saints. See what a fountain of happiness there is in the Psalmist's heart? He longs for all the saints to love the Lord!
 
 For the Lord preserves the faithful, and plentifully rewards the proud doer. Be of good courage, and He shall strengthen your heart, all you that hope in the Lord. In this Psalm we have heard the wail of the sackbut and the clashing of the cymbals, but we finish with the blast of the silver trumpets!
-

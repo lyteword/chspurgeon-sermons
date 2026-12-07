@@ -19,9 +19,27 @@ Peter was what we have not been, an eyewitness of the suffering of Christ. He ac
 
 I believe, I cannot help believing, that Peter rallied, by-and-by, from his fit of cowardice and that he came to the front, again, and saw the Master in Pilate's judgment hall. You know the story of our Savior's griefs and woes and I think that Peter and others of the Apostles were eyewitnesses of His sufferings. They saw Him after He had been scourged. They marked Him after He had been despised, flouted and mocked. They saw Him as the Cross-Bearer and heard Him say, "Daughters of Jerusalem, weep not for Me, but weep for yourselves, and for your children." They watched Him as He went in awful anguish along the Via Dolorosa to the Mount of Crucifixion. And they stood and saw Him nailed to the tree, to die there, like a felon, with no relief or succor, for God Himself forsook Him. And the bitterest pain of all was that He had to cry, "My God, My God, why have You forsaken Me?" Possibly, Peter saw it all. Certainly he was an eyewitness of Christ's sufferings and, I think, when he was writing to these elders, he seemed to say to them, "Feed the flock of God, for I saw the Great Shepherd when He bought that flock. I was there when He purchased the sheep with His own blood. And, after He had risen from the dead, three times He said to me, 'Simon, son of Jonas, do you love Me?' And when I answered, 'Lord, You know all things; You know that I love You,' He said to me, 'Feed My lambs. Shepherd My sheep. Feed My sheep.' Therefore, O my Brethren, by His agony and bloody sweat, by His Cross and passion, by His precious death and burial, by His glorious resurrection and ascension, I beseech you, 'feed the flock of God which He has purchased with Jesus' own blood.'" I see great force in this exhortation by the eyewitness who is writing to his fellow elders.
 
-But, dear Brothers and Sisters, you and I, never having seen Christ in His sufferings, might never have had a participation in this part of our text if there had not been another kind of witnessing, namely, the faith-witness. I do not place this second in importance, though I put it second in order, for, indeed, it is of the very greatest importance. There were thousands who were eyewitnesses of our Lord's sufferings who, nevertheless, saw not the true meaning of them. They saw the dear Sufferer besmeared with His own blood, but into His wounds they never looked by faith. Thousands saw the Savior die, but they simply went their way back to Jerusalem, some of them beating on their breasts, but none of them believing in Him, or really knowing the secret of that wondrous death. I trust that I am addressing many who could be grouped together as faith-witnesses of the sufferings of Christ. Speaking for myself, I remember well when my sins, like an intolerable burden, crushed me down. I dared not look up and I never would have been able to look up, or to speak to anyone of the joy which is now within my bosom if I had not, by faith, seen "One hanging on a tree, In agonies and blood, Who fixed His languid eyes on me As near His Cross I stood. Sure never till my latest breath Can I forget that look! It seemed to charge me with His death, Though not a word He spoke. A second look He gave, which said, 'I freely all forgive. This blood is for your ransom paid, I die, that you may live.'"
+But, dear Brothers and Sisters, you and I, never having seen Christ in His sufferings, might never have had a participation in this part of our text if there had not been another kind of witnessing, namely, the faith-witness. I do not place this second in importance, though I put it second in order, for, indeed, it is of the very greatest importance. There were thousands who were eyewitnesses of our Lord's sufferings who, nevertheless, saw not the true meaning of them. They saw the dear Sufferer besmeared with His own blood, but into His wounds they never looked by faith. Thousands saw the Savior die, but they simply went their way back to Jerusalem, some of them beating on their breasts, but none of them believing in Him, or really knowing the secret of that wondrous death. I trust that I am addressing many who could be grouped together as faith-witnesses of the sufferings of Christ. Speaking for myself, I remember well when my sins, like an intolerable burden, crushed me down. I dared not look up and I never would have been able to look up, or to speak to anyone of the joy which is now within my bosom if I had not, by faith, seen
 
-Then I saw not only that Christ Jesus died upon the Cross, but I also perceived who He was and why He died, and what He accomplished by that death. I was helped to learn that He "loved me and gave Himself for me." I understood that He took my place that I might take His place, that He took my sin that I might take His righteousness, that He bore my woe that I might share His joy. And when I saw that, I do not mean when I heard about it, I do not mean when I read of it, but when I saw it with my soul's inner eyes and not only understood it, but perceived my share in my Savior's Sacrifice, and believed in Him to the saving of my soul, oh, it was a blessed day for me! Many of you, dear Friends, know well what I mean, for you also had just such a sight as I have described. You were faith-witnesses of Christ's sufferings! With some of us, many days have passed since we had that first sight of our suffering Lord, yet that sight has been often renewed to us. Sitting at the Communion Table I have seen it most clearly; the bread and the wine have set forth Christ's broken body and poured out blood, and my soul has realized within herself His Godhead and His Manhood, His perfection and His grief, His sinlessness and yet His sin-bearing, His suretyship and the way He smarted for it. And it has been a great joy to see it, and to be able to sing, "He bore on the tree the sentence for me, And now both the Surety and sinner are free," for Jesus redeemed us completely and effectually when He died upon the Cross. Many of you, Beloved, have been in like manner, faith-witnesses of Christ's sufferings.
+> One hanging on a tree,  
+> In agonies and blood,  
+> Who fixed His languid eyes on me  
+> As near His Cross I stood.  
+> Sure never till my latest breath  
+> Can I forget that look!  
+> It seemed to charge me with His death,  
+> Though not a word He spoke.  
+> A second look He gave, which said,  
+> 'I freely all forgive.  
+> This blood is for your ransom paid,  
+> I die, that you may live.'  
+
+Then I saw not only that Christ Jesus died upon the Cross, but I also perceived who He was and why He died, and what He accomplished by that death. I was helped to learn that He "loved me and gave Himself for me." I understood that He took my place that I might take His place, that He took my sin that I might take His righteousness, that He bore my woe that I might share His joy. And when I saw that, I do not mean when I heard about it, I do not mean when I read of it, but when I saw it with my soul's inner eyes and not only understood it, but perceived my share in my Savior's Sacrifice, and believed in Him to the saving of my soul, oh, it was a blessed day for me! Many of you, dear Friends, know well what I mean, for you also had just such a sight as I have described. You were faith-witnesses of Christ's sufferings! With some of us, many days have passed since we had that first sight of our suffering Lord, yet that sight has been often renewed to us. Sitting at the Communion Table I have seen it most clearly; the bread and the wine have set forth Christ's broken body and poured out blood, and my soul has realized within herself His Godhead and His Manhood, His perfection and His grief, His sinlessness and yet His sin-bearing, His suretyship and the way He smarted for it. And it has been a great joy to see it, and to be able to sing,
+
+> He bore on the tree the sentence for me,  
+> And now both the Surety and sinner are free,  
+
+For Jesus redeemed us completely and effectually when He died upon the Cross. Many of you, Beloved, have been in like manner, faith-witnesses of Christ's sufferings.
 
 There are some who depreciate this faith-witness, but, Sirs, it is faith that saves! You may be an eyewitness and yet perish as Judas did. You may be an eyewitness and yet be lost as Pilate was. You may be an eyewitness and still hate Christ as Caiaphas did. But if you become a faith-witness, then shall you be included among those of whom it is written, "They shall look upon Me whom they have pierced, and they shall mourn for Him, as one mourns for his only son, and shall be in bitterness for Him, as one that is in bitterness for his firstborn." Such a faith-view begets repentance, hope and love, and brings salvation to every soul that has it!
 
@@ -33,7 +51,10 @@ There is one other view of this witness-bearing, and that is that Peter was, to 
 
 I hope I am addressing some who can also say, though to a far smaller degree than could the saints of old, "Yes, for Christ's sake we have been accounted fools. We have been reckoned among those who have not the courage to advance with the times. We have been willing to be mocked in the workshop, or in the pulpit, or wherever our lot has been cast among men. And we would cheerfully have borne far more if it had been imposed upon us." As the persecuted Believer looks up to his Lord, he can truthfully say:
 
-"If on my face for Your dear name, Shame and reproaches be, All hail reproach, and welcome shame, If You remember me."
+> If on my face for Your dear name,  
+> Shame and reproaches be,  
+> All hail reproach, and welcome shame,  
+> If You remember me.  
 
 Thus you see how Peter was a witness of the sufferings of Jesus Christ. May each of us be appointed to the same high and honorable position!
 
@@ -49,23 +70,18 @@ I answer that he may, first, by the closeness of his union with the glorified Ch
 
 I am sure that Peter also means that he had become a partaker of this glory to be revealed by the absolute certainty which he felt in his own soul that he should be ultimately, in very deed, a partaker of it. When a man knows that he has such-and-such a possession in reversion, if he is very poor, he discounts it and begins to live upon its present worth. It is a very blessed thing when a child of God knows that because he is in Christ by faith, therefore, whatever things God has laid up for His people in general, He has laid up for him in particular! Whatever Christ has prepared for His redeemed, He has prepared for this redeemed one. Often his faith does, as it were, appropriate the future glory, and cry, "It is mine." The Believer begins to glorify God for it, though as yet he has not actually partaken of it, for faith brings him the substance of things hoped for, and is to him the evidence of things not seen. Brothers and Sisters, the next best thing to being actually in Heaven is to be assured that you will be there, and also to have this thought at the back of the assurance, that you may be there within the next five minutes! Oh, how speedily may you and I be in Glory! Before the clock ticks again, I may see the face of the King in His beauty, in the land that is very far off, in some respects, but very near in others. You know how John Newton puts it:
 
-"In vain my fancy strives to paint
+> In vain my fancy strives to paint  
+> The moment after death,  
+> The glories that surround the saint,  
+> When yielding up his breath.  
+> One gentle sigh the fetter breaks;  
+> We scarce can say, 'They're gone!'  
+> Before the willing spirit takes  
+> Her mansion near the Throne.  
 
-The moment after death,
+Well, since this glory is certain and may be so near, let us sit down and look at the golden gates, look until we see them, until they seem to come nearer and nearer and nearer, until the vision becomes so vivid that it ceases to be a vision and we are actually where we were thinking that we should soon be! It has so happened to many a child of God. There is one whom God favored with great wealth and to whom a friend said, "What a paradise this lovely garden is!" "Yes," he replied, "and I bless God for the assurance that, when I leave it, I shall go from one paradise to another and a better one." Some have said to a poor Christian, "What an ill-furnished place your room is! How scanty are your worldly goods!" "Ah," the man, has answered, "but I have enough to last me till I get Home, for I have the promise that bread shall be given me, water shall be sure and then I shall have Heaven to crown it all." When we have faith like that, then are we partakers of the Glory that shall be revealed!
 
-The glories that surround the saint,
-
-When yielding up his breath.
-
-One gentle sigh the fetter breaks;
-
-We scarce can say, 'They're gone!'
-
-Before the willing spirit takes
-
-Her mansion near the Throne." Well, since this glory is certain and may be so near, let us sit down and look at the golden gates, look until we see them, until they seem to come nearer and nearer and nearer, until the vision becomes so vivid that it ceases to be a vision and we are actually where we were thinking that we should soon be! It has so happened to many a child of God. There is one whom God favored with great wealth and to whom a friend said, "What a paradise this lovely garden is!" "Yes," he replied, "and I bless God for the assurance that, when I leave it, I shall go from one paradise to another and a better one." Some have said to a poor Christian, "What an ill-furnished place your room is! How scanty are your worldly goods!" "Ah," the man, has answered, "but I have enough to last me till I get Home, for I have the promise that bread shall be given me, water shall be sure and then I shall have Heaven to crown it all." When we have faith like that, then are we partakers of the Glory that shall be revealed!
-
-There is a step even beyond this when we advance from faith to positive enjoyment. There is such a thing as anticipating the glory to be revealed with such a full, realizing faith that we begin to enjoy it even now! Surely, you have, at times, sat down with your fellow Believers, when the Word has been preached in the demonstration of the Spirit, and you have said, "Well, Heaven must be glorious, indeed, to be any better than this! My soul is all ablaze with love to Christ and even while my poor body is lingering here:
+There is a step even beyond this when we advance from faith to positive enjoyment. There is such a thing as anticipating the glory to be revealed with such a full, realizing faith that we begin to enjoy it even now! Surely, you have, at times, sat down with your fellow Believers, when the Word has been preached in the demonstration of the Spirit, and you have said, "Well, Heaven must be glorious, indeed, to be any better than this! My soul is all ablaze with love to Christ and even while my poor body is lingering here:"
 
 > My heart is with Him on His Throne,   
 > And ill can brook delay.   

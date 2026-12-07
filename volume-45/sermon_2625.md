@@ -19,13 +19,12 @@ Yet He chose you to be trophies of His Grace and of His power to save! Goldsmith
 
 Oh, what a fountain of consolation this opens for you and for me! Yes, Beloved, if God did not choose the base things of this world, He would never have chosen us! If He had regard unto the countenances of men. If He were a respecter of persons, where would you and I be this day? We would never have been the subjects of His love and mercy! No, as we look upon ourselves, now, and remember what we once were, we are often obliged to ask our Lord:
 
-"Why was I made to hear Your voice,
+> Why was I made to hear Your voice,  
+> And enter while there's room  
+> When thousands make a wretched choice,  
+> And rather starve than come?  
 
-And enter while there's room
-
-When thousands make a wretched choice,
-
-And rather starve than come?" And we have no difficulty in finding the right answer in the next verse of the hymn:
+And we have no difficulty in finding the right answer in the next verse of the hymn:
 
 > 'Twas the same love that spread the feast,   
 > That sweetly forced us in,   
@@ -71,7 +70,12 @@ I will mention one more kind of dumb people and then I shall have done with this
 
 Are we not obliged to be dumb when the Commandments are laid bare before us and when the Law of God is brought home to our conscience? There was a time with each of us, and not long ago with some here present, when we stood before Moses' seat and heard the Commandments read. And when we were asked, "Sinner, can you claim to have kept those Commandments?" we were dumb. Then we were asked, "Sinner, can you give any atonement for the breach of those Commandments?" And we were dumb. We were asked, "Sinner, can you, by a future obedience, wipe out your past sins?" We knew it was impossible and we were dumb. Then we were asked, "Can you endure the penalty? Can you bear to suffer forever in the flames of Hell? Can you endure torments that shall never cease? Can you dwell with everlasting burnings and abide with eternal fires?" And we were dumb.
 
-Then we were asked the question, "Prisoner at the bar, have you any reason to plead why you should not be condemned?" And we were dumb. And we were asked, "Prisoner, have you any helper? Have you anyone who can deliver you?" And we stood dumb, for we had nothing to say. Yes, but blessed be God, the tongue of the dumb can now sing! And shall I tell you what we can sing? Why, we can sing this, "Who shall lay anything to the charge of God's elect?" Not God, for He has justified us! "Who is he that condemns?" Not Christ, for "it is Christ that died, yes, rather, that is risen again, who is even at the right hand of God, who also makes intercession for us." We who had not a word to say for ourselves, can now say everything! We can say to our Lord, "Bold shall I stand in that great day, For who anything to my charge shall lay? While through Your blood absolved I am From sin's tremendous curse and shame?"
+Then we were asked the question, "Prisoner at the bar, have you any reason to plead why you should not be condemned?" And we were dumb. And we were asked, "Prisoner, have you any helper? Have you anyone who can deliver you?" And we stood dumb, for we had nothing to say. Yes, but blessed be God, the tongue of the dumb can now sing! And shall I tell you what we can sing? Why, we can sing this, "Who shall lay anything to the charge of God's elect?" Not God, for He has justified us! "Who is he that condemns?" Not Christ, for "it is Christ that died, yes, rather, that is risen again, who is even at the right hand of God, who also makes intercession for us." We who had not a word to say for ourselves, can now say everything! We can say to our Lord,
+
+> Bold shall I stand in that great day,  
+> For who anything to my charge shall lay?  
+> While through Your blood absolved I am  
+> From sin's tremendous curse and shame?  
 
 Yes, the dumb ones can sing! So shall you, poor dumb one, if God has made you dumb by taking away all the names of Baal out of your mouth, if He has taken away all your self-righteousness and all your trust in yourself, as truly as ever He has shut your mouth, He will open it! If God has killed your self-righteousness, He will give you a better one! If He has knocked down all your refuges of lies, He will build you up a good refuge! He has not come to destroy you. He has shut your mouth that He may fill it with His praise. Be of good cheer! Cast your eyes to the Cross! Look to Jesus! Put your confidence in Him and even you, who think yourself a castaway, even you, poor weeping Mary, even you shall yet sing of redeeming Grace and dying love!
 
@@ -87,13 +91,17 @@ Have you not had some precious singing times at the Lord's Table? Ah, when the b
 > Your agony and bloody sweat, And not remember Thee?   
 > When to the Cross I turn my eyes, And rest on Calvary,   
 > Lamb of God! My Sacrifice!   
-> 1 must remember Thee.   
+> I must remember Thee.   
 
 I am in the House of God, I think, every day. I believe that David could not have asked for more than I have received when he prayed that he might dwell in the House of the Lord forever, for I spend more of my time in the House of God than I do anywhere else. But my best moments are at the Lord's Table. I rejoice then, when I have no thought of what I have to say to others, but simply sit down among the Lord's family and taste my morsel of bread, and have my sip of the wine. Oh, it is then that the soul finds its Savior precious! I look forward for every month to come when I may once more sit at the table of my Master and spiritually eat His flesh and drink His blood, and feel that I have, indeed, life in Him because I am in true union with Him. Ah, these are singing times to the family of God! And so, sometimes, are preaching times and hearing times. Prayer Meetings are often special singing times, in fact, all the means of Grace will very frequently be blessed of God to be to us the occasions of song!
 
 But, lastly, my dear Friends, for I cannot stop to mention all these singing times, the best we shall have will be when we come to die! Ah, there are some of you who will be like what is fabled of the swan. The ancients said that the swan never sang in his lifetime, but always sang as he was about to die. Now, there are many of God's desponding children who seem to go live their life under a cloud, but they get a swan's song before they die. The river of their life comes running down, perhaps, black and miry with troubles, and when it begins to touch the white foam of the sea, there comes a little glistening in its waters. So, Beloved, though we may have been very much dispirited by reason of the burden of the way, when we get to the end we shall have sweet songs! Are you afraid of dying? Oh, never be afraid of that! Be afraid of living! Living is the only thing which can do us mischief, dying never can hurt a Christian! Afraid of the grave? It is like the bath of Esther in which she lay for a time, to purify herself with spices. The grave fits the body for Heaven. There it lies, and corruption, earth and worms do but refine and purify our flesh!
 
-Be not afraid of dying, it does not take any time at all. Death is emancipation, deliverance, Heaven's bliss to a child of God! Never fear it, it will be a singing time. You are afraid of dying, you say, because of the pains of death. No, they are the pains of life, of life struggling to continue. Death has no pain, death, itself, is but one gentle sigh, the fetter is broken and the spirit released. The best moment of a Christian's life is his last one because it is the one that is nearest Heaven, and then it is that he begins to strike the keynote of the song which he shall sing to all eternity! Oh, what a song will that be! It is a poor noise we make, now, when we join the song here. Perhaps we are almost ashamed to sing! But up there our voices shall be clear and good! And there, "Loudest of the crowd we'll sing, While Heaven's resounding mansions ring With shouts of Sovereign Grace!"
+Be not afraid of dying, it does not take any time at all. Death is emancipation, deliverance, Heaven's bliss to a child of God! Never fear it, it will be a singing time. You are afraid of dying, you say, because of the pains of death. No, they are the pains of life, of life struggling to continue. Death has no pain, death, itself, is but one gentle sigh, the fetter is broken and the spirit released. The best moment of a Christian's life is his last one because it is the one that is nearest Heaven, and then it is that he begins to strike the keynote of the song which he shall sing to all eternity! Oh, what a song will that be! It is a poor noise we make, now, when we join the song here. Perhaps we are almost ashamed to sing! But up there our voices shall be clear and good! And there,
+
+> Loudest of the crowd we'll sing,  
+> While Heaven's resounding mansions ring  
+> With shouts of Sovereign Grace!  
 
 The thought struck me, the other day, that the Lord will have in Heaven some of those very big sinners, ones who have gone further astray than anybody else that ever lived, just to make the melody complete by singing some of those alto notes we sometimes hear which you and I, because we have not gone so far astray, will never be able to utter! I wonder whether one has stepped into this Chapel, this morning, whom God has selected to take some of those alto notes in the scale of praise? Perhaps there is one such here. Oh, how loudly will he sing, if Grace, Free Grace, shall have mercy upon him!
 

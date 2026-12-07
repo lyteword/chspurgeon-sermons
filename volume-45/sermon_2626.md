@@ -19,13 +19,25 @@ In the verse from which our text is taken, the Apostle says, "Now the God of hop
 
 Then this Divine flood, when it has covered that part of our distress, flows in over our sinfulness as well as our sins, for, in addition to our actual transgression, there is the defilement of our nature. And when a man is awakened, it is a cause of moaning and unrest to him that he not only has sin, but that he is sin, that his very nature is a fountain of evil containing much that is adverse to God and in alienation from Him. But, by believing, there flows into the heart a flood of life which removes our death, a purifying stream which takes away our corruption and we have peace with God, for "we which have believed do enter into rest" about that matter, too. And though we sometimes have to cry, "O wretched man that I am! Who shall deliver me from the body of this death?" Yet we "thank God, through Jesus Christ our Lord," that we are delivered from the dominion of sin and that we shall, by-and-by, be delivered from the very existence of it and shall be like unto God in purity and true holiness. That is, indeed, a blessed peace, a peace that comes of a changed nature, of a renewed heart and of reconciliation to God.
 
-You will tell me that those blessings are enough to fill a man with peace and, truly, I think they are. But as when the tide comes in, it not only rolls up the main stream of the Thames, but it also flows into every creek and fills every tiny streamlet, so is it with the Grace of God. There is a black stream that sometimes runs into the river of a man's life and makes it turbid, that is the fear of death. But, oh, I have seen the great flood of eternal life come rolling up and drive the black stream back till all was pure, all was quiet and calm! Is it not so with the man who believes in Jesus? He loses the fear of death. Sometimes, instead of fearing it, he almost longs for it! As Mr. Flavel, when living in sweetest communion with Christ, said, "I never saw a face more beautiful than that of death when I saw the light from the face of Christ fall on it. Then I longed to die much more than to live." And good Dr. Watts sang, "Oh, if my Lord would come and meet, My soul should stretch her wings in haste, Fly fearless through Death's iron gate, Nor feel the terrors as she passed!"
+You will tell me that those blessings are enough to fill a man with peace and, truly, I think they are. But as when the tide comes in, it not only rolls up the main stream of the Thames, but it also flows into every creek and fills every tiny streamlet, so is it with the Grace of God. There is a black stream that sometimes runs into the river of a man's life and makes it turbid, that is the fear of death. But, oh, I have seen the great flood of eternal life come rolling up and drive the black stream back till all was pure, all was quiet and calm! Is it not so with the man who believes in Jesus? He loses the fear of death. Sometimes, instead of fearing it, he almost longs for it! As Mr. Flavel, when living in sweetest communion with Christ, said, "I never saw a face more beautiful than that of death when I saw the light from the face of Christ fall on it. Then I longed to die much more than to live." And good Dr. Watts sang,
+
+> Oh, if my Lord would come and meet,  
+> My soul should stretch her wings in haste,  
+> Fly fearless through Death's iron gate,  
+> Nor feel the terrors as she passed!  
 
 Yes, this "peace in believing" will fill your soul so as to drown the fear of death!
 
 Perhaps another says, "The fear of life is that which is upon me, the fear of the troubles incident to my condition and my position among my fellow men, the fear which arises out of those three questions, 'What shall we eat? What shall we drink? And how shall we be clothed?'" Beloved, the peace which comes through believing will chase these fears away and fill your soul with perfect rest concerning them. Indeed, these things will seem to you to be only trifles after which the Gentiles seek, and you will scorn to be troubled by them, for you will remember that "your Heavenly Father knows that you have need of all these things," and He will supply your need in His own good time and way.
 
-Then, sometimes, will come upon us, to break our peace, the cravings of desire. A man is never perfectly at peace if he is ambitious and craving for this or that which, as yet, is beyond his reach. "Peace in believing" makes us say of Christ, "He is all my salvation and all my desire." He loves us to know that all things are ours and, therefore, that there is nothing left in the region of desire, for "All things are ours, the gift of God, The purchase of a Savior's blood! While the good Spirit shows us how To use and to improve them too." Oh, what a blessed, blessed rest it is when a man's desires are satisfied with the favor of God!
+Then, sometimes, will come upon us, to break our peace, the cravings of desire. A man is never perfectly at peace if he is ambitious and craving for this or that which, as yet, is beyond his reach. "Peace in believing" makes us say of Christ, "He is all my salvation and all my desire." He loves us to know that all things are ours and, therefore, that there is nothing left in the region of desire, for
+
+> All things are ours, the gift of God,  
+> The purchase of a Savior's blood!  
+> While the good Spirit shows us how  
+> To use and to improve them too.  
+
+Oh, what a blessed, blessed rest it is when a man's desires are satisfied with the favor of God!
 
 One very natural cause of disturbance of mind is solicitude about our families, anxiety as to how we shall bring them up in the fear of God, earnest longing that they may become believers in Christ, honorable Christian men and women, but Faith learns to bear even this without having her peace broken, for she pleads the promise, "Unto you, and to your children, and to all that are afar off, even as many as the Lord our God shall call." Faith falls back upon the Inspired Word, "But the mercy of the Lord is from everlasting to everlasting upon them that fear Him, and His righteousness unto the children's children, to such as keep His covenant, and to those that remember His commandments to do them." I know of no cause of disquietude which faith will not remove. I know of no groundswell disturbing the mind which faith cannot quiet. I know of nothing on earth, in Heaven, in Hell, in time, in eternity, in life, in death which is not fully met by the Covenant blessings which are within reach of faith and which faith learns to appropriate. This "peace in believing" is a sea that has no bottom nor shore, it is a peace of intense restfulness! Oh, that we were all plunged in it this very hour!
 
@@ -85,7 +97,12 @@ For whom He did foreknow, He also did predestinate to be conformed to the image 
 
 What shall we say, then, to these things? If God is for us, who can be against us? He that spared not His own Son, but delivered Him up for us all, how shall He not, with Him, also freely give us all things? Notice, it is not simply "freely give us all things," but, "with Him, also freely give us all things." You shall get all things with Christ, but you shall get nothing without Christ, for all the other gifts come in this one! God first gave us His Son and He gives us everything in Him.
 
-Who shall lay anything to the charge of God's elect? It is God who justifies. Ring out the challenge in Heaven itself! Trumpet it through all the caverns of Hell! Let the whole universe hear it! "Who shall lay anything to the charge of God's elect?" None can, for "it is God who justifies," and His justification blocks every charge that is brought against His people, "Who shall the Lord's elect condemn? 'Tis God that justifies their souls And mercy, like a mighty stream, O'er all their sins divinely rolls."
+Who shall lay anything to the charge of God's elect? It is God who justifies. Ring out the challenge in Heaven itself! Trumpet it through all the caverns of Hell! Let the whole universe hear it! "Who shall lay anything to the charge of God's elect?" None can, for "it is God who justifies," and His justification blocks every charge that is brought against His people,
+
+> Who shall the Lord's elect condemn?  
+> 'Tis God that justifies their souls  
+> And mercy, like a mighty stream,  
+> O'er all their sins divinely rolls.  
 
 Who is he that condemns? None will answer to that challenge, for it is Christ that died, yes, rather, that is risen again, who is even at the right hand of God, who also makes intercession for us. Who shall separate us from the love of Christ? Oh, this blessed question, this touching question! It seems to come at the end of all the others, a rear-guard which effectually prevents our treasures from being taken from us. "Who shall separate us from the love of Christ?"
 
@@ -95,4 +112,11 @@ Or distress, or persecution, or famine, or nakedness, or peril, or sword? When t
 
 As it is written, For your sake we are killed all the day long; we are accounted as sheep for the slaughter. But there has been no triumph over the saints in this case.
 
-No, in all these things we are more than conquerors through Him that loved us. For I am persuaded that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord: "Not all that men on earth can do, Nor powers on high, nor powers below, Shall cause His mercy to remove, Or wean our hearts from Christ our love." Glory be unto His holy name! Amen.
+No, in all these things we are more than conquerors through Him that loved us. For I am persuaded that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord:
+
+> Not all that men on earth can do,  
+> Nor powers on high, nor powers below,  
+> Shall cause His mercy to remove,  
+> Or wean our hearts from Christ our love.  
+
+Glory be unto His holy name! Amen.
