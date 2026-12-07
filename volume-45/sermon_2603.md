@@ -33,7 +33,10 @@ Then, again, no temptation has assailed you but such as is fit for men to be tri
 
 It is said, in the affairs of common life, that what man has done, man can do, and that is true with regard to the spiritual life. Temptations that have been grappled with by other men can be grappled with by you if you seek the same source of strength and seek it in the same name as they did. The strength to overcome temptation comes from God, alone, and the conquering name is the name of Jesus Christ! Therefore, go forward in that strength and in that name against all your temptations. Up and at them, for they have been routed long before, and you shall rout them again! Tremble not to go from fight to fight and from victory to victory, even as did the others who have gone before you and who have now entered into their rest:
 
-"Once they were mourning here below, And wet their couch with tears. They wrestled hard, as we do now, With sins, and doubts, and fears."
+> Once they were mourning here below,  
+> And wet their couch with tears.  
+> They wrestled hard, as we do now,  
+> With sins, and doubts, and fears.  
 
 If you ask them from where their victory came, they ascribe it to the resources which are as open to you as they were to them, even to the mighty working of God the Holy Spirit and the blood and righteousness of the Lord Jesus Christ! There has no temptation happened to you but such as human beings can grapple with and overcome by the help of God!
 
@@ -59,7 +62,8 @@ There is also great kindness on God's part in the continuance of a trial. If som
 
 So there is in the number of the trials. Blessed be God:
 
-"If He ordains the number ten, They never can be eleven."
+> If He ordains the number ten,  
+> They never can be eleven.  
 
 If He intends His servants to pass through the fire and not through the water, Satan himself cannot make them go through the water! God counts the drops of bitter tonic that He administers to His ailing saints and not one drop more shall they possibly have than He measures out to them. So, dear tried children of God, you shall not be tempted above what you are able so far as the number of your temptations and trials is concerned.
 
@@ -67,37 +71,27 @@ It is the same, also, in the stress with which the temptation comes. Have you ev
 
 As for you who are not His people, I am very sorry for you. I am holding up these precious things, but they are not for you. God's Word declares, "Many sorrows shall be to the wicked." If you have not God to flee to, what will you do when the storms beat upon your boat? To whom or where can you flee? As for the Christian, he can sing:
 
-"Jesus, lover of my soul,
-
-Let me to Your bosom fly,
-
-While the nearer waters roll,
-
-While the tempest still is high!
-
-Hide me, O my Savior, hide,
-
-Till the storm of life is past;
-
-Safe into the haven guide,
-
-Oh, receive my soul at last!"
+> Jesus, lover of my soul,  
+> Let me to Your bosom fly,  
+> While the nearer waters roll,  
+> While the tempest still is high!  
+> Hide me, O my Savior, hide,  
+> Till the storm of life is past;  
+> Safe into the haven guide,  
+> Oh, receive my soul at last!  
 
 But, poor dear souls who love not Christ, where can you find comfort in your seasons of sorrow and trial? You who have lost wife and children, you who are pinched with poverty, you who are racked with sickness and yet have no Savior, what can you do? Poor houseless people in a snowstorm, what can they do without even a bush to shelter them? That is your state and I grieve for you, and plead with you not to remain in such a pitiful condition a moment longer!
 
-"Come, guilty souls, and flee away
-
-Like doves to Jesus' wounds.
-
-This is the welcome Gospel-day,
-
-Wherein free Grace abounds!"
+> Come, guilty souls, and flee away  
+> Like doves to Jesus' wounds.  
+> This is the welcome Gospel-day,  
+> Wherein free Grace abounds!  
 
 Oh, that your sense of need might drive you to accept Christ as your Savior this very hour! As for His believing people, there is this solid comfort for them: they shall never be tempted above what they are able.
 
 The next comfort we gather from our text relates to the provision which the Lord makes for the tempted. "God is faithful, who will with the temptation also make a way to escape."
 
-The Greek has it, "who will with the temptation also make the way to escape," for there is a proper way to escape from a temptation. There are 20 improper ways and woe to the man who makes use of any of them! But there is only one proper way out of a trial and that is the straight way, the way that God has made for His people to travel. God has made through all trials the way by which His servants may rightly come out of them. When the brave young Jews were tried by Nebuchadnezzar, there was one way by which they might have kept out of the burning fiery furnace. They had only to bow their knees before the great image when the flute, harp, sackbut and psaltery sounded. That way of escape would never have answered, for it was not the right one! The way for them was to be thrown into the furnace and there to have the Son of God walking with them in the midst of the fire that could not hurt them! In like manner, whenever you are exposed to any trial, mind that you do not try to escape from it in a wrong way.
+The Greek has it, "who will with the temptation also make the way to escape," for there is a proper way to escape from a temptation. There are twenty improper ways and woe to the man who makes use of any of them! But there is only one proper way out of a trial and that is the straight way, the way that God has made for His people to travel. God has made through all trials the way by which His servants may rightly come out of them. When the brave young Jews were tried by Nebuchadnezzar, there was one way by which they might have kept out of the burning fiery furnace. They had only to bow their knees before the great image when the flute, harp, sackbut and psaltery sounded. That way of escape would never have answered, for it was not the right one! The way for them was to be thrown into the furnace and there to have the Son of God walking with them in the midst of the fire that could not hurt them! In like manner, whenever you are exposed to any trial, mind that you do not try to escape from it in a wrong way.
 
 Notice especially that the right way is always of God's making and, therefore, any of you who are now exposed to temptation or trial have not to make your own way of escape out of it. God, and God alone, has to make it for you, so do not attempt to make it for yourselves. I knew a man who was in trouble because he was short of money, and the way he made for himself was to use somebody else's money with which he had been entrusted. That was not God's way of escape for him, so he only plunged himself into a worse trial than he was in before! I have known a man of business in great trouble and things were going wrong with him, so he speculated, gambled and ruined both his business and his personal character. That was not God's way for him to escape from his troubles! Sometimes the best thing a man in trouble can do is to do nothing at all, but to leave all in the hands of God. "Stand still, and see the salvation of the Lord."
 
@@ -117,6 +111,11 @@ Suppose you are to be sick. Well, that is a sore trial and I know that, personal
 
 And remember, dear Friends, while I tell you to make this passage into a prayer, it is really a promise, and there is no prayer like a promise that is turned, as it were, roundabout, and cut prayer-wise! God Himself has said, by His inspired Apostle, that He "will not suffer you to be tempted beyond what you are able; but will with the temptation also make a way to escape, that you may be able to bear it." Up with the banners, then! Forward, whatever obstructs the way! Let us sing, with good old John Ryland:
 
-"Through floods and flames, if Jesus leads, I'll follow where He goes! 'Hinder me not' shall be my cry, though earth and Hell oppose!" The immortal life within us can never be destroyed! The Divine Nature, which God, the Holy Spirit, has implanted, shall never be trodden under foot! "Rejoice not against me, O my enemy. When I fall, I shall arise. When I sit in darkness, the Lord shall be a light unto me."
+> Through floods and flames, if Jesus leads,  
+> I'll follow where He goes!  
+> 'Hinder me not' shall be my cry,  
+> Though earth and Hell oppose!  
+
+The immortal life within us can never be destroyed! The Divine Nature, which God, the Holy Spirit, has implanted, shall never be trodden under foot! "Rejoice not against me, O my enemy. When I fall, I shall arise. When I sit in darkness, the Lord shall be a light unto me."
 
 But, oh, sorry, sorry, sorry, sorry am I, from the bottom of my soul, for you who know not the Lord, for this comfort is not for you! Seek Him, I pray you! Seek Him as your Savior. Look to Him and trust in Him, and then all the blessings of the Everlasting Covenant shall be yours, for the Father has given Him to be a Leader and Commander unto the people, and they that look to Him, and follow Him, shall live forever and ever! God bless you, for Christ's sake! Amen.
