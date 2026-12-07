@@ -37,29 +37,20 @@ Dear Christian Brothers and Sisters, this is the motto for you, "Straightway!" L
 
 Have you a vivid imagination? Can you, in your mind's eye, picture an angel up yonder before the burning Throne of God? The voice of Jehovah has said to him, "Descend to earth." Can you imagine Gabriel staying there, with his finger on his lips, deliberating whether he shall fly or not? Do you not often ask that you may do God's will on earth as angels do it in Heaven? Then, how can you hesitate, even for an instant, to do what you are clearly commanded by Christ to do? Let me ask you another question: did Christ delay His great mission of mercy? No, for it was with Him as good Dr. Watts sings:
 
-"Plunged in a gulf of dark despair
+> Plunged in a gulf of dark despair  
+> We wretched sinners lay  
+> Without one cheerful beam of hope,  
+> Or spark of glimmering day.  
+> With pitying eyes, the Prince of Grace  
+> Beheld our helpless grief  
+> He saw, and oh, amazing love,  
+> He ran to our relief!  
+> Down from the shining seats above  
+> With joyful haste He fled,  
+> Entered the grave in mortal flesh,  
+> And dwelt among the dead.  
 
-We wretched sinners lay
-
-Without one cheerful beam of hope,
-
-Or spark of glimmering day.
-
-With pitying eyes, the Prince of Grace
-
-Beheld our helpless grief
-
-He saw, and oh, amazing love,
-
-He ran to our relief!
-
-Down from the shining seats above
-
-With joyful haste He fled,
-
-Entered the grave in mortal flesh,
-
-And dwelt among the dead." There was no hesitating in Christ! Then, shall there be any in you who are called by His name?
+There was no hesitating in Christ! Then, shall there be any in you who are called by His name?
 
 Further, did God lose any time before He saved you when you cried to Him? Does He delay to bless you now? If there is a seeming delay, it is Infinite Wisdom that makes you wait, only that the blessing may be all the more valued by you when it comes! But He is always ready to bless you. He stands prepared to give you all that you need. I charge you, therefore, by all these reasons, take this word, "straightway," as your motto. You are, yourself, a dying man, and if you do not accomplish your life-work "straightway," when will you perform it? Others are dying all around you! If you are not made a blessing to them "straightway," when may you hope to do them good? If anything is right, do it at once; there cannot be a good reason for any delay! Why should you ask for second thoughts about a plain duty? In such a case, first thoughts are best, and those first thoughts should be followed by immediate and energetic action. "Straightway!" Write it on your banners! Let it wave in the breeze, for victory will be given to the Church of Christ when she advances to the fight with all her hosts "straightway!"
 
@@ -79,7 +70,10 @@ Besides, delay will be a great loss to you. If I were unsaved at this moment and
 
 And, besides, delay makes it more difficult to get into the way of life. A person, on a certain line of railway, wants to go North, but he gets into the wrong train and, therefore, travels South. After he has gone a little way, he puts his head out and says, "This is not the station that I ought to pass!" And, as the porters cry out a name altogether different from what he expected to hear, he exclaims, "Why, I am on the wrong train!" What does he do then? Go on and say, "Well, I will get out by-and-by?" Not he! If he is a man of business and needs to keep an appointment, he jumps out at the first station after he discovers his mistake, and he says, "Tell me, please, when is there a train back? I have evidently come South instead of going North, and I need to return as quickly as possible." My dear Friends, some of you are traveling on the wrong line and you have come to a station, tonight! It is not a station where you ought to be. Do not, I entreat you, go on to another in the same direction, but I pray God, by His Grace, that you may get out of the train in which you have been traveling on the down line, and say, "Which is the train for Heaven? I must get into it somewhere, first class, second class, third class, or in the goods wagon, I do not care where I am, as long as I do but get in, for I have made a mistake, and I would not continue to make it, for the longer I remain as I am, the more difficult will it be for me to get right."
 
-Do you not also know, dear Friends, that every moment in which a man delays he is committing more sin? When I am not doing that which is right, I sin by omission. When a man neglects a duty for a week, how many times does he sin? "Once," you answer. Ah, no! It is his duty to do it now, but he has not done it, so that is sin. It will be equally his duty in five minutes' time, and every moment he puts it off, he keeps on committing sin upon sin! The longer he delays, he continues to sin. Have you ever heard the legend of one who had often delayed his repentance till he was taken into a forest where he saw an old man chopping sticks for his fire. He cut away till he had enough to make a large pile of firewood and then he tied the firewood up and stooped to put it on his shoulders, but it was too heavy for him to lift. The old man sighed, took his axe and cut down some more branches and added them to his bundle. But when he tried to take it up, of course it was still heavier than before! So the foolish old man, with many a sigh, went on cutting more wood and put that on the heap, and then tried to lift it, but of course it was heavier still! And the longer he delayed, the heavier the burden became. That is just your case, dear Friend, if you are delaying to repent, "Longer wisdom you despise, Harder is she to be won."
+Do you not also know, dear Friends, that every moment in which a man delays he is committing more sin? When I am not doing that which is right, I sin by omission. When a man neglects a duty for a week, how many times does he sin? "Once," you answer. Ah, no! It is his duty to do it now, but he has not done it, so that is sin. It will be equally his duty in five minutes' time, and every moment he puts it off, he keeps on committing sin upon sin! The longer he delays, he continues to sin. Have you ever heard the legend of one who had often delayed his repentance till he was taken into a forest where he saw an old man chopping sticks for his fire. He cut away till he had enough to make a large pile of firewood and then he tied the firewood up and stooped to put it on his shoulders, but it was too heavy for him to lift. The old man sighed, took his axe and cut down some more branches and added them to his bundle. But when he tried to take it up, of course it was still heavier than before! So the foolish old man, with many a sigh, went on cutting more wood and put that on the heap, and then tried to lift it, but of course it was heavier still! And the longer he delayed, the heavier the burden became. That is just your case, dear Friend, if you are delaying to repent,
+
+> Longer wisdom you despise,  
+> Harder is she to be won.  
 
 There is all the more sin to be repented of, there is the more hardness of heart to be overcome, so you are adding to the difficulty every moment that you delay! "Grandfather," said a little child, "the preacher talked about loving Jesus. Do you love Him?" "No, child," said the old man. "I have never thought of those things, but I hope that you will while your heart is tender." "But, Grandfather, you will die soon. Please, won't you love Jesus?" "No, child," replied the old man, "my heart is too hard, now. It is no use for me to think about it." Many a man has said that! It is a great mistake, for the Lord can soften the hardest heart and bring the oldest man or woman to Himself. Still, there is great force in the grandfather's words and it is a blessed thing when we begin to serve the Lord early, for there is a hardening process that goes on every hour of delay, which I pray God, of His Infinite Mercy, to prevent by bringing every one of you to Jesus Christ "straightway."
 
