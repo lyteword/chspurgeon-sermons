@@ -3,7 +3,13 @@
 > Yes, the stork in the heavens knows her appointed times, and the turtledove and crane and the swallow observe the time of their coming, but My people know not the judgment of the Lord.  
 > Jeremiah 8:7  
 
-In our text the Prophet makes use of the flight of migratory birds to teach a valuable lesson. He mentions the swallow, which is the most prominent among the summer visitors to our own country, but he also names the stork, the crane and the turtledove, all of them familiar instances of birds that came, at a certain season, to Palestine and, punctual to the hour, at given changes of the weather, winged their way back again to warmer climates. Too many careless observers, like the peasant of whom Wordsworth writes, "A primrose by a river's brim A yellow primrose was to him And it was nothing more," would have seen those birds and soon forgotten all about them. But the Prophet, observing the wisdom of these wanderers of the air, contrasts it with the folly of man who knows not "the judgment of the Lord," and obeys not so readily the monitions of his God as the birds do the instinct by which He guides them to and fro. We shall mark these migratory birds and set the wisdom of their instinct in contrast with the folly of mankind.
+In our text the Prophet makes use of the flight of migratory birds to teach a valuable lesson. He mentions the swallow, which is the most prominent among the summer visitors to our own country, but he also names the stork, the crane and the turtledove, all of them familiar instances of birds that came, at a certain season, to Palestine and, punctual to the hour, at given changes of the weather, winged their way back again to warmer climates. Too many careless observers, like the peasant of whom Wordsworth writes,
+
+> A primrose by a river's brim  
+> A yellow primrose was to him  
+> And it was nothing more,  
+
+Would have seen those birds and soon forgotten all about them. But the Prophet, observing the wisdom of these wanderers of the air, contrasts it with the folly of man who knows not "the judgment of the Lord," and obeys not so readily the monitions of his God as the birds do the instinct by which He guides them to and fro. We shall mark these migratory birds and set the wisdom of their instinct in contrast with the folly of mankind.
 
 The first thing that strikes us is the fact that the stork, the swallow, the crane and the turtledove know when to come and go.
 
@@ -41,7 +47,10 @@ Thirdly, dear Friends, these migratory birds not only know the time for them to 
 
 There is no road that they can follow. Our swallows, I suppose, fly across the English Channel, sometimes across France and Spain, but they are often met with far, far out at sea and have been known to rest upon the rigging, the masts, and even the decks of vessels when they have grown weary. Their flights are very long and rapid, but they can have no landmarks. They usually fly far across the sea, yet they never miss their way and, in due time, they reach their desired end. No convoy is by their side, no wings of angels are heard rustling around them as they speed upon their way. There may be no favoring wind, but if it should be contrary to them, they fly against it. They must reach the sunnier climate, or die in the attempt and, therefore, though the wind should, at times, keep them back, and impede their flight, yet onward they go!
 
-Now, there are many, many men who can say with the Apostle I quoted before, "Lord, we know not where You go, and how can we know the way?" They say this concerning the way to salvation, the way to safety, the way to Heaven. They do not know the way. Some of you who have heard the Gospel preached for years do not know the way. That is not through our lack of plain speaking, nor through our lack of reiterating: "The old, old story, Of Jesus and His love."
+Now, there are many, many men who can say with the Apostle I quoted before, "Lord, we know not where You go, and how can we know the way?" They say this concerning the way to salvation, the way to safety, the way to Heaven. They do not know the way. Some of you who have heard the Gospel preached for years do not know the way. That is not through our lack of plain speaking, nor through our lack of reiterating:
+
+> The old, old story,  
+> Of Jesus and His love.  
 
 I always feel that I have not done my duty as a preacher of the Gospel if I go out of this pulpit without having clearly set before sinners the way of salvation. I sometimes think that you have so often and so long heard me tell this story that you will get weary of it, but I cannot help it if you do. I had better weary you than in any way be false to my charge. Yet, with all this telling over and over, and over again the simple message of, "Believe, and live," though the outward ears hear it and the mind catches some idea of it, yet the soul embraces it not.
 
