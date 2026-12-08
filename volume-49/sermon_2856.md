@@ -31,29 +31,38 @@ I will mention but one other wind and that is one to which the best of men, as w
 
 I hope I have said enough upon this point. If I go on in this strain, you will think that my sermon is like the roll of the Prophet, written within and without with lamentations and woe.
 
-Now, in the second place, blessed be God that I can tell you that from all these storms the man Christ Jesus is our hiding place. I have to try to set Him before you by the help of His Holy Spirit. "A man shall be as a hiding place from the wind, and a cover from the tempest." It is to Him we sing: "The tempests awful voice was heard; O Christ, it broke on You!
+Now, in the second place, blessed be God that I can tell you that from all these storms the man Christ Jesus is our hiding place. I have to try to set Him before you by the help of His Holy Spirit. "A man shall be as a hiding place from the wind, and a cover from the tempest." It is to Him we sing:
 
-Your open bosom was my ward, It braved the storm for me.
+> The tempest's awful voice was heard;  
+> O Christ, it broke on You!  
+> Your open bosom was my ward,  
+> It braved the storm for me.  
+> Your form was scarred, Your visage marred;  
+> Now cloudless peace for me.  
 
-Your form was scarred, Your visage marred; Now cloudless peace for me." "A man," yet One who is more than a man, a Man of whom it is written, "In the beginning was the Word, and the Word was with God, and the Word was God." It is the Man Christ Jesus who is, nevertheless, to be adored as "over all God, blessed forever," reigning, as He now does, in the highest heavens, crowned with glory and honor. I invite all of you who are afraid of the storms of doubt, or trial, or temptation, or of the wrath of God, to put your trust in the Lord Jesus Christ, because, being God, He is Omnipotent and, therefore, nothing can be too difficult for Him. Once enclosed within His hands, where is the power that can reach you there, or pluck you from them? If your shield shall be the Almighty One, Himself, then are you secure from all hurt or harm!
+"A man," yet One who is more than a man, a Man of whom it is written, "In the beginning was the Word, and the Word was with God, and the Word was God." It is the Man Christ Jesus who is, nevertheless, to be adored as "over all God, blessed forever," reigning, as He now does, in the highest heavens, crowned with glory and honor. I invite all of you who are afraid of the storms of doubt, or trial, or temptation, or of the wrath of God, to put your trust in the Lord Jesus Christ, because, being God, He is Omnipotent and, therefore, nothing can be too difficult for Him. Once enclosed within His hands, where is the power that can reach you there, or pluck you from them? If your shield shall be the Almighty One, Himself, then are you secure from all hurt or harm!
 
 Yet, as the text says, "a man shall be as a hiding place from the wind, and a cover from the tempest," I remark that Christ is truly a Man. Oh, how often, in the thought of Christ's real Humanity, has my soul found a hiding place from all manner of storms! "God," the word is great! "God," the idea is sublime! The great Eternal Jehovah who made the heavens and the earth and who bears them up by His unaided power, who rides upon the stormy sky and puts a bit into the mouth of the raging tempest, how shall I, a poor worm of the dust, draw near to such a God as this? The answer quickly comes, "He has been pleased to reveal Himself in the Man, Christ Jesus." "God was in Christ, reconciling the world unto Himself, not imputing their trespasses unto them." God deigned to take upon Himself the nature of man! There He lies in the manger, the Infinite, yet an Infant, Omnipotent, yet swaddled by a woman and hanging as though helpless at her breast. Let Bethlehem always tell the matchless mystery of godliness; God manifest in human flesh! Why should I dread to appear before God, now that, in the Person of His Son, Jesus Christ, there is a link between my manhood and His Deity?
 
-The awful gulf that sin had made is bridged and now I perceive how near God comes down to man and how closely He lifts up man to Himself. Jesus Christ was truly Man! With the exception of being free from sin, He was in no respect different from ourselves. And at this moment, though He occupies the very Throne of God in Glory, His sympathies run towards us: "He knows what sore temptations mean. For He has felt the same."
+The awful gulf that sin had made is bridged and now I perceive how near God comes down to man and how closely He lifts up man to Himself. Jesus Christ was truly Man! With the exception of being free from sin, He was in no respect different from ourselves. And at this moment, though He occupies the very Throne of God in Glory, His sympathies run towards us:
+
+> He knows what sore temptations mean.  
+> For He has felt the same.  
 
 He is ready to succor us, for His delights are still with the sons of men. He became a Man because He loved men. God has such affection for our race that He has married our nature to Himself. Oh, what joy there ought to be in our hearts because of this! Whenever the thought of the greatness, the holiness and the terrible majesty of God oppresses anyone of us, let him say, with good Dr. Watts, 
 
-> Till God in human flesh I see, My thoughts no comfort find.  
-
-> The holy, just, and sacred Three Are terrors to my mind.  
-
-> But if Immanuel's face appears, My hope, my joy begins!  
-
-> His name forbids my slavish fear, His Grace removes my sins.  
+> Till God in human flesh I see,  
+> My thoughts no comfort find.  
+> The holy, just, and sacred Three  
+> Are terrors to my mind.  
+> But if Immanuel's face appears,  
+> My hope, my joy begins!  
+> His name forbids my slavish fear,  
+> His Grace removes my sins.  
 
 The very fact that God has become Incarnate makes Him to be a Hiding Place from the wind and a Cover from the tempest.
 
-Further, Christ is the substitutionary Man, for He stood forward as the Man to die instead of guilty men. Have you not often heard this life called a state of probation? That is a most incorrect term, for our probationary period passed away long ago. There was a man, the first of men, Adam, and the whole human race was put upon probation in him. If he had obeyed his Maker's command, all his seed would have lived by virtue of his obedience. But as he disobeyed, his entire race has suffered. He could not endure the test applied to him, for he ate of the forbidden fruit and so fell from his high estate. And, in his fall, you, and I, and all mankind fell down. We fell in another, we had nothing to do with the matter, for it all happened thousands of years before we were born. Some have questioned the justice of this arrangement. If you have done so, I pray you to lay aside all such questions, for this is the door of hope for you! Because our fall was caused by another, there remained the possibility, on the same plan of representation and substitution, of our being lifted up by Another and saved by Another! So, in the fullness of time there came a second Man, the Lord from Heaven, and stood in our place. Did He obey the Law of God? For 30 years and more He was upon His trial, but He never failed. "In Him was no sin."
+Further, Christ is the substitutionary Man, for He stood forward as the Man to die instead of guilty men. Have you not often heard this life called a state of probation? That is a most incorrect term, for our probationary period passed away long ago. There was a man, the first of men, Adam, and the whole human race was put upon probation in him. If he had obeyed his Maker's command, all his seed would have lived by virtue of his obedience. But as he disobeyed, his entire race has suffered. He could not endure the test applied to him, for he ate of the forbidden fruit and so fell from his high estate. And, in his fall, you, and I, and all mankind fell down. We fell in another, we had nothing to do with the matter, for it all happened thousands of years before we were born. Some have questioned the justice of this arrangement. If you have done so, I pray you to lay aside all such questions, for this is the door of hope for you! Because our fall was caused by another, there remained the possibility, on the same plan of representation and substitution, of our being lifted up by Another and saved by Another! So, in the fullness of time there came a second Man, the Lord from Heaven, and stood in our place. Did He obey the Law of God? For thirty years and more He was upon His trial, but He never failed. "In Him was no sin."
 
 But man was under condemnation because of his guilt, will Jesus Christ, as the great Substitute for sinners, bear upon Himself the punishment due to human guilt? He could not have borne it if He had not been God as well as Man! Being the God-Man, He said that He would bear sin's penalty, that all who would put their trust in Him might forever go free! It was a wondrous sight, when, on that awful night in dark Gethsemane, He began to bear His people's guilt and so was made to sweat, as it were, great drops of blood falling down to the ground while His soul was exceedingly sorrowful, even unto death.
 
@@ -61,7 +70,10 @@ I hope you all know the sad yet glad story. I expect most of you have often hear
 
 If you, my dear Friends, will only put your trust in Him, you will find Him to be a blessed Cover from the storm that is now threatening you. How can God's wrath touch you if Christ has borne it all in your place? A hiding place shelters a man because it bears the full force of the storm while he is protected from it fury. Because Christ died for us, therefore we, who take shelter in Him, shall not die! Our debt is paid, Justice is satisfied, Mercy triumphs and we go free! This is the Man, the substitutionary Man, who is "as a hiding place from the wind, and a cover from the tempest," to all who put their trust in Him!
 
-That is not all, however, for this substitutionary Man remains the representative Man. And if you are Believers in Him, He represents you in everything. He died, but He also rose again, what a shelter from all tempestuous thoughts of death there is in that glorious Truth! For: "As the Lord our Savior rose, So all His followers must."
+That is not all, however, for this substitutionary Man remains the representative Man. And if you are Believers in Him, He represents you in everything. He died, but He also rose again, what a shelter from all tempestuous thoughts of death there is in that glorious Truth! For:
+
+> As the Lord our Savior rose,  
+> So all His followers must.  
 
 The wind howls sadly out yonder among the tombs in the cemetery. One would scarcely choose to spend a night there, alone, among the dead, but even that mournful wind, when it is heard by the ear of faith, has music in it. That ancient message is yet to be fulfilled, "Your dead men shall live, together with My dead body shall they arise." This is what Christ says to us, so we need not stand by the pious dead and weep as those without hope, but we may already begin to anticipate the dawning of that glorious morning when, at the summons of the descending Savior, "the dead in Christ shall rise first: then we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air; and so shall we always be with the Lord."
 
@@ -69,17 +81,35 @@ Jesus, therefore, as our Representative, is a Hiding Place to us from all the wi
 
 We also have to bless the name of our Lord Jesus that He is the ever-living Man, who is, at all times, a shelter from the wind to those who trust in Him. Our earthly friends may die, but we shall never lose our Best Friend. All merely human comforters will fail us sooner or later, but He will always abide true and steadfast to all who rely upon Him: "He lives, the great Redeemer lives," so His cause is always safe and our safety is always secured in Him. Hide yourself, therefore, in the ever-living Man, for there you need not fear any change that the rolling ages may bring.
 
-Blessed be the name of Jesus! He is also the interceding Man, for at this very moment He is pleading for His people before His Father's Throne. We cannot see Him, yet sometimes when our faith is in lively exercise, we can almost behold Him and can all but hear Him presenting His almighty pleas on behalf of all those who have entrusted their case into His hands. O Beloved: "In every dark distressful hour When sin and Satan join their power, Let this dear hope repel the dart, That Jesus bears us on His heart."
+Blessed be the name of Jesus! He is also the interceding Man, for at this very moment He is pleading for His people before His Father's Throne. We cannot see Him, yet sometimes when our faith is in lively exercise, we can almost behold Him and can all but hear Him presenting His almighty pleas on behalf of all those who have entrusted their case into His hands. O Beloved:
+
+> In every dark distressful hour  
+> When sin and Satan join their power,  
+> Let this dear hope repel the dart,  
+> That Jesus bears us on His heart.  
 
 If nobody else remembers us, He does, and He spreads His wounded hands in powerful, prevalent intercession on our behalf. And our comfort is that "He is also able to save them to the uttermost that come unto God by Him, seeing He always lives to make intercession for them."
 
-It is true that He is a Man, but He is a Man clothed with Infinite Power. So think no longer of the Christ as "despised and rejected of men: a Man of Sorrows, and acquainted with grief," for He has done with all that! He has ascended from His Cross to His Throne: "The highest place that Heaven affords Is His, is His by right! The King of kings, and Lord of lords, And Heaven's eternal Light."
+It is true that He is a Man, but He is a Man clothed with Infinite Power. So think no longer of the Christ as "despised and rejected of men: a Man of Sorrows, and acquainted with grief," for He has done with all that! He has ascended from His Cross to His Throne:
 
-Do not look at crucifixes, or any such representations of Christ for He in whom you trust is neither upon the Cross nor in the tomb for He is risen! "Come, see the place where the Lord lay." But do not forget to look up to the place where He now sits, for, "this Man, after He had offered one Sacrifice for sins, forever, sat down at the right hand of God; from henceforth expecting till His enemies be made His footstool." Before He ascended, He said to His disciples, "All power is given unto Me in Heaven and in earth. Go you, therefore, and teach (or, make disciples of) all nations, baptizing them (those who are made disciples) in the name of the Father, and of the Son and of the Holy Spirit." We serve the Christ whom all His creatures must obey, angels fly at His bidding and devils tremble at His frown. He allows the kings of the earth to sway their mimic scepters for a time, but all the while He is King of kings and Lord of lords! For our Lord Jesus Christ, we claim a universal monarchy! He sits enthroned upon the circle of the heavens, and the nations of the earth are but as grasshoppers before Him: "Sweet majesty and awful love Sit smiling on His brow, And all the glorious ranks above At humble distance bow.
+> The highest place that Heaven affords  
+> Is His, is His by right!  
+> The King of kings, and Lord of lords,  
+> And Heaven's eternal Light.  
 
-This is the Man, the exalted Mann, Whom we unseen adore!
+Do not look at crucifixes, or any such representations of Christ for He in whom you trust is neither upon the Cross nor in the tomb for He is risen! "Come, see the place where the Lord lay." But do not forget to look up to the place where He now sits, for, "this Man, after He had offered one Sacrifice for sins, forever, sat down at the right hand of God; from henceforth expecting till His enemies be made His footstool." Before He ascended, He said to His disciples, "All power is given unto Me in Heaven and in earth. Go you, therefore, and teach (or, make disciples of) all nations, baptizing them (those who are made disciples) in the name of the Father, and of the Son and of the Holy Spirit." We serve the Christ whom all His creatures must obey, angels fly at His bidding and devils tremble at His frown. He allows the kings of the earth to sway their mimic scepters for a time, but all the while He is King of kings and Lord of lords! For our Lord Jesus Christ, we claim a universal monarchy! He sits enthroned upon the circle of the heavens, and the nations of the earth are but as grasshoppers before Him:
 
-But when our eyes behold His face, Our hearts shall love Him more!" I close my description of this wondrous Man by reminding you that He is the coming Man. It is but a little while and He that shall come will come. The great drama of this world's history draws towards its close. We know not when it will end, for it is not for us "to know the times or the seasons which the Father has put in His own power." But there comes to us, as a clear, ringing message out of the deep mystery of the future, the voice of our Savior, saying, "Surely I come quickly," to which our glad response is, "Even so, come, Lord Jesus!"
+> Sweet majesty and awful love  
+> Sit smiling on His brow,  
+> And all the glorious ranks above  
+> At humble distance bow.  
+
+> This is the Man, the exalted Man,  
+> Whom we unseen adore!  
+> But when our eyes behold His face,  
+> Our hearts shall love Him more!  
+
+I close my description of this wondrous Man by reminding you that He is the coming Man. It is but a little while and He that shall come will come. The great drama of this world's history draws towards its close. We know not when it will end, for it is not for us "to know the times or the seasons which the Father has put in His own power." But there comes to us, as a clear, ringing message out of the deep mystery of the future, the voice of our Savior, saying, "Surely I come quickly," to which our glad response is, "Even so, come, Lord Jesus!"
 
 I cannot foretell to what a state of anarchy or of despotism this world may yet come. I cannot forecast the ultimate issues of great wars and conflicts between divers nations. But the saints of God shall always have a Hiding Place from every stormy wind that shall ever blow. "The Lord Himself shall descend from Heaven with a shout, with the voice of the archangel, and with the trump of God." "He comes to judge the earth: He shall judge the world with righteousness, and the people with His Truth." There shall come a day when that ancient prophecy shall be fulfilled, "He shall live, and to Him shall be given of the gold of Sheba: prayer also shall be made for Him continually, and daily shall He be praised." There shall yet come a halcyon period when they shall hang the useless helmet high and study war no more, but the silver trumpet of the blessed Jubilee shall sound aloud for Christ, the great Prince of Peace shall then have returned to reign and His unsuffering Kingdom shall know no end! This is the world's hope, that the people's Christ, the Man chosen out of the people, the Lover of mankind, the great Philanthropist, the Divine Man; He shall come and reign among His loyal subjects and be to them "as a hiding place from the wind, and a cover from the tempest."
 
@@ -87,13 +117,19 @@ To sum all up, Beloved, I do not know what your storms, inwardly or outwardly, m
 
 So I close my discourse by saying to you, as the Lord Jesus Christ is such a hiding place as this, let us run to him for shelter.
 
-First, let us stand behind Him whenever we approach God. I can imagine someone saying, "I want to pray, but I am afraid to appear before the Lord, for, if His eyes of fire shall look upon me, they may utterly consume me. What shall I do?" Why, stand behind His Son and say unto Him: "Him, and then the sinner see; Look through Jesus' wounds on me."
+First, let us stand behind Him whenever we approach God. I can imagine someone saying, "I want to pray, but I am afraid to appear before the Lord, for, if His eyes of fire shall look upon me, they may utterly consume me. What shall I do?" Why, stand behind His Son and say unto Him:
+
+> Him, and then the sinner see;  
+> Look through Jesus' wounds on me.  
 
 Come not to God yourself directly, but come unto Him through Jesus Christ the Mediator and Intercessor! Then His wrath cannot reach you, for Christ, your Hiding Place will stand between you, the offender and the God whom you have offended. This seems to me to be very simple. If there are any here who have never acted thus, I entreat the Lord to lead them to do so now. Come, poor Soul, you know that you cannot keep the Law and that you cannot bear the punishment due to sin! Well, then, will you not trust the Lord Jesus Christ to stand in your place and to suffer instead of you? If you do, all is done that is necessary. You are in the Shelter, so the wind cannot blow upon you.
 
 Even when you have done that, there are the storms of this life still to be met, so get behind Christ by following Him in the path of duty. If you never go anywhere but where Christ leads the way, you need not be afraid of storms, for they will beat upon Him more than upon you. When I was quite a young man, I was greatly reviled for preaching the Gospel and, sometimes, my heart would sink a little under the cruel slanders that many uttered. But I often used to go upstairs to my room and, after a season of sweet fellowship with my Lord, I would come down singing, 
 
-> If on my face for Your dear name, Shame and reproaches be, All hail reproach, and welcome shame, If You remember me.  
+> If on my face for Your dear name,  
+> Shame and reproaches be,  
+> All hail reproach, and welcome shame,  
+> If You remember me.  
 
 Whenever there is a cross to be carried by any of Christ's followers, He always bears the heavy end on His own shoulders! He always takes the bleak side of the hill, Himself, and His disciples may be well content to follow when they have so good a Master to lead the way! Yes, Beloved, whenever any of the troubles of life come upon you, get near to Jesus and shelter behind Him. When John the Baptist was put to death, his disciples took up his body and went and told Jesus. That was the best thing they could have done. When the little baby dies, dear Mother, take up its body and go and tell Jesus. When you are out of employment, Man, and the supply of bread is short in the home, go and tell Jesus. He will sympathize with you, for He also was hungry. And when others of the trials of life come upon any of you, do not hesitate as to what you will do, but, if you have hidden behind Him on account of sin, go and hide in Him on account of sorrow, for this Man shall always be a Hiding Place from every stormy wind that blows if you but know how to go and trust in Him.
 
@@ -101,20 +137,20 @@ Come to my Lord Jesus Christ, my dear fellow men, because He is an effectual Hid
 
 I appeal to any of you who have had godly parents. What your father tried and your mother tried, young man, I ask you to try! Where your gracious grandmother rested all her hope and you know that, poor simple woman as she was, she died triumphantly, be not you so unwise as to refuse to rest your hope! I like things that have been tried and proved! The new-fangled notions of this modern age may do for lackadaisical gentlemen who seem to scarcely know whether they have a soul to lose, but I know that I have one, and I cannot afford to risk it on speculations and novelties! That Gospel which has saved the saints for nearly two thousand years is good enough for me, so I trust myself in this ancient Hiding Place of God's people, the refuge which they have found to be safe in all generations! And I invite all of you, by a simple act of faith in Jesus Christ, to do the same.
 
-"But," says someone, "there are so many sinners in the world! If they were all to come at once into this Hiding Place, would there be room for them?" Oh, yes! For, as the caverns of Engedi could hold all David's men, and Saul's men, too, and yet they scarcely came near each other, so, in the secret caverns of Almighty Love, in the Person of the Man, Christ Jesus, there is room enough and to spare for all the sinners who ever lived on the face of the earth! It will never be truly said, "The salvation of God is worn out. The pasture has been fed upon by too many sheep, so it is all gone. The Great Supper has been all consumed because there were too many guests." Never, never shall this happen! There is room in Christ Jesus for every soul that shall ever come to Him. God help you all to come at once!. 
+"But," says someone, "there are so many sinners in the world! If they were all to come at once into this Hiding Place, would there be room for them?" Oh, yes! For, as the caverns of Engedi could hold all David's men, and Saul's men, too, and yet they scarcely came near each other, so, in the secret caverns of Almighty Love, in the Person of the Man, Christ Jesus, there is room enough and to spare for all the sinners who ever lived on the face of the earth! It will never be truly said, "The salvation of God is worn out. The pasture has been fed upon by too many sheep, so it is all gone. The Great Supper has been all consumed because there were too many guests." Never, never shall this happen! There is room in Christ Jesus for every soul that shall ever come to Him. God help you all to come at once!
 
 > Come, sinner, to the Gospel feast!  
-
 > Oh, come without delay!  
-
-> For there is room in Jesus' breast For all who will obey.  
+> For there is room in Jesus' breast  
+> For all who will obey.  
 
 Lastly, this is an available Hiding Place. I think I read, some time ago, of a ship caught in a storm which might not have been lost but that the port it was trying to reach could only be entered at high tide. As the tide was low, the poor vessel had to stay outside to be dashed to pieces within sight of the harbor. My Lord's love is never like that harbor, it is always at flood-tide. Now, poor weather-beaten vessel, almost ready to go down, steer straight for the harbor mouth between the two red lights! There is water enough for you, though you may be so deeply laden a sinner that you seem to draw a thousand fathoms. The Infinite Love of Jesus Christ is bottomless, so there is room enough in it for you and millions more! Steer for it at once by simply saying, "I will believe in Jesus. I will take Him to be my Substitute and Representative, the appointed Man who died instead of me."
 
 If you come to Him thus, you shall certainly find that He will accept you. Your salvation will not depend upon who or what you are, but only upon your Hiding Place. Here is a sinner, almost as big as Giant Goliath, going into this Hiding Place and it completely shields him from the stormy blast! Here is a little tot, is the Hiding Place safe for such a tiny child as he is? Yes, it is quite as safe for him as for the giant if he does but come into it. You who know that you have been big sinners, if you get into this Hiding Place, will be secure! And you who feel yourselves very weak and insignificant, you young children who may be here, if you come to Christ and trust Him, you will be just as safe as the oldest saints, 
 
-> Only trust Him, only trust Him, Only trust Him now!  
-
-> He will save you, He will save you, He will save you now!  
+> Only trust Him, only trust Him,  
+> Only trust Him now!  
+> He will save you, He will save you,  
+> He will save you now!  
 
 That is the way into this Hiding Place, trust in the Lord Jesus Christ! Depend upon Christ for the pardon of your sin and for everything you need for time and for eternity, and you shall find Him shield you from every storm henceforth and forever! The Lord bless you all, for Jesus Christ's sake! Amen.
