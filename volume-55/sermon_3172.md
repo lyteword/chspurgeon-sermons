@@ -64,7 +64,12 @@ It is a subject of great anxiety to earnest Church Officers as to what will beco
 
 The promise is that they "shall go forth." Of course this means that they shall enjoy spiritual liberty. When Christ comes into the heart, whatever bondage there may have been there before, it all disappears in His Presence! Where Jesus comes, He is the true Liberator. No chains are worn in the court of King Jesus! The moment He enters the heart, He proclaims perfect emancipation and: "The prisoner leaps to lose his chains."
 
-Yet the realization of this emancipation may be gradual. And a true convert may be saying, "I wish I could enjoy the promises and go forth and walk at liberty in the green pastures." Well do I recollect when I heard some Believers singing: "Yes, I to the end shall endure, As sure as the earnest is given! More happy but not more secure, The glorified spirits in Heaven!"
+Yet the realization of this emancipation may be gradual. And a true convert may be saying, "I wish I could enjoy the promises and go forth and walk at liberty in the green pastures." Well do I recollect when I heard some Believers singing:
+
+> Yes, I to the end shall endure,  
+> As sure as the earnest is given!  
+> More happy but not more secure,  
+> The glorified spirits in Heaven!  
 
 And I thought then, "Ah, I shall never be able to sing that! It is too high a note for me." But I can sing it now and sing it truthfully, too, and so will you who have but just seen Christ, be able to do, you shall go forth in the liberty with which Christ makes His people free!
 
@@ -84,7 +89,7 @@ May God grant us this blessing now! Let the prayer be breathed, "Arise upon us, 
 
 ## Exposition by C. H. Spurgeon: Luke 10:25-42
 
-And, behold, a certain lawyer stood up and tempted Him, saying, Master, what shall I do to inherit eternal life? He said unto him, What is written in the La w? How do you read it? And he answering, said, You shall love the Lord your God with all your heart, and with all your soul, and with all your strength, and with all your mind; and your neighbor as yourself. And He said unto him, You have answered right this do and you shall live. Do any of you want to live by the Law? There is the Law. Does any man here pretend that he has kept it? Let me ask any man here who would justify himself by his own works, have you thought of God today? How much time have you spent with God? Or yesterday, how much of your time did you give Him, how many minutes? Would you venture to say that you spent a quarter of an hour in prayer? No. Perhaps if it comes to the truth, you did not spend five minutes. Now, if you loved God with all your heart and all your soul, and all your strength, and all your mind, do you think that five minutes would satisfy such a love as that? Oh, no, Sirs! You that are unconverted give God no love at all, and how can you think, therefore, that you are keeping His Law which puts it so strongly, "You shall love the Lord your God with all your heart? And with all your soul, and with all your strength, and with all your mind, and your neighbor as yourself?" Have you ever done that? Neither the first nor the second table have you kept intact!
+And, behold, a certain lawyer stood up and tempted Him, saying, Master, what shall I do to inherit eternal life? He said unto him, What is written in the Law? How do you read it? And he answering, said, You shall love the Lord your God with all your heart, and with all your soul, and with all your strength, and with all your mind; and your neighbor as yourself. And He said unto him, You have answered right this do and you shall live. Do any of you want to live by the Law? There is the Law. Does any man here pretend that he has kept it? Let me ask any man here who would justify himself by his own works, have you thought of God today? How much time have you spent with God? Or yesterday, how much of your time did you give Him, how many minutes? Would you venture to say that you spent a quarter of an hour in prayer? No. Perhaps if it comes to the truth, you did not spend five minutes. Now, if you loved God with all your heart and all your soul, and all your strength, and all your mind, do you think that five minutes would satisfy such a love as that? Oh, no, Sirs! You that are unconverted give God no love at all, and how can you think, therefore, that you are keeping His Law which puts it so strongly, "You shall love the Lord your God with all your heart? And with all your soul, and with all your strength, and with all your mind, and your neighbor as yourself?" Have you ever done that? Neither the first nor the second table have you kept intact!
 
 But he, willing to justify himself, said unto Jesus, And who is my neighbor? The Savior then related this incident which I have no doubt was really a fact.
 
@@ -108,10 +113,14 @@ Then said Jesus unto him, Go, and do you likewise. May we all be enabled to do s
 
 Now it came to pass, as they went, that He entered into a certain village: and a certain woman named Martha received him into her house. There were not so very many that kept open house for Christ. But Martha did. It was her house.
 
-And she had a sister called Mary, which also sat at Jesus 'feet and heard His word. She was free to do so. It was not her house. She need not attend to the hospitalities of it. Her sister was quite equal to it and so Mary did well to avail herself of the opportunity of sitting at Jesus' feet and hearing His Word.
+And she had a sister called Mary, which also sat at Jesus' feet and heard His word. She was free to do so. It was not her house. She need not attend to the hospitalities of it. Her sister was quite equal to it and so Mary did well to avail herself of the opportunity of sitting at Jesus' feet and hearing His Word.
 
 But Martha was cumbered about much serving, and came to Him and said, Lord, do You not care that my sister has left me to serve alone? Bid her, therefore, that she help me. She wanted to get so much ready, to have everything nice. So she came almost scolding the Master! She was out of temper, surely, that day. She had gotten to be troubled. Dear Friends, it is not wrong to labor and to work and do all we can, but it is wrong to grow cumbered with it, to get fretful, anxious, worried about this thing and that! You will not do it any better. You will probably do less and you will do it worse. She was "cumbered about much serving."
 
-And Jesus answered and said unto heer, Martha, Martha, you are careful and troubled about many things: but one thing is necessary. "You have forgotten much. Looking after many things, you have failed to remember the chief, the only necessary thing."
+And Jesus answered and said unto her, Martha, Martha, you are careful and troubled about many things: but one thing is necessary. "You have forgotten much. Looking after many things, you have failed to remember the chief, the only necessary thing."
 
-And Mary has chosen that good part, which shall not be taken away from her And so He let her still sit there and hear His blessed Words: "Oh, that I could forever sit With Mary at the Master's feet. Be this my happy choice!"
+And Mary has chosen that good part, which shall not be taken away from her And so He let her still sit there and hear His blessed Words:
+
+> Oh, that I could forever sit  
+> With Mary at the Master's feet.  
+> Be this my happy choice!  

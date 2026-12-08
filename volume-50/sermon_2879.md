@@ -27,9 +27,12 @@ Dear Brother, are you growing conscious of your own power? If so, pray against i
 
 I do solemnly believe, Brothers, that it is as good a test of a man's spiritual riches as can be found, namely, his own sense of his spiritual poverty. Oh, get less and less in your own esteem! Grow poorer and poorer, weaker and yet weaker; become, in yourselves, nothing and less than nothing! This is a grand way of opening the mouth because our needs, when they are truly felt, are really prayers, for prayers are merely the expression of the needs of our heart. And if, to the consciousness of our need, there is added the knowledge that God can supply that need, we have, at any rate, the basis of all true prayer. Oh, for a great sense of our spiritual poverty! Oh, for an awful vacuum within the soul, a consciousness most truly felt that there is room for God! Oh, for a deep chasm to yawn within one's nature, which only Christ, Himself, can fill!
 
-The next way of opening the mouth will be to increase the vehemence of desire. How did the Psalmist do this? He said, "I opened my mouth and panted." This is what we need to do, to get such vehement desires after good things that we cannot take a negative answer to our petitions. We know that what we ask is for God's Glory and our own good and, therefore, we are not going to ask as men who may be put off, but our resolve is like that of Jacob at Jabbok: "With You all night I mean to stay,
+The next way of opening the mouth will be to increase the vehemence of desire. How did the Psalmist do this? He said, "I opened my mouth and panted." This is what we need to do, to get such vehement desires after good things that we cannot take a negative answer to our petitions. We know that what we ask is for God's Glory and our own good and, therefore, we are not going to ask as men who may be put off, but our resolve is like that of Jacob at Jabbok:
 
-And wrestle till the break of day." We cry, with good John Newton:
+> With You all night I mean to stay,  
+> And wrestle till the break of day.  
+
+We cry, with good John Newton:
 
 > No; I must maintain my hold,  
 > 'Tis Your goodness makes me bold.  

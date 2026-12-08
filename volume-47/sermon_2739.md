@@ -35,7 +35,12 @@ Now I must pass on to the better part of my subject. Here is a godly man who say
 
 I will begin by remarking that it is a pity that this is not true of every Christian. It is a sad thing when a man is godly and yet does not say, "I have enough." The Apostle does not say that contentment in itself is great gain, but he says, "Godliness with contentment is great gain," so that it is not the contentment without the godliness that is the gain and, on the other hand, any form of godliness that does not bring contentment with it should be gravely questioned. A godly man who does not yield ready assent to all God's will ought to pray to be made a godlier man. That man who says, "I am a Christian," and then murmurs, ought to pray to God to forgive his murmuring and to make him more of a Christian. It should be a distinguishing mark of a child of God that even when he is in the greatest agony, and his prayer has the most of disturbance in it, it should never go beyond the line laid down by Christ Himself, "If it is possible, let this cup pass from Me: nevertheless not as I will, but as You will."
 
-Your heart is breaking, you say, with your troubles. It needs more breaking for, if it were broken, the trouble would not break it! Where our selfishness and our self-will come in, there our sorrows begin. What is needed is not the removal of trouble, but the conquest of self. When the Grace of God has brought us to sing from our hearts the verse we sang just now, all will be well with us: "Father, I wait Your daily will. You shall divide my portion still! Give me on earth what seems You best, Till death and Heaven reveal the rest"
+Your heart is breaking, you say, with your troubles. It needs more breaking for, if it were broken, the trouble would not break it! Where our selfishness and our self-will come in, there our sorrows begin. What is needed is not the removal of trouble, but the conquest of self. When the Grace of God has brought us to sing from our hearts the verse we sang just now, all will be well with us:
+
+> Father, I wait Your daily will.  
+> You shall divide my portion still!  
+> Give me on earth what seems You best,  
+> Till death and Heaven reveal the rest.  
 
 When God's will and our will are contrary to one another, we may be sure that there is something amiss with us. We are never right till God's will becomes our will and we can honestly say, "The will of the Lord be done." Therefore it is a sad thing when a Christian cannot say, "I have enough." But it is a very sweet thing when he can truthfully say it. Then does he really enjoy life, when he thanks God for what he is and for what he is not, when he thanks God for health, and also for sickness, when he thanks God for gains, and also for losses, when he sings a song in the night, as the nightingale does, as well as a song in the day, as the lark does. He then proves that he does not follow God for what he gets out of Him, as stray dogs will follow a man in the street who feeds them, but that he follows God out of sincere love to Him because God is his Master and he belongs to Him. It is true blessedness, a little Heaven begun below, when the Christian, looking all round, can say of all temporal things, "I have enough."
 
@@ -47,47 +52,43 @@ The correct rendering of our second text, as you may see by the marginal reading
 
 Oh, what privileges are yours, for, listen! God Himself is yours. "I will be their God," He says, and that is more than anything else that we can say. Even though all things are yours, you get beyond that when you can say that God is yours! The Eternal Father gives Himself, with all His glorious attributes and with everything that belongs to Him, to you! He gives His very heart to you, "for the Father Himself loves you." The Son of God has loved you and given Himself for you, and He gives Himself to you. All the merit of His atoning Sacrifice, all the love of His heart, all the wisdom of His head, all the power of His arm, all are yours! His very life is yours, for He says to you, "Because I live, you shall live also." What an inheritance you have, then, in the Christ of God and in the God of Christ! But then you have also the Holy Spirit to be yours. "He dwells with you, and shall be in you," as in a temple. All light He will bring to you. All life He will maintain in you. All comfort He will bestow upon you. All guidance and all quickening He will give to you! There is nothing which the Spirit of God can work which He will not work in you, according as you may have need of His Divine operations. Thus Father, Son and Holy Spirit, all being ours, what a blessed portion we have! I do not wonder that Jacob said, "I have enough," or that he said, "I have all things." Blessed be the name of the Lord who has made it possible for any son of man to say as much as this!
 
-While I was studying this subject, I met with a sweet poem by that choice daughter of song, Miss Havergal. Each verse is upon this subject, "Enough." I will read the verses, one by one, and add only brief remarks, hoping that you may drink in the fullness of their meaning and say with Jacob, if you are indeed a child of God, "I have enough." The poem begins thus: "I am so weak, dear Lord, I cannot stand
+While I was studying this subject, I met with a sweet poem by that choice daughter of song, Miss Havergal. Each verse is upon this subject, "Enough." I will read the verses, one by one, and add only brief remarks, hoping that you may drink in the fullness of their meaning and say with Jacob, if you are indeed a child of God, "I have enough." The poem begins thus:
 
-One moment without You!
+> I am so weak, dear Lord, I cannot stand  
+> One moment without You!  
+> But oh, the tenderness of Your enfolding!  
+> And oh, the faithfulness of Your upholding!  
+> And oh, the strength of Your right hand!  
+> That strength is enough for me!  
 
-But oh, the tenderness of Your enfolding!
+There is to be none of your own strength, you see, and none that you can borrow from your neighbors. You may have many trials, long pilgrimages, great burdens, but God's tenderness will enfold you, God's faithfulness will uphold you, and God's strength will, indeed, be enough for you!
 
-And oh, the faithfulness of Your upholding!
+As I read that last line, I felt as if I could fall on my face and laugh as Abraham did. Omnipotence enough for me? I should think it is! It is enough to uphold this great globe which God has hung upon nothing! It is enough to sustain yon unpillared arch of Heaven which stands firm by the Divine might! It is enough for yon sun that has burned on through all these ages, and whose light has never failed! It is enough for the universe which is almost illimitable! It is enough for every living thing that breathes! It is enough for cherubim and seraphim, and all the angelic host! Then, of course, it is enough for me, a little gnat dancing up and down in the evening sunlight! Suppose a giant should lend me his strength and say to me, "It will be enough for you." I should think it would, but that would be little, indeed, compared with the Almighty God saying to me, "As your days, so shall your strength be." Yes, my Lord, "Your strength is enough for me." The next verse of the poem is:
 
-And oh, the strength of Your right hand!
+> I am so needy, Lord, and yet I know  
+> All fullness dwells in You.  
+> And hour by hour that never-failing treasure  
+> Supplies and fills, in overflowing measure,  
+> My least and greatest need! And so  
+> Your Grace is enough for me.  
 
-That strength is enough for me!" There is to be none of your own strength, you see, and none that you can borrow from your neighbors. You may have many trials, long pilgrimages, great burdens, but God's tenderness will enfold you, God's faithfulness will uphold you, and God's strength will, indeed, be enough for you!
-
-As I read that last line, I felt as if I could fall on my face and laugh as Abraham did. Omnipotence enough for me? I should think it is! It is enough to uphold this great globe which God has hung upon nothing! It is enough to sustain yon unpillared arch of Heaven which stands firm by the Divine might! It is enough for yon sun that has burned on through all these ages, and whose light has never failed! It is enough for the universe which is almost illimitable! It is enough for every living thing that breathes! It is enough for cherubim and seraphim, and all the angelic host! Then, of course, it is enough for me, a little gnat dancing up and down in the evening sunlight! Suppose a giant should lend me his strength and say to me, "It will be enough for you." I should think it would, but that would be little, indeed, compared with the Almighty God saying to me, "As your days, so shall your strength be." Yes, my Lord, "Your strength is enough for me." The next verse of the poem is: "I am so needy, Lord, and yet I know
-
-All fullness dwells in You.
-
-And hour by hour that never-failing treasure
-
-Supplies and fills, in overflowing measure,
-
-My least and greatest need! And so
-
-Your Grace is enough for me." You remember how Paul says the Lord spoke to him, "My Grace is sufficient for you: for My strength is made perfect in weakness?" Think what Grace there is in Christ Jesus our Lord, electing Grace, calling Grace, forgiving Grace, renewing Grace, preserving Grace, sanctifying Grace, perfecting Grace, Grace upon Grace, Grace that leads to Heaven! O Beloved, all this Grace is yours and surely there is Grace enough for you! Why do you fear that you will fail? Will God's Grace fail you? Will God's Grace forsake you and permit you to perish by the hand of the enemy? No, verily, then let each Believer say to Him, "Your Grace is enough for me." Miss Havergal next writes:
+You remember how Paul says the Lord spoke to him, "My Grace is sufficient for you: for My strength is made perfect in weakness?" Think what Grace there is in Christ Jesus our Lord, electing Grace, calling Grace, forgiving Grace, renewing Grace, preserving Grace, sanctifying Grace, perfecting Grace, Grace upon Grace, Grace that leads to Heaven! O Beloved, all this Grace is yours and surely there is Grace enough for you! Why do you fear that you will fail? Will God's Grace fail you? Will God's Grace forsake you and permit you to perish by the hand of the enemy? No, verily, then let each Believer say to Him, "Your Grace is enough for me." Miss Havergal next writes:
 
 > It is so sweet to trust Your Word alone,  
 > I do not ask to see  
 > The unveiling of Your purpose, or the shining  
 > Of future light on mysteries untwining,  
-> Your promise-roll is all my own! Your Word is enough for me!  
+> Your promise-roll is all my own!  
+> Your Word is enough for me!  
 
-It is very sweet to be able to say of the Lord's promise, "That is enough for me, even if I do not see the fulfillment of it for many a day, the promise itself is enough for me. If the Lord seems to do nothing at all for my help, yet, since He has said, 'I will never leave you, nor forsake you,' His Word is enough for me." Why, Beloved, you sometimes make a man's word enough for you, the word of a man whom you can trust. And you say, "His word is his bond." But God's Word is backed by His oath, is not that Word enough for you? If so, why do you fret and worry? Rather, you should say to the Lord, "Your Word is enough for me." Then the gracious poetess continues: "The human heart asks love, but now I know
+It is very sweet to be able to say of the Lord's promise, "That is enough for me, even if I do not see the fulfillment of it for many a day, the promise itself is enough for me. If the Lord seems to do nothing at all for my help, yet, since He has said, 'I will never leave you, nor forsake you,' His Word is enough for me." Why, Beloved, you sometimes make a man's word enough for you, the word of a man whom you can trust. And you say, "His word is his bond." But God's Word is backed by His oath, is not that Word enough for you? If so, why do you fret and worry? Rather, you should say to the Lord, "Your Word is enough for me." Then the gracious poetess continues:
 
-That my heart has from You,
-
-All real, and full, and marvelous affection,
-
-So near, so human yet Divine perfection
-
-Thrills gloriously the mighty glow!
-
-Your love is enough for me!
+> The human heart asks love, but now I know  
+> That my heart has from You,  
+> All real, and full, and marvelous affection,  
+> So near, so human yet Divine perfection  
+> Thrills gloriously the mighty glow!  
+> Your love is enough for me!  
 
 Can you say that, you who have lost some dear one, you who are widowed, you who are childless, you who have been deceived and forsaken, "a woman of a sorrowful spirit," a man cast down and lonely? Is God's love enough for you? It ought to be, for if all the loves of husbands, wives, lovers, mothers, fathers and children were distilled and the quintessence taken out, it would be but water as compared with the generous wine of God's love! Does God love me? Then, if all the world shall hate me, it matters no more to me than if a single drop of gall should fall into an Atlantic full of sweetness and bliss! This light affliction, which is but for a moment, is not worthy to be compared with the exceeding glory of being loved of God! Yes, my Lord, "Your love is enough for me." It is a great heart that God's love cannot fill, no, I must correct myself and say that it is a base heart, a wicked heart, an unrenewed heart that could not be filled with God's love! It is not a broken heart, but a divided heart. And when the heart is divided, it does not retain the love of God. Oh, for a heart united to the heart of God! Then shall I say to Him: "Your love is enough for me!"
 
@@ -96,7 +97,9 @@ The sweet poem closes thus:
 > There were strange soul-depths, restless, vast and broad,  
 > Unfathomed as the sea!  
 > An infinite craving for some infinite stilling,  
-> But now Your perfect love is perfect filling! Lord Jesus Christ, my Lord, my God, You, You are enough for me!  
+> But now Your perfect love is perfect filling!  
+> Lord Jesus Christ, my Lord, my God,  
+> You, You are enough for me!  
 
 So may it be with each of us, for Christ's sake! Amen.
 
@@ -104,7 +107,7 @@ So may it be with each of us, for Christ's sake! Amen.
 
 And Jacob went on his way, and the angels of God met him. And when Jacob saw them, he said, This is God's host: and he called the name of that place Mahanaim. Jacob was about to enter upon a great trial and therefore he received a great comfort in preparation for it. God knows when to send angels to His servants, and when they come, it is often as the forerunners of a trial which is to follow them.
 
-And Jacob sent messengers before him to Esau his brother unto the land of Seir, the country of Edom. And he commanded them, saying, Thus shall you speak unto my lord Esau; Your servant Jacob says thus, I have sojourned with Laban, and stayed there until now: and I have oxen, and asses, flocks, and menservants and women servants: and I have sent to tell my lord, that I may find grace in your sight It has been judged by some that Jacob, in sending such a message to Esau, acted unworthily and unbelievingly, but I think we are not called upon to censure the servants of God in points wherein they are not condemned in Scripture. The elder brother, according to all Eastern customs, was the lord of the family, and Jacob had so grossly injured Esau that it well became him to walk very humbly and to abound in courtesy towards him. Besides, I hope we shall never imagine that the highest faith is inconsistent with the greatest prudence, and that we shall never forget that there is such a book in the Bible as the Book of Proverbs which contains counsels of wisdom for daily life. That Book of Proverbs is placed not far from the Song of Solomon which treats of high spiritual communion, as if to teach us that the next door neighbor to the wisdom that comes from above which walks with God, is that prudence which God gives to His servants for their dealings with men. He that walks with God will not be a fool, for God is the source of all wisdom, and the man who walks with Him will learn wisdom from Him.
+And Jacob sent messengers before him to Esau his brother unto the land of Seir, the country of Edom. And he commanded them, saying, Thus shall you speak unto my lord Esau; Your servant Jacob says thus, I have sojourned with Laban, and stayed there until now: and I have oxen, and asses, flocks, and menservants and women servants: and I have sent to tell my lord, that I may find grace in your sight. It has been judged by some that Jacob, in sending such a message to Esau, acted unworthily and unbelievingly, but I think we are not called upon to censure the servants of God in points wherein they are not condemned in Scripture. The elder brother, according to all Eastern customs, was the lord of the family, and Jacob had so grossly injured Esau that it well became him to walk very humbly and to abound in courtesy towards him. Besides, I hope we shall never imagine that the highest faith is inconsistent with the greatest prudence, and that we shall never forget that there is such a book in the Bible as the Book of Proverbs which contains counsels of wisdom for daily life. That Book of Proverbs is placed not far from the Song of Solomon which treats of high spiritual communion, as if to teach us that the next door neighbor to the wisdom that comes from above which walks with God, is that prudence which God gives to His servants for their dealings with men. He that walks with God will not be a fool, for God is the source of all wisdom, and the man who walks with Him will learn wisdom from Him.
 
 And the messengers returned to Jacob, saying, We came to your brother Esau, and also he comes to meet you, and four hundred men with him. Then Jacob was greatly afraid and distressed: and he divided the people that were with him, and the flocks and herds, and the camels, into two bands; and said, If Esau comes to the one company, and smites it, then the other company which is left shall escape. This fear and distress were sad proofs of lack of faith on Jacob's part, for where there is strong faith, there may be a measure of human fear, but it will not go to the length of being "greatly afraid and distressed," as he was. In this respect he falls short of his grandfather Abraham. But, nevertheless, he acts wisely, first with common prudence, and next with uncommon prayerfulness.
 
@@ -122,13 +125,13 @@ And he said, Let Me go, for the day breaks. And he said, I will not let You go, 
 
 And he said unto him, What is your name? And he said, Jacob. "The supplanter."
 
-And he said, Your name shall be called no more Jacob, but Israel "A prince of God."
+And he said, Your name shall be called no more Jacob, but Israel. "A prince of God."
 
 For as a prince have you power with God and with men, and have prevailed. And Jacob asked Him, and said, Tell me, I pray You, Your name. And he said, Why is it that you ask after My name? And he blessed him there. He received what he sought for his necessity, but not what he merely asked out of curiosity.
 
 And Jacob called the name of the place Peniel: for I have seen God face to face, and my life is preserved. And as he passed over Peniel the sun rose upon him, and he halted upon his thigh. Therefore the children of Israel eat not of the sinew which shrank, which is upon the hollow of the thigh, unto this day: because He touched the hollow of Jacob's thigh in the sinew that shrank.
 
-And Jacob lifted up his eyes, and looked, and, behold, Esau came, and with him four hundredmen. And he divided the children unto Leah, and unto Rachel, and unto the two handmaids. And he put the handmaids and their children foremost, and Leah and her children after, and Rachel and Joseph last. He placed them in the order of his affection for them, the best-beloved in the rear.
+And Jacob lifted up his eyes, and looked, and, behold, Esau came, and with him four hundred men. And he divided the children unto Leah, and unto Rachel, and unto the two handmaids. And he put the handmaids and their children foremost, and Leah and her children after, and Rachel and Joseph last. He placed them in the order of his affection for them, the best-beloved in the rear.
 
 And he passed over before them, and bowed himself to the ground seven times, until he came near to his brother. And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept. God had been very gracious to him, and all his fears were gone, so he met Esau as a brother, not as an enemy, and the four hundred men were willing to become his protectors.
 

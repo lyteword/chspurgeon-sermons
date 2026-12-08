@@ -3,7 +3,7 @@
 > Cast your burden upon the Lord, and He shall sustain you: He shall never allow the righteous to be moved.  
 > Psalm 55:22  
 
-Those of you who were here last Thursday evening will recollect that the sermon was concerning those sons of Gershon who were burden-bearers in connection with the tabernacle in the wilderness. They were not appointed to preach. They were not ordained to fight, their service consisted in bearing burdens. There were some here, on that occasion, whom I had never known before who had been, by the space of 30 years, great sufferers. They were carried into this place last Thursday evening; I did not know of their presence until afterwards, when they told me that the sermon seemed to have been made for them and that it had given them great comfort.
+Those of you who were here last Thursday evening will recollect that the sermon was concerning those sons of Gershon who were burden-bearers in connection with the tabernacle in the wilderness. They were not appointed to preach. They were not ordained to fight, their service consisted in bearing burdens. There were some here, on that occasion, whom I had never known before who had been, by the space of thirty years, great sufferers. They were carried into this place last Thursday evening; I did not know of their presence until afterwards, when they told me that the sermon seemed to have been made for them and that it had given them great comfort.
 
 I thought I would follow up that sermon about burden-bearers by a discourse upon another text which shows us that there are some burdens which we need not carry. Burdens of service, or burdens of which come through our consecration to the Lord Jesus Christ, these we will never lay down so long as we live. It shall be our joy to daily take up our cross and follow Jesus, but there are certain burdens of care and sorrow, of which the text speaks, especially the burdens which come from the slander, reproach and oppression of ungodly men, which we need not carry. David says, "Cast your burden upon the Lord, and He shall sustain you: He shall never suffer the righteous to be moved."
 
@@ -23,23 +23,37 @@ The next very common temptation is to want to flee from our present trials. You 
 
 Fight it out, Man! Stand your ground in the name of God and in the strength of God! It may be that there are better days just now coming and that Satan is seeking to drive you away just as you are on the brink of success! Dr. Watts has a good paraphrase of this Psalm and also writes wisely concerning the temptation to flee the post of duty. He says, 
 
-> Oh, were I like a feathered dove, And innocence had wrings!  
+> Oh, were I like a feathered dove,  
+> And innocence had wings!  
+> I'd fly, and make a long remove  
+> From all these restless things.  
 
-> I'd fly, and make a long remove From all these restless things.  
+> Let me to some wild desert go,  
+> And find a peaceful home;  
+> Where storms of malice never blow,  
+> Temptations never come.  
 
-> Let me to some wild desert go, And find a peaceful home; Where storms of malice never blow, Temptations never come.  
+> Vain hopes and vain inventions all,  
+> To escape the rage of Hell!  
+> The mighty God, on whom I call,  
+> Can save me here as well.  
 
-> Vain hopes and vain inventions all, To escape the rage of Hell!  
-
-> The mighty God, on whom I call, Can save me here as well.  
-
-> God shall preserve my soul from fear, Or shield me when afraid; Ten thousand angels must appear, If he commands their aid.  
+> God shall preserve my soul from fear,  
+> Or shield me when afraid;  
+> Ten thousand angels must appear,  
+> If he commands their aid.  
 
 Possibly the special case in point is not that of a minister. It is some Mary, weeping at home because her brother Lazarus is dead. Martha is not a very congenial sister to her, so she does not even go with her when she goes to meet the Lord. Yet, strangely enough, each of the sisters says the same words to Jesus, "Lord, if You had been here, my brother had not died." In due time the Master sends for Mary and soon she has the joy of welcoming Lazarus back from the grave. Some of us get strange ideas into our head at times, we resolve that we will go, we know not where, and do, we know not what! Ah, my dear Friends, he whose great trouble lies in his own heart cannot run away from it, for he bears it about with him wherever he goes! The old man of the mountain who sits upon your shoulder and clings so tightly to you, if he is yourself, is not to be shaken off by your running away! Far wiser will it be for you to do as the text says, "Cast your burden upon the Lord." Then you will need no wings like a dove, nor will you wish to fly away to the wilderness, but you will be willing to stay in the very midst of the battle and even there you will be in perfect peace, 
 
-> Calm 'mid the bewildering cry, Confident of victory.  
+> Calm 'mid the bewildering cry,  
+> Confident of victory.  
 
-I have often enjoyed the greatest solitude amid the crowds in Cheapside and I believe that there is many a Christian who has experienced the deepest peace in the midst of the wildest turmoil. Some of us know what Madame Guyon meant when she wrote: " While place we seek or place we shun, The soul finds happiness in none! But with a God to guide our way, 'Tis equal joy to go or stay."
+I have often enjoyed the greatest solitude amid the crowds in Cheapside and I believe that there is many a Christian who has experienced the deepest peace in the midst of the wildest turmoil. Some of us know what Madame Guyon meant when she wrote:
+
+> While place we seek or place we shun,  
+> The soul finds happiness in none!  
+> But with a God to guide our way,  
+> 'Tis equal joy to go or stay.  
 
 Trust in Him! Cast your burden on Him, for so you will escape from this temptation of wanting to flee away from the place where He would have you be!
 
@@ -55,17 +69,26 @@ Now I am going to show you, from the text, as the Holy Spirit shall help me, wha
 
 The next thing you have to do is this. Seeing that the burden is from God, patiently wait His time for its removal There are some people, who, if they had a task set to them by some great one whom they respected and revered, would cheerfully perform it. If, in the middle of the night, you were called up by a Queen's messenger and bid to do something for Her Majesty, you would be glad to rise and dress, even though it might be a cold night and you might have far to go to fulfill your commission. And if you feel that your burden is from the Lord, if the King's arms are stamped upon the affliction or trial that comes to you, straightway you will say, "As the Lord wills it, I will bear it without complaining. When it is His time to deliver me, I shall be delivered. And as long as it is His time for me to suffer, I will, by His Grace, suffer patiently."
 
-I wish that all Christians could be like that good old woman who was asked whether, as she was so very ill, she would prefer to live or to die. She said that she had no preference whatever, she only wished that the will of the Lord might be done. "But, still, if the Lord said to you, 'which will you have?" which would you choose?" She said, "I would not even then choose, but I would ask the Lord to choose for me." You see, whenever anything comes to us from God, we have not the responsibility of it, but if it came through our own choice, then we might say to ourselves, "What fools we were to choose this particular trial!" You say that you do not like the cross God has sent you. Well but, at any rate, it is not by your own choice that you have to carry that particular cross. It is God who chose it for you, whereas if you had selected it, you might well say, "Oh, dear me, what a mistake I made when I chose this burden!" Now you cannot say that and I pray that you may have Divine Grace to see that "the whole disposing" of your lot is, as Solomon says, "Of the Lord."
+I wish that all Christians could be like that good old woman who was asked whether, as she was so very ill, she would prefer to live or to die. She said that she had no preference whatever, she only wished that the will of the Lord might be done. "But, still, if the Lord said to you, 'Which will you have?' which would you choose?" She said, "I would not even then choose, but I would ask the Lord to choose for me." You see, whenever anything comes to us from God, we have not the responsibility of it, but if it came through our own choice, then we might say to ourselves, "What fools we were to choose this particular trial!" You say that you do not like the cross God has sent you. Well but, at any rate, it is not by your own choice that you have to carry that particular cross. It is God who chose it for you, whereas if you had selected it, you might well say, "Oh, dear me, what a mistake I made when I chose this burden!" Now you cannot say that and I pray that you may have Divine Grace to see that "the whole disposing" of your lot is, as Solomon says, "Of the Lord."
 
-The Hebrew of our text would bear such a rendering as this, "Cast on the Lord what the Lord gives you. Cast on Him what He casts on you. See the marks of His hands on your burden and you will be reconciled to your load. Know that God sends it to you and patiently wait till He takes it away." F. W. Faber very sweetly writes: "I have no cares, O blessed Lord, For all my cares are Yours.
+The Hebrew of our text would bear such a rendering as this, "Cast on the Lord what the Lord gives you. Cast on Him what He casts on you. See the marks of His hands on your burden and you will be reconciled to your load. Know that God sends it to you and patiently wait till He takes it away." F. W. Faber very sweetly writes:
 
-I live in triumph, too, for You Have made Your triumphs mine.
+> I have no cares, O blessed Lord,  
+> For all my cares are Yours.  
+> I live in triumph, too, for You  
+> Have made Your triumphs mine.  
 
-And when it seems no chance nor change From grief can set me free; Hope find its strength in helplessness, And patiently waits on Thee.
+> And when it seems no chance nor change  
+> From grief can set me free;  
+> Hope finds its strength in helplessness,  
+> And patiently waits on Thee.  
 
-Lead on, lead on, triumphantly, O blessed Lord, lead on!
+> Lead on, lead on, triumphantly,  
+> O blessed Lord, lead on!  
+> Faith's pilgrim-sons behind You seek  
+> The road that You have gone.  
 
-Faith's pilgrim-sons behind You seek The road that You have gone." One blessed way of casting our burden upon the Lord is to tell the Lord all about it. It is a high privilege to get away, alone, and talk to God as a man talks with his friend. But I know what you often do, my Brothers and Sisters, when you get into a predicament and cannot tell what to do, then you begin to pray. Why do you not, every morning, tell the Lord about all your difficulties before they come? What? Will you only run to Him when you get into trouble? No, go to Him before you get into trouble. Half our burdens come from what we have not prayed over! If a man would take the ordinary concerns of life distinctly to God, one by one, it is marvelous how easily the chariot of life would roll along! Things over which we have not prayed are like undigested food that breeds mischief in the body, they breed mischief in the soul. Digest your daily bread by first praying, "God give it to me and then God bless me in the use of it. And then God bless me afterwards in the spending of the strength derived from it to Your praise and Glory." Salt all your life with prayer, lest corruption should come to that part of your life which you have not thus salted. Tell the Lord, then, your griefs, just as, when a child, you told your troubles to your mother!
+One blessed way of casting our burden upon the Lord is to tell the Lord all about it. It is a high privilege to get away, alone, and talk to God as a man talks with his friend. But I know what you often do, my Brothers and Sisters, when you get into a predicament and cannot tell what to do, then you begin to pray. Why do you not, every morning, tell the Lord about all your difficulties before they come? What? Will you only run to Him when you get into trouble? No, go to Him before you get into trouble. Half our burdens come from what we have not prayed over! If a man would take the ordinary concerns of life distinctly to God, one by one, it is marvelous how easily the chariot of life would roll along! Things over which we have not prayed are like undigested food that breeds mischief in the body, they breed mischief in the soul. Digest your daily bread by first praying, "God give it to me and then God bless me in the use of it. And then God bless me afterwards in the spending of the strength derived from it to Your praise and Glory." Salt all your life with prayer, lest corruption should come to that part of your life which you have not thus salted. Tell the Lord, then, your griefs, just as, when a child, you told your troubles to your mother!
 
 "I cannot find words," says one. Oh, they will come! They come fast enough when you complain to man and they will sweetly come if you get into the blessed habit of talking to God about everything. A friend said to me, not long ago, "I was on the Exchange and I saw that I had made a mistake in a certain transaction. I had lost money by it and if I had gone on dealing in the same fashion, I would have been ruined. I just stepped aside for a minute or two into a quiet corner of my office. I stood still and breathed a prayer to God for guidance. Then I went back, and felt, 'Now I am ready for anyone of you.'" "So I was," he said, "I was not confused and worried, as I would otherwise have been, and so liable to make mistakes, but I had waited upon God and I was therefore calm and collected." There is much wisdom in thus praying about everything, although, possibly, some of you may think it trivial. I believe that the very soul of Christianity lies in the sanctifying of what is called secular, the bringing of all things under the cognizance of our God by intense, constant, importunate, believing prayer.
 
@@ -81,7 +104,7 @@ If I read the text aright, we here have David talking to himself. And what we ar
 
 And when you have thus been chiding yourself, argue with yourself about the matter Say to yourself, "See how the text puts it: 'Cast your burden upon the Lord.' Well, if it is your burden and God meant it for you, then do not quarrel with it. And as it is your burden, so is God your God, the covenant-keeping God, your Father and your Friend. Come, my Soul, cast your burden upon your God! Where else should you put your burden when He bids you cast it upon Him? You cannot sustain yourself under such a load, but God will sustain you and your burden, too." Think of the righteousness of God and say, "It is impossible that the righteous God should leave the righteous to perish. If they are slandered, that is a further reason why God should take up their cause. He is their Advocate and their Defender. Come, my Heart, it shall never be truly said of the Judge of all the earth that He leaves His people to perish, especially when their good name is assailed because of their fidelity to Him!"
 
-I want you, dear Friends, to talk thus with yourselves, especially those of you who are rather apt to give way to despondency. There are some such here, I know. You come to me, sometimes, with your griefs, and I do the best I can to cheer you. But I have often said to myself, "That dear Sister had a father who was a member with us. He used to come to me in just the same way as she does. This despondency seems to run in their2 blood." Some of you must have been born in December and you never seem to get out of that month, it is always winter with you. But now I want you just to take the language of the text and say to yourself, "Cast your burden upon the Lord, and He shall sustain you: He shall never suffer the righteous to be moved." And, possibly, God will bless your own sermon to yourself more than He would bless my sermon to you! At any rate, try it.
+I want you, dear Friends, to talk thus with yourselves, especially those of you who are rather apt to give way to despondency. There are some such here, I know. You come to me, sometimes, with your griefs, and I do the best I can to cheer you. But I have often said to myself, "That dear Sister had a father who was a member with us. He used to come to me in just the same way as she does. This despondency seems to run in their blood." Some of you must have been born in December and you never seem to get out of that month, it is always winter with you. But now I want you just to take the language of the text and say to yourself, "Cast your burden upon the Lord, and He shall sustain you: He shall never suffer the righteous to be moved." And, possibly, God will bless your own sermon to yourself more than He would bless my sermon to you! At any rate, try it.
 
 Lastly, and here I need the time for a whole sermon, let us think of what we may expect if we fulfill the command of the text: "Cast your burden upon the Lord."
 
@@ -89,7 +112,12 @@ There are two grand things in the text, sustenance and sufferance. The old Purit
 
 Here is a dear child that has but a little load to carry, yet he staggers under it. It would be a kind thing for his father to pick up the child and his load, too, and carry both him and his burden. But the wise father says, "I will so provide for that child that he shall grow in strength and, at last, shall be able to carry his load." "Cast your burden upon the Lord, and He shall sustain you." That is, "He shall feed you. He shall nourish you." I believe that when Paul was attacked by that viper that came out of the sticks, it was a very ugly thing, indeed, but Paul just shook it off into the fire. Why do you think that snake came? Why, it came to feed them all! "No," you say, "that serpent did not do that!" It did, for the islanders said that this man was a god and straightway they began to gather around him and his companions and to provide for their needs with all the greater alacrity because of the reverence that they felt for the Apostle! So you shall often find that what looks like a horrible thing will be the best way in which God could bless you.
 
-"Cast your burden upon the Lord." "It will crush me." No, it will not, you shall grow under it and then grow out of it! And you shall prove the truth of those precious lines: "From all their afflictions My Glory shall spring, And the deeper their sorrows, the louder they'll sing." Only by faith leave your trouble with your God and He will nurture you. Even out of the very rock of trouble will He feed you and give you oil out of the flinty rock of your afflictions.
+"Cast your burden upon the Lord." "It will crush me." No, it will not, you shall grow under it and then grow out of it! And you shall prove the truth of those precious lines:
+
+> From all their afflictions My Glory shall spring,  
+> And the deeper their sorrows, the louder they'll sing.  
+
+Only by faith leave your trouble with your God and He will nurture you. Even out of the very rock of trouble will He feed you and give you oil out of the flinty rock of your afflictions.
 
 Then, the other point is sufferance. I am obliged to hurry over these Truths of God and leave you to meditate upon them afterwards. "He shall never suffer the righteous to be moved." Learn, from this declaration, that nothing will happen to you but what God permits. There are some things which are very grievous, which God does allow to happen to His people. But there are other things which He will not allow. He will never allow them to be moved. "No," He says, "My child who has walked uprightly before Me, My righteous one, the man who spoke the Truth, the man who did the right thing, I will not suffer that man to be moved. He may be moved as the boughs of a tree sway to and fro in the breeze, but not as the roots of a tree are torn up by a storm. He may be moved a little, like a ship riding at anchor, which just swings with the tide, but he shall not be driven out to sea, or drift onto the rocks to his destruction."
 

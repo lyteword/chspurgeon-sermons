@@ -75,7 +75,7 @@ And as he lay and slept under a juniper tree, behold, then an angel touched him,
 
 And he came there unto a cave, and lodged there. There was something congenial about the rugged sides of Horeb, the mountain of God, making it a suitable place for a man of Elijah's spirit, the very gloom of the cave gave him some sort of miserable comfort.
 
-And, behold, the word of the Lord came to him, and He said unto him, What are you doing here, Elijah? Why have you run away?"
+And, behold, the word of the Lord came to him, and He said unto him, What are you doing here, Elijah? "Why have you run away?"
 
 And he said, I have been very jealous for the Lord God of Hosts: for the children of Israel have forsaken Your covenant, thrown down Your altars, and slain Your prophets with the sword; and I, even I only, am left; and they seek my life, to take it away. And He said, Go forth, and stand upon the mountain before the Lord. And, behold, the Lord passed by, and a great and strong wind split the mountains, and broke in pieces the rocks before the Lord, but the Lord was not in the wind: and after the wind an earthquake; but the Lord was not in the earthquake: and after the earthquake a fire; but the Lord was not in the fire: and after the fire a still small Voice. A mystic whisper and God was there, as He often is in little things.
 

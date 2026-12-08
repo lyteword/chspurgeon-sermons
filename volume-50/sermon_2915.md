@@ -3,7 +3,7 @@
 > Let us now go to Bethlehem and see this thing which is come to pass, which the Lord has made known unto us.  
 > Luke 2:15  
 
-(Notwithstanding the above note, which is in Mr. Spurgeon's handwriting on the manuscript of the sermon, the publishers cannot find any trace of its publication. They are very glad to be able to issue it just 50 years after it was preached).
+(Notwithstanding the above note, which is in Mr. Spurgeon's handwriting on the manuscript of the sermon, the publishers cannot find any trace of its publication. They are very glad to be able to issue it just fifty years after it was preached).
 
 Not to Bethlehem as it now is, but to Bethlehem as it once was, I would lead your meditation this evening.
 
@@ -23,7 +23,7 @@ Then sweetly did he speak of the hopes which had bloomed in that birth-chamber. 
 
 As I bid adieu to this friend, you must allow me to offer you one or two of my own reflections. When God, in His anger, hid His face from the house of Jacob, He lifted up the Light of His Countenance on the Gentiles. When the fruitful land became a desert, the wilderness, at the same time, began to blossom as the garden of the Lord. Moses had anticipated both of these events and the Inspired Prophets had foreseen one as much as the other. The heart of the Jewish people made gross, the heaviness of their eyes and the dullness of their ears are not more striking as an exact fulfillment of Divine Judgment, than the extreme susceptibility of the Gentile mind to receive the evidence of our Lord's Messiahship and to embrace His Gospel! Thus had Jehovah said, fifteen hundred years before, "I will move them to jealousy with those which are not a people. I will provoke them to anger with a foolish nation." Marvel not, then, but admire the crisis in history when Paul and Barnabas were commissioned to say to the Jews who rejected the Gospel, "Lo, we turn to the Gentiles."
 
-I have consulted the map and looked with intense emotion at the route which Paul and Barnabas took on their first missionary journey. Antioch, the city from which they went forth, is situated directly North of Jerusalem, and there, in not very unequal proportions, they could find both Jews and Gentiles. "To the Jew first," was according to the Divine Injunction and, on their own nation rejecting the Grace of God, lo, they turned to the Gentiles with a result immediately following that greatly cheered them, for the Gentiles heard with gladness and glorified the Word of the Lord! As you follow the various journeys of the Apostle Paul, you will see that his course was ever Northward, or, rather, in a North- Westerly direction, and so the tidings of the Gospel traveled on until the Church of the Redeemed found a central point in our highly favored island!
+I have consulted the map and looked with intense emotion at the route which Paul and Barnabas took on their first missionary journey. Antioch, the city from which they went forth, is situated directly North of Jerusalem, and there, in not very unequal proportions, they could find both Jews and Gentiles. "To the Jew first," was according to the Divine Injunction and, on their own nation rejecting the Grace of God, lo, they turned to the Gentiles with a result immediately following that greatly cheered them, for the Gentiles heard with gladness and glorified the Word of the Lord! As you follow the various journeys of the Apostle Paul, you will see that his course was ever Northward, or, rather, in a North-Westerly direction, and so the tidings of the Gospel traveled on until the Church of the Redeemed found a central point in our highly favored island!
 
 I think I hear some of you say, "We are not antiquarian enough to appreciate the society of your two venerable companions." Well then, Beloved, the three that follow shall be drawn from among yourselves, and it may be that you will discover your own thoughts expressed in the sketches I am about to add.
 
@@ -51,29 +51,31 @@ Give me your earnest attention a little longer while I try to change the line of
 
 A familiar picture will serve my purpose. Imagine this to be Christmas Eve and that a Christian father has all his household gathered with him around the fire. Desirous of blending instruction with pleasure, he proposes that "the birth of Christ" shall be the subject of their conversation; that every one of the children shall say something about it and he will preach them a short sermon on each of their remarks. He calls Mary, their servant, into the room. And when all are comfortably seated they commence.
 
-After a simple sketch of the facts, the father turns to his youngest boy and asks, "What have you to say, Willy?" The little fellow, who is just old enough to go to the Sunday school, repeats two lines that he has learned to sing there, many of you, no doubt, know them, "Jesus Christ, my Lord and Savior,
+After a simple sketch of the facts, the father turns to his youngest boy and asks, "What have you to say, Willy?" The little fellow, who is just old enough to go to the Sunday school, repeats two lines that he has learned to sing there, many of you, no doubt, know them:
 
-Once became a Child like me." "Good, my dear," says the father: "once became a child like me." Yes. Jesus was born into the world as other little babies are born. He was as little, as delicate, as weak as other infants and needed to be nursed as they do, "'Almighty God became a Man, a Baby like others seen, As small in size, and weak of frame,
+> Jesus Christ, my Lord and Savior,  
+> Once became a Child like me.  
 
-As babies have always been.
+"Good, my dear," says the father: "once became a child like me." Yes. Jesus was born into the world as other little babies are born. He was as little, as delicate, as weak as other infants and needed to be nursed as they do:
 
-From thence He grew an Infant mild,
-
-By fair and due degrees And then became a bigger Child,
-
-And sat on Mary's knee.
-
-'At first held up for need of strength,
-
-In time alone He ran.
-
-Then grew a Boy. A Lad, at length a Youth, at last, a Man.'
+> Almighty God became a Man,  
+> A Baby like others seen,  
+> As small in size, and weak of frame,  
+> As babies have always been.  
+> From thence He grew an Infant mild,  
+> By fair and due degrees,  
+> And then became a bigger Child,  
+> And sat on Mary's knee.  
+> At first held up for need of strength,  
+> In time alone He ran.  
+> Then grew a Boy, a Lad, at length  
+> A Youth, at last, a Man.  
 
 "It is wrong to draw pictures of the little Jesus and then say that they are like Him. Wicked idolaters do that. But we ought to think of Jesus Christ as made in all things like unto His brethren. There was never a thing in which He was not like us, except that He had no sin. He used to eat, drink, sleep, wake, laugh, cry and hold onto His mother, just as other children do. So it is quite right for you, Willy, to say, 'once became a Child like me.'"
 
 "Now, John," said the father, addressing a lad rather older, "what have you to say?" "Well, father," said John, "if Jesus Christ was like us in some things, I do not think He could have had so many comforts as we have; not such a nice nursery, nor such a snug bed. Was He not disturbed by the horses, and cows, and camels? It seems to me shocking that He had to live in a stable."
 
-"That is a very proper remark, John," said his father. "We ought all of us to think how our blessed Lord cast in His lot with the poor. When those Wise Men came from the East, I daresay they were surprised, at first, to find that Jesus was a poor man's Child. Yet they fell down and worshipped Him, they opened their treasury and presented to Him very costly gifts; gold, and frankincense, and myrrh. Ah, when the Son of God made that great stoop from Heaven to earth, He passed the glittering palaces of kings and the marble halls of the rich and the noble; to take up His abode in the lodgings of poverty. Still, He was 'born King of the Jews.' Now, John, did you ever read of a child being born a kngbefore? Of course you never did, children have been born princes and heirs to a throne, but no other than Jesus was ever born a King. The poverty of our Savior's circumstances is like a foil which sets off the glorious dignity of His Person. You have read of good kings, such as David, Hezekiah and Josiah, yet, if they had not been kings, we would never have heard of them. But it was quite otherwise with Jesus Christ. He was possessed of more true greatness in a stable than any other king ever possessed in a palace! But do not imagine it was only in His Childhood that Jesus was the Kinsman of the poor. When He grew up to be a Man, He said, 'The foxes have holes, and the birds of the air have nests, but the Son of Man has nowhere to lay His head.' Do you know, my children, that our comforts were purchased at the expense of His sufferings? 'He became poor that we, through His poverty, might be rich.' We ought, therefore, to thank and praise the blessed Jesus every time we remember how much worse off He was in this world than we are."
+"That is a very proper remark, John," said his father. "We ought all of us to think how our blessed Lord cast in His lot with the poor. When those Wise Men came from the East, I daresay they were surprised, at first, to find that Jesus was a poor man's Child. Yet they fell down and worshipped Him, they opened their treasury and presented to Him very costly gifts; gold, and frankincense, and myrrh. Ah, when the Son of God made that great stoop from Heaven to earth, He passed the glittering palaces of kings and the marble halls of the rich and the noble; to take up His abode in the lodgings of poverty. Still, He was 'born King of the Jews.' Now, John, did you ever read of a child being born a king before? Of course you never did, children have been born princes and heirs to a throne, but no other than Jesus was ever born a King. The poverty of our Savior's circumstances is like a foil which sets off the glorious dignity of His Person. You have read of good kings, such as David, Hezekiah and Josiah, yet, if they had not been kings, we would never have heard of them. But it was quite otherwise with Jesus Christ. He was possessed of more true greatness in a stable than any other king ever possessed in a palace! But do not imagine it was only in His Childhood that Jesus was the Kinsman of the poor. When He grew up to be a Man, He said, 'The foxes have holes, and the birds of the air have nests, but the Son of Man has nowhere to lay His head.' Do you know, my children, that our comforts were purchased at the expense of His sufferings? 'He became poor that we, through His poverty, might be rich.' We ought, therefore, to thank and praise the blessed Jesus every time we remember how much worse off He was in this world than we are."
 
 "It is your turn now," said the father, as he looked at his little daughter; an intelligent girl who was just beginning to be of some assistance to her mother in the discharge of her daily domestic duties. Poor girl, she modestly hung down her head, for she remembered, just then, how frequently little acts of carelessness had exposed her to tender but faithful rebukes from her parents. At last she said, "Oh, Father, how good Jesus Christ was! He never did anything wrong." "Very true, my Love," the father replied. "It is a sweet subject for meditation that you suggest. His Nature was sinless, His thoughts were pure, His heart was transparent and all His actions just and right. You have read of the lambs which Moses, in the Law, commanded the Jews to offer in sacrifice to God. They were all to be without spot or blemish, and if there had been one taint of impurity in the Child that was born of Mary, He could never have been our Savior. Sometimes we think naughty thoughts and nobody knows it but God. And, sometimes, we do what is evil, but we are not found out. It was not so with the meek and lowly Savior; He never had even one fault! His delight was in the Law of the Lord and in that Law did He meditate day and night. Even when we do not commit any positive sin, we often forget to do our duty, but Jesus never did. He was like a tree planted by the rivers of water that brings forth its fruit in its season. He never disappointed any hopes that were set upon Him."
 
@@ -87,22 +89,25 @@ The children having each made some observation, the father next addressed Mary, 
 
 Once more the father seeks a fresh text and, looking at his wife, he says, "My Dear, you have taken a quiet interest in our conversations this evening. Let us now hear your reflection. I am sure you can say something we shall all be pleased to hear." The mother looked absorbed in thought. She appeared to have a vivid picture of the whole scene before her and her eyes kindled as if she could actually see the little Darling lying in the manger. She spoke most naturally and most maternally, too. "What a lovely Child! And yet," she added with a deep sigh, "He who is thus fairer than the children of men in His cradle, after a few short years was so overwhelmed with anxiety, suffering and anguish, that His visage was more marred than that of any other man! And His form more than that of the sons of men."
 
-A pensive sadness stole over every countenance as that godly mother offered her reflections. Woman's tenderness seemed to be sanctified by Divine Grace in her heart and to give forth its richest fragrance. The father presently broke the stillness as he said, "Ah, my Love, you have spoken best of all! His heart was broken with reproach! That humble birth was but the prelude to a life still more humble and a death even more abased! Your feelings, my Love, are most precious evidence of your close relationship to Him: "'a faithful friend of grief partakes;
+A pensive sadness stole over every countenance as that godly mother offered her reflections. Woman's tenderness seemed to be sanctified by Divine Grace in her heart and to give forth its richest fragrance. The father presently broke the stillness as he said, "Ah, my Love, you have spoken best of all! His heart was broken with reproach! That humble birth was but the prelude to a life still more humble and a death even more abased! Your feelings, my Love, are most precious evidence of your close relationship to Him:"
 
-But union can be none Betwixt a heart that melts like wax And hearts as hard as stone.
-
-Betwixt a head diffusing blood And members sound and whole,
-
-Betwixt an agonizing God And an unfeeling soul.
+> A faithful friend of grief partakes;  
+> But union can be none  
+> Betwixt a heart that melts like wax  
+> And hearts as hard as stone.  
+> Betwixt a head diffusing blood  
+> And members sound and whole,  
+> Betwixt an agonizing God  
+> And an unfeeling soul.  
 
 "To close up now," said the father, glancing round with animated expression upon his household, "I suppose you will expect a few words from me. Much as I like your mother's observations, I think it would be hardly right, on such an auspicious day, to finish with anything melancholy and sad. You know that fathers are generally most thoughtful about the prospects of their children. I can look at you boys and think, 'Never mind if you have a few hardships so long as you can struggle successfully against them.' Well now, I have been picturing to myself the manger, the Baby that lay in it, and Mary, His mother watching lovingly over Him. And I'll tell you what I thought. Those little hands will one day grasp the scepter of universal empire! Those little arms will one day grapple with the monster, 'Death,' and destroy it! Those little feet shall tread on the serpent's neck and crush that old deceiver's head! Yes, and that little tongue which has not yet learned to articulate a word shall, before long, pour from His sweet lips such streams of eloquence as shall fertilize the minds of the whole human race and infuse His teaching into the literature of the world! And again, a little while, and that tongue shall pronounce the judgments of Heaven on the destinies of all mankind!"
 
 "We have all thought it wonderful that the God of Glory should stoop so low, but we shall one day think it more wonderful that the Man of Sorrows should be exalted so high! Earth could find no place too base for Him; Heaven will scarcely find a place lofty enough for Him! If there is just this one thing to be said about Jesus Christ, He is 'the same yesterday, and today, and forever.' We may change with circumstances; Jesus never did and never will! When we look at Him in the manger, we may say, 'He is The Wonderful, The Counselor, The Mighty God.' And when we see Him exalted to His Father's right hand, we may exclaim, 'Behold the Man!'"
 
-> 'His human heart He still retains  
-> Though enthroned in highest bliss  
+> His human heart He still retains  
+> Though enthroned in highest bliss,  
 > And feels each tempted member's pains,  
-> For our affliction's His.'  
+> For our affliction's His.  
 
 So closed the series of observations by the various members of a Christian family around the Christmas fire. The father said it was time to retire. And he bade them all, 'good night.' And as the father said, so say I, "Good night and God bless you all!" Amen.
 
@@ -122,4 +127,4 @@ And suddenly there was with the angel a multitude of the heavenly host They had 
 
 Praising God, and saying, Glory to God in the highest, and on earth peace, good will toward men. And it came to pass, as the angels were gone away from them into Heaven, the shepherds said, one to another, Let us now go to Bethlehem, and see this thing which is come to pass, which the Lord has made known unto us. And they came with haste, and found Mary, and Joseph, and the Baby lying in a manger. And when they had seen it, they made known abroad the saying which was told them concerning this Child. And all they that heard it wondered at those things which were told them by the shepherds. But Mary kept all these things, and pondered them in her heart Mary laid these things up in store and pondered them, giving them their due weight and value. Oh, that we did the same with every Truth of God that we learn!
 
-End of volume 50
+End of volume fifty
