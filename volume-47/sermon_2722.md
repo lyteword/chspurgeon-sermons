@@ -26,7 +26,10 @@ Pray that you may be perfect in every good work to do the Lord's will, but even 
 > Might I not, with reason, fear  
 > I should prove a castaway?  
 
-Do not imagine that any amount of prayer will have the effect of staving off all trouble, for surely never did anyone pray like our Lord Jesus Christ did! He was a Son who held much communion with His Father: "Cold mountains and the midnight air Witnessed the fervor of His prayer."
+Do not imagine that any amount of prayer will have the effect of staving off all trouble, for surely never did anyone pray like our Lord Jesus Christ did! He was a Son who held much communion with His Father:
+
+> Cold mountains and the midnight air  
+> Witnessed the fervor of His prayer.  
 
 His agony in Gethsemane was a time of the mightiest prayer that was ever heard in Heaven, yet it was followed very closely by His death upon the Cross! You may abound in prayer, in thanksgiving, in patience and yet, for all that, all God's waves and billows may roll over you and you may be brought into the depths of soul-trouble.
 
