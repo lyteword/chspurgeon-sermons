@@ -53,17 +53,27 @@ But, further, when God pardons a sinner, He puts away all his sin forever. The c
 
 I know not where my brethren who think that pardoned sin may come back again, ever get any comfort. O Beloved, this Bible would be to me like a casket emptied of its jewels if you could ever take from me the firm belief that once forgiven, sin is no more imputed! Once washed away, the filthiness never returns! That was a magnificent argument of the Apostle Paul: "If, when we were enemies, we were reconciled to God by the death of His Son, much more, being reconciled, we shall be saved by His life." Do you see the pith of the argument? If, when we were enemies, we were reconciled, the harder work, how much more, being friends, we shall be saved! And if, when we were enemies, we were reconciled by His death, how much more, being friends, shall we be saved by His life!
 
-If we are washed in Jesus' blood, verily we are clean, so clean that, Not the shadow of a spot Shall on our soul be found.
+If we are washed in Jesus' blood, verily we are clean, so clean that:
+
+> Not the shadow of a spot  
+> Shall on our soul be found.  
 
 Come death when it may, we shall meet it with joy, and not with sorrow, for, "With our Savior's garments on" we shall be, "Holy as the Holy One!"
 
-Sinner, if you have never known what it is to be pardoned, let it not seem like a dream to you. If you ask, "May I be forgiven?" I answer: Yes, certainly you may! Listen to what God Himself has said: "Come now, and let us reason together, says the Lord: though your sins are as scarlet, they shall be as white as snow; though they are red like crimson, they shall be as wool." Sinner, if you believe in Christ, be your sins ever so many, they shall be blotted out, for, "The moment a sinner believes, And trusts in His crucified God, His pardon at once He receives, Redemption in fill through His blood." So, without delay, just as you are, come and trust in Christ! And your sins, which are many, shall be forgiven you, and you shall go on your way rejoicing in hope of the glory of God, even as you are rejoicing in the assurance of the love of God. Amen.
+Sinner, if you have never known what it is to be pardoned, let it not seem like a dream to you. If you ask, "May I be forgiven?" I answer: Yes, certainly you may! Listen to what God Himself has said: "Come now, and let us reason together, says the Lord: though your sins are as scarlet, they shall be as white as snow; though they are red like crimson, they shall be as wool." Sinner, if you believe in Christ, be your sins ever so many, they shall be blotted out, for:
+
+> The moment a sinner believes,  
+> And trusts in His crucified God,  
+> His pardon at once He receives,  
+> Redemption in full through His blood.  
+
+So, without delay, just as you are, come and trust in Christ! And your sins, which are many, shall be forgiven you, and you shall go on your way rejoicing in hope of the glory of God, even as you are rejoicing in the assurance of the love of God. Amen.
 
 ## Exposition by C. H. Spurgeon: Psalm 18:1-35
 
 I will love You, O Lord, my strength. What a blessed "I will" "I will love You"! He does love the Lord, and he declares that he will continue to do so. He feels that he must do so, for the Lord has been his strength. There are many aspects under which the love of our heart is most justly and fitly given to God and this is one of them. If the Lord has been the strength of our heart, then let our heart love Him.
 
-The Lord is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my selection, and my high tower How David heaps up the epithets! When the Believer once begins to praise the Lord, there is no end to it. He can never even satisfy himself, much less can he hope to rise to the height of this great argument! Notice how many of those little pronouns there are. Luther used to say that the very marrow of divinity lies in the pronouns. Certainly the sweetness, the honey of it lies here. Let me read the verse again, putting the emphasis on the pronouns, "The Lord is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my salvation, and myhigh tower."
+The Lord is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my selection, and my high tower How David heaps up the epithets! When the Believer once begins to praise the Lord, there is no end to it. He can never even satisfy himself, much less can he hope to rise to the height of this great argument! Notice how many of those little pronouns there are. Luther used to say that the very marrow of divinity lies in the pronouns. Certainly the sweetness, the honey of it lies here. Let me read the verse again, putting the emphasis on the pronouns, "The Lord is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my salvation, and my high tower."
 
 I will call upon the Lord, who is worthy to be praised: so shall I be saved from my enemies. Calling upon Him in prayer, and rendering praise to Him, "so shall I be saved from my enemies." You remember how the army of Jehoshaphat marched forth into the valley of Berachah, singing and praising the Lord? They had no need to strike a blow, for the Lord gave them a glorious victory when they began to sing and to praise! And we might have more victories if we had more praise and more prayer. Now David goes on to tell us what had happened to him and what happened to the children of Israel when they came up out of the land of Egypt and went into the wilderness.
 
