@@ -15,15 +15,27 @@ There are many of them, but I shall only mention such as are most usually felt w
 
 This Truth of God is, indeed, a sharp arrow, and well do I remember when first it pierced my heart and conscience. I felt that I could not stand the test of such a Law for a single moment and that if called to stand before God's bar to be tried on such grounds, I would not require a trial, but must plead guilty at once, or stand there in silence to hear His righteous sentence of condemnation.
 
-> How long beneath the Law I lay In bondage and distress! I toiled the precepts to obey, But toiled without success.  
-> Then, to abstain from outward sin, Was more than I could do. Now, ifI feel its power within, I feel I hate it too.  
+> How long beneath the Law I lay  
+> In bondage and distress!  
+> I toiled the precepts to obey,  
+> But toiled without success.  
+> Then, to abstain from outward sin,  
+> Was more than I could do.  
+> Now, if I feel its power within,  
+> I feel I hate it too.  
 
 Another of the Truths connected with Christ's Gospel that is like a sharp arrow is this: the utter impossibility of self-justification. This is one of the Truths of the Gospel that we must never fail to proclaim: "By the deeds of the Law there shall no flesh be justified in His sight." Having offended against God, you cannot expiate the past by any actions of yours. If you should henceforth keep the Law without a single breach or slip, the fact remains that the sentence of condemnation has already gone forth against you! It is often said that this life is a life of probation, but that is not true. We have passed our probation! We have been proved guilty and we are already condemned! And we shall abide under that sentence of condemnation unless we have help outside of ourselves to rescue us from it. Lost, lost, lost, utterly lost is the entire human race apart from the Divine and supreme power which has been put forth in the Person of Jesus Christ! Well do I remember when I first learned that no works of mine, no repentance, no prayers, and no tears could deliver me from the horrible pit into which I was cast through sin! Then was I pierced, indeed, as with a barbed shaft that went right through my soul to the killing of all my proud hopes and boasts! May such an arrow from the King now pierce to the heart anyone here who still cherishes any hope of self-justification!
 
 A third shaft from the King's bow is this: the certainty of the judgment If there is any one Truth that Christ proclaimed more often than another, it seems to me to be this, that there shall be a resurrection of the dead, both of the just and of the unjust. And that the actions of this life will be reviewed in another life, and that rewards and punishments will be meted out by the Great Judge who cannot err. Kind and gracious as the mighty Prophet of Nazareth was, who has described in more graphic words than He did, the separation of the sheep from the goats, and the blessing of those on the right hand and the cursing of those on the left? What words could there be more terrible than His when He spoke of the worm that dies not and of the fire that never shall be quenched? O Sinner, your sin is immortal! And there is only One who can kill it and put it away, even Christ Jesus! You shall live again, Sir! It shall not be the end of you when you are carried to your grave and green grass grows above you. You shall live again and your thoughts, words and actions shall also live! Let them now live in your conscience. Let the recollection of them alarm you even before they arise and accuse you before Him who shall sit on the Great White Throne at the last tremendous Judgment Day! I know this, let a man be thoroughly convinced that he has sinned against God, that he cannot deliver himself from his sin and that as surely as he lives, there is a Day of Judgment awaiting him, he has an arrow sticking fast in his heart which he will be compelled to say is sharp as long as he is one of the King's enemies!
 
 Another sharp arrow is the sense of the need of an entire renewal of our nature if we are not to be condemned at that Judgment:
-"Not all the outward forms on earth, Nor rites that God has given, Nor will of man, nor blood, nor birth, Can raise a soul to Heaven! The Sovereign will of God alone Creates us heirs of Grace, born in the image of His Son, a new peculiar race."
+
+> Not all the outward forms on earth,  
+> Nor rites that God has given,  
+> Nor will of man, nor blood, nor birth,  
+> Can raise a soul to Heaven!  
+> The Sovereign will of God alone  
+> Creates us heirs of Grace, born in the image of His Son, a new peculiar race.  
 
 Christ's words are clear and positive, "You must be born-again." Some perhaps ask, "But Master, may we not reform and amend?" Yes, you may as far as you can, but that will not suffice. "But, Master, may we not observe certain ceremonies which You have ordained, may we not attend to Your precepts and so modify our present nature, and make ourselves fit for Heaven?" Jesus says to them, as He said to Nicodemus, "Verily, verily, I say unto you, Except a man be born from above," (for so stands the original), "he cannot see the Kingdom of God." The Holy Spirit must come upon you and create in you new hearts and right spirits. There must be as total a change in you as though you actually became new creatures! Otherwise from Hell you can never escape and into Heaven you can never enter, and this is true not only of the debauched, the dissolute and the depraved, but also of the most moral, amiable and honorable of the whole human race! "You must be born-again," or you cannot enter into Heaven. I remember how this sharp arrow stuck in my heart and how I wandered to and fro, hoping that I might yet be born-again, and sighing and crying in my soul because I lacked the one thing necessary, which I could not give to myself, but for which I must look up to that great God whom I had offended and who, I feared, would never deign to grant so great a gift to so unworthy a rebel! May that sharp arrow pierce other hearts just now!
 
@@ -82,7 +94,7 @@ My heart is inditing a good matter Or, as the margin has it, "My heart boils or 
 
 I speak of the things which I have made touching the king. A man can never speak so well of the things which he has learned, or heard, as of the things which he has made, that is, the things which he has experienced. Indeed, this is your life-work and mine, Beloved, to tell others the things which we have made our own touching the King!
 
-My tongue is the pen of a ready writer a ready writer writes what he has thought of beforehand, what he has well meditated upon and digested. So the Psalmist declares that this rapturous song is as certainly true as the verba scripta of a thoughtful accomplished penman.
+My tongue is the pen of a ready writer A ready writer writes what he has thought of beforehand, what he has well meditated upon and digested. So the Psalmist declares that this rapturous song is as certainly true as the verba scripta of a thoughtful accomplished penman.
 
 You are fairer than the children of men. The Hebrew word here is doubled, as much as to say, "You are doubly fair. You are fair, fair. Twice fairer than the children of men." Both in outward appearance, although His visage was so sadly marred while He was here, and in personal Character, our Lord Jesus Christ is "fairer than the children of men."
 
@@ -97,7 +109,9 @@ Your Throne, O God, is forever and ever: the scepter of Your Kingdom is a right 
 You love righteousness, and hate wickedness: therefore God, Your God, has anointed You with the oil of gladness above Your fellows. All Your garments smell of myrrh, and aloes, and cassia, out of the ivory palaces, whereby they have made You glad. Kings' daughters were among Your honorable women. Your maids of honor, for all those who truly wait on Christ become at once the King's daughters. It is more noble to serve God than to sit as king upon a throne. The day shall come when all the honor of earthly kings' daughters will have passed away, but the glory of those who are in Christ's court as honorable women shall abide forever.
 
 At Your right hand did stand the queen in gold of Ophir. In the best and purest gold. Every member of the Church of Christ may well say, with Dr. Watts:
-"Strangely, my Soul, are You arrayed By the great Sacred Three!"
+
+> Strangely, my Soul, are You arrayed  
+> By the great Sacred Three!  
 
 Hearken, O daughter, and consider, and incline your ear; forget also your own people, and your father's house; so shall the King greatly desire your beauty: for He is your Lord; and worship you Him. Though the Church has been brought up in the world, she is to be separated from it. The more distinction there can be between Christians and worldlings, the better will it be for both. Christ greatly admires the beauty of His Church when she is separated from the world, and it is nothing but an adulterous alliance when the church becomes united to the State. We never can expect any great and permanent blessing to any church which thus degrades and dishonors itself. If a church cannot stand without the support of the civil power, let it fall! But happy is that Church which relies alone upon the King, Himself, and is content with the dowry which He gives her.
 
@@ -108,4 +122,8 @@ The king's daughter is all glorious within: her clothing is of worked gold. She 
 With gladness and rejoicing shall they be brought: they shall enter into the King's palace. Instead of Your fathers shall be Your children, whom You may make princes in all the earth. There is such a thing as an Apostolic succession, though not the fiction which usually goes by that name. The Lord is constantly raising up fresh disciples, fresh preachers and fresh teachers whom He makes to be princes in His earthly courts, and who shall be princes in His heavenly courts forever and ever.
 
 I will make Your name to be remembered in all generations: therefore shall the people praise You forever and ever:
-"Jesus shall reign wherever the sun Does its successive journeys run. His Kingdom stretches from shore to shore Till moons shall wax and wane no more."
+
+> Jesus shall reign wherever the sun  
+> Does its successive journeys run.  
+> His Kingdom stretches from shore to shore  
+> Till moons shall wax and wane no more.  
