@@ -62,13 +62,11 @@ That you should not obey the truth, before whose eyes Jesus Christ has been evid
 
 This only I want to learn from you: Did you receive the Spirit by the works of the Law, or by the hearing of faith?
 
-"You profess to have received the Spirit, did the Spirit come to you by the works of the Law, or through hearing and believing the
+"You profess to have received the Spirit, did the Spirit come to you by the works of the Law, or through hearing and believing the Gospel?"
 
-Gospel?"
+Are you so foolish? Having begun in the Spirit, are you now made perfect by the flesh?" Did you begin right, and are you going to finish in some other way? Is the foundation laid in the Truth of God, and will you build lies upon it? Is the foundation Jesus Christ, the chief cornerstone, and is the superstructure to be wood, hay and stubble?"
 
-Are you so foolish? Having begun in the Spirit, are you now made perfect by the flesh?"Did you begin right, and are you going to finish in some other way? Is the foundation laid in the Truth of God, and will you build lies upon it? Is the foundation Jesus Christ, the chief cornerstone, and is the superstructure to be wood, hay and stubble?"
-
-Have you suffered so many things in vain, if it is, indeed, in vain. "Have you been made to suffer through conviction of sin? Have you even been persecuted for the Truth's sake? And are you going to give it up after all that?
+Have you suffered so many things in vain, if it is, indeed, in vain. "Have you been made to suffer through conviction of sin? Have you even been persecuted for the Truth's sake? And are you going to give it up after all that?"
 
 He therefore who ministers to you the Spirit, and works miracles among you, does He do it by the works of the Law, or by the hearing of faith? "Have those miracles been worked in your midst by the power of faith or by the works of the Law?"
 
@@ -92,7 +90,7 @@ That the blessing of Abraham might come on the Gentiles through Jesus Christ, th
 
 Brethren, I speak after the matter of men. Though it is but a man's covenant, yet if it is confirmed, no man disannuls, or adds thereto. If a covenant is once made, signed, sealed and ratified, no honorable man would think of drawing back from it. Whatever happens afterwards, the covenant having been once made, is regarded as an established fact and it must remain.
 
-Now to Abraham and his Seed were the promises made. He says not, And to seeds, as of many; but as of one, And to your Seed, which is Christ. And this I say, that the Law which was four hundred and thirty years later, cannot annul the Covenant that was confirmed before of God in Christ, that it should make the promise of no effect. This is sound reasoning. God made a Covenant with Abraham and said that in him and in his Seed all nations would be blessed. All Believers are in Christ, who is here called Abraham's Seed and, therefore, they must be blessed! Whatever the Law may say or may not say, it was not given until 430 years after the Covenant was made with Abraham and, therefore, cannot affect it in any way.
+Now to Abraham and his Seed were the promises made. He says not, And to seeds, as of many; but as of one, And to your Seed, which is Christ. And this I say, that the Law which was four hundred and thirty years later, cannot annul the Covenant that was confirmed before of God in Christ, that it should make the promise of no effect. This is sound reasoning. God made a Covenant with Abraham and said that in him and in his Seed all nations would be blessed. All Believers are in Christ, who is here called Abraham's Seed and, therefore, they must be blessed! Whatever the Law may say or may not say, it was not given until four hundred and thirty years after the Covenant was made with Abraham and, therefore, cannot affect it in any way.
 
 For if the inheritance is of the Law, it is no more of promise. God gave it to Abraham by promise. It was a free gift: He did not bestow it upon the condition of merit on Abraham's part. Isaac was born, not according to the power of the flesh, but according to promise, and the whole Covenant is according to free Grace and Divine promise.
 
@@ -106,9 +104,7 @@ But the Scripture has concluded all under sin, that the promise by faith of Jesu
 
 But before faith came, we were kept under the Law, shut up unto the faith which should afterwards be revealed.
 
-Well do I remember when
-
-I was "shut up" in this fashion. I struggled and strove with might and main to get out, but I found no way of escape. I was "shut up" until Faith came and opened the door and brought me out into "the glorious liberty of the children of God."
+Well do I remember when I was "shut up" in this fashion. I struggled and strove with might and main to get out, but I found no way of escape. I was "shut up" until Faith came and opened the door and brought me out into "the glorious liberty of the children of God."
 
 Therefore the Law was our tutor to bring us to Christ, that we might be justified by faith. The tutor was a slave who led the children to school and sometimes whipped them to school. That is what the Law did with us, it took us under its management, whipped us and drove us to Christ.
 
