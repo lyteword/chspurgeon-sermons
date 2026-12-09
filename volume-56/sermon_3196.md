@@ -49,9 +49,25 @@ You all know that the Lord will bless the righteous forever and ever, but the gr
 
 Let each one also pray, "Lord, let me know the truth about my case! Let me neither be self-deceived nor a deceiver of others! Let me know the worst of my case! Open my eyes even though the sight of my petition before you should be horrible to the last degree! Do not let me go down to Hell dreaming that I am going to Heaven! Let me know what I really am, and if my heart has never been broken, break it now! If I have never been washed in the precious blood of Jesus, wash me in it now! Jesus, the sinner's Savior, I come to You this moment. I cast my arms around Your Cross, O frown me not away! Look in mercy and love upon me and tell me that my sins, which are many, are all forgiven."
 
-Let the most trembling soul in this whole congregation cling to the Cross, crying to Him who hung upon it: "Nothing in my hands I bring, Simply to Your Cross I cling. Naked, come to You for dress. Helpless, look to You for Grace. Foul, I to the Fountain fly: Wash me, Savior, or I die!"
+Let the most trembling soul in this whole congregation cling to the Cross, crying to Him who hung upon it:
 
-If we cannot cling to Christ's Cross as the sailor clings to the mast, let us cling as the limpet clings to the rock, and the more the devil tries to detach us from it, the more closely let us cling to it. Let us come either as saints or sinners, whichever we may be, to the foot of the Cross and look up at that dear head crowned with thorns and those blessed hands and feet and side so rudely pierced and, as by faith, we see the precious sin-atoning blood flowing from the Savior's cruel wounds, let us each one sing as we have often done before: "There is a Fountain filled with blood, Drawn from Emmanuel's veins And sinners, plunged beneath that flood, Lose all their guilty stains! The dying thief rejoiced to see That Fountain in his day, Oh may I there, though vile as he, Wash all my sins away!"
+> Nothing in my hands I bring,  
+> Simply to Your Cross I cling.  
+> Naked, come to You for dress.  
+> Helpless, look to You for Grace.  
+> Foul, I to the Fountain fly:  
+> Wash me, Savior, or I die!  
+
+If we cannot cling to Christ's Cross as the sailor clings to the mast, let us cling as the limpet clings to the rock, and the more the devil tries to detach us from it, the more closely let us cling to it. Let us come either as saints or sinners, whichever we may be, to the foot of the Cross and look up at that dear head crowned with thorns and those blessed hands and feet and side so rudely pierced and, as by faith, we see the precious sin-atoning blood flowing from the Savior's cruel wounds, let us each one sing as we have often done before:
+
+> There is a Fountain filled with blood,  
+> Drawn from Emmanuel's veins,  
+> And sinners, plunged beneath that flood,  
+> Lose all their guilty stains!  
+> The dying thief rejoiced to see  
+> That Fountain in his day,  
+> Oh may I there, though vile as he,  
+> Wash all my sins away!  
 
 Then, though you have not, up to now, been righteous before God as Noah was, you shall be so for the future! The blood of Christ and the righteousness of Christ shall make you so! And then a new heart and a right spirit shall be given to you: God's own Spirit shall be put within you and God shall be glorified in you even as He was in righteous Noah! May it be so, for His dear Son's sake! Amen.
 
@@ -67,7 +83,7 @@ For yet seven days, and I will cause it to rain upon the earth forty days and fo
 
 And Noah did according unto all that the Lord commanded him. Here was positive proof of his righteousness, in that he was obedient to the Word of the Lord! A man who does not obey God's commands may talk about righteousness, even the righteousness which is of faith, but it is clear that he does not possess it, for faith works by love, and the righteousness which is by faith is proved by obedience to God. "Noah did according unto all that the Lord commanded him," and so proved that he was righteous before God.
 
-And Noah was six hundred years old when the flood of waters was upon the earth. He was nearly 500 years old when he began to preach about the flood, a good old age to take up such a subject! For a 120 years he pursued his theme, three times as long as most men are ever able to preach! And now, at last, God's time of long-suffering is over and He proves the truthfulness of the testimony of His servant by sending the flood that Noah had foretold.
+And Noah was six hundred years old when the flood of waters was upon the earth. He was nearly five hundred years old when he began to preach about the flood, a good old age to take up such a subject! For a one hundred and twenty years he pursued his theme, three times as long as most men are ever able to preach! And now, at last, God's time of long-suffering is over and He proves the truthfulness of the testimony of His servant by sending the flood that Noah had foretold.
 
 And Noah went in, and his sons, and his wife, and his sons' wives with him, into the ark, because of the waters of the flood. Of clean beasts, and of beasts that are not clean, and of fowls, and of everything that creeps upon the earth. This largest and most complete menagerie that was ever gathered together was not collected by human skill: Divine Power, alone, could have accomplished such a task as that.
 
