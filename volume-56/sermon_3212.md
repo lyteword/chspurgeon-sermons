@@ -58,7 +58,7 @@ If You have said that from your heart, you are now a saved soul and you may go t
 
 ## Exposition by C. H. Spurgeon: James 1
 
-James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greetings. The Apostle James evidently believed in no lost ten tribes, as some, nowadays, do. They were never lost, the Israelites whom we see nearly every day belong to some of all the 12 tribes, so James addressed his Epistle, "to the twelve tribes which are scattered abroad, greetings."
+James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greetings. The Apostle James evidently believed in no lost ten tribes, as some, nowadays, do. They were never lost, the Israelites whom we see nearly every day belong to some of all the twelve tribes, so James addressed his Epistle, "to the twelve tribes which are scattered abroad, greetings."
 
 My brethren, count it all joy when you fall into divers temptations. Or, trials.
 

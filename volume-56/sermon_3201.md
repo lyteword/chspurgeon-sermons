@@ -45,7 +45,12 @@ But it is just possible that you have been driven out only in your own thoughts.
 
 Brethren, look after your fellow members, do not let them think you are cold to them. Some of them will think it whatever you may do. Some of you, Brothers and Sisters, are thought to be so proud that you will not look at people! If they did but know the truth, they would see that you are very different. Now, you lambs, do not be grieved about nothing. But you who are stronger than they, mind that you do not give any offense that can be prevented. It is impossible but that offenses will come, but "woe unto him through whom they come." Let us be careful not to break the bruised reed, even by accidentally treading upon it. But, dear Brother or Sister, if that is your condition, let me tell you that you are not driven out, it is quite a mistake. But if you think so, go to your Lord. If you will tell Jesus, He will make up for any apparent change that may come over His people.
 
-Ah, but I think I hear one say, "It is not being driven out from the world that hurts me, nor being driven out from the Church. I could bear that, but I am driven out from the Lord, Himself! I seem to have lost His company and losing that I have lost all: "What peaceful hours I once enjoyed! How sweet their memory still! But they have left an aching void The world can never fill.
+Ah, but I think I hear one say, "It is not being driven out from the world that hurts me, nor being driven out from the Church. I could bear that, but I am driven out from the Lord, Himself! I seem to have lost His company and losing that I have lost all."
+
+> What peaceful hours I once enjoyed!  
+> How sweet their memory still!  
+> But they have left an aching void  
+> The world can never fill.  
 
 Thank God if you feel like that! If the world could fill your heart, it would prove that you are no child of God! But if the world cannot fill it, then Christ will come and fill it! If you will be satisfied with nothing but Him, He will satisfy you. If you are saying, "I will not be comforted till Jesus comforts me," you shall get the comfort you need. He never left a soul to perish that was looking to Him and longing for Him! Cry to Him, again, and this text shall be true to you, "I will gather the outcast." May that Word come home to some of you! I do not know where you may be, but the Master does, may He apply the promise to your hearts!
 
@@ -89,7 +94,7 @@ And I will gather the outcast. Hunted by Satan and harassed by care. Frightened 
 
 And those whom I have afflicted. If God has laid His hand upon one of you so that you have a special affliction from Him you have this gracious promise that He will gather you to Himself!
 
-And I will make those who limped a remnant, and those who were cast far off, a strong nation: and the Lord shall reign over them in Mount Zion from henceforth, even forever. Little scattered communities, Churches which have been weak and feeble, shall have the strengthening of God and they shall be, through His Sovereign Grace, a remnant saved by Grace to His praise and Glory! Note how everything here is done by God, you keep on reading, "I will," "I will, "I will." Oh, those blessed, "I wills" of God! Our wills are often defeated and disappointed, but God's, "I wills" stand fast forever!
+And I will make those who limped a remnant, and those who were cast far off, a strong nation: and the Lord shall reign over them in Mount Zion from henceforth, even forever. Little scattered communities, Churches which have been weak and feeble, shall have the strengthening of God and they shall be, through His Sovereign Grace, a remnant saved by Grace to His praise and Glory! Note how everything here is done by God, you keep on reading, "I will," "I will," "I will." Oh, those blessed, "I wills" of God! Our wills are often defeated and disappointed, but God's, "I wills" stand fast forever!
 
 And you, O tower of the flock, the stronghold of the daughter of Zion, unto you shall it come, even the first dominion; the Kingdom shall come to the daughter of Jerusalem. So it did. "Beginning at Jerusalem," was Christ's order concerning the preaching of the Gospel after His Resurrection. The first servants of Christ were of that ancient people who might be called the "tower of the flock, the stronghold of the daughter of Zion." Oh, that Christ would soon return in mercy to the: "Chosen seed of Israel's race, a remnant weak and small", and gather them to Himself, for that would be the fullness of the Gentiles, also!
 
