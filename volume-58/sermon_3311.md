@@ -10,6 +10,7 @@ Readers of old theology will have remarked how constantly the fathers were accus
 One of these old Divines says that Jesus Christ was typified by our first father, Adam. As Adam fell asleep, and out of his side Eve was taken, so Jesus slept upon the Cross, the sleep of death, and from His side, where the spear was thrust, His Church was taken. He who redeemed us unto God by His blood, formed us as a peculiar people for Himself. The Church is one with Him: she came out of His side, and as He looks upon her, He can say: "You are bone of My bone, and flesh of My flesh. With My blood have I redeemed you." Others have been pleased to compare Christ to the Rock in the wilderness, which was smitten, and this spear-thrust is the great cleft in the Rock. You may remember how Toplady puts it: "Rock of Ages, cleft for me! Let me hide myself in Thee."
 
 And he clearly has this in view, for the next lines are.
+
 > Let the water and the blood  
 > From Your riven side which flowed,  
 > Be of sin the double cure,  
@@ -18,12 +19,18 @@ And he clearly has this in view, for the next lines are.
 I do not consider this allusion fanciful, nor can I think it distorts the type. Moses hidden in the cleft of the rock, that he might see God's Glory, had not a standing place one-half so glorious as you and I have when, sheltered in the wounds of the Savior slain, we see the glorious Justice and the Infinite Love of God reconciled in the Person of the dying Lamb.
 
 In the course of reading, I have met with some remarkable expressions in regard to this great wound of Christ. Some have called it, "a gate of Heaven." Why should I object to the title? Do we not enter into Heaven through the wounds of Jesus? It is, of course, a metaphorical expression, yet quite allowable. If the teaching is that there is no other way of access to God except through the torn veil of Christ's body, and that veil was torn in two, indeed, when the soldier with the spear pierced His side: we may, without straining the thought, call that wound one of the gates of Heaven. Another calls it "a celestial window, a window of Paradise," and we have versified that idea in one of our own familiar sonnets.
+
 > Look through Jesus' wounds on me;  
 > Him, and then the sinner see.  
 
-Another writer, carried away by the consideration of this spear-thrust, calls it "a palace of refuge." A palace! Surely, never kings had such an one! Solomon's palace of ivory was nothing like it! And what a refuge it is! When the poor heart, like the dove hunted by the hawk, needs a shelter, if it can fly to Jesus' wounds, it is sheltered from all its sins. Well does our song put it: "Come, guilty souls, and flee away Like doves to Jesus' wounds! This is the welcome Gospel Day, Wherein free Grace abounds."
+Another writer, carried away by the consideration of this spear-thrust, calls it "a palace of refuge." A palace! Surely, never kings had such an one! Solomon's palace of ivory was nothing like it! And what a refuge it is! When the poor heart, like the dove hunted by the hawk, needs a shelter, if it can fly to Jesus' wounds, it is sheltered from all its sins. Well does our song put it:
 
-1 forget the name of the writer, who, in speaking upon his Master's wounds, seems to get so exalted and carried away by the subject that He calls this wound "the sacred wellhead of the rivers of golden sand which cover all the earth", two rivers, one of water and the other of blood. Two quickening rivers that carry life through the realms of death. Two purifying rivers cleansing the Augean stable of this filthy world. Two mighty rivers which bear the elect vessels onwards towards the sea of everlasting bliss, not one of them suffering shipwreck on the voyage, for this mighty river is too deep to have quicksands, too broad for the mariner to be cast away upon a rock-bound shore! I like the thought, and so let it be, the sacred wellhead of that river of more than golden sand, the streams whereof make glad the multitudes of God's chosen throughout the earth!
+> Come, guilty souls, and flee away  
+> Like doves to Jesus' wounds!  
+> This is the welcome Gospel Day,  
+> Wherein free Grace abounds.  
+
+I forget the name of the writer, who, in speaking upon his Master's wounds, seems to get so exalted and carried away by the subject that He calls this wound "the sacred wellhead of the rivers of golden sand which cover all the earth", two rivers, one of water and the other of blood. Two quickening rivers that carry life through the realms of death. Two purifying rivers cleansing the Augean stable of this filthy world. Two mighty rivers which bear the elect vessels onwards towards the sea of everlasting bliss, not one of them suffering shipwreck on the voyage, for this mighty river is too deep to have quicksands, too broad for the mariner to be cast away upon a rock-bound shore! I like the thought, and so let it be, the sacred wellhead of that river of more than golden sand, the streams whereof make glad the multitudes of God's chosen throughout the earth!
 
 In this wound of Christ, caused by the soldier, I discern four obvious meanings. It has many more, but these four will be enough to occupy our attention this evening.
 
@@ -69,9 +76,7 @@ And, my dear Brothers and Sisters, let us get closer to Christ! Let us be bedewe
 
 Then the soldiers, when they had crucified Jesus, took His garments. They had already stripped Him, no element of shame was lacking in His substitution for us. He stooped as low as our sins could have thrust us that He might bring us up from the very depths of degradation and shame!
 
-And made four parts, to every soldier a part, and also His coat: now the coat was without seam, woven from the top throughout They said therefore among themselves, Let us not ear it, but cast lots for it, whose it shall be: that the Scripture might be fulfilled, which says, They parted My raiment among them, and for My vesture they did cast lots. These things therefore the soldiers did. Quite unaware of the ancient prophecy, yet in complete accord with Divine Predestination, these soldiers did exactly according to the eternal purposes of God! It is very amazing how, in practice, the free agency of man tallies exactly with the Predestination of God. We need not enquire how it is, but we may admire that it is so. "These things therefore the soldiers did," yet the motive which swayed them was not the fulfillment of the Divine
-
-Will, but simply the common sense thought that it would be a pity to spoil such a garment by tearing it and partly, also, by that innate love of gambling which is found everywhere, in every age, so that often men would sooner run the hazard of winning all than take the safe one fourth which might fall to their lot! Let us reverently adore the whole scheme of Providence by which God's determinate purpose is carried out in every jot and tittle, while the free agency of man is left unfettered.
+And made four parts, to every soldier a part, and also His coat: now the coat was without seam, woven from the top throughout They said therefore among themselves, Let us not ear it, but cast lots for it, whose it shall be: that the Scripture might be fulfilled, which says, They parted My raiment among them, and for My vesture they did cast lots. These things therefore the soldiers did. Quite unaware of the ancient prophecy, yet in complete accord with Divine Predestination, these soldiers did exactly according to the eternal purposes of God! It is very amazing how, in practice, the free agency of man tallies exactly with the Predestination of God. We need not enquire how it is, but we may admire that it is so. "These things therefore the soldiers did," yet the motive which swayed them was not the fulfillment of the Divine Will, but simply the common sense thought that it would be a pity to spoil such a garment by tearing it and partly, also, by that innate love of gambling which is found everywhere, in every age, so that often men would sooner run the hazard of winning all than take the safe one fourth which might fall to their lot! Let us reverently adore the whole scheme of Providence by which God's determinate purpose is carried out in every jot and tittle, while the free agency of man is left unfettered.
 
 Now there stood by the Cross of Jesus, His mother, and His mother's sister, Mary the wife of Cleophas, and Mary Magdalene. These gracious women stood by the Cross. We call them the feebler sex, but we must grant that they are the stronger of the two in anything which has to do with pure disinterested love. Yield the first place to them.
 
@@ -80,6 +85,7 @@ When Jesus therefore saw His mother. Here was another pang for Him. He could not
 After this, Jesus knowing that all things were now accomplished, that the Scripture might be fulfilled, said, I thirst. There was yet a little more to be done, all the great things were accomplished, but He would keep even the least particles of prophecy, so He cried, "I thirst."
 
 Now there was set a vessel full of vinegar: and they filled a sponge with vinegar, and put it upon hyssop, and put it to His mouth. When Jesus therefore had received the vinegar. He did receive that. He had refused the drugged draught which they had first offered to Him to lull His pain, but He accepted this, which was simply weak wine, no doubt a little sour, possibly bitter. When He "had received the vinegar". He said, It is finished: and He bowed His head, and gave up the ghost. Incarnate Love has fulfilled its self-imposed task! Jesus, as the Substitute for sinners, was condemned to die and He died that He might finish the work of our Redemption.
+
 > 'It is Finished.'  
 > Hear the dying Savior cry.  
 
@@ -87,7 +93,7 @@ The Jews therefore, because it was the preparation, that the bodies should not r
 
 Then came the soldiers, and broke the legs of the first, and of the other which was crucified with Him. With a huge iron bar smashing the great bones of their legs.
 
-But when they came to Jesus, and saw that He was deadalready, they broke not His legs: but one of the soldiers with a spear pierced His side and forthwith there came out blood and water. See how, even after death, His heart its tribute poured out for us. We have not only the love of Christ's heart blessing us while He lives, but after He died there was the stream of blood and water to cleanse us from sin's guilt and power!
+But when they came to Jesus, and saw that He was dead already, they broke not His legs: but one of the soldiers with a spear pierced His side and forthwith there came out blood and water. See how, even after death, His heart its tribute poured out for us. We have not only the love of Christ's heart blessing us while He lives, but after He died there was the stream of blood and water to cleanse us from sin's guilt and power!
 
 And hie that saw it bares record, and his record is true: and he knows that he is telling the truth, that you might believe. For these things were done that the Scripture should be fulfilled, a bone of Him shall not be broken. And again another Scripture says, They shall look on Him whom they pierced.
 
