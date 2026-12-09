@@ -29,7 +29,7 @@ Besides, they added to the natural scorn of the death their own ridicule. Some p
 
 Besides, the death was exceedingly painful. We must not forget the pangs of the Savior's body, for I believe, when we begin to depreciate the corporeal sufferings, we very soon begin to drag down the spiritual sufferings, too. It must be a fearful death by which to die, when the tender hands and feet are pierced, and when the bones are dislocated by the jar of erecting the Cross. And when the fever sets in and the mouth becomes hot as an oven, and the tongue is swollen in the mouth, and the only moisture given is vinegar mingled with gall. Ah, Beloved! The pangs that Jesus knew, none of us can guess. We believe that Hart has well described it when he said that He bore, "All that Incarnate God could bear, With strength enough, and none to spare." You cannot tell the price of griefs, groans, sighs, heartbreaking, soul tearing and rending of the spirit which Jesus had to pay that He might redeem us from our iniquities!
 
-It was a lingering death However painful a death may be, it is always satisfactory to think that it is soon over. When a man is hanged, after our English custom, or the head is taken from the body, the pain may be great for the instant, but it is soon over and gone. But in crucifixion a man lives so long that when Pilate heard that the Savior was dead, he marveled that He was already dead! I remember hearing a missionary say that he saw a man in Burma crucified, and that he was alive two days after having been nailed to the cross. And I believe there are authenticated stories of persons who have been taken down from the cross after having hung for 48 hours and after all that have had their wounds healed and have lived for years. It was a lingering death that the Savior had to die.
+It was a lingering death However painful a death may be, it is always satisfactory to think that it is soon over. When a man is hanged, after our English custom, or the head is taken from the body, the pain may be great for the instant, but it is soon over and gone. But in crucifixion a man lives so long that when Pilate heard that the Savior was dead, he marveled that He was already dead! I remember hearing a missionary say that he saw a man in Burma crucified, and that he was alive two days after having been nailed to the cross. And I believe there are authenticated stories of persons who have been taken down from the cross after having hung for forty-eight hours and after all that have had their wounds healed and have lived for years. It was a lingering death that the Savior had to die.
 
 O my Brothers and Sisters, if you put these items together, they make up a ghastly total which ought to press upon our hearts, if we are Believers, in the form of grateful affection, or if we are unbelievers, provoking us to shame that we do not love Him who loved the sons of men so much!
 
@@ -91,7 +91,7 @@ And the leaves of the tree were for the healing of the nations. Everything in He
 
 And there shall be no more curse. No more thorns or thistles, no more pangs of child-bearing, no more sickness, or sorrow, or death.
 
-But the Throne of God and of the Lamb shall be in it, and His servants shall serve Him/They shall have nothing else to do, and it shall be their supreme delight to serve Him perfectly and unceasingly.
+But the Throne of God and of the Lamb shall be in it, and His servants shall serve Him. They shall have nothing else to do, and it shall be their supreme delight to serve Him perfectly and unceasingly.
 
 And they shall see His face. Not through a glass darkly, but face to face shall they behold their God! Surely that will be the very Heaven of Heaven!
 
@@ -109,7 +109,7 @@ And I John saw these things, and heard them. And when I had heard and seen, I fe
 
 Then said he unto me, See you do it not: for I am your fellow servant, and of your brethren the prophets, and of them which keep the sayings of this Book: worship God. Worship none but God! Take care not to break the first two of the Ten Commandments either by worshipping another God or by worshipping the true God under any form of similitude whatever!
 
-And he said unto me, Seal not the sayings of the prophecy of this Book: for the time is at hand."There is no need to roll it up, and set a seal to it, as it is so soon to be fulfilled, leave it open."
+And he said unto me, Seal not the sayings of the prophecy of this Book: for the time is at hand." There is no need to roll it up, and set a seal to it, as it is so soon to be fulfilled, leave it open."
 
 He that is unjust, let him be unjust still: and he which is filthy, let him be filthy still: and he that is righteous, let him be righteous still: and he that is holy, let him be holy still The Lord's messenger speaks as if "the time" were so nearly come that there was no opportunity left for any charge to be made. And this is what will happen, sooner or later, to all men. When they die, their characters will be fixed forever. The wax will cool, and the impression that it bears will be retained eternally.
 
@@ -117,10 +117,14 @@ And, behold, I come quickly; and My reward is with Me, to give every man accordi
 
 Blessed are they that do His commandments, that they may have the right to the Tree of Life, and may enter in through the gates into the city. For outside are dogs, and sorcerers, and whoremongers, and murderers, and idolaters, and whoever loves and practices a lie. We thank God that they are shut out of Heaven, for, albeit that we wish all men could be there, yet we would wish none to be there whose characters are of such a kind as this, unless they were washed and cleansed. Heaven would not be Heaven if such men could be admitted there! They shall not be. They must, by Infallible Justice, be excluded from the realms of bliss.
 
-I Jesus have sent My angel to testify unto you these things in the churches. I am the Root and the Offspring of David, and the Bright and Morning Star. So Glory is dawning, for Christ, the Bright and Morning Star has risen,
+I Jesus have sent My angel to testify unto you these things in the churches. I am the Root and the Offspring of David, and the Bright and Morning Star. So Glory is dawning, for Christ, the Bright and Morning Star has risen.
 
 And the Spirit and the bride say, come. And let him that hears say, come. And let him that is thirsty, come.
 
 And whoever will, let him take the water of life freely. Here we have the last invitations in the Word of God, may all who have not yet accepted them do so now, lest they should never again be uttered in their hearing!
 
-For I testify unto every man that hears the words of the prophecy of this Book, If any man shall add unto these things, God shall add unto him the plagues that are written in this Book: and if any man shall take away from the words of thee Book of this prophecy, God shall take away his part out of the Book of Life, and out of the holy city, and from the things which are written in this Book. He which testifies these things says, Surely I come quickly. Amen. Even so, come, Lord Jesus. The Grace of our Lord Jesus Christ be with you all. Amen. So the blessed Book closes appropriately with Grace, for 'tis Grace that, "All the work shall crown Through everlasting days; It lays in Heaven the topmost stone, And well deserves the praise."
+For I testify unto every man that hears the words of the prophecy of this Book, If any man shall add unto these things, God shall add unto him the plagues that are written in this Book: and if any man shall take away from the words of thee Book of this prophecy, God shall take away his part out of the Book of Life, and out of the holy city, and from the things which are written in this Book. He which testifies these things says, Surely I come quickly. Amen. Even so, come, Lord Jesus. The Grace of our Lord Jesus Christ be with you all. Amen. So the blessed Book closes appropriately with Grace, for 'tis Grace that:
+
+> All the work shall crown Through everlasting days;  
+> It lays in Heaven the topmost stone,  
+> And well deserves the praise.  
