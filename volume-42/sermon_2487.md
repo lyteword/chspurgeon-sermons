@@ -1,3 +1,10 @@
+---
+title: "Sermon 2487 — Ordered Steps"
+linkTitle: "Sermon 2487"
+description: "Order my steps in Your Word: and let not any iniquity have dominion over me. (Psalm 119:133) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2487 | Ordered Steps
 
 > Order my steps in Your Word: and let not any iniquity have dominion over me.  

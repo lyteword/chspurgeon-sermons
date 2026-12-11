@@ -1,3 +1,10 @@
+---
+title: "Sermon 2472 — The Best of the Best"
+linkTitle: "Sermon 2472"
+description: "I am the rose of Sharon, and the lily of the valleys. (Song of Solomon 2:1) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2472 | The Best of the Best
 
 > I am the rose of Sharon, and the lily of the valleys.  

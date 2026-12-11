@@ -1,3 +1,10 @@
+---
+title: "Sermon 2456 — The Lamb Our Leader"
+linkTitle: "Sermon 2456"
+description: "These are they which follow the Lamb wherever He goes. (Revelation 14:4) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2456 | The Lamb Our Leader
 
 > These are they which follow the Lamb wherever He goes.  

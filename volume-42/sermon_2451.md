@@ -1,3 +1,10 @@
+---
+title: "Sermon 2451 — \"Blessed in Him\""
+linkTitle: "Sermon 2451"
+description: "Men shall be blessed in Him. (Psalm 72:17) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2451 | "Blessed in Him"
 
 > Men shall be blessed in Him.  

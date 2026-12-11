@@ -1,3 +1,10 @@
+---
+title: "Sermon 2481 — Faith Victorious"
+linkTitle: "Sermon 2481"
+description: "Then Jesus went out from there and departed to the coasts of Tyre and Sidon. And, behold, a woman of Canaan came from that same region, and cried... (Matthew 15:21-28) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2481 | Faith Victorious
 
 > Then Jesus went out from there and departed to the coasts of Tyre and Sidon. And, behold, a woman of Canaan came from that same region, and cried out to Him, saying, Have mercy on me, O Lord, Son of David, my daughter is grievously vexed with a devil. But He answered her not a word. And His disciples came and urged Him, saying, Send her away; for she cries after us. But He answered and said, I am not sent but to the lost sheep of the house of Israel. Then she came and worshipped Him, saying, Lord, help me. But He answered and said, It is not good to take the children's bread, and to cast it to dogs. And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters' table. Then Jesus answered and said to her, O woman great is your faith: be it to you even as you will. And her daughter was made whole from that very hour.  

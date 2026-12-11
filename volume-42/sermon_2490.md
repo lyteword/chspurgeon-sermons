@@ -1,3 +1,10 @@
+---
+title: "Sermon 2490 — The Danger of Carnal Security"
+linkTitle: "Sermon 2490"
+description: "Then the five men departed, and came to Laish, and saw the people that were there, how they dwelt carelessly, after the manner of the Sidonians... (Judges 18:7,27,28) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2490 | The Danger of Carnal Security
 
 > Then the five men departed, and came to Laish, and saw the people that were there, how they dwelt carelessly, after the manner of the Sidonians, quiet and secure; and there was no magistrate in the land, that might put them to shame in anything; and they were far from the Sidonians, and had no business with any man...And they took the things which Micah had made, and the price at which he had, and came to Laish, to a people that were quiet and secure: and they smote them with the edge of the sword, and burned the city with fire. And there was no deliverer, because it was far from Sidon, and they had no business with any man.  

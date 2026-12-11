@@ -1,3 +1,10 @@
+---
+title: "Sermon 2449 — The Rule and Reward of Serving Christ"
+linkTitle: "Sermon 2449"
+description: "If anyone serves Me, let him follow Me, and where I am there My servant will be also: if anyone serves Me, him will My Father honor. (John 12:26) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2449 | The Rule and Reward of Serving Christ
 
 > If anyone serves Me, let him follow Me, and where I am there My servant will be also: if anyone serves Me, him will My Father honor.  

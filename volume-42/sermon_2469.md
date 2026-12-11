@@ -1,3 +1,10 @@
+---
+title: "Sermon 2469 — The Incomparable Bridegroom and His Bride"
+linkTitle: "Sermon 2469"
+description: "What is your Beloved more than another beloved, O you fairest among women? What is your Beloved more than another beloved, that you so charge... (Song of Solomon 5:9) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2469 | The Incomparable Bridegroom and His Bride
 
 > What is your Beloved more than another beloved, O you fairest among women? What is your Beloved more than another beloved, that you so charge us?  

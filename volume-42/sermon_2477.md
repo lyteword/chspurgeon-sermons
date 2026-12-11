@@ -1,3 +1,10 @@
+---
+title: "Sermon 2477 — Darkness Before the Dawn"
+linkTitle: "Sermon 2477"
+description: "Until the day breaks and the shadows flee away, turn, my Beloved, and be like a roe or a young hart upon the mountains of Bether. (Song of Solomon 2:17) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2477 | Darkness Before the Dawn
 
 > Until the day breaks and the shadows flee away, turn, my Beloved, and be like a roe or a young hart upon the mountains of Bether.  

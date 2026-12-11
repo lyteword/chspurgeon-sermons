@@ -1,3 +1,10 @@
+---
+title: "Sermon 2473 — An Awful Contrast"
+linkTitle: "Sermon 2473"
+description: "Then they spat in His face. (Matthew 26:67) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2473 | An Awful Contrast
 
 > Then they spat in His face.  

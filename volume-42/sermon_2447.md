@@ -1,3 +1,10 @@
+---
+title: "Sermon 2447 — \"God, and Not Man\": What Does It Mean?"
+linkTitle: "Sermon 2447"
+description: "I will not return to destroy Ephraim: for I am God, and not man. (Hosea 11:9) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2447 | "God, and Not Man": What Does It Mean?
 
 > I will not return to destroy Ephraim: for I am God, and not man.  

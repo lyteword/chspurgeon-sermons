@@ -1,3 +1,10 @@
+---
+title: "Sermon 2470 — Jacob and Doubting Souls a Parallel"
+linkTitle: "Sermon 2470"
+description: "And Israel said, It is enough; Joseph my son is still alive: I will go and see him before I die. (Genesis 45:28) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2470 | Jacob and Doubting Souls a Parallel
 
 > And Israel said, It is enough; Joseph my son is still alive: I will go and see him before I die.  

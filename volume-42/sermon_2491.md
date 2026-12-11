@@ -1,3 +1,10 @@
+---
+title: "Sermon 2491 — Shame Leading to Salvation"
+linkTitle: "Sermon 2491"
+description: "Fill their faces with shame; that they may seek Your name, O Lord! (Psalm 83:16) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2491 | Shame Leading to Salvation
 
 > Fill their faces with shame; that they may seek Your name, O Lord!  

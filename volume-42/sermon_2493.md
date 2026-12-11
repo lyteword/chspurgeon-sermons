@@ -1,3 +1,10 @@
+---
+title: "Sermon 2493 — \"A Man Named Matthew\""
+linkTitle: "Sermon 2493"
+description: "As Jesus passed forth from there, he saw a man named Matthew, sitting at the receipt of custom: and He said to him, Follow Me. And he arose and... (Matthew 9:9) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2493 | "A Man Named Matthew"
 
 > As Jesus passed forth from there, he saw a man named Matthew, sitting at the receipt of custom: and He said to him, Follow Me. And he arose and followed Him.  

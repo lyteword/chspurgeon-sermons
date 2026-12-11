@@ -1,3 +1,10 @@
+---
+title: "Sermon 2446 — Carte Blanche"
+linkTitle: "Sermon 2446"
+description: "Then Jesus answered and said unto her, O woman, great is your faith: be it unto you even as you will. (Matthew 15:28) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2446 | Carte Blanche
 
 > Then Jesus answered and said unto her, O woman, great is your faith: be it unto you even as you will.  

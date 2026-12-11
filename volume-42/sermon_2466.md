@@ -1,3 +1,10 @@
+---
+title: "Sermon 2466 — Unpurchasable Love"
+linkTitle: "Sermon 2466"
+description: "If a man would give all the substance of his house for love, it would be utterly despised. (Song of Solomon 8:7) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2466 | Unpurchasable Love
 
 > If a man would give all the substance of his house for love, it would be utterly despised.  

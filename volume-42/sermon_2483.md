@@ -1,3 +1,10 @@
+---
+title: "Sermon 2483 — The Objective of Christ's Death"
+linkTitle: "Sermon 2483"
+description: "Who gave Himself for our sins that He might deliver us from this present evil world, according to the will of God and our Father: to whom be... (Galatians 1:4, 5) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2483 | The Objective of Christ's Death
 
 > Who gave Himself for our sins that He might deliver us from this present evil world, according to the will of God and our Father: to whom be glory forever and ever. Amen.  

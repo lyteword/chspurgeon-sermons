@@ -1,3 +1,10 @@
+---
+title: "Sermon 2492 — Paul's Persuasion"
+linkTitle: "Sermon 2492"
+description: "For I am persuaded that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come nor height, nor... (Romans 8:38,39) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2492 | Paul's Persuasion
 
 > For I am persuaded that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come nor height, nor depth nor any other creature, shall be able to separate us from the love of God which is in Christ Jesus our Lord.  

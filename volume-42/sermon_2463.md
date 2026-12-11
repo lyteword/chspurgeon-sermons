@@ -1,3 +1,10 @@
+---
+title: "Sermon 2463 — Why Men Reject Christ"
+linkTitle: "Sermon 2463"
+description: "And sent messengers before His face. And as they went, they entered a village of the Samaritans, to prepare for Him. But they did not receive Him... (Luke 9:52, 53) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2463 | Why Men Reject Christ
 
 > And sent messengers before His face. And as they went, they entered a village of the Samaritans, to prepare for Him. But they did not receive Him, because His face was set for the journey to Jerusalem.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2495 — Defiled and Defiling"
+linkTitle: "Sermon 2495"
+description: "Then said Haggai, If one that is unclean by a dead body touches any of these, shall it be unclean? And the priests answered and said, It shall be... (Haggai 2:13,14) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2495 | Defiled and Defiling
 
 > Then said Haggai, If one that is unclean by a dead body touches any of these, shall it be unclean? And the priests answered and said, It shall be unclean. Then answered Haggai, and said, So is this people, and so is this nation before Me, says the Lord; and so is every work of their hands; and that which they offer there is unclean.  

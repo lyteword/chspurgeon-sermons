@@ -1,3 +1,10 @@
+---
+title: "Sermon 2460 — God's Fire and Hammer"
+linkTitle: "Sermon 2460"
+description: "Is not My Word like as a fire? says the Lord; and like a hammer that breaks the rock in pieces? (Jeremiah 23:29) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2460 | God's Fire and Hammer
 
 > Is not My Word like as a fire? says the Lord; and like a hammer that breaks the rock in pieces?  

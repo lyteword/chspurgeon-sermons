@@ -1,3 +1,10 @@
+---
+title: "Sermon 2480 — The Tender Grapes"
+linkTitle: "Sermon 2480"
+description: "The vines with the tender grape give a good smell. (Song of Solomon 2:13) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2480 | The Tender Grapes
 
 > The vines with the tender grape give a good smell.  

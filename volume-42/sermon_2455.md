@@ -1,3 +1,10 @@
+---
+title: "Sermon 2455 — A Cure for a Weak Heart"
+linkTitle: "Sermon 2455"
+description: "Be of good courage, and He shall strengthen your heart, all you that hope in the Lord. (Psalm 31:24) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2455 | A Cure for a Weak Heart
 
 > Be of good courage, and He shall strengthen your heart, all you that hope in the Lord.  

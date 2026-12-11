@@ -1,3 +1,10 @@
+---
+title: "Sermon 2462 — The Known and the Unknown"
+linkTitle: "Sermon 2462"
+description: "For who knows what is good for man in this life, all the days of his vain life which he passes like a shadow? Who can tell a man what will... (Ecclesiastes 6:12) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2462 | The Known and the Unknown
 
 > For who knows what is good for man in this life, all the days of his vain life which he passes like a shadow? Who can tell a man what will happen after him under the sun?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2494 — The Cause and Cure of a Wounded Spirit"
+linkTitle: "Sermon 2494"
+description: "The spirit of a man will sustain his infirmity; but a wounded spirit, who can bear? (Proverbs 18:14) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2494 | The Cause and Cure of a Wounded Spirit
 
 > The spirit of a man will sustain his infirmity; but a wounded spirit, who can bear?  
