@@ -1,3 +1,10 @@
+---
+title: "Sermon 2905 — The Father and the Son"
+linkTitle: "Sermon 2905"
+description: "And truly our fellowship is with the Father and with His Son Jesus Christ. (1 John 1:3) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2905 | The Father and the Son
 
 > And truly our fellowship is with the Father and with His Son Jesus Christ.  

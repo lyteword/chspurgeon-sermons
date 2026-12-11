@@ -1,3 +1,10 @@
+---
+title: "Sermon 2889 — Christ Receiving Sinners"
+linkTitle: "Sermon 2889"
+description: "And it came to pass, as Jesus sat at the table in the house, behold, many publicans and sinners came and sat down with Him and His disciples. (Matthew 9:10) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2889 | Christ Receiving Sinners
 
 > And it came to pass, as Jesus sat at the table in the house, behold, many publicans and sinners came and sat down with Him and His disciples.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2869 — Prayer Found in the Heart"
+linkTitle: "Sermon 2869"
+description: "Therefore has Your servant found in his heart to pray this prayer unto You. (2 Samuel 7:27) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2869 | Prayer Found in the Heart
 
 > Therefore has Your servant found in his heart to pray this prayer unto You.  

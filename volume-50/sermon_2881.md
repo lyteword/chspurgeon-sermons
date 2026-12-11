@@ -1,3 +1,10 @@
+---
+title: "Sermon 2881 — Feeble Faith Appealing to a Strong Savior"
+linkTitle: "Sermon 2881"
+description: "And immediately the father of the child cried out and said with tears, Lord, I believe; help my unbelief. (Mark 9:24) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2881 | Feeble Faith Appealing to a Strong Savior
 
 > And immediately the father of the child cried out and said with tears, Lord, I believe; help my unbelief.  

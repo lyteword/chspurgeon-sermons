@@ -1,3 +1,10 @@
+---
+title: "Sermon 2908 — The Saint's Heritage and Watchword"
+linkTitle: "Sermon 2908"
+description: "No weapon that is formed against you shall prosper; and every tongue that shall rise against you in judgment you shall condemn. This is the heritage... (Isaiah 54:17) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2908 | The Saint's Heritage and Watchword
 
 > No weapon that is formed against you shall prosper; and every tongue that shall rise against you in judgment you shall condemn. This is the heritage of the servants of the Lord, and their righteousness is of Me, says the Lord.  

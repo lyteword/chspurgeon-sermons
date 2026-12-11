@@ -1,3 +1,10 @@
+---
+title: "Sermon 2912 — Comfort for Tried Believers"
+linkTitle: "Sermon 2912"
+description: "There has no temptation taken you but such as is common to man: but God is faithful, who will not allow you to be tempted above what you are... (1 Corinthians 10:13) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2912 | Comfort for Tried Believers
 
 > There has no temptation taken you but such as is common to man: but God is faithful, who will not allow you to be tempted above what you are able; but will, with the temptation, also make a way to escape, that you may be able to bear it.  

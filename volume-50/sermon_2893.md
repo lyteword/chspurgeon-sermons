@@ -1,3 +1,10 @@
+---
+title: "Sermon 2893 — An Instructive Truth"
+linkTitle: "Sermon 2893"
+description: "O Lord, I know that the way of man is not in himself: it is not in man who walks to direct his steps. (Jeremiah 10:23) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2893 | An Instructive Truth
 
 > O Lord, I know that the way of man is not in himself: it is not in man who walks to direct his steps.  

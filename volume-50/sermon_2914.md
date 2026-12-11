@@ -1,3 +1,10 @@
+---
+title: "Sermon 2914 — A Mournful Defection"
+linkTitle: "Sermon 2914"
+description: "Will you also go away? (John 6:67) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2914 | A Mournful Defection
 
 > Will you also go away?  

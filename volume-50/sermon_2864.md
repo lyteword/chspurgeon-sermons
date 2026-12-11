@@ -1,3 +1,10 @@
+---
+title: "Sermon 2864 — God Has Spoken! Rejoice!"
+linkTitle: "Sermon 2864"
+description: "God has spoken in His holiness; I will rejoice, I will divide Shechem and measure out the valley of Succoth. (Psalm 108:7) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2864 | God Has Spoken! Rejoice!
 
 > God has spoken in His holiness; I will rejoice, I will divide Shechem and measure out the valley of Succoth.  

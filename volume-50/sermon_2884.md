@@ -1,3 +1,10 @@
+---
+title: "Sermon 2884 — \"Who Is on the Lord's Side?\""
+linkTitle: "Sermon 2884"
+description: "Then Moses stood in the entrance of the camp, and said, Whoever is on the Lord's side; come to me! And all the sons of Levi gathered themselves... (Exodus 32:26) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2884 | "Who Is on the Lord's Side?"
 
 > Then Moses stood in the entrance of the camp, and said, Whoever is on the Lord's side; come to me! And all the sons of Levi gathered themselves together to him.  

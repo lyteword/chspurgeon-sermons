@@ -1,3 +1,10 @@
+---
+title: "Sermon 2868 — \"Ready, Yes, Ready!\""
+linkTitle: "Sermon 2868"
+description: "Ready to perish. (Isaiah 27:13) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2868 | "Ready, Yes, Ready!"
 
 > Ready to perish.  

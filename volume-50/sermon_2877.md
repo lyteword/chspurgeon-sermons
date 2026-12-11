@@ -1,3 +1,10 @@
+---
+title: "Sermon 2877 — Trials Expected and Conquered"
+linkTitle: "Sermon 2877"
+description: "When you pass through the waters, I will be with you and through the rivers, they shall not overflow you, when you walk through the fire, you shall... (Isaiah 43:2,3) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2877 | Trials Expected and Conquered
 
 > When you pass through the waters, I will be with you and through the rivers, they shall not overflow you, when you walk through the fire, you shall not be burned; neither shall the flame kindle upon you. For I am the Lord your God, the Holy One of Israel, your Savior: I gave Egypt for your ransom, Ethiopia and Seba for you.  

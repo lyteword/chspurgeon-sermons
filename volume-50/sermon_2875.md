@@ -1,3 +1,10 @@
+---
+title: "Sermon 2875 — Confirming the Witness of Christ"
+linkTitle: "Sermon 2875"
+description: "Even as the testimony of Christ was confirmed in you. (1 Corinthians 1:6) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2875 | Confirming the Witness of Christ
 
 > Even as the testimony of Christ was confirmed in you.  

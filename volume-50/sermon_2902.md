@@ -1,3 +1,10 @@
+---
+title: "Sermon 2902 — Holiness Demanded"
+linkTitle: "Sermon 2902"
+description: "Holiness, without which no one shall see the Lord. (Hebrews 12:14) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2902 | Holiness Demanded
 
 > Holiness, without which no one shall see the Lord.  

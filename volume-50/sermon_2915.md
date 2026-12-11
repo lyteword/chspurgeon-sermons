@@ -1,3 +1,10 @@
+---
+title: "Sermon 2915 — A Visit to Bethlehem"
+linkTitle: "Sermon 2915"
+description: "Let us now go to Bethlehem and see this thing which is come to pass, which the Lord has made known unto us. (Luke 2:15) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2915 | A Visit to Bethlehem
 
 > Let us now go to Bethlehem and see this thing which is come to pass, which the Lord has made known unto us.  

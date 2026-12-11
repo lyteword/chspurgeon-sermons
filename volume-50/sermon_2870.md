@@ -1,3 +1,10 @@
+---
+title: "Sermon 2870 — Revelation and Conversion"
+linkTitle: "Sermon 2870"
+description: "The Law of the Lord is perfect, converting the soul. (Psalm 19:7) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2870 | Revelation and Conversion
 
 > The Law of the Lord is perfect, converting the soul.  

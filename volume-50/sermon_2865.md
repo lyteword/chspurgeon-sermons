@@ -1,3 +1,10 @@
+---
+title: "Sermon 2865 — Fencing the Table"
+linkTitle: "Sermon 2865"
+description: "But let a man examine himself, and so let him eat of the bread, and drink of the cup. (1 Corinthians 11:28) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2865 | Fencing the Table
 
 > But let a man examine himself, and so let him eat of the bread, and drink of the cup.  

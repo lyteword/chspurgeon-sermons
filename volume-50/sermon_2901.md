@@ -1,3 +1,10 @@
+---
+title: "Sermon 2901 — Mourning at the Cross"
+linkTitle: "Sermon 2901"
+description: "And I will pour upon the house of David, and upon the inhabitants of Jerusalem this Spirit of Grace and of supplications: and they shall look upon... (Zechariah 12:10) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2901 | Mourning at the Cross
 
 > And I will pour upon the house of David, and upon the inhabitants of Jerusalem this Spirit of Grace and of supplications: and they shall look upon Me whom they have pierced, and they shall mourn for Him, as one mourns for his only son, and shall be in bitterness for Him, as one that is in bitterness for his first-born.  

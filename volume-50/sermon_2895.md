@@ -1,3 +1,10 @@
+---
+title: "Sermon 2895 — A Blessed Gospel Chain"
+linkTitle: "Sermon 2895"
+description: "Jesus answered and said unto him, If a man loves Me, he will keep My words; and My Father will love him, and We will come unto him, and make Our abode... (John 14:23) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2895 | A Blessed Gospel Chain
 
 > Jesus answered and said unto him, If a man loves Me, he will keep My words; and My Father will love him, and We will come unto him, and make Our abode with him.  

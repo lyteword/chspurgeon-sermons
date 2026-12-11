@@ -1,3 +1,10 @@
+---
+title: "Sermon 2904 — The Plumb Line"
+linkTitle: "Sermon 2904"
+description: "Thus He showed me: and, behold, the Lord stood upon a wall made by a plumb line, with a plumb line in His hand. And the Lord said unto me, Amos, what... (Amos 7:7, 8) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2904 | The Plumb Line
 
 > Thus He showed me: and, behold, the Lord stood upon a wall made by a plumb line, with a plumb line in His hand. And the Lord said unto me, Amos, what do you see? And I said, a plumb line. Then said the Lord, Behold, I will set a plumb line in the midst of My people Israel: I will not again pass by them anymore.  

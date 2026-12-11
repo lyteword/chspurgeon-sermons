@@ -1,3 +1,10 @@
+---
+title: "Sermon 2872 — The Lord's Supper"
+linkTitle: "Sermon 2872"
+description: "For as often as you eat this bread, and drink this cup, you proclaim the Lord's death till He comes. (1 Corinthians 11:26) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2872 | The Lord's Supper
 
 > For as often as you eat this bread, and drink this cup, you proclaim the Lord's death till He comes.  
