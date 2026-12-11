@@ -1,3 +1,10 @@
+---
+title: "Sermon 2295 — God's People, or Not God's People"
+linkTitle: "Sermon 2295"
+description: "I will have mercy upon her that had not obtained mercy; and I will say to them which were not My people, You are My people; and they shall say, You are... (Hosea 2:23) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2295 | God's People, or Not God's People
 
 > I will have mercy upon her that had not obtained mercy; and I will say to them which were not My people, You are My people; and they shall say, You are my God.  

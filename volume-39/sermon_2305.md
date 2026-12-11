@@ -1,3 +1,10 @@
+---
+title: "Sermon 2305 — No Fixity Without Faith"
+linkTitle: "Sermon 2305"
+description: "If you will not believe, surely you shall not be established. (Isaiah 7:9) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2305 | No Fixity Without Faith
 
 > If you will not believe, surely you shall not be established.  

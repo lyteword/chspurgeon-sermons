@@ -1,3 +1,10 @@
+---
+title: "Sermon 2315 — Paul Apprehended and Apprehending"
+linkTitle: "Sermon 2315"
+description: "Not as though I had already attained, either were already perfected; but I press on, that I may apprehend that for which also I am apprehended of... (Philippians 3:12) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2315 | Paul Apprehended and Apprehending
 
 > Not as though I had already attained, either were already perfected; but I press on, that I may apprehend that for which also I am apprehended of Christ Jesus.  

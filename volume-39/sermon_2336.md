@@ -1,3 +1,10 @@
+---
+title: "Sermon 2336 — The Love Of Jonathan and the Love Of Jesus"
+linkTitle: "Sermon 2336"
+description: "Your love to me was wonderful, surpassing the love of women. (2 Samuel 1:26) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2336 | The Love Of Jonathan and the Love Of Jesus
 
 > Your love to me was wonderful, surpassing the love of women.  

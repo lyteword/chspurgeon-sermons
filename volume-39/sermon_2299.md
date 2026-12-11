@@ -1,3 +1,10 @@
+---
+title: "Sermon 2299 — Thorns and Thistles"
+linkTitle: "Sermon 2299"
+description: "Thorns, also, and thistles shall it bring forth to you. (Genesis 3:18) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2299 | Thorns and Thistles
 
 > Thorns, also, and thistles shall it bring forth to you.  

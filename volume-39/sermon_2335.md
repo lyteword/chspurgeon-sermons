@@ -1,3 +1,10 @@
+---
+title: "Sermon 2335 — Three Texts, But One Subject: Faith"
+linkTitle: "Sermon 2335"
+description: "In the shadow of Your wings will I make my refuge. (Psalm 57:1) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2335 | Three Texts, But One Subject: Faith
 
 > In the shadow of Your wings will I make my refuge.  

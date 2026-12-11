@@ -1,3 +1,10 @@
+---
+title: "Sermon 2338 — The Crisis Of This World"
+linkTitle: "Sermon 2338"
+description: "Now is the judgment of this world: now shall the prince of this world be cast out. And I, if I am lifted up from the earth, will draw all men unto... (John 12:31-33) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2338 | The Crisis Of This World
 
 > Now is the judgment of this world: now shall the prince of this world be cast out. And I, if I am lifted up from the earth, will draw all men unto Me. This He said, signifying what death He should die.  

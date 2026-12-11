@@ -1,3 +1,10 @@
+---
+title: "Sermon 2289 — The Right Keynote for the New Year"
+linkTitle: "Sermon 2289"
+description: "But we will bless the Lord from this time forth and forevermore. Praise the Lord. (Psalm 115:18) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2289 | The Right Keynote for the New Year
 
 > But we will bless the Lord from this time forth and forevermore. Praise the Lord.  

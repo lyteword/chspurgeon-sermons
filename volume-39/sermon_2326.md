@@ -1,3 +1,10 @@
+---
+title: "Sermon 2326 — Satan Departing, Angels Ministering"
+linkTitle: "Sermon 2326"
+description: "And when the devil had ended all the temptation, he departed from Him for a season. (Luke 4:13) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2326 | Satan Departing, Angels Ministering
 
 > And when the devil had ended all the temptation, he departed from Him for a season.  

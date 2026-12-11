@@ -1,3 +1,10 @@
+---
+title: "Sermon 2303 — Three Arrows, or Six?"
+linkTitle: "Sermon 2303"
+description: "And he said, Take the arrows. And he took them. And he said unto the king of Israel, Strike the ground. And he struck three times, and stopped.... (2 Kings 13:18,19) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2303 | Three Arrows, or Six?
 
 > And he said, Take the arrows. And he took them. And he said unto the king of Israel, Strike the ground. And he struck three times, and stopped. And the man of God was angry with him, and said, You should have struck five or six times; then had you struck Syria till you had consumed it: whereas now you shall strike Syria only three times.  

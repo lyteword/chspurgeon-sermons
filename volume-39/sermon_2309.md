@@ -1,3 +1,10 @@
+---
+title: "Sermon 2309 — God's Works Made Manifest"
+linkTitle: "Sermon 2309"
+description: "Jesus answered, Neither has this man sinned, nor his parents (that he was born blind), but that the works of God should be made manifest in him. (John 9:3) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2309 | God's Works Made Manifest
 
 > Jesus answered, Neither has this man sinned, nor his parents (that he was born blind), but that the works of God should be made manifest in him.  

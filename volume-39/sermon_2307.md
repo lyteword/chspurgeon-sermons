@@ -1,3 +1,10 @@
+---
+title: "Sermon 2307 — The Greatest Exhibition of the Age"
+linkTitle: "Sermon 2307"
+description: "For as often as you eat this bread, and drink this cup, you do show the Lord's death till He comes. (1 Corinthians 11:26) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2307 | The Greatest Exhibition of the Age
 
 > For as often as you eat this bread, and drink this cup, you do show the Lord's death till He comes.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2300 — The Whole Gospel In a Single Verse"
+linkTitle: "Sermon 2300"
+description: "This is a faithful saying, and worthy of all acceptation, that Christ Jesus came into the world to save sinners, of whom I am chief. (1 Timothy 1:15) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2300 | The Whole Gospel In a Single Verse
 
 > This is a faithful saying, and worthy of all acceptation, that Christ Jesus came into the world to save sinners, of whom I am chief.  

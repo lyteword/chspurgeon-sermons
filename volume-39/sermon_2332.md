@@ -1,3 +1,10 @@
+---
+title: "Sermon 2332 — Lessons From the Manna"
+linkTitle: "Sermon 2332"
+description: "Then said the Lord unto Moses, Behold, I will rain bread from Heaven for you; and the people shall go out and gather a certain quota every day, that I... (Exodus 16:4) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2332 | Lessons From the Manna
 
 > Then said the Lord unto Moses, Behold, I will rain bread from Heaven for you; and the people shall go out and gather a certain quota every day, that I may prove them, whether they will walk in My Law, or no.  

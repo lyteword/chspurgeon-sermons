@@ -1,3 +1,10 @@
+---
+title: "Sermon 2341 — The Underlying Gospel for the Dying Year"
+linkTitle: "Sermon 2341"
+description: "For when we were yet without strength, in due time Christ died for the ungodly. (Romans 5:6) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 2341 | The Underlying Gospel for the Dying Year
 
 > For when we were yet without strength, in due time Christ died for the ungodly.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2324 — The Followers of the Lamb"
+linkTitle: "Sermon 2324"
+description: "These are they which follow the Lamb wherever He goes. These were redeemed from among men, being the first fruits unto God and to the Lamb. And... (Revelation 14:4,5) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2324 | The Followers of the Lamb
 
 > These are they which follow the Lamb wherever He goes. These were redeemed from among men, being the first fruits unto God and to the Lamb. And in their mouth was found no guile: for they are without fault before the Throne of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2313 — Charity and Purity"
+linkTitle: "Sermon 2313"
+description: "Pure religion and undefiled before God and the Father is this, To visit the fatherless and widows in their affliction, and to keep ourselves unspotted... (James 1:27) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2313 | Charity and Purity
 
 > Pure religion and undefiled before God and the Father is this, To visit the fatherless and widows in their affliction, and to keep ourselves unspotted from the world.  

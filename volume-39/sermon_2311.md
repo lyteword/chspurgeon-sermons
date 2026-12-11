@@ -1,3 +1,10 @@
+---
+title: "Sermon 2311 — Our Lord's Last Cry from the Cross"
+linkTitle: "Sermon 2311"
+description: "And when Jesus had cried with a loud voice, He said, Father, into Your hands I commend My spirit: and having said this, He gave up the ghost. (Luke 23:46) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2311 | Our Lord's Last Cry from the Cross
 
 > And when Jesus had cried with a loud voice, He said, Father, into Your hands I commend My spirit: and having said this, He gave up the ghost.  

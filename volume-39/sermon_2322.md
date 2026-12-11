@@ -1,3 +1,10 @@
+---
+title: "Sermon 2322 — When Can We Find Comforters?"
+linkTitle: "Sermon 2322"
+description: "Where shall I seek comforters for you? (Nahum 3:7) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2322 | When Can We Find Comforters?
 
 > Where shall I seek comforters for you?  

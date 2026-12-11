@@ -1,3 +1,10 @@
+---
+title: "Sermon 2296 — Saints Guarded From Stumbling"
+linkTitle: "Sermon 2296"
+description: "Now unto Him that is able to keep you from falling, and to present you faultless before the presence of His glory with exceeding joy, to the only... (Jude 1:24,25) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2296 | Saints Guarded From Stumbling
 
 > Now unto Him that is able to keep you from falling, and to present you faultless before the presence of His glory with exceeding joy, to the only wise God our Savior, be glory and majesty, dominion and power, both now and forever. Amen.  

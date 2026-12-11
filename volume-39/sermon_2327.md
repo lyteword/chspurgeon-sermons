@@ -1,3 +1,10 @@
+---
+title: "Sermon 2327 — The Whole Machinery of Salvation"
+linkTitle: "Sermon 2327"
+description: "How then shall they call on Him in whom they have not believed? And how shall they believe in Him of whom they have not heard? And how shall they... (Romans 10:14,15) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2327 | The Whole Machinery of Salvation
 
 > How then shall they call on Him in whom they have not believed? And how shall they believe in Him of whom they have not heard? And how shall they hear without a preacher? And how shall they preach, except they are sent? As it is written, How beautiful are the feet of them that preach the Gospel of peace, and bring glad tidings of good things!  

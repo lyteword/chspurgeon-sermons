@@ -1,3 +1,10 @@
+---
+title: "Sermon 2330 — Witnessing Better Than Knowing the Future"
+linkTitle: "Sermon 2330"
+description: "When they therefore were come together, they asked of Him, saying, Lord, will you at this time restore again the kingdom to Israel? And He said unto... (Acts 1:6-8) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2330 | Witnessing Better Than Knowing the Future
 
 > When they therefore were come together, they asked of Him, saying, Lord, will you at this time restore again the kingdom to Israel? And He said unto them, It is not for you to know the times or the seasons which the Father has put in His own power. But you shall receive power when the Holy Spirit has come upon you: and you shall be witnesses unto Me both in Jerusalem, and in all Judea, and in Samaria, and unto the uttermost part of the earth.  

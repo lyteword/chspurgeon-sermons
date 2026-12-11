@@ -1,3 +1,10 @@
+---
+title: "Sermon 2293 — Simeon's Swan Song"
+linkTitle: "Sermon 2293"
+description: "Lord, now let You Your servant depart in peace, according to Your word: for my eyes have seen Your salvation. (Luke 2:29,30) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2293 | Simeon's Swan Song
 
 > Lord, now let You Your servant depart in peace, according to Your word: for my eyes have seen Your salvation.  

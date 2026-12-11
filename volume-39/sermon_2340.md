@@ -1,3 +1,10 @@
+---
+title: "Sermon 2340 — The Best Christmas Fare"
+linkTitle: "Sermon 2340"
+description: "How sweet are Your Words unto my taste! Yes, sweeter than honey to my mouth! (Psalm 119:103) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2340 | The Best Christmas Fare
 
 > How sweet are Your Words unto my taste! Yes, sweeter than honey to my mouth!  
