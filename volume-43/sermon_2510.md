@@ -1,3 +1,10 @@
+---
+title: "Sermon 2510 — Apart"
+linkTitle: "Sermon 2510"
+description: "And the land shall mourn, every family apart; the family of the house of David apart, and their wives apart; the family of the house of Nathan... (Zechariah 12:12-14) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2510 | Apart
 
 > And the land shall mourn, every family apart; the family of the house of David apart, and their wives apart; the family of the house of Nathan apart, and their wives apart; the family of the house of Levi apart, and their wives apart; the family of Shimei apart, and their wives apart; all the families that remain, every family apart, and their wives apart.  

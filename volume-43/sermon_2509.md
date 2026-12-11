@@ -1,3 +1,10 @@
+---
+title: "Sermon 2509 — The Sinful Made Sinless"
+linkTitle: "Sermon 2509"
+description: "Whoever commits sin transgresses also the Law: for sin is the transgression of the Law. And you know that He was manifested to take away our sins... (1 John 3:4,5) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2509 | The Sinful Made Sinless
 
 > Whoever commits sin transgresses also the Law: for sin is the transgression of the Law. And you know that He was manifested to take away our sins; and in Him is no sin.  

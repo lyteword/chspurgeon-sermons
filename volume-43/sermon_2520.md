@@ -1,3 +1,10 @@
+---
+title: "Sermon 2520 — A Program Never Carried Out"
+linkTitle: "Sermon 2520"
+description: "And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck... (Luke 15:20,21) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2520 | A Program Never Carried Out
 
 > And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him. And the son said unto him, Father, I have sinned against Heaven, and in your sight, and am no more worthy to be called your son.  

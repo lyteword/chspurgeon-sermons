@@ -1,3 +1,10 @@
+---
+title: "Sermon 2528 — Eating the Sacrifice"
+linkTitle: "Sermon 2528"
+description: "And they shall eat those things wherewith the atonement was made, to consecrate and to sanctify them: but a stranger shall not eat thereof, because... (Exodus 29:33) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2528 | Eating the Sacrifice
 
 > And they shall eat those things wherewith the atonement was made, to consecrate and to sanctify them: but a stranger shall not eat thereof, because they are holy.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2501 — All and All in All"
+linkTitle: "Sermon 2501"
+description: "Christ is all, and in all. (Colossians 3:11) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2501 | All and All in All
 
 > Christ is all, and in all.  

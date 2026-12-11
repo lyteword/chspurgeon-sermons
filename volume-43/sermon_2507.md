@@ -1,3 +1,10 @@
+---
+title: "Sermon 2507 — He Ran, and He Ran"
+linkTitle: "Sermon 2507"
+description: "But when he saw Jesus afar off, he ran and worshipped Him. (Mark 5:6) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2507 | He Ran, and He Ran
 
 > But when he saw Jesus afar off, he ran and worshipped Him.  

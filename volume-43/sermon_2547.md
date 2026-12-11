@@ -1,3 +1,10 @@
+---
+title: "Sermon 2547 — \"Return! Return!\""
+linkTitle: "Sermon 2547"
+description: "Return now every one from his evil way. (Jeremiah 18:11) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2547 | "Return! Return!"
 
 > Return now every one from his evil way.  

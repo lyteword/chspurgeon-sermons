@@ -1,3 +1,10 @@
+---
+title: "Sermon 2508 — \"Beautiful Forever\""
+linkTitle: "Sermon 2508"
+description: "He will beautify the meek with salvation. (Psalm 149:4) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2508 | "Beautiful Forever"
 
 > He will beautify the meek with salvation.  

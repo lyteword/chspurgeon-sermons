@@ -1,3 +1,10 @@
+---
+title: "Sermon 2499 — Christopathy"
+linkTitle: "Sermon 2499"
+description: "With His stripes we are healed. (Isaiah 53:5) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2499 | Christopathy
 
 > With His stripes we are healed.  

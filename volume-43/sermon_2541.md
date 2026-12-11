@@ -1,3 +1,10 @@
+---
+title: "Sermon 2541 — \"Mr. Moody's Text\""
+linkTitle: "Sermon 2541"
+description: "I will trust and not be afraid. (Isaiah 12:2) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2541 | "Mr. Moody's Text"
 
 > I will trust and not be afraid.  

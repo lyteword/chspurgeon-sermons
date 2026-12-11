@@ -1,3 +1,10 @@
+---
+title: "Sermon 2545 — The Greatest Folly in the World"
+linkTitle: "Sermon 2545"
+description: "There is none who understands, there is none who seeks after God. (Romans 3:11) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2545 | The Greatest Folly in the World
 
 > There is none who understands, there is none who seeks after God.  

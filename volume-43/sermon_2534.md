@@ -1,3 +1,10 @@
+---
+title: "Sermon 2534 — The Greatest Gift in Time or Eternity"
+linkTitle: "Sermon 2534"
+description: "Behold, I have given Him for a Witness to the people, a Leader and Commander to the people. Behold, You shall call a nation that You know not, and... (Isaiah 55:4-6) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2534 | The Greatest Gift in Time or Eternity
 
 > Behold, I have given Him for a Witness to the people, a Leader and Commander to the people. Behold, You shall call a nation that You know not, and nations that knew not You shall run unto You because of the Lord Your God, and for the Holy One of Israel; for He has glorified You. Seek you the Lord while He may be found, call upon Him while He is near.  

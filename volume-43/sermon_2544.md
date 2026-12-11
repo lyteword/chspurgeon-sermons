@@ -1,3 +1,10 @@
+---
+title: "Sermon 2544 — The One and the Many"
+linkTitle: "Sermon 2544"
+description: "The judgment was by one to condemnation, but the free gift is of many offenses unto justification. (Romans 5:16) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2544 | The One and the Many
 
 > The judgment was by one to condemnation, but the free gift is of many offenses unto justification.  

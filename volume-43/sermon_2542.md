@@ -1,3 +1,10 @@
+---
+title: "Sermon 2542 — Christ's Rest and Ours"
+linkTitle: "Sermon 2542"
+description: "His rest shall be glorious. (Isaiah 11:10) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2542 | Christ's Rest and Ours
 
 > His rest shall be glorious.  

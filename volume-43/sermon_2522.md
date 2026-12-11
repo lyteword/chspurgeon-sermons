@@ -1,3 +1,10 @@
+---
+title: "Sermon 2522 — \"After Two Days Is the Passover\""
+linkTitle: "Sermon 2522"
+description: "You know that after two days is the Passover, and the Son of Man will be delivered up to be crucified. (Matthew 26:2) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2522 | "After Two Days Is the Passover"
 
 > You know that after two days is the Passover, and the Son of Man will be delivered up to be crucified.  

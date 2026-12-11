@@ -1,3 +1,10 @@
+---
+title: "Sermon 2515 — Something Worth Seeking"
+linkTitle: "Sermon 2515"
+description: "But seek you first the Kingdom of God, and His righteousness; and all these things shall be added unto you. (Matthew 6:33) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2515 | Something Worth Seeking
 
 > But seek you first the Kingdom of God, and His righteousness; and all these things shall be added unto you.  

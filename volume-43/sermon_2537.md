@@ -1,3 +1,10 @@
+---
+title: "Sermon 2537 — A Warning to Waverers"
+linkTitle: "Sermon 2537"
+description: "But let him ask in faith, nothing wavering. For he that wavers is like a wave of the sea driven with the wind and tossed. For let not that man think... (James 1:6, 7) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2537 | A Warning to Waverers
 
 > But let him ask in faith, nothing wavering. For he that wavers is like a wave of the sea driven with the wind and tossed. For let not that man think that he shall receive anything of the Lord.  

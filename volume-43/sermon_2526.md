@@ -1,3 +1,10 @@
+---
+title: "Sermon 2526 — \"Speak, Lord!\""
+linkTitle: "Sermon 2526"
+description: "Then Samuel answered, Speak; for Your servant hears. (1 Samuel 3:10) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2526 | "Speak, Lord!"
 
 > Then Samuel answered, Speak; for Your servant hears.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2512 — Hearing With Heed"
+linkTitle: "Sermon 2512"
+description: "And He said unto them, Take heed what you hear: with what measure you use, it shall be measured to you: and unto you that hear shall more be given. (Mark 4:24) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2512 | Hearing With Heed
 
 > And He said unto them, Take heed what you hear: with what measure you use, it shall be measured to you: and unto you that hear shall more be given.  

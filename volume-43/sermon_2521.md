@@ -1,3 +1,10 @@
+---
+title: "Sermon 2521 — Deadness and Quickning"
+linkTitle: "Sermon 2521"
+description: "Turn away my eyes from beholding vanity; and quicken me in Your way. (Psalm 119:37) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2521 | Deadness and Quickning
 
 > Turn away my eyes from beholding vanity; and quicken me in Your way.  

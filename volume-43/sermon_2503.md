@@ -1,3 +1,10 @@
+---
+title: "Sermon 2503 — The Question Between the Plagues"
+linkTitle: "Sermon 2503"
+description: "How long will you refuse to humble yourself before Me? (Exodus 10:3) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2503 | The Question Between the Plagues
 
 > How long will you refuse to humble yourself before Me?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2505 — Deliverance From the Pit"
+linkTitle: "Sermon 2505"
+description: "Then He is gracious unto him, and says, Deliver him from going down to the Pit: I have found a ransom. (Job 33:24) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2505 | Deliverance From the Pit
 
 > Then He is gracious unto him, and says, Deliver him from going down to the Pit: I have found a ransom.  
