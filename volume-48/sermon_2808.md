@@ -1,3 +1,10 @@
+---
+title: "Sermon 2808 — The Disowned"
+linkTitle: "Sermon 2808"
+description: "Not everyone who says to Me, Lord, Lord, shall enter the kingdom of Heaven; but he who does the will of My Father in Heaven. Many will say to Me... (Matthew 7:21-23) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2808 | The Disowned
 
 > Not everyone who says to Me, Lord, Lord, shall enter the kingdom of Heaven; but he who does the will of My Father in Heaven. Many will say to Me in that day, Lord, Lord, have we not prophesied in Your name? And in Your name have cast out devils? And in Your name done many wonderful works? And then I will declare to them, I never knew you: depart from Me, you that work iniquity.  

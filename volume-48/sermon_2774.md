@@ -1,3 +1,10 @@
+---
+title: "Sermon 2774 — Love Pledging Fidelity"
+linkTitle: "Sermon 2774"
+description: "Then Jonathan and David made a covenant, because he loved him as his own soul. (1 Samuel 18:3) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2774 | Love Pledging Fidelity
 
 > Then Jonathan and David made a covenant, because he loved him as his own soul.  

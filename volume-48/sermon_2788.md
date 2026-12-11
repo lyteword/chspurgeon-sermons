@@ -1,3 +1,10 @@
+---
+title: "Sermon 2788 — Prayer for the Church"
+linkTitle: "Sermon 2788"
+description: "Cause Your face to shine upon Your sanctuary. (Daniel 9:17) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2788 | Prayer for the Church
 
 > Cause Your face to shine upon Your sanctuary.  

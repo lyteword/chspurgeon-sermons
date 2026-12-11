@@ -1,3 +1,10 @@
+---
+title: "Sermon 2799 — The Church Encouraged and Exhorted"
+linkTitle: "Sermon 2799"
+description: "Bring My sons from far, and My daughters from the ends of the earth. (Isaiah 43:6) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2799 | The Church Encouraged and Exhorted
 
 > Bring My sons from far, and My daughters from the ends of the earth.  

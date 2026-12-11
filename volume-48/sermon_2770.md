@@ -1,3 +1,10 @@
+---
+title: "Sermon 2770 — \"Go in Peace\""
+linkTitle: "Sermon 2770"
+description: "And He said to the woman, Your faith has saved you; go in peace. (Luke 7:50) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2770 | "Go in Peace"
 
 > And He said to the woman, Your faith has saved you; go in peace.  

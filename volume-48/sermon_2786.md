@@ -1,3 +1,10 @@
+---
+title: "Sermon 2786 — The Soul's Best Food"
+linkTitle: "Sermon 2786"
+description: "Eat what is good, and let your soul delight itself in fatness. (Isaiah 55:2) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2786 | The Soul's Best Food
 
 > Eat what is good, and let your soul delight itself in fatness.  

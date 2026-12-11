@@ -1,3 +1,10 @@
+---
+title: "Sermon 2782 — Love's Lamentation"
+linkTitle: "Sermon 2782"
+description: "I have loved you, says the Lord. Yet you say, In what way have You loved us? (Malachi 1:2) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2782 | Love's Lamentation
 
 > I have loved you, says the Lord. Yet you say, In what way have You loved us?  

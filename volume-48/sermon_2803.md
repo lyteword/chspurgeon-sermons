@@ -1,3 +1,10 @@
+---
+title: "Sermon 2803 — The Saddest Cry From the Cross"
+linkTitle: "Sermon 2803"
+description: "And about the ninth hour Jesus cried with a loud voice, saying, Eli, Eli, lama Sabachthaani? That is to say, My God, My God, why have You forsaken... (Matthew 27:46) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2803 | The Saddest Cry From the Cross
 
 > And about the ninth hour Jesus cried with a loud voice, saying, Eli, Eli, lama Sabachthaani? That is to say, My God, My God, why have You forsaken Me.  

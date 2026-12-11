@@ -1,3 +1,10 @@
+---
+title: "Sermon 2785 — Christ's Love for His Vineyard"
+linkTitle: "Sermon 2785"
+description: "My vineyard, which is Mine, is before Me: you, O Solomon, must have a thousand, and those that keep the fruit thereof two hundred. (Song of Solomon 8:12) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2785 | Christ's Love for His Vineyard
 
 > My vineyard, which is Mine, is before Me: you, O Solomon, must have a thousand, and those that keep the fruit thereof two hundred.  

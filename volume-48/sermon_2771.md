@@ -1,3 +1,10 @@
+---
+title: "Sermon 2771 — Peter's Fall and Restoration"
+linkTitle: "Sermon 2771"
+description: "And the Lord turned and looked at Peter. Then Peter remembered the word of the Lord, how He had said to him, Before the rooster crows, you will... (Luke 22:61, 62) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2771 | Peter's Fall and Restoration
 
 > And the Lord turned and looked at Peter. Then Peter remembered the word of the Lord, how He had said to him, Before the rooster crows, you will deny Me three times. So Peter went out and wept bitterly.  

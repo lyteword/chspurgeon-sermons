@@ -1,3 +1,10 @@
+---
+title: "Sermon 2761 — The Free Agency of Christ"
+linkTitle: "Sermon 2761"
+description: "And He came to Bethsaida; and they brought a blind man to Him, and begged Him to touch him. So He took the blind man by the hand and led him out of... (Mark 8:22-25) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2761 | The Free Agency of Christ
 
 > And He came to Bethsaida; and they brought a blind man to Him, and begged Him to touch him. So He took the blind man by the hand and led him out of the town. And when He had spit on his eyes and put His hands on him, He asked him if he saw anything. And he looked up and said, I see men as trees, walking. After that He put His hands again upon his eyes, and made him look up: and he was restored, and saw everyone clearly.  

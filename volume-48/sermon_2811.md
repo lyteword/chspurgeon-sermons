@@ -1,3 +1,10 @@
+---
+title: "Sermon 2811 — Moving"
+linkTitle: "Sermon 2811"
+description: "If Your Presence does not go with us, do not bring us up from here. (Exodus 33:15) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2811 | Moving
 
 > If Your Presence does not go with us, do not bring us up from here.  

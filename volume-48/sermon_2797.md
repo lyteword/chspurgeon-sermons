@@ -1,3 +1,10 @@
+---
+title: "Sermon 2797 — The Need and Nature of Conversion"
+linkTitle: "Sermon 2797"
+description: "Let the wicked forsake his ways, and the unrighteous man his thoughts: and let him return to the Lord, and He will have mercy upon him; and to our... (Isaiah 55:7) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2797 | The Need and Nature of Conversion
 
 > Let the wicked forsake his ways, and the unrighteous man his thoughts: and let him return to the Lord, and He will have mercy upon him; and to our God, for He will abundantly pardon.  

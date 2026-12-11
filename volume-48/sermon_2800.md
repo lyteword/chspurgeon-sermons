@@ -1,3 +1,10 @@
+---
+title: "Sermon 2800 — \"Pray, Always Pray\""
+linkTitle: "Sermon 2800"
+description: "In that day you will ask in My name, and I do not say to you that I shall pray the Father for you, for the Father Himself loves you, because you... (John 16:26,27) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2800 | "Pray, Always Pray"
 
 > In that day you will ask in My name, and I do not say to you that I shall pray the Father for you, for the Father Himself loves you, because you have loved Me, and have believed that I came forth from God.  

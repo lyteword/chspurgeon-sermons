@@ -1,3 +1,10 @@
+---
+title: "Sermon 2787 — Christ's Triple Character"
+linkTitle: "Sermon 2787"
+description: "Behold, I have given Him for a Witness to the people, a Leader and Commander to the people. (Isaiah 55:4) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2787 | Christ's Triple Character
 
 > Behold, I have given Him for a Witness to the people, a Leader and Commander to the people.  

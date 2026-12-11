@@ -1,3 +1,10 @@
+---
+title: "Sermon 2791 — A High Day in Heaven"
+linkTitle: "Sermon 2791"
+description: "Likewise, I say unto you, there is joy in the presence of the angels of God over one sinner who repents. (Luke 15:10) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2791 | A High Day in Heaven
 
 > Likewise, I say unto you, there is joy in the presence of the angels of God over one sinner who repents.  

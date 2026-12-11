@@ -1,3 +1,10 @@
+---
+title: "Sermon 2789 — Perfect Justification and Perfect Pardon"
+linkTitle: "Sermon 2789"
+description: "In those days, and in that time, says the Lord, the iniquity of Israel shall be sought for, and there shall be none; and the sins of Judah, and... (Jeremiah 50:20) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2789 | Perfect Justification and Perfect Pardon
 
 > In those days, and in that time, says the Lord, the iniquity of Israel shall be sought for, and there shall be none; and the sins of Judah, and they shall not be found: for I will pardon them whom I preserve.  

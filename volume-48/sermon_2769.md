@@ -1,3 +1,10 @@
+---
+title: "Sermon 2769 — The Weakened Christ Strengthened"
+linkTitle: "Sermon 2769"
+description: "And there appeared an angel unto Him from Heaven, strengthening Him. (Luke 22:43) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2769 | The Weakened Christ Strengthened
 
 > And there appeared an angel unto Him from Heaven, strengthening Him.  

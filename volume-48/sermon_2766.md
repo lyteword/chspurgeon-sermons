@@ -1,3 +1,10 @@
+---
+title: "Sermon 2766 — The Sluggard's Reproof"
+linkTitle: "Sermon 2766"
+description: "The sluggard will not plow because of the cold; therefore shall he beg in harvest and have nothing. (Proverbs 20:4) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2766 | The Sluggard's Reproof
 
 > The sluggard will not plow because of the cold; therefore shall he beg in harvest and have nothing.  

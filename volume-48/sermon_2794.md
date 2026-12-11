@@ -1,3 +1,10 @@
+---
+title: "Sermon 2794 — A Refreshing Canticle"
+linkTitle: "Sermon 2794"
+description: "We will remember Your love more than wine. Solomon's Song 1:4"
+weight: 35
+---
+
 # Sermon 2794 | A Refreshing Canticle
 
 > We will remember Your love more than wine.  

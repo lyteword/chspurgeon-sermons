@@ -1,3 +1,10 @@
+---
+title: "Sermon 2760 — A King Sent in Love"
+linkTitle: "Sermon 2760"
+description: "Then Hiram the king of Tyre answered in writing, which he sent to Solomon, Because the Lord has loved His people, He has made you king over them. (2 Chronicles 2:11) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2760 | A King Sent in Love
 
 > Then Hiram the king of Tyre answered in writing, which he sent to Solomon, Because the Lord has loved His people, He has made you king over them.  

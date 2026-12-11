@@ -1,3 +1,10 @@
+---
+title: "Sermon 2802 — Lukewarmness"
+linkTitle: "Sermon 2802"
+description: "I know your works, that you are neither cold nor hot: I would you were cold or hot. So then, because you are lukewarm, and neither cold nor... (Revelation 3:15,16) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2802 | Lukewarmness
 
 > I know your works, that you are neither cold nor hot: I would you were cold or hot. So then, because you are lukewarm, and neither cold nor hot, I will vomit you out of My mouth.  

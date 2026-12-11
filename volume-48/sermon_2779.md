@@ -1,3 +1,10 @@
+---
+title: "Sermon 2779 — Heart-communing"
+linkTitle: "Sermon 2779"
+description: "She communed with him about all that was in her heart. (1 Kings 10:2) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2779 | Heart-communing
 
 > She communed with him about all that was in her heart.  

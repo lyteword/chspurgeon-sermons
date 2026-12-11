@@ -1,3 +1,10 @@
+---
+title: "Sermon 2780 — The Sojourn in Mesech"
+linkTitle: "Sermon 2780"
+description: "Woe is me, that I sojourn in Mesech, that I dwell in the tents of Kedar! (Psalm 120:5) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2780 | The Sojourn in Mesech
 
 > Woe is me, that I sojourn in Mesech, that I dwell in the tents of Kedar!  

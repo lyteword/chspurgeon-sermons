@@ -1,3 +1,10 @@
+---
+title: "Sermon 2790 — Our Lord's Substitution"
+linkTitle: "Sermon 2790"
+description: "Who Himself bore our sins in His own body on the tree. (1 Peter 2:24) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2790 | Our Lord's Substitution
 
 > Who Himself bore our sins in His own body on the tree.  
