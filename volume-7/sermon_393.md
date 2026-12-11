@@ -1,3 +1,10 @@
+---
+title: "Sermon 393 — The Church: Conservative and Aggressive"
+linkTitle: "Sermon 393"
+description: "The Church of the living God, the pillar and ground of the Truth. (1 Timothy 3:15) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 393 | The Church: Conservative and Aggressive
 
 > The Church of the living God, the pillar and ground of the Truth.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 412 — God's First Words To The First Sinner"
+linkTitle: "Sermon 412"
+description: "The Lord God called to Adam and said unto him, Where are you? (Genesis 3:9) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 412 | God's First Words To The First Sinner
 
 > The Lord God called to Adam and said unto him, Where are you?  

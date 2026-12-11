@@ -1,3 +1,10 @@
+---
+title: "Sermon 421 — It is finished!"
+linkTitle: "Sermon 421"
+description: "When Jesus therefore had received the vinegar, He said, It is finished: and He bowed His head and gave up the ghost. (John 19:30) — A sermon by Charles H. Spurgeon."
+weight: 65
+---
+
 # Sermon 421 | It is finished!
 
 > When Jesus therefore had received the vinegar, He said, It is finished: and He bowed His head and gave up the ghost.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 403 — The Broken Column"
+linkTitle: "Sermon 403"
+description: "And another also said, Lord, I will follow thee: but (Luke 9:61) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 403 | The Broken Column
 
 > And another also said, Lord, I will follow thee: but  

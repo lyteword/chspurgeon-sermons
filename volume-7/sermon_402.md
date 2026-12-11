@@ -1,3 +1,10 @@
+---
+title: "Sermon 402 — The Joint Heirs and Their Divine Portion"
+linkTitle: "Sermon 402"
+description: "Joint heirs with Christ. (Romans 8:17) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 402 | The Joint Heirs and Their Divine Portion
 
 > Joint heirs with Christ.  

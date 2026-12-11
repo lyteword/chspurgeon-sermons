@@ -1,3 +1,10 @@
+---
+title: "Sermon 401 — Jacob's Waking Exclamation"
+linkTitle: "Sermon 401"
+description: "And Jacob awaked out of his sleep, and he said, Surely the Lord in this place; and I knew it not. (Genesis 28:16) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 401 | Jacob's Waking Exclamation
 
 > And Jacob awaked out of his sleep, and he said, Surely the Lord in this place; and I knew it not.  

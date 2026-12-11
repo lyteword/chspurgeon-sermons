@@ -1,3 +1,10 @@
+---
+title: "Sermon 351 — Plenteous Redemption"
+linkTitle: "Sermon 351"
+description: "With him is plenteous redemption. (Psalm 130:7) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 351 | Plenteous Redemption
 
 > With him is plenteous redemption.  

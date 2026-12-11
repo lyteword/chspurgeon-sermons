@@ -1,3 +1,10 @@
+---
+title: "Sermon 378 — Christ's Finished Work"
+linkTitle: "Sermon 378"
+description: "It is finished! (John 19:30) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 378 | Christ's Finished Work
 
 > It is finished!  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 422 — The Peacemaker"
+linkTitle: "Sermon 422"
+description: "Blessed are the peacemakers: for they shall be called the children of God. (Matthew 5:9) — A sermon by Charles H. Spurgeon."
+weight: 66
+---
+
 # Sermon 422 | The Peacemaker
 
 > Blessed are the peacemakers: for they shall be called the children of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 398 — The New Nature"
+linkTitle: "Sermon 398"
+description: "Being born again, not of corruptible seed, but of incorruptible, by the word of God, which liveth and abideth for over. For all flesh is as grass... (1 Peter 1:23-25) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 398 | The New Nature
 
 > Being born again, not of corruptible seed, but of incorruptible, by the word of God, which liveth and abideth for over. For all flesh is as grass, and all the glory of man as the flower of grass. The grass withereth, and the flower thereof falleth away: but the word of the Lord endureth for ever. And this is the word which by the gospel is preached unto you.  

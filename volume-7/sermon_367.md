@@ -1,3 +1,10 @@
+---
+title: "Sermon 367 — The Great Supreme"
+linkTitle: "Sermon 367"
+description: "Ascribe you greatness to our God. (Deuteronomy 32:3) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 367 | The Great Supreme
 
 > Ascribe you greatness to our God.  

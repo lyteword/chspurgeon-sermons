@@ -1,3 +1,10 @@
+---
+title: "Sermon 420 — Abram And The Ravenous Birds"
+linkTitle: "Sermon 420"
+description: "But when the fowls came down upon the carcasses, Abram drove them away. (Genesis 15:11) — A sermon by Charles H. Spurgeon."
+weight: 64
+---
+
 # Sermon 420 | Abram And The Ravenous Birds
 
 > But when the fowls came down upon the carcasses, Abram drove them away.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 360 — Adoption"
+linkTitle: "Sermon 360"
+description: "Having predestinated us unto the adoption of children by Jesus Christ to Himself, according to the good pleasure of His will. (Ephesians 1:5) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 360 | Adoption
 
 > Having predestinated us unto the adoption of children by Jesus Christ to Himself, according to the good pleasure of His will.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 348 — Consolation in Christ"
+linkTitle: "Sermon 348"
+description: "If there be therefore any consolation in Christ, if any comfort of love, if any fellowship of the Spirit, if any bowels and mercies. (Philippians 2:1) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 348 | Consolation in Christ
 
 > If there be therefore any consolation in Christ, if any comfort of love, if any fellowship of the Spirit, if any bowels and mercies.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 358 — The Earnest of Heaven"
+linkTitle: "Sermon 358"
+description: "That Holy Spirit of promise, which is the earnest of our inheritance. (Ephesians 1:13, 14) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 358 | The Earnest of Heaven
 
 > That Holy Spirit of promise, which is the earnest of our inheritance.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 394 — Even So, Father!"
+linkTitle: "Sermon 394"
+description: "At that time Jesus answered and said, I thank You, Father, Lord of Heaven and earth, that You have hidden these thing from the wise and prudent... (Matthew 11:25, 26) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 394 | Even So, Father!
 
 > At that time Jesus answered and said, I thank You, Father, Lord of Heaven and earth, that You have hidden these thing from the wise and prudent and have revealed them to babes. Even so, Father, for so it seemed good in Your sight.  

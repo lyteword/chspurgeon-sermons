@@ -1,3 +1,10 @@
+---
+title: "Sermon 409 — Fellowship With God"
+linkTitle: "Sermon 409"
+description: "That which we have seen and heard declare we unto you, that ye also may have fellowship with us: and truly our fellowship is with the Father, and with... (1 John 1:3) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 409 | Fellowship With God
 
 > That which we have seen and heard declare we unto you, that ye also may have fellowship with us: and truly our fellowship is with the Father, and with his Son Jesus Christ.  

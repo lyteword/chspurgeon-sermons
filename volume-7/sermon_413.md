@@ -1,3 +1,10 @@
+---
+title: "Sermon 413 — To Die Or Not To Die!"
+linkTitle: "Sermon 413"
+description: "Willing rather to be absent from the body and to be present with the Lord. (2 Corinthians 5:8) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 413 | To Die Or Not To Die!
 
 > Willing rather to be absent from the body and to be present with the Lord.  

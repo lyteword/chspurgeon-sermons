@@ -1,3 +1,10 @@
+---
+title: "Sermon 408 — Accidents, Not Punishments"
+linkTitle: "Sermon 408"
+description: "There were present at that season some that told him of the Galileans, whose blood Pilate had mingled with their sacrifices. And Jesus answering said... (Luke 13:1-5) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 408 | Accidents, Not Punishments
 
 > There were present at that season some that told him of the Galileans, whose blood Pilate had mingled with their sacrifices. And Jesus answering said unto them, suppose ye that these Galileans were sinners above all the Galileans, because they suffered such things? I tell you, Nay: but, except ye repent, ye shall all likewise perish. Or those eighteen, upon whom the tower in Siloam fell and slew them, think ye that they were sinners above all men that dwelt in Jerusalem! I tell you, Nay: but, except ye repent, ye shall all likewise perish.  

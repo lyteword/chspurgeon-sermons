@@ -1,3 +1,10 @@
+---
+title: "Sermon 371 — Opening Services"
+linkTitle: "Sermon 371"
+description: "Meeting of the Contributors."
+weight: 23
+---
+
 # Sermon 371 | Opening Services
 
 Meeting of the Contributors.

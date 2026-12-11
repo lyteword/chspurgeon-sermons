@@ -1,3 +1,10 @@
+---
+title: "Sermon 404 — Intercessory Prayer"
+linkTitle: "Sermon 404"
+description: "And the Lord turned the captivity of Job, when he prayed for his friends. (Job 42:10) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 404 | Intercessory Prayer
 
 > And the Lord turned the captivity of Job, when he prayed for his friends.  

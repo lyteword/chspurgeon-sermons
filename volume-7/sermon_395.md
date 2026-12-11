@@ -1,3 +1,10 @@
+---
+title: "Sermon 395 — Jehovah Tsidkenu: The Lord Our Righteousness"
+linkTitle: "Sermon 395"
+description: "This is his name whereby he shall be called, The Lord our Righteousness. (Jeremiah 23:6) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 395 | Jehovah Tsidkenu: The Lord Our Righteousness
 
 > This is his name whereby he shall be called, The Lord our Righteousness.  
