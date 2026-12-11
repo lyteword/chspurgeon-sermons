@@ -1,3 +1,10 @@
+---
+title: "Sermon 726 — Life Eternal"
+linkTitle: "Sermon 726"
+description: "And I give unto them eternal life; and they shall never perish, neither shall any man pluck them out of My hand. (John 10:28) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 726 | Life Eternal
 
 > And I give unto them eternal life; and they shall never perish, neither shall any man pluck them out of My hand.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 712 — War With Amalek"
+linkTitle: "Sermon 712"
+description: "Then came Amalek, and fought with Israel in Rephidim. (Exodus 17:8) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 712 | War With Amalek
 
 > Then came Amalek, and fought with Israel in Rephidim.  

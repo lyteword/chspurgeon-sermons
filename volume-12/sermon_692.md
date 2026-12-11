@@ -1,3 +1,10 @@
+---
+title: "Sermon 692 — Joy And Peace In Believing"
+linkTitle: "Sermon 692"
+description: "Joy and peace in believing. (Romans 15:13) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 692 | Joy And Peace In Believing
 
 > Joy and peace in believing.  

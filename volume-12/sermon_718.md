@@ -1,3 +1,10 @@
+---
+title: "Sermon 718 — The Standard Uplifted In The Face Of The Foe"
+linkTitle: "Sermon 718"
+description: "When the enemy shall come in like a flood, the Spirit of the Lord shall lift up a standard against him. (Isaiah 59:19) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 718 | The Standard Uplifted In The Face Of The Foe
 
 > When the enemy shall come in like a flood, the Spirit of the Lord shall lift up a standard against him.  

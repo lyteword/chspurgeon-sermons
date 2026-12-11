@@ -1,3 +1,10 @@
+---
+title: "Sermon 677 — Faith Versus Sight"
+linkTitle: "Sermon 677"
+description: "For we walk by faith, not by sight. (2 Corinthians 5:7) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 677 | Faith Versus Sight
 
 > For we walk by faith, not by sight.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 715 — Children's Bread Given To Dogs"
+linkTitle: "Sermon 715"
+description: "And she said, Truth, Lord: yet even the little dogs eat of the crumbs which fall from their masters' table. (Matthew 15:27) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 715 | Children's Bread Given To Dogs
 
 > And she said, Truth, Lord: yet even the little dogs eat of the crumbs which fall from their masters' table.  

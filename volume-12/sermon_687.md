@@ -1,3 +1,10 @@
+---
+title: "Sermon 687 — Messengers Wanted"
+linkTitle: "Sermon 687"
+description: "Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for Us? Then said I, Here am I! Send me. (Isaiah 6:8) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 687 | Messengers Wanted
 
 > Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for Us? Then said I, Here am I! Send me.  

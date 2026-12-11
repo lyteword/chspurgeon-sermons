@@ -1,3 +1,10 @@
+---
+title: "Sermon 679 — The Amen"
+linkTitle: "Sermon 679"
+description: "The Amen. (Revelation 3:14) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 679 | The Amen
 
 > The Amen.  

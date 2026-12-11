@@ -1,3 +1,10 @@
+---
+title: "Sermon 685 — Heedlessness In Religion"
+linkTitle: "Sermon 685"
+description: "But Jehu took no heed to walk in the Law of the Lord God of Israel with all his heart: for he departed not from the sins of Jeroboam, which made... (2 Kings 10:31) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 685 | Heedlessness In Religion
 
 > But Jehu took no heed to walk in the Law of the Lord God of Israel with all his heart: for he departed not from the sins of Jeroboam, which made Israel to sin.  

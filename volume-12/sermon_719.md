@@ -1,3 +1,10 @@
+---
+title: "Sermon 719 — Praying In The Holy Spirit"
+linkTitle: "Sermon 719"
+description: "Praying in the Holy Spirit. (Jude 1:20) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 719 | Praying In The Holy Spirit
 
 > Praying in the Holy Spirit.  

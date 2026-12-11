@@ -1,3 +1,10 @@
+---
+title: "Sermon 708 — The Blood Of Abel And The Blood Of Jesus"
+linkTitle: "Sermon 708"
+description: "And He said, 'What have you done? The voice of your brother's blood cries unto Me from the ground.' (Genesis 4:10) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 708 | The Blood Of Abel And The Blood Of Jesus
 
 > And He said, 'What have you done? The voice of your brother's blood cries unto Me from the ground.'  

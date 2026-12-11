@@ -1,3 +1,10 @@
+---
+title: "Sermon 699 — Sin Condemned And Executed By Christ Jesus"
+linkTitle: "Sermon 699"
+description: "For what the law could not do in that it was weak through the flesh, God did by sending His own Son in the likeness of sinful flesh, on account of sin... (Romans 8:3) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 699 | Sin Condemned And Executed By Christ Jesus
 
 > For what the law could not do in that it was weak through the flesh, God did by sending His own Son in the likeness of sinful flesh, on account of sin: He condemned sin in the flesh.  

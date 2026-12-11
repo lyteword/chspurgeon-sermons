@@ -1,3 +1,10 @@
+---
+title: "Sermon 724 — His Name: The Everlasting Father"
+linkTitle: "Sermon 724"
+description: "The Everlasting Father. (Isaiah 9:6) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 724 | His Name: The Everlasting Father
 
 > The Everlasting Father.  

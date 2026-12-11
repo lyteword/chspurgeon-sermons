@@ -1,3 +1,10 @@
+---
+title: "Sermon 711 — A Feast For Faith"
+linkTitle: "Sermon 711"
+description: "This also comes forth from the Lord of Hosts, Who is wonderful in counsel and excellent in working. (Isaiah 28:29) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 711 | A Feast For Faith
 
 > This also comes forth from the Lord of Hosts, Who is wonderful in counsel and excellent in working.  

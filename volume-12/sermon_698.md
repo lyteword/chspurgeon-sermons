@@ -1,3 +1,10 @@
+---
+title: "Sermon 698 — Seeing Is Not Believing, But Believing Is Seeing"
+linkTitle: "Sermon 698"
+description: "Whom having not seen you love. Though now you do not see Him, yet believing, you rejoice with joy inexpressible and full of glory, receiving the end... (1 Peter 1:8,9) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 698 | Seeing Is Not Believing, But Believing Is Seeing
 
 > Whom having not seen you love. Though now you do not see Him, yet believing, you rejoice with joy inexpressible and full of glory, receiving the end of your faith, even the salvation of your souls.  

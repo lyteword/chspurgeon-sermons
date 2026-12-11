@@ -1,3 +1,10 @@
+---
+title: "Sermon 709 — Kicking Against The Pricks"
+linkTitle: "Sermon 709"
+description: "It is hard for you to kick against the pricks. (Acts 9:5) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 709 | Kicking Against The Pricks
 
 > It is hard for you to kick against the pricks.  

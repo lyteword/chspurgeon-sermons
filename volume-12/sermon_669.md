@@ -1,3 +1,10 @@
+---
+title: "Sermon 669 — Open Heart For The Great Savior"
+linkTitle: "Sermon 669"
+description: "But as many as received Him, to them gave He power to become the sons of God, even to them that believe on His name: who were born, not of blood, nor of... (John 1:12) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 669 | Open Heart For The Great Savior
 
 > But as many as received Him, to them gave He power to become the sons of God, even to them that believe on His name: who were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.  

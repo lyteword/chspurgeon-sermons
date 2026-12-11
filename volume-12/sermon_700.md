@@ -1,3 +1,10 @@
+---
+title: "Sermon 700 — Order and Argument in Prayer"
+linkTitle: "Sermon 700"
+description: "Oh that I knew where I might find him! that I might come even to his seat! I would order my cause before him, and fill my mouth with arguments. (Job 23:3,4) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 700 | Order and Argument in Prayer
 
 > Oh that I knew where I might find him! that I might come even to his seat! I would order my cause before him, and fill my mouth with arguments.  

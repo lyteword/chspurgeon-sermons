@@ -1,3 +1,10 @@
+---
+title: "Sermon 691 — An Immovable Foundation"
+linkTitle: "Sermon 691"
+description: "If the foundations are destroyed, what can the righteous do? (Psalm 11:3) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 691 | An Immovable Foundation
 
 > If the foundations are destroyed, what can the righteous do?  

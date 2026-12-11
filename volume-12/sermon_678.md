@@ -1,3 +1,10 @@
+---
+title: "Sermon 678 — Praise Your God, O Zion!"
+linkTitle: "Sermon 678"
+description: "And when He was come near, even now at the descent of the Mount of Olives, the whole multitude of the disciples began to rejoice and praise God with... (Luke 19:37-40) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 678 | Praise Your God, O Zion!
 
 > And when He was come near, even now at the descent of the Mount of Olives, the whole multitude of the disciples began to rejoice and praise God with a loud voice for all the mighty works that they had seen, saying, Blessed is the King that comes in the name of the Lord! Peace in Heaven, and glory in the highest! And some of the Pharisees from among the multitude said unto Him, Master, rebuke Your disciples. But He answered and said unto them, I tell you that if these should hold their peace, the stones would immediately cry out.  

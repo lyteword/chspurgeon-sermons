@@ -1,3 +1,10 @@
+---
+title: "Sermon 710 — The Great White Throne"
+linkTitle: "Sermon 710"
+description: "And I saw a great white throne, and Him that sat on it, from whose face the earth and the Heaven fled away. And there was found no place for them. (Revelation 20:11) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 710 | The Great White Throne
 
 > And I saw a great white throne, and Him that sat on it, from whose face the earth and the Heaven fled away. And there was found no place for them.  

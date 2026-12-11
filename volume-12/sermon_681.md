@@ -1,3 +1,10 @@
+---
+title: "Sermon 681 — Eyes Opened"
+linkTitle: "Sermon 681"
+description: "And God opened her eyes, and she saw a well of water. (Genesis 21:19) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 681 | Eyes Opened
 
 > And God opened her eyes, and she saw a well of water.  

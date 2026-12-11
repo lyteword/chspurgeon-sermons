@@ -1,3 +1,10 @@
+---
+title: "Sermon 686 — Obedience Better Than Sacrifice"
+linkTitle: "Sermon 686"
+description: "Behold, to obey is better than sacrifice, and to hearken than the fat of rams. (1 Samuel 15:22) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 686 | Obedience Better Than Sacrifice
 
 > Behold, to obey is better than sacrifice, and to hearken than the fat of rams.  
