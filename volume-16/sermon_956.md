@@ -1,3 +1,10 @@
+---
+title: "Sermon 956 — Think Well And Do Well"
+linkTitle: "Sermon 956"
+description: "For Your loving kindness is before my eyes: and I have walked in Your Truth. (Psalm 26:3) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 956 | Think Well And Do Well
 
 > For Your loving kindness is before my eyes: and I have walked in Your Truth.  

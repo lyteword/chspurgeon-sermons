@@ -1,3 +1,10 @@
+---
+title: "Sermon 954 — A Most Needful Prayer Concerning The Holy Spirit"
+linkTitle: "Sermon 954"
+description: "Cast me not away from Your Presence. And take not Your Holy Spirit from me. (Psalm 51:11) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 954 | A Most Needful Prayer Concerning The Holy Spirit
 
 > Cast me not away from Your Presence. And take not Your Holy Spirit from me.  

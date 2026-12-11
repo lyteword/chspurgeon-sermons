@@ -1,3 +1,10 @@
+---
+title: "Sermon 961 — The Saint One With His Savior"
+linkTitle: "Sermon 961"
+description: "He that is joined unto the Lord is one spirit. (1 Corinthians 6:17) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 961 | The Saint One With His Savior
 
 > He that is joined unto the Lord is one spirit.  

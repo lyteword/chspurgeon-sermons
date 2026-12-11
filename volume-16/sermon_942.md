@@ -1,3 +1,10 @@
+---
+title: "Sermon 942 — The Way"
+linkTitle: "Sermon 942"
+description: "Jesus said unto him, I am the way. (John 14:6) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 942 | The Way
 
 > Jesus said unto him, I am the way.  

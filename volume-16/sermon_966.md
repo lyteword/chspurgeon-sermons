@@ -1,3 +1,10 @@
+---
+title: "Sermon 966 — Joseph's Bones"
+linkTitle: "Sermon 966"
+description: "By faith Joseph, when he died, made mention of the departing of the children of Israel. And gave commandment concerning his bones. (Hebrews 11:22) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 966 | Joseph's Bones
 
 > By faith Joseph, when he died, made mention of the departing of the children of Israel. And gave commandment concerning his bones.  

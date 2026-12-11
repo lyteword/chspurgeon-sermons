@@ -1,3 +1,10 @@
+---
+title: "Sermon 965 — Purging Out the Leaven"
+linkTitle: "Sermon 965"
+description: "Know you not that a little leaven leavens the whole lump? Purge out, therefore, the old leaven, that you may be a new lump, as you are... (1 Corinthians 5:6-8) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 965 | Purging Out the Leaven
 
 > Know you not that a little leaven leavens the whole lump? Purge out, therefore, the old leaven, that you may be a new lump, as you are unleavened. For even Christ our Passover is sacrificed for us. Therefore let us keep the feast, not with old leaven, neither with the leaven of malice and wickedness. But with the unleavened bread of sincerity and truth.  

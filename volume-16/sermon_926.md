@@ -1,3 +1,10 @@
+---
+title: "Sermon 926 — The Sine Qua Non"
+linkTitle: "Sermon 926"
+description: "Jesus answered him, If I do not wash you, you have no part with Me. (John 13:8) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 926 | The Sine Qua Non
 
 > Jesus answered him, If I do not wash you, you have no part with Me.  

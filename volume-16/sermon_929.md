@@ -1,3 +1,10 @@
+---
+title: "Sermon 929 — The Model Home Mission and the Model Home Missionary"
+linkTitle: "Sermon 929"
+description: "Who went about doing good. (Acts 10:38) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 929 | The Model Home Mission and the Model Home Missionary
 
 > Who went about doing good.  

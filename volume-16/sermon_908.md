@@ -1,3 +1,10 @@
+---
+title: "Sermon 908 — Assured Security In Christ"
+linkTitle: "Sermon 908"
+description: "I know Whom I have believed, and am persuaded that He is able to keep that which I have committed unto Him against that day. (2 Timothy 1:12) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 908 | Assured Security In Christ
 
 > I know Whom I have believed, and am persuaded that He is able to keep that which I have committed unto Him against that day.  

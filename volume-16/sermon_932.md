@@ -1,3 +1,10 @@
+---
+title: "Sermon 932 — How God Condemned Sin"
+linkTitle: "Sermon 932"
+description: "For what the Law could not do, in that it was weak through the flesh, God sending His own Son in the likeness of sinful flesh, and for sin, condemned... (Romans 8:3) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 932 | How God Condemned Sin
 
 > For what the Law could not do, in that it was weak through the flesh, God sending His own Son in the likeness of sinful flesh, and for sin, condemned sin in the flesh.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 922 — Sincerity And Duplicity"
+linkTitle: "Sermon 922"
+description: "Hereby we do know that we know Him, if we keep His commandments. He that says, I know Him, and keeps not His commandments, is a liar, and the truth... (1 John 2:3,4) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 922 | Sincerity And Duplicity
 
 > Hereby we do know that we know Him, if we keep His commandments. He that says, I know Him, and keeps not His commandments, is a liar, and the truth is not in him.  

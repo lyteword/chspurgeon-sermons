@@ -1,3 +1,10 @@
+---
+title: "Sermon 917 — Precious, Honorable, Beloved"
+linkTitle: "Sermon 917"
+description: "Since you were precious in My sight you have been honorable, and I have loved you. (Isaiah 43:4) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 917 | Precious, Honorable, Beloved
 
 > Since you were precious in My sight you have been honorable, and I have loved you.  

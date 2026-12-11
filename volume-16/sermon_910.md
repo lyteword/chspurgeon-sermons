@@ -1,3 +1,10 @@
+---
+title: "Sermon 910 — Overwhelming Obligations"
+linkTitle: "Sermon 910"
+description: "What shall I render unto the Lord for all His benefits toward me? (Psalm 116:12) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 910 | Overwhelming Obligations
 
 > What shall I render unto the Lord for all His benefits toward me?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 925 — Individual Sin Laid On Jesus"
+linkTitle: "Sermon 925"
+description: "All we like sheep have gone astray. We have turned, every one to his own way; and the Lord has laid on Him the iniquity of us all. (Isaiah 53:6) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 925 | Individual Sin Laid On Jesus
 
 > All we like sheep have gone astray. We have turned, every one to his own way; and the Lord has laid on Him the iniquity of us all.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 935 — The Sad Wonder"
+linkTitle: "Sermon 935"
+description: "And He marvelled because of their unbelief. (Mark 6:6) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 935 | The Sad Wonder
 
 > And He marvelled because of their unbelief.  

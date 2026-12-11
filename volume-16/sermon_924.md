@@ -1,3 +1,10 @@
+---
+title: "Sermon 924 — Jesus Only"
+linkTitle: "Sermon 924"
+description: "And when they had lifted up their eyes, they saw no man, save Jesus only. (Matthew 17:8) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 924 | Jesus Only
 
 > And when they had lifted up their eyes, they saw no man, save Jesus only.  

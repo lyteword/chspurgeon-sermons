@@ -1,3 +1,10 @@
+---
+title: "Sermon 951 — The Unrivalled Eloquence of Jesus"
+linkTitle: "Sermon 951"
+description: "The officers answered, Never man spoke like this Man. (John 7:46) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 951 | The Unrivalled Eloquence of Jesus
 
 > The officers answered, Never man spoke like this Man.  

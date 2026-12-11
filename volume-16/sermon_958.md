@@ -1,3 +1,10 @@
+---
+title: "Sermon 958 — Dei Gratia"
+linkTitle: "Sermon 958"
+description: "To the praise of the glory of His Grace. (Ephesians 1:6) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 958 | Dei Gratia
 
 > To the praise of the glory of His Grace.  

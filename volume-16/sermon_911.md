@@ -1,3 +1,10 @@
+---
+title: "Sermon 911 — The Putting Away Of Sin"
+linkTitle: "Sermon 911"
+description: "Now once in the end of the world has He appeared to put away sin by the sacrifice of Himself. (Hebrews 9:26) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 911 | The Putting Away Of Sin
 
 > Now once in the end of the world has He appeared to put away sin by the sacrifice of Himself.  

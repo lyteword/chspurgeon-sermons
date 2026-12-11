@@ -1,3 +1,10 @@
+---
+title: "Sermon 963 — Our King, Our Joy"
+linkTitle: "Sermon 963"
+description: "Let the children of Zion be joyful in their King. (Psalm 149:2) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 963 | Our King, Our Joy
 
 > Let the children of Zion be joyful in their King.  

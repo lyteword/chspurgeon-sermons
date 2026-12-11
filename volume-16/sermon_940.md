@@ -1,3 +1,10 @@
+---
+title: "Sermon 940 — The Winnowing Fan"
+linkTitle: "Sermon 940"
+description: "Follow peace with all men, and holiness, without which no man shall see the Lord: looking diligently lest any man fail of the Grace of God; lest... (Hebrews 12:14,15) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 940 | The Winnowing Fan
 
 > Follow peace with all men, and holiness, without which no man shall see the Lord: looking diligently lest any man fail of the Grace of God; lest any root of bitterness springing up trouble you, and thereby many be defiled.  
