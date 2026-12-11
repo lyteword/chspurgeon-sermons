@@ -1,3 +1,10 @@
+---
+title: "Sermon 1377 — Taking Hold of God"
+linkTitle: "Sermon 1377"
+description: "There is none that calls upon Your name, that stirs up himself to take hold of You. (Isaiah 64:7) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1377 | Taking Hold of God
 
 > There is none that calls upon Your name, that stirs up himself to take hold of You.  

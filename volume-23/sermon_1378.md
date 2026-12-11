@@ -1,3 +1,10 @@
+---
+title: "Sermon 1378 — The Righteous Father Known and Loved"
+linkTitle: "Sermon 1378"
+description: "O righteous Father, the world has not known You. But I have known You, and these have known that You have sent Me. And I have declared unto them... (John 17:25,26) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1378 | The Righteous Father Known and Loved
 
 > O righteous Father, the world has not known You. But I have known You, and these have known that You have sent Me. And I have declared unto them Your name, and will declare it; that the love with which You have loved Me may be in them, and I in them.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1360 — The Good Samaritan"
+linkTitle: "Sermon 1360"
+description: "And, behold, a certain lawyer stood up, and tempted Him, saying, Master, what shall I do to inherit eternal life? He said unto him, What is written... (Luke 10:25-37) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1360 | The Good Samaritan
 
 > And, behold, a certain lawyer stood up, and tempted Him, saying, Master, what shall I do to inherit eternal life? He said unto him, What is written in the Law? How do you read it? And he, answering, said, You shall love the Lord your God with all your heart, and with all your soul, and with all your strength, and with all your mind; and your neighbor as yourself. And He said unto him, You have answered right; do this, and you shall live. But he, willing to justify himself said unto Jesus, And who is my neighbor? And Jesus, answering, said, A certain man went down from Jerusalem to Jericho, and fell among thieves, which stripped him of his raiment, and wounded him, and departed, leaving him half dead. And by chance there came down a certain priest that way; and when he saw him, he passed by on the other side. And likewise a Levite, when he was at the place, came and looked on him, and passed by on the other side. But a certain Samaritan, as he journeyed, came where he was; and when he saw him, he had compassion on him, and went to him, and bound up his wounds, pouring in oil and wine, and set him on his own beast, and brought him to an inn, and took care of him. And on the morrow when he departed, he took out two pence, and gave them to the host, and said unto him, Take care of him; and whatever you spend more, when I come again, I will repay you. Which now of these three, do you think, was neighbor unto him that fell among the thieves? And he said, He that showed mercy on him. Then said Jesus unto him, Go, and do you likewise.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1384 — A Round of Delights"
+linkTitle: "Sermon 1384"
+description: "Now the God of Hope fill you with all joy and peace in believing, that you may abound in hope, through the power of the Holy Spirit. (Romans 15:13) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1384 | A Round of Delights
 
 > Now the God of Hope fill you with all joy and peace in believing, that you may abound in hope, through the power of the Holy Spirit.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1364 — Nevertheless, Hereafter"
+linkTitle: "Sermon 1364"
+description: "Jesus said unto him, You have said (or said so), nevertheless, I say unto you, Hereafter shall you see the Son of Man sitting on the right hand of... (Matthew 26:64) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1364 | Nevertheless, Hereafter
 
 > Jesus said unto him, You have said (or said so), nevertheless, I say unto you, Hereafter shall you see the Son of Man sitting on the right hand of the Power, and coming on the clouds of Heaven.  

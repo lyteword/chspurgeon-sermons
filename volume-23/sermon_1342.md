@@ -1,3 +1,10 @@
+---
+title: "Sermon 1342 — Dagon's Ups and Downs"
+linkTitle: "Sermon 1342"
+description: "When the Philistines took the Ark of God, they brought it into the house of Dagon, and set it by Dagon. And when they of Ashdod arose early on the... (1 Samuel 5:2-4) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1342 | Dagon's Ups and Downs
 
 > When the Philistines took the Ark of God, they brought it into the house of Dagon, and set it by Dagon. And when they of Ashdod arose early on the morrow, behold, Dagon was fallen upon his face to the earth before the Ark of the Lord. And they took Dagon, and set him in his place again. And when they arose early on the morrow morning, behold, Dagon was fallen upon his face to the ground before the Ark of the Lord; and the head of Dagon and both the palms of his hands were cut off upon the threshold; only the stump of Dagon was left to him.  

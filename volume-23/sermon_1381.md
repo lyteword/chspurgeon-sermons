@@ -1,3 +1,10 @@
+---
+title: "Sermon 1381 — A Sunday School Sermon"
+linkTitle: "Sermon 1381"
+description: "He shall gather the lambs with His arm, and carry them in His bosom. (Isaiah 40:11) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1381 | A Sunday School Sermon
 
 > He shall gather the lambs with His arm, and carry them in His bosom.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1345 — For Whom Is The Gospel Meant?"
+linkTitle: "Sermon 1345"
+description: "They that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance. (Mark 2:17) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1345 | For Whom Is The Gospel Meant?
 
 > They that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance.  

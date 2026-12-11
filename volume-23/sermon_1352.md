@@ -1,3 +1,10 @@
+---
+title: "Sermon 1352 — Strong Consolation for the Lord's Refugees"
+linkTitle: "Sermon 1352"
+description: "That by two immutable things, in which it was impossible for God to lie, we might have a strong consolation, who have fled for refuge to lay hold... (Hebrews 6:18) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1352 | Strong Consolation for the Lord's Refugees
 
 > That by two immutable things, in which it was impossible for God to lie, we might have a strong consolation, who have fled for refuge to lay hold upon the hope set before us.  

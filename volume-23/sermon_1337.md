@@ -1,3 +1,10 @@
+---
+title: "Sermon 1337 — Love's Medicines and Miracles"
+linkTitle: "Sermon 1337"
+description: "Behold, for peace I had great bitterness: but You have, in love to my soul, delivered it from the pit of corruption: for You have cast all my sins... (Isaiah 38:17) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1337 | Love's Medicines and Miracles
 
 > Behold, for peace I had great bitterness: but You have, in love to my soul, delivered it from the pit of corruption: for You have cast all my sins behind Your back.  

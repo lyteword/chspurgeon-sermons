@@ -1,3 +1,10 @@
+---
+title: "Sermon 1334 — Coming, Always Coming"
+linkTitle: "Sermon 1334"
+description: "To whom coming. (1 Peter 2:4) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1334 | Coming, Always Coming
 
 > To whom coming.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1332 — Our Urgent Need of the Holy Spirit"
+linkTitle: "Sermon 1332"
+description: "Through the power of the Holy Spirit. (Romans 15:13) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1332 | Our Urgent Need of the Holy Spirit
 
 > Through the power of the Holy Spirit.  

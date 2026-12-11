@@ -1,3 +1,10 @@
+---
+title: "Sermon 1333 — \"Rest in the Lord\""
+linkTitle: "Sermon 1333"
+description: "Rest in the Lord. (Psalm 37:7) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1333 | "Rest in the Lord"
 
 > Rest in the Lord.  

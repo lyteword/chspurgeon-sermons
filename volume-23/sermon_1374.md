@@ -1,3 +1,10 @@
+---
+title: "Sermon 1374 — \"Forever With The Lord\""
+linkTitle: "Sermon 1374"
+description: "So shall we be forever with the Lord. (1 Thessalonians 4:17) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1374 | "Forever With The Lord"
 
 > So shall we be forever with the Lord.  

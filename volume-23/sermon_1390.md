@@ -1,3 +1,10 @@
+---
+title: "Sermon 1390 — Brief, Silent Prayer"
+linkTitle: "Sermon 1390"
+description: "So I prayed to the God of Heaven. (Nehemiah 2:4) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1390 | Brief, Silent Prayer
 
 > So I prayed to the God of Heaven.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1351 — The Divine Call for Missionaries"
+linkTitle: "Sermon 1351"
+description: "Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for Us? Then said I, Here am I; send me. (Isaiah 6:8) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1351 | The Divine Call for Missionaries
 
 > Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for Us? Then said I, Here am I; send me.  

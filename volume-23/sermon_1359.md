@@ -1,3 +1,10 @@
+---
+title: "Sermon 1359 — Happiness, the Privilege and Duty of Christians"
+linkTitle: "Sermon 1359"
+description: "Happy are you, O Israel; who is like unto you? O people saved by the Lord, the shield of your help, and who is the sword of your excellency! And... (Deuteronomy 33:29) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1359 | Happiness, the Privilege and Duty of Christians
 
 > Happy are you, O Israel; who is like unto you? O people saved by the Lord, the shield of your help, and who is the sword of your excellency! And your enemies shall be found liars unto you; and you shall tread upon their high places.  

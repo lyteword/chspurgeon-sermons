@@ -1,3 +1,10 @@
+---
+title: "Sermon 1366 — The Danger of Unconfessed Sin"
+linkTitle: "Sermon 1366"
+description: "When I kept silence, my bones waxed old through my roaring all the day long. (Psalm 32:3) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1366 | The Danger of Unconfessed Sin
 
 > When I kept silence, my bones waxed old through my roaring all the day long.  

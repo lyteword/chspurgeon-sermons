@@ -1,3 +1,10 @@
+---
+title: "Sermon 1331 — The Two \"Comes\""
+linkTitle: "Sermon 1331"
+description: "And the Spirit and the bride say, Come! And let him who hears say, Come! And let him who thirsts come. And whoever will, let him take the water... (Revelation 22:17) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1331 | The Two "Comes"
 
 > And the Spirit and the bride say, Come! And let him who hears say, Come! And let him who thirsts come. And whoever will, let him take the water of life freely.  

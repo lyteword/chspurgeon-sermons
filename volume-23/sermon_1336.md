@@ -1,3 +1,10 @@
+---
+title: "Sermon 1336 — A Family Sermon"
+linkTitle: "Sermon 1336"
+description: "And the Lord said unto Noah, Come you and all your house into the ark...And Noah went in, and his sons, and his wife, and his sons' wives with him... (Genesis 7:1, 7) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1336 | A Family Sermon
 
 > And the Lord said unto Noah, Come you and all your house into the ark...And Noah went in, and his sons, and his wife, and his sons' wives with him, into the ark, because of the waters of the flood.  

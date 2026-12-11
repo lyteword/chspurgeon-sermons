@@ -1,3 +1,10 @@
+---
+title: "Sermon 1367 — Strong Faith"
+linkTitle: "Sermon 1367"
+description: "But was strong in faith, giving glory to God. (Romans 4:20) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1367 | Strong Faith
 
 > But was strong in faith, giving glory to God.  

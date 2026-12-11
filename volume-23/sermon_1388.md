@@ -1,3 +1,10 @@
+---
+title: "Sermon 1388 — Jesus Christ Himself"
+linkTitle: "Sermon 1388"
+description: "Jesus Christ Himself. (Ephesians 2:20) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1388 | Jesus Christ Himself
 
 > Jesus Christ Himself.  

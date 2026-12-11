@@ -1,3 +1,10 @@
+---
+title: "Sermon 1344 — The Student's Prayer"
+linkTitle: "Sermon 1344"
+description: "Make me to understand the way of Your precepts: so shall I talk of Your wondrous works. (Psalm 119:27) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1344 | The Student's Prayer
 
 > Make me to understand the way of Your precepts: so shall I talk of Your wondrous works.  

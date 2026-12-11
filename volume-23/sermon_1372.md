@@ -1,3 +1,10 @@
+---
+title: "Sermon 1372 — God Our Portion and His Word Our Treasure"
+linkTitle: "Sermon 1372"
+description: "You are my portion, O Lord: I have said that I would keep Your Words. (Psalm 119:57) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1372 | God Our Portion and His Word Our Treasure
 
 > You are my portion, O Lord: I have said that I would keep Your Words.  

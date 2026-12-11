@@ -1,3 +1,10 @@
+---
+title: "Sermon 1379 — The Magnanimity of God"
+linkTitle: "Sermon 1379"
+description: "Behold, God is mighty, and despises not any: He is mighty in strength and wisdom (or, in strength of heart) (Job 36:5) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1379 | The Magnanimity of God
 
 > Behold, God is mighty, and despises not any: He is mighty in strength and wisdom (or, in strength of heart)  
