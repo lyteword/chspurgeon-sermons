@@ -1,3 +1,10 @@
+---
+title: "Sermon 3482 — Struggling Against Sin"
+linkTitle: "Sermon 3482"
+description: "I cried with my whole heart; hear me, O Lord: I will keep Your statutes. I cried unto You; save me, and I shall keep Your testimonies. (Psalm 119:145,146) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 3482 | Struggling Against Sin
 
 > I cried with my whole heart; hear me, O Lord: I will keep Your statutes. I cried unto You; save me, and I shall keep Your testimonies.  

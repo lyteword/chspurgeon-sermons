@@ -1,3 +1,10 @@
+---
+title: "Sermon 3460 — Praise Comely to the Upright"
+linkTitle: "Sermon 3460"
+description: "Praise is comely for the upright. (Psalm 33:1) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 3460 | Praise Comely to the Upright
 
 > Praise is comely for the upright.  

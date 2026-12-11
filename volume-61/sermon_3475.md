@@ -1,3 +1,10 @@
+---
+title: "Sermon 3475 — The Soul's Great Crisis"
+linkTitle: "Sermon 3475"
+description: "For without the law sin was dead. For I was alive without the law once, but when the commandment came, sin revived, and I died. (Romans 7:8,9) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3475 | The Soul's Great Crisis
 
 > For without the law sin was dead. For I was alive without the law once, but when the commandment came, sin revived, and I died.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3476 — Holy Song From Happy Saints"
+linkTitle: "Sermon 3476"
+description: "Now will I sing to my Well-Beloved a song of my Beloved. (Isaiah 5:1) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 3476 | Holy Song From Happy Saints
 
 > Now will I sing to my Well-Beloved a song of my Beloved.  

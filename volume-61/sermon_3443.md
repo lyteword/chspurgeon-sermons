@@ -1,3 +1,10 @@
+---
+title: "Sermon 3443 — Seeing Jesus"
+linkTitle: "Sermon 3443"
+description: "Yet a little while, and the world sees Me no more; but you see Me. (John 14:19) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 3443 | Seeing Jesus
 
 > Yet a little while, and the world sees Me no more; but you see Me.  

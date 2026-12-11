@@ -1,3 +1,10 @@
+---
+title: "Sermon 3491 — The Savior's Charity"
+linkTitle: "Sermon 3491"
+description: "Jesus answered and said unto him, What do you want Me to do for you? (Mark 10:51) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3491 | The Savior's Charity
 
 > Jesus answered and said unto him, What do you want Me to do for you?  

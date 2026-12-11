@@ -1,3 +1,10 @@
+---
+title: "Sermon 3448 — God's Glory and His Goodness"
+linkTitle: "Sermon 3448"
+description: "And he said, I beseech You, show me Your Glory. And He said, I will make all My goodness pass before you, and I will proclaim the name of the Lord... (Exodus 33:18-23) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3448 | God's Glory and His Goodness
 
 > And he said, I beseech You, show me Your Glory. And He said, I will make all My goodness pass before you, and I will proclaim the name of the Lord before you; and will be gracious to whom I will be gracious, and will show mercy on whom I will show mercy. And He said, You cannot see My face: for there shall no man see Me, and live. And the Lord said, Behold, there is a place by Me, and you shall stand upon a rock: and it shall come to pass, while My Glory passes by, that I will put you in a cliff of the rock, and will cover you with My hand when I pass by: and I will take away My hand, and you shall see My back parts: but My face shall not be seen.  

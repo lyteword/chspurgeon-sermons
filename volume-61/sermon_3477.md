@@ -1,3 +1,10 @@
+---
+title: "Sermon 3477 — Araunah's Threshing Floor"
+linkTitle: "Sermon 3477"
+description: "This is the house of the Lord God, and this is the altar of the burnt offering for Israel. (1 Chronicles 22:1) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 3477 | Araunah's Threshing Floor
 
 > This is the house of the Lord God, and this is the altar of the burnt offering for Israel.  

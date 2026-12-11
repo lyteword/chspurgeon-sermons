@@ -1,3 +1,10 @@
+---
+title: "Sermon 3473 — Household Sin and Sorrow"
+linkTitle: "Sermon 3473"
+description: "And he said, Your brother came with subtlety and has taken away your blessing. (Genesis 27:35) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 3473 | Household Sin and Sorrow
 
 > And he said, Your brother came with subtlety and has taken away your blessing.  

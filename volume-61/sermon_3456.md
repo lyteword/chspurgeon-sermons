@@ -1,3 +1,10 @@
+---
+title: "Sermon 3456 — \"Peace Be Unto You\""
+linkTitle: "Sermon 3456"
+description: "And as they thus spoke... Peace be unto you. (Luke 24:36) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3456 | "Peace Be Unto You"
 
 > And as they thus spoke... Peace be unto you.  

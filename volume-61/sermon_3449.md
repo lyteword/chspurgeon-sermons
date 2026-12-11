@@ -1,3 +1,10 @@
+---
+title: "Sermon 3449 — Buying the Truth"
+linkTitle: "Sermon 3449"
+description: "Buy the truth, and sell it not. (Proverbs 23:23) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 3449 | Buying the Truth
 
 > Buy the truth, and sell it not.  

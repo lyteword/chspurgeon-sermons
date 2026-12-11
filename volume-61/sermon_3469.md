@@ -1,3 +1,10 @@
+---
+title: "Sermon 3469 — Martha and Mary"
+linkTitle: "Sermon 3469"
+description: "And Jesus answered and said unto her, Martha, Martha, you are careful and troubled about many things: but one thing is necessary; and Mary has... (Luke 10:41-42) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 3469 | Martha and Mary
 
 > And Jesus answered and said unto her, Martha, Martha, you are careful and troubled about many things: but one thing is necessary; and Mary has chosen that good part which shall not be taken away from her.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3459 — More and More"
+linkTitle: "Sermon 3459"
+description: "But He gives more Grace. (James 4:6) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 3459 | More and More
 
 > But He gives more Grace.  

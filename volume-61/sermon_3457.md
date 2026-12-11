@@ -1,3 +1,10 @@
+---
+title: "Sermon 3457 — All Are Guilty"
+linkTitle: "Sermon 3457"
+description: "Pilate said unto them... 'Let Him be crucified' (Matthew 27:22,23) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 3457 | All Are Guilty
 
 > Pilate said unto them... 'Let Him be crucified'  

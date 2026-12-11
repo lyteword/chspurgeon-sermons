@@ -1,3 +1,10 @@
+---
+title: "Sermon 3446 — \"Christ Is All\""
+linkTitle: "Sermon 3446"
+description: "Christ is all. (Colossians 3:11) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3446 | "Christ Is All"
 
 > Christ is all.  

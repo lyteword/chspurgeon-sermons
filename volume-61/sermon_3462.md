@@ -1,3 +1,10 @@
+---
+title: "Sermon 3462 — To the Rescue"
+linkTitle: "Sermon 3462"
+description: "Shall the prey be taken from the mighty, or the lawful captive be delivered? (Isaiah 49:24) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 3462 | To the Rescue
 
 > Shall the prey be taken from the mighty, or the lawful captive be delivered?  

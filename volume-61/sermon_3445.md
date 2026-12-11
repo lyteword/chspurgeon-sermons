@@ -1,3 +1,10 @@
+---
+title: "Sermon 3445 — Strong Faith in a Faithful God"
+linkTitle: "Sermon 3445"
+description: "I will cry unto God Most High; unto God that performs all things for me. (Psalm 57:2) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 3445 | Strong Faith in a Faithful God
 
 > I will cry unto God Most High; unto God that performs all things for me.  

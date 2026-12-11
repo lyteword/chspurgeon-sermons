@@ -1,3 +1,10 @@
+---
+title: "Sermon 3452 — Belief in the Resurrection"
+linkTitle: "Sermon 3452"
+description: "He is risen. (Mark 16:6) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 3452 | Belief in the Resurrection
 
 > He is risen.  

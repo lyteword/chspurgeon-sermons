@@ -1,3 +1,10 @@
+---
+title: "Sermon 3492 — God's Word Not to Be Refused"
+linkTitle: "Sermon 3492"
+description: "See that you refuse not Him who speaks. For if they escaped not who refused Him who spoke on earth, much more shall not we escape, if we turn away... (Hebrews 12:25) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 3492 | God's Word Not to Be Refused
 
 > See that you refuse not Him who speaks. For if they escaped not who refused Him who spoke on earth, much more shall not we escape, if we turn away from Him who speaks from Heaven.  

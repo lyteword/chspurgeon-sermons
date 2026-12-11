@@ -1,3 +1,10 @@
+---
+title: "Sermon 3444 — Keeping the Soul Alive"
+linkTitle: "Sermon 3444"
+description: "None can keep alive his own soul. (Psalm 22:29) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3444 | Keeping the Soul Alive
 
 > None can keep alive his own soul.  
