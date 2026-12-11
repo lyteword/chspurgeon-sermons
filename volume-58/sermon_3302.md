@@ -1,3 +1,10 @@
+---
+title: "Sermon 3302 — Faith in Christ's Ability"
+linkTitle: "Sermon 3302"
+description: "Jesus said unto them, Believe you that I am able to do this? (Matthew 9:28) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 3302 | Faith in Christ's Ability
 
 > Jesus said unto them, Believe you that I am able to do this?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3306 — Satan, Self, Sin and the Savior"
+linkTitle: "Sermon 3306"
+description: "And He asked him, What is your name? And he answered, saying, My name is Legion: for we are many. (Mark 5:9) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 3306 | Satan, Self, Sin and the Savior
 
 > And He asked him, What is your name? And he answered, saying, My name is Legion: for we are many.  

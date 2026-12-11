@@ -1,3 +1,10 @@
+---
+title: "Sermon 3303 — A Very Early Bible Society"
+linkTitle: "Sermon 3303"
+description: "And Hilkiah answered and said to Shaphan the scribe, I have found the Book of the Law in the house of the Lord. And Hilkiah delivered the... (2 Chronicles 34:15,18,19) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 3303 | A Very Early Bible Society
 
 > And Hilkiah answered and said to Shaphan the scribe, I have found the Book of the Law in the house of the Lord. And Hilkiah delivered the book to Shaphan... Then Shaphan the scribe told the king, saying, Hilkiah the priest has given me a book. And Shaphan read it before the king. And it came to pass, when the king had heard the words of the Law, that he tore his clothes.  

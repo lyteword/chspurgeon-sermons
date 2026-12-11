@@ -1,3 +1,10 @@
+---
+title: "Sermon 3330 — Two Choice Assurances"
+linkTitle: "Sermon 3330"
+description: "Fear not, Abram: I am your shield and your exceedingly great reward. (Genesis 15:1) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3330 | Two Choice Assurances
 
 > Fear not, Abram: I am your shield and your exceedingly great reward.  

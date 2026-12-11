@@ -1,3 +1,10 @@
+---
+title: "Sermon 3332 — The Dumb Become Singers"
+linkTitle: "Sermon 3332"
+description: "Then shall the lame man leap as an hart, and the tongue of the dumb sing, for in the wilderness shall waters break out, and streams in the desert. (Isaiah 35:6) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3332 | The Dumb Become Singers
 
 > Then shall the lame man leap as an hart, and the tongue of the dumb sing, for in the wilderness shall waters break out, and streams in the desert.  

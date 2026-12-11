@@ -1,3 +1,10 @@
+---
+title: "Sermon 3320 — A Bad King's Good Son"
+linkTitle: "Sermon 3320"
+description: "And all Israel shall mourn for him, and bury him: for he only of Jeroboam shall come to the grave, because in him there is found some good thing... (1 Kings 14:13) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 3320 | A Bad King's Good Son
 
 > And all Israel shall mourn for him, and bury him: for he only of Jeroboam shall come to the grave, because in him there is found some good thing toward the Lord God of Israel in the house of Jeroboam.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3307 — Over the Mountains"
+linkTitle: "Sermon 3307"
+description: "My beloved is mine, and I am His: He feeds among the lilies. Until the day breaks and the shadows flee away, turn, my Beloved, and be You like a roe or a young hart upon the..."
+weight: 25
+---
+
 # Sermon 3307 | Over the Mountains
 
 > My beloved is mine, and I am His: He feeds among the lilies. Until the day breaks and the shadows flee away, turn, my Beloved, and be You like a roe or a young hart upon the mountains of Bether.  

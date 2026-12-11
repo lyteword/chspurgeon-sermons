@@ -1,3 +1,10 @@
+---
+title: "Sermon 3291 — The Sea! the Sea! the Wide and Open Sea!"
+linkTitle: "Sermon 3291"
+description: "The sea is His, for He made it: and His hands formed the dry land. (Psalm 95:5) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3291 | The Sea! the Sea! the Wide and Open Sea!
 
 > The sea is His, for He made it: and His hands formed the dry land.  

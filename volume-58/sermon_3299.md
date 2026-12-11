@@ -1,3 +1,10 @@
+---
+title: "Sermon 3299 — Ho! Ho!"
+linkTitle: "Sermon 3299"
+description: "Ho, everyone who thirsts, come to the waters. (Isaiah 55:1) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3299 | Ho! Ho!
 
 > Ho, everyone who thirsts, come to the waters.  

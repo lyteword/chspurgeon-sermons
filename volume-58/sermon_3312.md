@@ -1,3 +1,10 @@
+---
+title: "Sermon 3312 — The Carpenter's Son and His Relations"
+linkTitle: "Sermon 3312"
+description: "Is not this the carpenter's son? Is not His mother called Mary? And His brothers, James, and Joses, and Simon, and Judas? And His sisters, are... (Matthew 13:55,56) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 3312 | The Carpenter's Son and His Relations
 
 > Is not this the carpenter's son? Is not His mother called Mary? And His brothers, James, and Joses, and Simon, and Judas? And His sisters, are they not all with us? Where, then, has this Man all these things?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3290 — God's Hand at Evening"
+linkTitle: "Sermon 3290"
+description: "Now the hand of the Lord was upon me in the evening. (Ezekiel 33:22) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3290 | God's Hand at Evening
 
 > Now the hand of the Lord was upon me in the evening.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3324 — Turning From Death"
+linkTitle: "Sermon 3324"
+description: "Turn you, turn you from your evil ways; for why will you die, O house of Israel? (Ezekiel 33:11) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 3324 | Turning From Death
 
 > Turn you, turn you from your evil ways; for why will you die, O house of Israel?  

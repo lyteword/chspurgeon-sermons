@@ -1,3 +1,10 @@
+---
+title: "Sermon 3314 — God in Nature and in Revelation"
+linkTitle: "Sermon 3314"
+description: "The Law of the Lord is perfect, converting the soul. The testimony of the Lord is sure, making wise the simple. The statutes of the Lord are right... (Psalm 19:7-9) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 3314 | God in Nature and in Revelation
 
 > The Law of the Lord is perfect, converting the soul. The testimony of the Lord is sure, making wise the simple. The statutes of the Lord are right, rejoicing the heart: the commandment of the Lord is pure, enlightening the eyes. The fear of the Lord is clean, enduring forever: the judgments of the Lord are true and righteous altogether.  

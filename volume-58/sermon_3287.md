@@ -1,3 +1,10 @@
+---
+title: "Sermon 3287 — The Only Door"
+linkTitle: "Sermon 3287"
+description: "I am the door: if anyone enters by Me, he shall be saved, and shall go in and out, and find pasture. (John 10:9) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3287 | The Only Door
 
 > I am the door: if anyone enters by Me, he shall be saved, and shall go in and out, and find pasture.  

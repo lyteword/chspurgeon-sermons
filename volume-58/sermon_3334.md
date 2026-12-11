@@ -1,3 +1,10 @@
+---
+title: "Sermon 3334 — Lovely, But Lacking"
+linkTitle: "Sermon 3334"
+description: "One thing you lack. (Mark 10:21) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3334 | Lovely, But Lacking
 
 > One thing you lack.  

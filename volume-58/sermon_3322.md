@@ -1,3 +1,10 @@
+---
+title: "Sermon 3322 — Hiding Among the Stuff"
+linkTitle: "Sermon 3322"
+description: "Therefore they enquired of the Lord further, if the man should yet come there. And the Lord answered, Behold, he has hid himself among the... (1 Samuel 10:22-23) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3322 | Hiding Among the Stuff
 
 > Therefore they enquired of the Lord further, if the man should yet come there. And the Lord answered, Behold, he has hid himself among the stuff. And they ran and fetched him from there.  

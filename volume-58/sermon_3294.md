@@ -1,3 +1,10 @@
+---
+title: "Sermon 3294 — The Lord's Eternal Rest"
+linkTitle: "Sermon 3294"
+description: "This is My rest forever: here will I dwell; for I have desired it. (Psalm 132:14) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3294 | The Lord's Eternal Rest
 
 > This is My rest forever: here will I dwell; for I have desired it.  

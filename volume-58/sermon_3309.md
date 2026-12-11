@@ -1,3 +1,10 @@
+---
+title: "Sermon 3309 — Christ the Seeker and Savior of the Lost"
+linkTitle: "Sermon 3309"
+description: "For the Son of Man has come to seek and to save that which was lost. (Luke 19:10) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 3309 | Christ the Seeker and Savior of the Lost
 
 > For the Son of Man has come to seek and to save that which was lost.  

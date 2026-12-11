@@ -1,3 +1,10 @@
+---
+title: "Sermon 3321 — God in Heaven, and Men on the Sea"
+linkTitle: "Sermon 3321"
+description: "By terrible things in righteousness will You answer us, O God of our salvation; who are the confidence of all the ends of the earth, and of them that... (Psalm 65:5) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3321 | God in Heaven, and Men on the Sea
 
 > By terrible things in righteousness will You answer us, O God of our salvation; who are the confidence of all the ends of the earth, and of them that are afar off upon the sea.  

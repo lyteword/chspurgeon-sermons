@@ -1,3 +1,10 @@
+---
+title: "Sermon 3284 — The Sequel to Divine Sovereignty"
+linkTitle: "Sermon 3284"
+description: "The Lord reigns; let the people tremble. (Psalm 99:1) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3284 | The Sequel to Divine Sovereignty
 
 > The Lord reigns; let the people tremble.  

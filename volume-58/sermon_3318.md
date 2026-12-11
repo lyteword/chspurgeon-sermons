@@ -1,3 +1,10 @@
+---
+title: "Sermon 3318 — How to Read the Bible"
+linkTitle: "Sermon 3318"
+description: "Till I come, give attendance to reading. (1 Timothy 4:13) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3318 | How to Read the Bible
 
 > Till I come, give attendance to reading.  

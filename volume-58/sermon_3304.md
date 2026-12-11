@@ -1,3 +1,10 @@
+---
+title: "Sermon 3304 — Grace Abounding"
+linkTitle: "Sermon 3304"
+description: "But where sin abounded, Grace did much more abound. (Romans 5:20) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 3304 | Grace Abounding
 
 > But where sin abounded, Grace did much more abound.  

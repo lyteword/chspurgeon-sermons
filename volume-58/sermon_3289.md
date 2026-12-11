@@ -1,3 +1,10 @@
+---
+title: "Sermon 3289 — The Sealed Hand, a Winter Sermon"
+linkTitle: "Sermon 3289"
+description: "He seals up the hand of every man; that all men may know His work. (Job 37:7) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3289 | The Sealed Hand, a Winter Sermon
 
 > He seals up the hand of every man; that all men may know His work.  
