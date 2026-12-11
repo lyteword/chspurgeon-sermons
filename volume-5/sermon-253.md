@@ -1,3 +1,10 @@
+---
+title: "Sermon 253 — A Psalm of Remembrance"
+linkTitle: "Sermon 253"
+description: "We have known and believed the love that God hath to us. (1 John 4:16) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 253 | A Psalm of Remembrance
 
 > We have known and believed the love that God hath to us.  

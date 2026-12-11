@@ -1,3 +1,10 @@
+---
+title: "Sermon 232 — Perfection in Faith"
+linkTitle: "Sermon 232"
+description: "For by one offering he hath perfected for ever them that are sanctified. (Hebrews 10:14) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 232 | Perfection in Faith
 
 > For by one offering he hath perfected for ever them that are sanctified.  

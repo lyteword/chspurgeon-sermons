@@ -1,3 +1,10 @@
+---
+title: "Sermon 274 — Paul's Desire to Depart"
+linkTitle: "Sermon 274"
+description: "Having a desire to depart and to be with Christ, which is far better. (Philippians 1:23) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 274 | Paul's Desire to Depart
 
 > Having a desire to depart and to be with Christ, which is far better.  

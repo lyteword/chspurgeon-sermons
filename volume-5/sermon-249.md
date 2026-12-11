@@ -1,3 +1,10 @@
+---
+title: "Sermon 249 — A Vision of the Latter-Day Glories"
+linkTitle: "Sermon 249"
+description: "And it shall come to pass in the last days that the mountain of the Lord's house shall be established in the top of the mountains, and... (Isaiah 2:2 and Micah 4:1) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 249 | A Vision of the Latter-Day Glories
 
 > And it shall come to pass in the last days that the mountain of the Lord's house shall be established in the top of the mountains, and shall be exalted above the hills, and all nations shall flow unto it.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 256 — The Believer's Challenge"
+linkTitle: "Sermon 256"
+description: "Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh intercession... (Romans 8:34) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 256 | The Believer's Challenge
 
 > Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh intercession for us.  

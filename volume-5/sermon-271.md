@@ -1,3 +1,10 @@
+---
+title: "Sermon 271 — Faith Illustrated"
+linkTitle: "Sermon 271"
+description: "For the which cause I also suffer these things: nevertheless I am not ashamed: for I know whom I have believed, and am persuaded that he is able to... (2 Timothy 1:12) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 271 | Faith Illustrated
 
 > For the which cause I also suffer these things: nevertheless I am not ashamed: for I know whom I have believed, and am persuaded that he is able to keep that which I have committed unto him against that day.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 275 — Who Can Tell?"
+linkTitle: "Sermon 275"
+description: "Who can tell if God will turn and repent, and turn away from his fierce anger, that we perish not? (Jonah 3:9) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 275 | Who Can Tell?
 
 > Who can tell if God will turn and repent, and turn away from his fierce anger, that we perish not?  

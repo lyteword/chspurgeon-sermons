@@ -1,3 +1,10 @@
+---
+title: "Sermon 252 — Holy Violence"
+linkTitle: "Sermon 252"
+description: "From the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force. (Matthew 11:12) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 252 | Holy Violence
 
 > From the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force.  

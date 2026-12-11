@@ -1,3 +1,10 @@
+---
+title: "Sermon 242 — Christ Precious to Believers"
+linkTitle: "Sermon 242"
+description: "Unto you therefore which believe he is precious. (1 Peter 2:7) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 242 | Christ Precious to Believers
 
 > Unto you therefore which believe he is precious.  

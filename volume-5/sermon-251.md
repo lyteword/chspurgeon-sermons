@@ -1,3 +1,10 @@
+---
+title: "Sermon 251 — The Necessity of the Spirit's Work"
+linkTitle: "Sermon 251"
+description: "And I will put my Spirit within you. (Ezekiel 36:27) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 251 | The Necessity of the Spirit's Work
 
 > And I will put my Spirit within you.  

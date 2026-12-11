@@ -1,3 +1,10 @@
+---
+title: "Sermon 225 — Satan's Banquet"
+linkTitle: "Sermon 225"
+description: "The governor of the feast called the bridegroom, and saith unto him, every man at the beginning doth set forth good wine; and when men have well... (John 2:9-10) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 225 | Satan's Banquet
 
 > The governor of the feast called the bridegroom, and saith unto him, every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse; but thou hast kept the good wine until now.  

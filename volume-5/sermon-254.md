@@ -1,3 +1,10 @@
+---
+title: "Sermon 254 — The Wounds of Jesus"
+linkTitle: "Sermon 254"
+description: "He shewed them his hands and his feet. (Luke 24:40) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 254 | The Wounds of Jesus
 
 > He shewed them his hands and his feet.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 250 — War! War! War!"
+linkTitle: "Sermon 250"
+description: "Fight the Lord's battles. (1 Samuel 18:17) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 250 | War! War! War!
 
 > Fight the Lord's battles.  

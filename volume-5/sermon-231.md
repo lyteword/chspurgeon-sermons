@@ -1,3 +1,10 @@
+---
+title: "Sermon 231 — Faith in Perfection"
+linkTitle: "Sermon 231"
+description: "The Lord will perfect that which concerneth me. Thy mercy, O Lord, endureth for ever: forsake not the works of thine own hands. (Psalm 138:8) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 231 | Faith in Perfection
 
 > The Lord will perfect that which concerneth me. Thy mercy, O Lord, endureth for ever: forsake not the works of thine own hands.  

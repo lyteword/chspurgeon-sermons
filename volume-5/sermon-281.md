@@ -1,3 +1,10 @@
+---
+title: "Sermon 281 — The Saviour's Many Crowns"
+linkTitle: "Sermon 281"
+description: "On his head were many crowns. (Revelation 19:12) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 281 | The Saviour's Many Crowns
 
 > On his head were many crowns.  

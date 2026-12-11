@@ -1,3 +1,10 @@
+---
+title: "Sermon 230 — The Vanguard and Rereward of the Church"
+linkTitle: "Sermon 230"
+description: "The Lord will go before you; and the God of Israel will be your rereward. (Isaiah 52:12) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 230 | The Vanguard and Rereward of the Church
 
 > The Lord will go before you; and the God of Israel will be your rereward.  

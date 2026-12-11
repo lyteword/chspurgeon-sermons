@@ -1,3 +1,10 @@
+---
+title: "Sermon 273 — Christ Triumphant"
+linkTitle: "Sermon 273"
+description: "And having spoiled principalities and powers, he made a shew of them openly, triumphing over them in it. (Colossians 2:15) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 273 | Christ Triumphant
 
 > And having spoiled principalities and powers, he made a shew of them openly, triumphing over them in it.  

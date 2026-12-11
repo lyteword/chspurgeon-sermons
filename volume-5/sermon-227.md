@@ -1,3 +1,10 @@
+---
+title: "Sermon 227 — Compel Them to Come In"
+linkTitle: "Sermon 227"
+description: "Compel them to come in. (Luke 14:23) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 227 | Compel Them to Come In
 
 > Compel them to come in.  

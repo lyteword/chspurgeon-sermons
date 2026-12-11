@@ -1,3 +1,10 @@
+---
+title: "Sermon 260 — An Earnest Invitation"
+linkTitle: "Sermon 260"
+description: "Kiss the Son, lest he be angry, and ye perish from the way when his wrath is kindled but a little. Blessed are all they that put their trust in him. (Psalm 2:12) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 260 | An Earnest Invitation
 
 > Kiss the Son, lest he be angry, and ye perish from the way when his wrath is kindled but a little. Blessed are all they that put their trust in him.  

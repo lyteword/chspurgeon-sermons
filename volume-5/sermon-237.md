@@ -1,3 +1,10 @@
+---
+title: "Sermon 237 — Hypocrisy"
+linkTitle: "Sermon 237"
+description: "Beware ye of the leaven of the Pharisees, which is hypocrisy. (Luke 12:1) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 237 | Hypocrisy
 
 > Beware ye of the leaven of the Pharisees, which is hypocrisy.  

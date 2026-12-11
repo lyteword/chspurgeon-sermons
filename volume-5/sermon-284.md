@@ -1,3 +1,10 @@
+---
+title: "Sermon 284 — One Antidote for Many Ills"
+linkTitle: "Sermon 284"
+description: "Turn us again, O Lord God of hosts, cause thy face to shine; and we shall be saved. (Psalm 80:19) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 284 | One Antidote for Many Ills
 
 > Turn us again, O Lord God of hosts, cause thy face to shine; and we shall be saved.  

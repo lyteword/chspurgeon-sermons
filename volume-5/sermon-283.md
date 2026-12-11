@@ -1,3 +1,10 @@
+---
+title: "Sermon 283 — The Sweet Uses of Adversity"
+linkTitle: "Sermon 283"
+description: "Shew me wherefore thou contendest with me. (Job 10:2) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 283 | The Sweet Uses of Adversity
 
 > Shew me wherefore thou contendest with me.  

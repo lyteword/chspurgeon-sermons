@@ -1,3 +1,10 @@
+---
+title: "Sermon 240 — Prayer Answered, Love Nourished"
+linkTitle: "Sermon 240"
+description: "I love the Lord, because he hath heard my voice and my supplication. (Psalm 116:1) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 240 | Prayer Answered, Love Nourished
 
 > I love the Lord, because he hath heard my voice and my supplication.  

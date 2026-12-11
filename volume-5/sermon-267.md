@@ -1,3 +1,10 @@
+---
+title: "Sermon 267 — The Tabernacle of the Most High"
+linkTitle: "Sermon 267"
+description: "In whom ye also are builded together for an habitation of God through the Spirit. (Ephesians 2:22) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 267 | The Tabernacle of the Most High
 
 > In whom ye also are builded together for an habitation of God through the Spirit.  
