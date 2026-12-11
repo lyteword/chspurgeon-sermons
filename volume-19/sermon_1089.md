@@ -1,3 +1,10 @@
+---
+title: "Sermon 1089 — The Man Greatly Beloved"
+linkTitle: "Sermon 1089"
+description: "O man greatly beloved, fear not: peace be unto you, be strong, yes, be strong. (Daniel 10:19) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1089 | The Man Greatly Beloved
 
 > O man greatly beloved, fear not: peace be unto you, be strong, yes, be strong.  

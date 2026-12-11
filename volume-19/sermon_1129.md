@@ -1,3 +1,10 @@
+---
+title: "Sermon 1129 — The Heart Of Flesh"
+linkTitle: "Sermon 1129"
+description: "I will take away the stony heart out of your flesh, and I will give you an heart of flesh. (Ezekiel 36:26) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1129 | The Heart Of Flesh
 
 > I will take away the stony heart out of your flesh, and I will give you an heart of flesh.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1111 — Motives for Steadfastness"
+linkTitle: "Sermon 1111"
+description: "Therefore, my beloved brethren, be ye stedfast, unmoveable, always abounding in the work of the Lord, forasmuch as ye know that your labor is... (1 Corinthians 15:58) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1111 | Motives for Steadfastness
 
 > Therefore, my beloved brethren, be ye stedfast, unmoveable, always abounding in the work of the Lord, forasmuch as ye know that your labor is not in vain in the Lord.  

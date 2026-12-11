@@ -1,3 +1,10 @@
+---
+title: "Sermon 1115 — The Good Shepherdess"
+linkTitle: "Sermon 1115"
+description: "Tell me, O You whom my soul loves, where You feed, where You make Your flock to rest at noon: for why should I be as one that turns aside by... (Song of Solomon 1:7,8) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1115 | The Good Shepherdess
 
 > Tell me, O You whom my soul loves, where You feed, where You make Your flock to rest at noon: for why should I be as one that turns aside by the flocks of Your companions? If you know not, O you fairest among women, go your way forth by the footsteps of the flock, and feed your kids beside the shepherds' tents.  

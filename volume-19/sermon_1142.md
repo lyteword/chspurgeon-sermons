@@ -1,3 +1,10 @@
+---
+title: "Sermon 1142 — Free Pardon"
+linkTitle: "Sermon 1142"
+description: "I, even I, am He that blots out your transgressions for My own sake, and will not remember your sins. (Isaiah 43:25) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1142 | Free Pardon
 
 > I, even I, am He that blots out your transgressions for My own sake, and will not remember your sins.  

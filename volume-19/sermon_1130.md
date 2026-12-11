@@ -1,3 +1,10 @@
+---
+title: "Sermon 1130 — The Christian's Great Business"
+linkTitle: "Sermon 1130"
+description: "Restore unto me the joy of Your salvation; and uphold me with Your free Spirit. Then will I teach transgressors Your ways; and sinners shall be... (Psalm 51:12-13) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1130 | The Christian's Great Business
 
 > Restore unto me the joy of Your salvation; and uphold me with Your free Spirit. Then will I teach transgressors Your ways; and sinners shall be converted unto You.  

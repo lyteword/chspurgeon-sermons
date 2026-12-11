@@ -1,3 +1,10 @@
+---
+title: "Sermon 1133 — A Fatal Deficiency"
+linkTitle: "Sermon 1133"
+description: "If any man have not the Spirit of Christ, he is none of His. (Romans 8:9) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1133 | A Fatal Deficiency
 
 > If any man have not the Spirit of Christ, he is none of His.  

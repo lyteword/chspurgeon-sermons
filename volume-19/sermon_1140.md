@@ -1,3 +1,10 @@
+---
+title: "Sermon 1140 — Let Him Alone"
+linkTitle: "Sermon 1140"
+description: "Ephraim is joined to idols: let him alone. (Hosea 4:17) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1140 | Let Him Alone
 
 > Ephraim is joined to idols: let him alone.  

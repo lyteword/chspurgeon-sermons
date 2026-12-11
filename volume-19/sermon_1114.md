@@ -1,3 +1,10 @@
+---
+title: "Sermon 1114 — Onward!"
+linkTitle: "Sermon 1114"
+description: "Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto... (Philippians 3:13,14) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1114 | Onward!
 
 > Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus.  

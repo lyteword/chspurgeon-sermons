@@ -1,3 +1,10 @@
+---
+title: "Sermon 1105 — The Heart Of Jesus"
+linkTitle: "Sermon 1105"
+description: "I am meek and lowly in heart. (Matthew 11:29) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1105 | The Heart Of Jesus
 
 > I am meek and lowly in heart.  

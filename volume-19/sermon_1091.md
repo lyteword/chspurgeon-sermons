@@ -1,3 +1,10 @@
+---
+title: "Sermon 1091 — Prayer Certified Of Success"
+linkTitle: "Sermon 1091"
+description: "And I say unto you, Ask, and it shall be given you; seek, and you shall find; knock, and it shall be opened unto you. For everyone that asks receives... (Luke 11:9-10) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1091 | Prayer Certified Of Success
 
 > And I say unto you, Ask, and it shall be given you; seek, and you shall find; knock, and it shall be opened unto you. For everyone that asks receives and he that seeks finds; and to him that knocks it shall be opened.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1144 — A Mighty Plea"
+linkTitle: "Sermon 1144"
+description: "You have been my help; leave me not, neither forsake me. (Psalm 27:9) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1144 | A Mighty Plea
 
 > You have been my help; leave me not, neither forsake me.  

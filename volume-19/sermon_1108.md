@@ -1,3 +1,10 @@
+---
+title: "Sermon 1108 — Plenary Absolution"
+linkTitle: "Sermon 1108"
+description: "As far as the east is from the west, so far has He removed our transgressions from us. (Psalm 103:12) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1108 | Plenary Absolution
 
 > As far as the east is from the west, so far has He removed our transgressions from us.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1122 — Fresh Grace Confidently Expected"
+linkTitle: "Sermon 1122"
+description: "I shall be anointed with fresh oil. (Psalm 92:10) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1122 | Fresh Grace Confidently Expected
 
 > I shall be anointed with fresh oil.  

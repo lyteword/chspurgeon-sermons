@@ -1,3 +1,10 @@
+---
+title: "Sermon 1132 — The Seed Upon Stony Ground"
+linkTitle: "Sermon 1132"
+description: "And some fell on stony ground, where it had not much earth, and immediately it sprang up, because it had no depth of earth: but when the sun was up... (Mark 4:5, 6) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1132 | The Seed Upon Stony Ground
 
 > And some fell on stony ground, where it had not much earth, and immediately it sprang up, because it had no depth of earth: but when the sun was up, it was scorched; and because it had no root, it withered away.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1094 — Always and for All Things"
+linkTitle: "Sermon 1094"
+description: "Giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ. (Ephesians 5:20) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1094 | Always and for All Things
 
 > Giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1139 — The Minister's Plea"
+linkTitle: "Sermon 1139"
+description: "Through your prayer, and the supply of the Spirit of Jesus Christ. (Philippians 1:19) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1139 | The Minister's Plea
 
 > Through your prayer, and the supply of the Spirit of Jesus Christ.  

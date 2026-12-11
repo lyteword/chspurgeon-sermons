@@ -1,3 +1,10 @@
+---
+title: "Sermon 1112 — Soul-satisfying Bread"
+linkTitle: "Sermon 1112"
+description: "And Jesus said unto them, I am the bread of life: he that comes to Me shall never hunger; and he that believes on Me shall never thirst. (John 6:35) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1112 | Soul-satisfying Bread
 
 > And Jesus said unto them, I am the bread of life: he that comes to Me shall never hunger; and he that believes on Me shall never thirst.  

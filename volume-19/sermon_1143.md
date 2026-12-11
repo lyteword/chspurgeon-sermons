@@ -1,3 +1,10 @@
+---
+title: "Sermon 1143 — Death for Sin and Death to Sin"
+linkTitle: "Sermon 1143"
+description: "Who His own self bore our sins in His own body on the tree, that we, being dead to sins, should live unto righteousness: by whose stripes you were... (1 Peter 2:24) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1143 | Death for Sin and Death to Sin
 
 > Who His own self bore our sins in His own body on the tree, that we, being dead to sins, should live unto righteousness: by whose stripes you were healed.  

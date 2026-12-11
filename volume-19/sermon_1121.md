@@ -1,3 +1,10 @@
+---
+title: "Sermon 1121 — Christ Asleep in the Vessel"
+linkTitle: "Sermon 1121"
+description: "Master, care You not that we perish? (Mark 4:38) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1121 | Christ Asleep in the Vessel
 
 > Master, care You not that we perish?  

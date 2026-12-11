@@ -1,3 +1,10 @@
+---
+title: "Sermon 1099 — The Man Of Sorrows"
+linkTitle: "Sermon 1099"
+description: "A Man of sorrows, and acquainted with grief. (Isaiah 53:3) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1099 | The Man Of Sorrows
 
 > A Man of sorrows, and acquainted with grief.  

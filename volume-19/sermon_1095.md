@@ -1,3 +1,10 @@
+---
+title: "Sermon 1095 — The Monster Dragged to Light"
+linkTitle: "Sermon 1095"
+description: "Sin, that it might appear sin, working death in me by that which is good, that sin by the commandment might become exceedingly sinful. (Romans 7:13) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1095 | The Monster Dragged to Light
 
 > Sin, that it might appear sin, working death in me by that which is good, that sin by the commandment might become exceedingly sinful.  
