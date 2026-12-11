@@ -1,3 +1,10 @@
+---
+title: "Sermon 1775 — \"My Lord and My God!\""
+linkTitle: "Sermon 1775"
+description: "And Thomas answered and said unto Him, 'My Lord and my God!' (John 20:28) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1775 | "My Lord and My God!"
 
 > And Thomas answered and said unto Him, 'My Lord and my God!'  

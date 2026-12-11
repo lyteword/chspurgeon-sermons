@@ -1,3 +1,10 @@
+---
+title: "Sermon 1763 — Knowledge. Worship. Gratitude."
+linkTitle: "Sermon 1763"
+description: "So that they are without excuse: because that, when they knew God, they glorified him not as God, neither were thankful. (Romans 1:20, 21) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1763 | Knowledge. Worship. Gratitude.
 
 > So that they are without excuse: because that, when they knew God, they glorified him not as God, neither were thankful.  

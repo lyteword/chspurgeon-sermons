@@ -1,3 +1,10 @@
+---
+title: "Sermon 1806 — A Summary of Experience and a Body of Divinity"
+linkTitle: "Sermon 1806"
+description: "For they themselves show of us what manner of entering in we had unto you, and how ye turned to God from idols to serve the living and true... (1 Thessalonians 1:9-10) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1806 | A Summary of Experience and a Body of Divinity
 
 > For they themselves show of us what manner of entering in we had unto you, and how ye turned to God from idols to serve the living and true God; and to wait for his Son from heaven, whom he raised from the dead, even Jesus, which delivered us from the wrath to come.  

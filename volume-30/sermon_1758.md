@@ -1,3 +1,10 @@
+---
+title: "Sermon 1758 — The Pastor's Life Wrapped Up with His People's Steadfastness a Pleading Reminder for the New Year"
+linkTitle: "Sermon 1758"
+description: "Now we live, if you stand fast in the Lord. (1 Thessalonians 3:8) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1758 | The Pastor's Life Wrapped Up with His People's Steadfastness a Pleading Reminder for the New Year
 
 > Now we live, if you stand fast in the Lord.  

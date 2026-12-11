@@ -1,3 +1,10 @@
+---
+title: "Sermon 1778 — 6:10"
+linkTitle: "Sermon 1778"
+description: "Thy will be done in earth, as it is in heaven. (Matthew 6:10) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1778 | 6:10
 
 > Thy will be done in earth, as it is in heaven.  

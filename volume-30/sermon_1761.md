@@ -1,3 +1,10 @@
+---
+title: "Sermon 1761 — The Lord with Two or Three"
+linkTitle: "Sermon 1761"
+description: "Where two or three are gathered together in My name, there am I in the midst of them. (Matthew 18:20) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1761 | The Lord with Two or Three
 
 > Where two or three are gathered together in My name, there am I in the midst of them.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1762 — High Doctrine And Broad Doctrine"
+linkTitle: "Sermon 1762"
+description: "All that the Father gives Me shall come to Me, and him that comes to Me I will by no means cast out. (John 6:37) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1762 | High Doctrine And Broad Doctrine
 
 > All that the Father gives Me shall come to Me, and him that comes to Me I will by no means cast out.  

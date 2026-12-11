@@ -1,3 +1,10 @@
+---
+title: "Sermon 1795 — Pleading and Encouragement"
+linkTitle: "Sermon 1795"
+description: "For I have no pleasure in the death of him that dieth, saith the Lord God: wherefore turn yourselves, and live ye. (Ezekiel 18:32) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1795 | Pleading and Encouragement
 
 > For I have no pleasure in the death of him that dieth, saith the Lord God: wherefore turn yourselves, and live ye.  

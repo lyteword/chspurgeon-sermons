@@ -1,3 +1,10 @@
+---
+title: "Sermon 1777 — Esther's Exaltation, or, Who Knows?"
+linkTitle: "Sermon 1777"
+description: "Then Mordecai told them to answer Esther, \"Do not think in your heart that you will escape in the king's palace, more than all the Jews. For if you... (Esther 4:13,14) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1777 | Esther's Exaltation, or, Who Knows?
 
 > Then Mordecai told them to answer Esther, "Do not think in your heart that you will escape in the king's palace, more than all the Jews. For if you altogether hold your peace at this time, then shall there enlargement and deliverance arise to the Jews from another place, but you and your father's house shall be destroyed: and who knows whether you are come to the kingdom for such a time as this?"  

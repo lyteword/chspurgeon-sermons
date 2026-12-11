@@ -1,3 +1,10 @@
+---
+title: "Sermon 1791 — Helps to Full Assurance"
+linkTitle: "Sermon 1791"
+description: "These things have I written unto you that believe on the name of the Son of God; that you may know that you have eternal life, and that you may... (1 John 5:13) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1791 | Helps to Full Assurance
 
 > These things have I written unto you that believe on the name of the Son of God; that you may know that you have eternal life, and that you may believe on the name of the Son of God.  

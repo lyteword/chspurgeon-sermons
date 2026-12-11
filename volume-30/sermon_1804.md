@@ -1,3 +1,10 @@
+---
+title: "Sermon 1804 — Obadiah; or, Early Piety Eminent Piety"
+linkTitle: "Sermon 1804"
+description: "I thy servant fear the Lord from my youth. (1 Kings 18:12) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1804 | Obadiah; or, Early Piety Eminent Piety
 
 > I thy servant fear the Lord from my youth.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1760 — \"He Shall Be Great\""
+linkTitle: "Sermon 1760"
+description: "He shall be great. (Luke 1:32) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1760 | "He Shall Be Great"
 
 > He shall be great.  

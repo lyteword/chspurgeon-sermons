@@ -1,3 +1,10 @@
+---
+title: "Sermon 1768 — First, King of Righteousness, and after That, King of Peace"
+linkTitle: "Sermon 1768"
+description: "First being by interpretation King of righteousness, and after that also King of Salem, which is, King of peace. (Hebrews 7:2) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1768 | First, King of Righteousness, and after That, King of Peace
 
 > First being by interpretation King of righteousness, and after that also King of Salem, which is, King of peace.  

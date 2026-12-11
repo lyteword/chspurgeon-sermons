@@ -1,3 +1,10 @@
+---
+title: "Sermon 1781 — Two Pauls and a Blinded Sorcerer"
+linkTitle: "Sermon 1781"
+description: "Then the deputy, when he saw what was done, believed, being astonished at the Doctrine of the Lord. (Acts 13:12) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1781 | Two Pauls and a Blinded Sorcerer
 
 > Then the deputy, when he saw what was done, believed, being astonished at the Doctrine of the Lord.  

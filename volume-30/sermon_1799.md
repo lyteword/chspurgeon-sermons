@@ -1,3 +1,10 @@
+---
+title: "Sermon 1799 — Though He Were Dead"
+linkTitle: "Sermon 1799"
+description: "Martha saith unto Him, I know that he shall rise again in the resurrection at the last day. Jesus said unto her, I am the resurrection, and the... (John 11:24-26) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1799 | Though He Were Dead
 
 > Martha saith unto Him, I know that he shall rise again in the resurrection at the last day. Jesus said unto her, I am the resurrection, and the life: he that believeth in Me, though he were dead, yet shall he live: and whosoever liveth and believeth in Me shall never die. Believest thou this?  

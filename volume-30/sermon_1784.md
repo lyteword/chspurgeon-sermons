@@ -1,3 +1,10 @@
+---
+title: "Sermon 1784 — Unbelief Condemned and Faith Commended"
+linkTitle: "Sermon 1784"
+description: "They are a very froward generation, children in whom is no faith. (Deuteronomy 32:20) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1784 | Unbelief Condemned and Faith Commended
 
 > They are a very froward generation, children in whom is no faith.  

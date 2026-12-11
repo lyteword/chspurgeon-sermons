@@ -1,3 +1,10 @@
+---
+title: "Sermon 1802 — Thought-Reading Extraordinary"
+linkTitle: "Sermon 1802"
+description: "Lord, You have heard the desire of the humble: You will prepare their heart, You will cause Your ear to hear. (Psalm 10:17) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1802 | Thought-Reading Extraordinary
 
 > Lord, You have heard the desire of the humble: You will prepare their heart, You will cause Your ear to hear.  

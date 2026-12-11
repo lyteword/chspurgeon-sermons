@@ -1,3 +1,10 @@
+---
+title: "Sermon 1776 — Unbinding Lazarus"
+linkTitle: "Sermon 1776"
+description: "And when He had thus spoken, He cried with a loud voice, Lazarus, come forth! And he that was dead came forth, bound hand and foot with grave... (John 11:43,44) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1776 | Unbinding Lazarus
 
 > And when He had thus spoken, He cried with a loud voice, Lazarus, come forth! And he that was dead came forth, bound hand and foot with grave clothes: and his face was bound about with a napkin. Jesus said unto them, Loose him, and let him go.  

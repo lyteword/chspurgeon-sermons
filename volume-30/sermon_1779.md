@@ -1,3 +1,10 @@
+---
+title: "Sermon 1779 — Grappling Irons"
+linkTitle: "Sermon 1779"
+description: "Quicken me after Your loving kindness; so shall I keep the testimony of Your mouth. (Psalm 119:88) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1779 | Grappling Irons
 
 > Quicken me after Your loving kindness; so shall I keep the testimony of Your mouth.  

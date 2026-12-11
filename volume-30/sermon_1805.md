@@ -1,3 +1,10 @@
+---
+title: "Sermon 1805 — Strength And Recovery"
+linkTitle: "Sermon 1805"
+description: "And I will strengthen them in the Lord: and they shall walk up and down in His name, says the Lord. (Zechariah 10:12) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1805 | Strength And Recovery
 
 > And I will strengthen them in the Lord: and they shall walk up and down in His name, says the Lord.  

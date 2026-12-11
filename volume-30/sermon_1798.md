@@ -1,3 +1,10 @@
+---
+title: "Sermon 1798 — Sight For Those Who See Not"
+linkTitle: "Sermon 1798"
+description: "And Jesus said, For judgment I have come into this world, that they which see not might see and that they which see might be made blind. (John 9:39) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1798 | Sight For Those Who See Not
 
 > And Jesus said, For judgment I have come into this world, that they which see not might see and that they which see might be made blind.  

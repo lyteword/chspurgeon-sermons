@@ -1,3 +1,10 @@
+---
+title: "Sermon 1759 — The Spirit of Bondage and Adoption"
+linkTitle: "Sermon 1759"
+description: "For you have not received the Spirit of bondage again to fear, but you have received the Spirit of adoption, whereby we cry, Abba, Father. The... (Romans 8:15,16) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1759 | The Spirit of Bondage and Adoption
 
 > For you have not received the Spirit of bondage again to fear, but you have received the Spirit of adoption, whereby we cry, Abba, Father. The Spirit, Himself, bears witness with our spirit, that we are the children of God.  

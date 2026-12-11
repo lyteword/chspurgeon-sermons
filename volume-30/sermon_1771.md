@@ -1,3 +1,10 @@
+---
+title: "Sermon 1771 — Putting the Hand Upon the Head of the Sacrifice"
+linkTitle: "Sermon 1771"
+description: "And he shall put his hand upon the head of the burnt offering; and it shall be accepted for him to make atonement for him. And he shall kill the... (Leviticus 1:4, 5) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1771 | Putting the Hand Upon the Head of the Sacrifice
 
 > And he shall put his hand upon the head of the burnt offering; and it shall be accepted for him to make atonement for him. And he shall kill the bullock before the Lord.  

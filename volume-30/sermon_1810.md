@@ -1,3 +1,10 @@
+---
+title: "Sermon 1810 — The Lion and the Bear, Trophies Hung Up"
+linkTitle: "Sermon 1810"
+description: "Your servant slew both the lion and the bear: and this uncircumcised Philistine shall be as one of them, seeing he has defied the armies of the... (1 Samuel 17:36,37) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1810 | The Lion and the Bear, Trophies Hung Up
 
 > Your servant slew both the lion and the bear: and this uncircumcised Philistine shall be as one of them, seeing he has defied the armies of the living God. David said moreover, The Lord that delivered me out of the paw of the lion, and out of the paw of the bear, He will deliver me out of the hand of this Philistine.  
