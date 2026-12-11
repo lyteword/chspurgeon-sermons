@@ -1,3 +1,10 @@
+---
+title: "Sermon 2043 — The Blood of the Lamb, the Conquering Weapon"
+linkTitle: "Sermon 2043"
+description: "And they overcame him by the blood of the Lamb and by the word of their testimony. And they loved not their lives unto the death. (Revelation 12:11) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2043 | The Blood of the Lamb, the Conquering Weapon
 
 > And they overcame him by the blood of the Lamb and by the word of their testimony. And they loved not their lives unto the death.  

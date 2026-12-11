@@ -1,3 +1,10 @@
+---
+title: "Sermon 2007 — Holding Fast the Faith"
+linkTitle: "Sermon 2007"
+description: "And to the angel of the Church in Pergamos write: These things says He which has the sharp sword with two edges. I know your works and where... (Revelation 2:12,13) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2007 | Holding Fast the Faith
 
 > And to the angel of the Church in Pergamos write: These things says He which has the sharp sword with two edges. I know your works and where you dwell, even where Satan's seat is: and you hold fast My name and have not denied My faith.  

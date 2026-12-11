@@ -1,3 +1,10 @@
+---
+title: "Sermon 2050 — A Paradox"
+linkTitle: "Sermon 2050"
+description: "When I am weak, then am I strong. (2 Corinthians 12:10) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2050 | A Paradox
 
 > When I am weak, then am I strong.  

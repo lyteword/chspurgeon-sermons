@@ -1,3 +1,10 @@
+---
+title: "Sermon 2058 — Eyes Right"
+linkTitle: "Sermon 2058"
+description: "Let your eyes look right on and let your eyelids look straight before you. (Proverbs 4:25) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 2058 | Eyes Right
 
 > Let your eyes look right on and let your eyelids look straight before you.  

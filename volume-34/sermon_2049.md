@@ -1,3 +1,10 @@
+---
+title: "Sermon 2049 — Driving Out the Canaanites and Their Iron Chariots"
+linkTitle: "Sermon 2049"
+description: "For you shall drive out the Canaanites, though they have iron chariots and though they are strong. (Joshua 17:18) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2049 | Driving Out the Canaanites and Their Iron Chariots
 
 > For you shall drive out the Canaanites, though they have iron chariots and though they are strong.  

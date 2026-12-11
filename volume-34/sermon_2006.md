@@ -1,3 +1,10 @@
+---
+title: "Sermon 2006 — Knowing the Lord Through Pardoned Sin"
+linkTitle: "Sermon 2006"
+description: "And they shall teach no more every man his neighbor and every man his brother, saying, Know the Lord: for they shall all know Me, from the least of... (Jeremiah 31:34) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2006 | Knowing the Lord Through Pardoned Sin
 
 > And they shall teach no more every man his neighbor and every man his brother, saying, Know the Lord: for they shall all know Me, from the least of them unto the greatest of them, says the Lord; for I will forgive their iniquity and I will remember their sin no more.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2056 — Idols Found Wanting, But Jehovah Found Faithful"
+linkTitle: "Sermon 2056"
+description: "Bel bows down, Nebo stoops, their idols were upon the beasts and upon the cattle: your carriages were heavy loaded. They are a burden to the weary... (Isaiah 46:1-4) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 2056 | Idols Found Wanting, But Jehovah Found Faithful
 
 > Bel bows down, Nebo stoops, their idols were upon the beasts and upon the cattle: your carriages were heavy loaded. They are a burden to the weary beast. They stoop, they bow down together. They could not deliver the burden but themselves are gone into captivity. Hearken unto Me, O house of Jacob and all the remnant of the house of Israel, which are borne by Me from the belly, which are carried from the womb. And even to your old age I am He. And even to hoar hairs will I carry you: I have made and I will bear. Even I will carry and will deliver you.  

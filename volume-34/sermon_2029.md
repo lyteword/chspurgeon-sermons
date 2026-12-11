@@ -1,3 +1,10 @@
+---
+title: "Sermon 2029 — Let Him Deliver Him Now"
+linkTitle: "Sermon 2029"
+description: "He trusted in God; let him deliver him now; if he will have him: for he said, I am the Son of God. (Matthew 27:43) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2029 | Let Him Deliver Him Now
 
 > He trusted in God; let him deliver him now; if he will have him: for he said, I am the Son of God.  

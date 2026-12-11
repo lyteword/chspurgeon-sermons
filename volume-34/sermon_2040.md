@@ -1,3 +1,10 @@
+---
+title: "Sermon 2040 — Sown Among Thorns"
+linkTitle: "Sermon 2040"
+description: "And some fell among thorns; and the thorns sprung up, and choked them (Matthew 13:7) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2040 | Sown Among Thorns
 
 > And some fell among thorns; and the thorns sprung up, and choked them  

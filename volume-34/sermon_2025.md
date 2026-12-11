@@ -1,3 +1,10 @@
+---
+title: "Sermon 2025 — The Tender Enquiry of a Friend"
+linkTitle: "Sermon 2025"
+description: "How long will you cut yourself? (Jeremiah 47:5) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2025 | The Tender Enquiry of a Friend
 
 > How long will you cut yourself?  

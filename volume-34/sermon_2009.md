@@ -1,3 +1,10 @@
+---
+title: "Sermon 2009 — Job Among the Ashes"
+linkTitle: "Sermon 2009"
+description: "I have heard of You by the hearing of the ear: but now my eye sees You. Wherefore I abhor myself and repent in dust and ashes. (Job 42:5, 6) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2009 | Job Among the Ashes
 
 > I have heard of You by the hearing of the ear: but now my eye sees You. Wherefore I abhor myself and repent in dust and ashes.  

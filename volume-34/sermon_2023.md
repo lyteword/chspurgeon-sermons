@@ -1,3 +1,10 @@
+---
+title: "Sermon 2023 — The Blessing of Full Assurance"
+linkTitle: "Sermon 2023"
+description: "These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life, and that ye may believe... (1 John 5:13) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2023 | The Blessing of Full Assurance
 
 > These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life, and that ye may believe on the name of the Son of God.  

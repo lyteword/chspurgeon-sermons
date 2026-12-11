@@ -1,3 +1,10 @@
+---
+title: "Sermon 2028 — The Love of God and the Patience of Christ"
+linkTitle: "Sermon 2028"
+description: "And the Lord direct your hearts into the love of God, and into the patient waiting for Christ. (2 Thessalonians 3:5) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2028 | The Love of God and the Patience of Christ
 
 > And the Lord direct your hearts into the love of God, and into the patient waiting for Christ.  

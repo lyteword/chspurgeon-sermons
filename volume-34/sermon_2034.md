@@ -1,3 +1,10 @@
+---
+title: "Sermon 2034 — Peter's Restoration"
+linkTitle: "Sermon 2034"
+description: "And immediately, while he yet spoke, the cock crowed. And the Lord turned and looked upon Peter. And Peter remembered the word of the Lord, how He... (Luke 22:60-62) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2034 | Peter's Restoration
 
 > And immediately, while he yet spoke, the cock crowed. And the Lord turned and looked upon Peter. And Peter remembered the word of the Lord, how He had said unto him, Before the cock crowed, you shall deny Me thrice. And Peter went out and wept bitterly.  

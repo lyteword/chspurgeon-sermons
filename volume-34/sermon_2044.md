@@ -1,3 +1,10 @@
+---
+title: "Sermon 2044 — All At It"
+linkTitle: "Sermon 2044"
+description: "Therefore they that were scattered abroad went everywhere preaching the Word. Then Philip went down to the city of Samaria, and preached Christ unto... (Acts 8:4,5) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2044 | All At It
 
 > Therefore they that were scattered abroad went everywhere preaching the Word. Then Philip went down to the city of Samaria, and preached Christ unto them.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2048 — A Life-Long Occupation"
+linkTitle: "Sermon 2048"
+description: "By Him, therefore, let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to His name. (Hebrews 13:15) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2048 | A Life-Long Occupation
 
 > By Him, therefore, let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to His name.  

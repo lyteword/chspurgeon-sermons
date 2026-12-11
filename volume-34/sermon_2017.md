@@ -1,3 +1,10 @@
+---
+title: "Sermon 2017 — David's Spoil"
+linkTitle: "Sermon 2017"
+description: "This is David's spoil. (1 Samuel 30:20) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2017 | David's Spoil
 
 > This is David's spoil.  

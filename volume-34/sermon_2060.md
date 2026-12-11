@@ -1,3 +1,10 @@
+---
+title: "Sermon 2060 — The Messages of Our Lord's Love"
+linkTitle: "Sermon 2060"
+description: "Go your way, tell His disciples and Peter that He goes before you into Galilee: there shall you see Him, as He said unto you. (Mark 16:7) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 2060 | The Messages of Our Lord's Love
 
 > Go your way, tell His disciples and Peter that He goes before you into Galilee: there shall you see Him, as He said unto you.  

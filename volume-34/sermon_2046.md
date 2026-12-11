@@ -1,3 +1,10 @@
+---
+title: "Sermon 2046 — Consolation From Resurrection"
+linkTitle: "Sermon 2046"
+description: "I will ransom them from the power of the grave; I will redeem them from death: O death, I will be your plagues; O grave, I will be your destruction... (Hosea 13:14) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2046 | Consolation From Resurrection
 
 > I will ransom them from the power of the grave; I will redeem them from death: O death, I will be your plagues; O grave, I will be your destruction: repentance shall be hid from My eyes.  
