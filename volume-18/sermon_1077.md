@@ -1,3 +1,10 @@
+---
+title: "Sermon 1077 — The Lord Blessing His Saints"
+linkTitle: "Sermon 1077"
+description: "You are blessed of the Lord which made heaven and earth. (Psalm 115:15) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1077 | The Lord Blessing His Saints
 
 > You are blessed of the Lord which made heaven and earth.  

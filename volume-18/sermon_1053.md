@@ -1,3 +1,10 @@
+---
+title: "Sermon 1053 — Testimony and Experience"
+linkTitle: "Sermon 1053"
+description: "And many of the Samaritans of that city believed in Him because of the saying of the woman, who testified, He told me all that I ever did. So when... (John 4:39-42) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1053 | Testimony and Experience
 
 > And many of the Samaritans of that city believed in Him because of the saying of the woman, who testified, He told me all that I ever did. So when the Samaritans had come to Him, they urged Him to stay with them; and He stayed there two days. And many more believed because of His own word. Then they said to the woman, Now we believe, not because of what you said, for we have heard Him ourselves, and we know that this is, indeed, the Christ, the Savior of the world.  

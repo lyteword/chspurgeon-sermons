@@ -1,3 +1,10 @@
+---
+title: "Sermon 1040 — What and Whence Are These?"
+linkTitle: "Sermon 1040"
+description: "And one of the elders answered, saying unto me, What are these which are arrayed in white robes? and whence came they? And I said unto him... (Revelation 7:13-14) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1040 | What and Whence Are These?
 
 > And one of the elders answered, saying unto me, What are these which are arrayed in white robes? and whence came they? And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.  

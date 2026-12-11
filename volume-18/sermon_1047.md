@@ -1,3 +1,10 @@
+---
+title: "Sermon 1047 — The Triumph Of Christianity"
+linkTitle: "Sermon 1047"
+description: "All the ends of the world shall remember and turn unto the Lord: and all the kindreds of the nations shall worship before You. (Psalm 22:27) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1047 | The Triumph Of Christianity
 
 > All the ends of the world shall remember and turn unto the Lord: and all the kindreds of the nations shall worship before You.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1081 — A Visit to the Tomb"
+linkTitle: "Sermon 1081"
+description: "He is not here: for He is risen, as He said. Come, see the place where the Lord lay. (Matthew 28:6) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1081 | A Visit to the Tomb
 
 > He is not here: for He is risen, as He said. Come, see the place where the Lord lay.  

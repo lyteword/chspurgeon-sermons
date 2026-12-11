@@ -1,3 +1,10 @@
+---
+title: "Sermon 1068 — A Simple Remedy"
+linkTitle: "Sermon 1068"
+description: "With His stripes we are healed. (Isaiah 53:5) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1068 | A Simple Remedy
 
 > With His stripes we are healed.  

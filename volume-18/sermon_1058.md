@@ -1,3 +1,10 @@
+---
+title: "Sermon 1058 — No Quarter"
+linkTitle: "Sermon 1058"
+description: "Elijah said unto them, take the prophets of Baal; let not one of them escape, (1 Kings 18:40) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1058 | No Quarter
 
 > Elijah said unto them, take the prophets of Baal; let not one of them escape,  

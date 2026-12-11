@@ -1,3 +1,10 @@
+---
+title: "Sermon 1074 — The Paraclete"
+linkTitle: "Sermon 1074"
+description: "I will pray the Father, and He shall give you another Comforter, that He may abide with you forever. (John 14:16) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1074 | The Paraclete
 
 > I will pray the Father, and He shall give you another Comforter, that He may abide with you forever.  

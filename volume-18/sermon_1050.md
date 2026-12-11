@@ -1,3 +1,10 @@
+---
+title: "Sermon 1050 — A Bright Light in Deep Shades"
+linkTitle: "Sermon 1050"
+description: "Hearken to me, you that follow after righteousness, you that seek the Lord. Look unto the rock where you are hewn, and to the hole of the pit where... (Isaiah 51:1) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1050 | A Bright Light in Deep Shades
 
 > Hearken to me, you that follow after righteousness, you that seek the Lord. Look unto the rock where you are hewn, and to the hole of the pit where you are dug.  

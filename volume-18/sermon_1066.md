@@ -1,3 +1,10 @@
+---
+title: "Sermon 1066 — A Call For Revival"
+linkTitle: "Sermon 1066"
+description: "Come my beloved, let us go forth into the field, let us lodge in the villages. Let us get up early to the vineyards; let us see if the... (Song of Solomon 7:11-13) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1066 | A Call For Revival
 
 > Come my beloved, let us go forth into the field, let us lodge in the villages. Let us get up early to the vineyards; let us see if the vine flourish, whether the tender grapes appear, and the pomegranates bud forth: there will I give you my loves. The mandrakes give a smell, and at our gates are all manner of pleasant fruits, new and old, which I have laid up for you, O my beloved.  

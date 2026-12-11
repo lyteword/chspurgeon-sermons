@@ -1,3 +1,10 @@
+---
+title: "Sermon 1042 — A Persuasive to Steadfastness"
+linkTitle: "Sermon 1042"
+description: "For we are made partakers of Christ, if we hold the beginning of our confidence steadfast unto the end. (Hebrews 3:14) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1042 | A Persuasive to Steadfastness
 
 > For we are made partakers of Christ, if we hold the beginning of our confidence steadfast unto the end.  

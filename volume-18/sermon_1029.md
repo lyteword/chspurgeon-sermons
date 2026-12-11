@@ -1,3 +1,10 @@
+---
+title: "Sermon 1029 — A Call to Holy Living"
+linkTitle: "Sermon 1029"
+description: "What do ye more than others? (Matthew 5:47) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1029 | A Call to Holy Living
 
 > What do ye more than others?  

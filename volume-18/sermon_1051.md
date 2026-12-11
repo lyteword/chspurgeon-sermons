@@ -1,3 +1,10 @@
+---
+title: "Sermon 1051 — Golden Bowls Full Of Incense"
+linkTitle: "Sermon 1051"
+description: "Golden vials full of incense, which are the prayers of saints. (Revelation 5:8) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1051 | Golden Bowls Full Of Incense
 
 > Golden vials full of incense, which are the prayers of saints.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1055 — Ingratitude of Man"
+linkTitle: "Sermon 1055"
+description: "He came unto His own, and His own received Him not. (John 1:11) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1055 | Ingratitude of Man
 
 > He came unto His own, and His own received Him not.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1086 — Jesus, The King of Truth"
+linkTitle: "Sermon 1086"
+description: "Pilate therefore said unto Him, Are You a king, then? Jesus answered, You say that I am a king. To this end was I born, and for this cause came I into... (John 18:37) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1086 | Jesus, The King of Truth
 
 > Pilate therefore said unto Him, Are You a king, then? Jesus answered, You say that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the truth. Everyone that is of the truth hears My voice.  

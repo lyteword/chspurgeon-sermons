@@ -1,3 +1,10 @@
+---
+title: "Sermon 1045 — Joy in a Reconciled God"
+linkTitle: "Sermon 1045"
+description: "And not only so, but we also joy in God through our Lord Jesus Christ, by whom we have now received the atonement. (Romans 5:11) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1045 | Joy in a Reconciled God
 
 > And not only so, but we also joy in God through our Lord Jesus Christ, by whom we have now received the atonement.  

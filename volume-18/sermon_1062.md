@@ -1,3 +1,10 @@
+---
+title: "Sermon 1062 — Why Am I Thus?"
+linkTitle: "Sermon 1062"
+description: "I delight in the law of God after the inward man. But I see another law in my members, warring against the law of my mind, and bringing me into... (Romans 7:22,23) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1062 | Why Am I Thus?
 
 > I delight in the law of God after the inward man. But I see another law in my members, warring against the law of my mind, and bringing me into captivity to the law of sin which is in my members.  

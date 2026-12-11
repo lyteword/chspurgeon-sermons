@@ -1,3 +1,10 @@
+---
+title: "Sermon 1073 — A Honeycomb"
+linkTitle: "Sermon 1073"
+description: "For consider Him that endured such contradiction of sinners against Himself, lest you are wearied and faint in your minds. (Hebrews 12:3) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1073 | A Honeycomb
 
 > For consider Him that endured such contradiction of sinners against Himself, lest you are wearied and faint in your minds.  

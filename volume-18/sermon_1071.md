@@ -1,3 +1,10 @@
+---
+title: "Sermon 1071 — The Ministry of Gratitude"
+linkTitle: "Sermon 1071"
+description: "And immediately she arose and ministered unto them. (Luke 4:39) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1071 | The Ministry of Gratitude
 
 > And immediately she arose and ministered unto them.  

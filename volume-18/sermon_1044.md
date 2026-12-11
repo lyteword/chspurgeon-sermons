@@ -1,3 +1,10 @@
+---
+title: "Sermon 1044 — Loosening the Sandal Strap"
+linkTitle: "Sermon 1044"
+description: "One mightier than I comes, whose sandal strap I am not worthy to loose. (Luke 3:16) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1044 | Loosening the Sandal Strap
 
 > One mightier than I comes, whose sandal strap I am not worthy to loose.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1043 — Glorious Predestination"
+linkTitle: "Sermon 1043"
+description: "For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren. (Romans 8:29) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1043 | Glorious Predestination
 
 > For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren.  

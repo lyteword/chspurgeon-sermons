@@ -1,3 +1,10 @@
+---
+title: "Sermon 1033 — Faith's Dawn and Its Clouds"
+linkTitle: "Sermon 1033"
+description: "And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief. (Mark 9:24) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1033 | Faith's Dawn and Its Clouds
 
 > And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief.  

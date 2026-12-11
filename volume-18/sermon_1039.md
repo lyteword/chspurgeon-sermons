@@ -1,3 +1,10 @@
+---
+title: "Sermon 1039 — 'Pray Without Ceasing'"
+linkTitle: "Sermon 1039"
+description: "Pray without ceasing. (1 Thessalonians 5:17) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1039 | 'Pray Without Ceasing'
 
 > Pray without ceasing.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1060 — Behold the Lamb!"
+linkTitle: "Sermon 1060"
+description: "Behold the Lamb of God! (John 1:36) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1060 | Behold the Lamb!
 
 > Behold the Lamb of God!  

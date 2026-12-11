@@ -1,3 +1,10 @@
+---
+title: "Sermon 1076 — The Great Assize"
+linkTitle: "Sermon 1076"
+description: "For we must all appear before the judgment seat of Christ; that everyone may receive the things done in his body, according to that he hath... (2 Corinthians 5:10) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1076 | The Great Assize
 
 > For we must all appear before the judgment seat of Christ; that everyone may receive the things done in his body, according to that he hath done, whether it be good or bad.  

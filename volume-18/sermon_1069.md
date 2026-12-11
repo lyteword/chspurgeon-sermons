@@ -1,3 +1,10 @@
+---
+title: "Sermon 1069 — Laboring and Not Fainting"
+linkTitle: "Sermon 1069"
+description: "For My name's sake you have labored and have not fainted. (Revelation 2:3) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1069 | Laboring and Not Fainting
 
 > For My name's sake you have labored and have not fainted.  

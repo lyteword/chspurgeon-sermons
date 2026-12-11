@@ -1,3 +1,10 @@
+---
+title: "Sermon 1038 — Another Royal Procession"
+linkTitle: "Sermon 1038"
+description: "Tell ye the daughter of Sion, Behold, thy King cometh unto thee, meek, and sitting upon an ass, and a colt the foal of an ass. (Matthew 21:5) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1038 | Another Royal Procession
 
 > Tell ye the daughter of Sion, Behold, thy King cometh unto thee, meek, and sitting upon an ass, and a colt the foal of an ass.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1032 — The Two Yokes"
+linkTitle: "Sermon 1032"
+description: "Thus saith the Lord; Thou hast broken the yokes of wood; but thou shalt make for them yokes of iron. (Jeremiah 28:13) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1032 | The Two Yokes
 
 > Thus saith the Lord; Thou hast broken the yokes of wood; but thou shalt make for them yokes of iron.  

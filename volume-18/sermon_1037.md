@@ -1,3 +1,10 @@
+---
+title: "Sermon 1037 — The Poor Man's Friend"
+linkTitle: "Sermon 1037"
+description: "For he shall deliver the needy when he crieth; the poor also, and him that hath no helper. (Psalm 72:12) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1037 | The Poor Man's Friend
 
 > For he shall deliver the needy when he crieth; the poor also, and him that hath no helper.  
