@@ -1,3 +1,10 @@
+---
+title: "Sermon 626 — The Waterer Watered"
+linkTitle: "Sermon 626"
+description: "He that waters shall be watered also himself. (Proverbs 11:25) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 626 | The Waterer Watered
 
 > He that waters shall be watered also himself.  

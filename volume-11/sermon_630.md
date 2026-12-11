@@ -1,3 +1,10 @@
+---
+title: "Sermon 630 — The Holy Spirit Compared To The Wind"
+linkTitle: "Sermon 630"
+description: "The wind blows where it wishes and you hear the sound of it, but cannot tell from where it comes and where it goes. So is everyone that is born of the... (John 3:8) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 630 | The Holy Spirit Compared To The Wind
 
 > The wind blows where it wishes and you hear the sound of it, but cannot tell from where it comes and where it goes. So is everyone that is born of the Spirit.  

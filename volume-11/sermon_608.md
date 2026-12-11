@@ -1,3 +1,10 @@
+---
+title: "Sermon 608 — A Discourse For a Revival Season"
+linkTitle: "Sermon 608"
+description: "Behold the voice of the cry of the daughter of My people because of them that dwell in a far country, Is not the Lord in Zion? Is not her King in... (Jeremiah 8:19,20) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 608 | A Discourse For a Revival Season
 
 > Behold the voice of the cry of the daughter of My people because of them that dwell in a far country, Is not the Lord in Zion? Is not her King in her? Why have they provoked Me to anger with their graven images and with strange vanities? The harvest is past, the summer is ended and we are not saved.  

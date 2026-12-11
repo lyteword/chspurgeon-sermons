@@ -1,3 +1,10 @@
+---
+title: "Sermon 655 — The Great Itinerant"
+linkTitle: "Sermon 655"
+description: "Who went about doing good. (Acts 10:38) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 655 | The Great Itinerant
 
 > Who went about doing good.  

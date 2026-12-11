@@ -1,3 +1,10 @@
+---
+title: "Sermon 618 — The Great Physician And His Patients"
+linkTitle: "Sermon 618"
+description: "They that are whole need not a physician, but they that are sick. (Matthew 9:12) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 618 | The Great Physician And His Patients
 
 > They that are whole need not a physician, but they that are sick.  

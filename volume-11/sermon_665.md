@@ -1,3 +1,10 @@
+---
+title: "Sermon 665 — Open House For All Comers"
+linkTitle: "Sermon 665"
+description: "This Man receives sinners and eats with them. (Luke 15:2) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 665 | Open House For All Comers
 
 > This Man receives sinners and eats with them.  

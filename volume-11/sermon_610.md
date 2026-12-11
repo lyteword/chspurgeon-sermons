@@ -1,3 +1,10 @@
+---
+title: "Sermon 610 — The Great Need: Or, The Great Salvation"
+linkTitle: "Sermon 610"
+description: "O that you had hearkened to My commandments! Then your peace would have been like a river and your righteousness as the waves of the sea. (Isaiah 48:18) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 610 | The Great Need: Or, The Great Salvation
 
 > O that you had hearkened to My commandments! Then your peace would have been like a river and your righteousness as the waves of the sea.  

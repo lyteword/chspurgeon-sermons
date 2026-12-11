@@ -1,3 +1,10 @@
+---
+title: "Sermon 644 — God's Witnesses"
+linkTitle: "Sermon 644"
+description: "You are My witnesses, says the Lord, and My Servant, whom I have chosen. (Isaiah 43:10) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 644 | God's Witnesses
 
 > You are My witnesses, says the Lord, and My Servant, whom I have chosen.  

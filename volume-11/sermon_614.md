@@ -1,3 +1,10 @@
+---
+title: "Sermon 614 — For Christ's Sake"
+linkTitle: "Sermon 614"
+description: "For Christ's sake. (Ephesians 4:32) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 614 | For Christ's Sake
 
 > For Christ's sake.  

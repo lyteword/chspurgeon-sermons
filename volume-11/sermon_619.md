@@ -1,3 +1,10 @@
+---
+title: "Sermon 619 — The Golden Key Of Prayer"
+linkTitle: "Sermon 619"
+description: "Call unto Me and I will answer you and show you great and mighty things, which you know not. (Jeremiah 33:3) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 619 | The Golden Key Of Prayer
 
 > Call unto Me and I will answer you and show you great and mighty things, which you know not.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 632 — Consider Before You Fight"
+linkTitle: "Sermon 632"
+description: "What king, going to make war against another king, sits not down first and consults whether he is able with ten thousand to meet him that comes... (Luke 14:31,32) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 632 | Consider Before You Fight
 
 > What king, going to make war against another king, sits not down first and consults whether he is able with ten thousand to meet him that comes against him with twenty thousand? Or else, while the other is yet a great way off, he sends a delegation and desires conditions of peace.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 634 — Christians Kept In Time And Glorified In Eternity"
+linkTitle: "Sermon 634"
+description: "Now unto Him that is able to keep you from falling and to present you faultless before the presence of His glory with exceeding joy, to the only wise God our Savior, be glory and..."
+weight: 27
+---
+
 # Sermon 634 | Christians Kept In Time And Glorified In Eternity
 
 > Now unto Him that is able to keep you from falling and to present you faultless before the presence of His glory with exceeding joy, to the only wise God our Savior, be glory and majesty, dominion and power, both now and ever. Amen.  

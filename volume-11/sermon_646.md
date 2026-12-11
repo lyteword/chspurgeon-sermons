@@ -1,3 +1,10 @@
+---
+title: "Sermon 646 — In Whom Are You Trusting?"
+linkTitle: "Sermon 646"
+description: "Now in whom do you trust? (Isaiah 36:5) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 646 | In Whom Are You Trusting?
 
 > Now in whom do you trust?  

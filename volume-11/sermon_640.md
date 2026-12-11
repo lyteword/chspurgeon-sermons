@@ -1,3 +1,10 @@
+---
+title: "Sermon 640 — The Gospel's Power In a Christian's Life"
+linkTitle: "Sermon 640"
+description: "Only let your conversation be as it becomes the Gospel of Christ (Philippians 1:27) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 640 | The Gospel's Power In a Christian's Life
 
 > Only let your conversation be as it becomes the Gospel of Christ  

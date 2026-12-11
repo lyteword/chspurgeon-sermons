@@ -1,3 +1,10 @@
+---
+title: "Sermon 638 — Who Are The Elect?"
+linkTitle: "Sermon 638"
+description: "And the Lord said, Arise, anoint him, for this is he. (1 Samuel 16:12) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 638 | Who Are The Elect?
 
 > And the Lord said, Arise, anoint him, for this is he.  

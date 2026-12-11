@@ -1,3 +1,10 @@
+---
+title: "Sermon 623 — Satan Considering the Saints"
+linkTitle: "Sermon 623"
+description: "And the Lord said unto Satan, Hast thou considered my servant Job. (Job 1:8) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 623 | Satan Considering the Saints
 
 > And the Lord said unto Satan, Hast thou considered my servant Job.  

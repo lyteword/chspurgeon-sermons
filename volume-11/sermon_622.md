@@ -1,3 +1,10 @@
+---
+title: "Sermon 622 — Traveling Expenses On The Two Great Roads"
+linkTitle: "Sermon 622"
+description: "So he paid the fare. (Jonah 1:3) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 622 | Traveling Expenses On The Two Great Roads
 
 > So he paid the fare.  

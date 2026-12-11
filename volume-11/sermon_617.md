@@ -1,3 +1,10 @@
+---
+title: "Sermon 617 — Christ Our Life: Soon To Appear"
+linkTitle: "Sermon 617"
+description: "When Christ, who is our life, shall appear, then shall you also appear with Him in glory. (Colossians 3:4) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 617 | Christ Our Life: Soon To Appear
 
 > When Christ, who is our life, shall appear, then shall you also appear with Him in glory.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 656 — Prevenient Grace"
+linkTitle: "Sermon 656"
+description: "When it pleased God, who separated me from my mother's womb and called me by His Grace, to reveal His Son in me. (Galatians 1:15) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 656 | Prevenient Grace
 
 > When it pleased God, who separated me from my mother's womb and called me by His Grace, to reveal His Son in me.  
