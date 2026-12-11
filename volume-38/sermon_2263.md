@@ -1,3 +1,10 @@
+---
+title: "Sermon 2263 — Christ's Plea for Ignorant Sinners"
+linkTitle: "Sermon 2263"
+description: "Then said Jesus, Father, forgive them; for they know not what they do. (Luke 23:34) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2263 | Christ's Plea for Ignorant Sinners
 
 > Then said Jesus, Father, forgive them; for they know not what they do.  

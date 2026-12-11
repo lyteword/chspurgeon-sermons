@@ -1,3 +1,10 @@
+---
+title: "Sermon 2278 — Feeding on the Word"
+linkTitle: "Sermon 2278"
+description: "Listen diligently to Me, and eat what is good, and let your soul delight itself in fatness. (Isaiah 55:2) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2278 | Feeding on the Word
 
 > Listen diligently to Me, and eat what is good, and let your soul delight itself in fatness.  

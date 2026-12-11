@@ -1,3 +1,10 @@
+---
+title: "Sermon 2279 — Joy Hindering Faith"
+linkTitle: "Sermon 2279"
+description: "And while they yet believed not for joy, and wondered, He said unto them, Have you here any meat? And they gave Him a piece of a broiled fish, and... (Luke 24:41-45) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2279 | Joy Hindering Faith
 
 > And while they yet believed not for joy, and wondered, He said unto them, Have you here any meat? And they gave Him a piece of a broiled fish, and of an honeycomb. And He took it, and did eat before them. And He said unto them, These are the words which I spoke unto you, while I was yet with you, that all things must be fulfilled, which were written in the Law of Moses, and in the Prophets, and in the Psalms, concerning Me. And He opened their understanding, that they might understand the Scriptures.  

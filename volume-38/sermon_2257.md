@@ -1,3 +1,10 @@
+---
+title: "Sermon 2257 — Inexcusable Irreverence and Ingratitude"
+linkTitle: "Sermon 2257"
+description: "They are without excuse: because that, when they knew God, they glorified Him not as God, neither were thankful. (Romans 1:20,21) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2257 | Inexcusable Irreverence and Ingratitude
 
 > They are without excuse: because that, when they knew God, they glorified Him not as God, neither were thankful.  

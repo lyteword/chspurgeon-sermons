@@ -1,3 +1,10 @@
+---
+title: "Sermon 2283 — Christ's One Sacrifice for Sin"
+linkTitle: "Sermon 2283"
+description: "Now once in the end of the world has He appeared to put away sin by the Sacrifice of Himself. (Hebrews 9:26) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2283 | Christ's One Sacrifice for Sin
 
 > Now once in the end of the world has He appeared to put away sin by the Sacrifice of Himself.  

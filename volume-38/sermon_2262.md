@@ -1,3 +1,10 @@
+---
+title: "Sermon 2262 — Christ's Curate In Decapolis"
+linkTitle: "Sermon 2262"
+description: "And they began to pray Him to depart out of their coasts. And when He was come into the ship, he that had been possessed with the devil prayed Him... (Mark 5:17-19) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2262 | Christ's Curate In Decapolis
 
 > And they began to pray Him to depart out of their coasts. And when He was come into the ship, he that had been possessed with the devil prayed Him that he might be with Him. However, Jesus suffered him not, but said unto him, Go home to your friends, and tell them what great things the Lord has done for you, and how He has had compassion on you.  

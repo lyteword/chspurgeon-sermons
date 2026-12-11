@@ -1,3 +1,10 @@
+---
+title: "Sermon 2265 — Harvest Joy"
+linkTitle: "Sermon 2265"
+description: "You have magnified the nation, and increased the joy: they joy before You according to the joy in harvest, and as men rejoice when they divide the... (Isaiah 9:3) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2265 | Harvest Joy
 
 > You have magnified the nation, and increased the joy: they joy before You according to the joy in harvest, and as men rejoice when they divide the spoil.  

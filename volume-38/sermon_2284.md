@@ -1,3 +1,10 @@
+---
+title: "Sermon 2284 — \"Clear Shining After Rain\""
+linkTitle: "Sermon 2284"
+description: "As the tender grass springing out of the earth by clear shining after rain. (2 Samuel 23:4) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2284 | "Clear Shining After Rain"
 
 > As the tender grass springing out of the earth by clear shining after rain.  

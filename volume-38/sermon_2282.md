@@ -1,3 +1,10 @@
+---
+title: "Sermon 2282 — David's Prayer in the Cave"
+linkTitle: "Sermon 2282"
+description: "Maschil of David; a Prayer when he was in the cave. Title of Psalm 142"
+weight: 46
+---
+
 # Sermon 2282 | David's Prayer in the Cave
 
 > Maschil of David; a Prayer when he was in the cave.  

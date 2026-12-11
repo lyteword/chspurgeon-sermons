@@ -1,3 +1,10 @@
+---
+title: "Sermon 2241 — A Stanza of Deliverance"
+linkTitle: "Sermon 2241"
+description: "He brought them forth, also, with silver and gold: and there was not one feeble person among their tribes. (Psalm 105:37) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2241 | A Stanza of Deliverance
 
 > He brought them forth, also, with silver and gold: and there was not one feeble person among their tribes.  

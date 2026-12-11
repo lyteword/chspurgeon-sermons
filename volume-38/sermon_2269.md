@@ -1,3 +1,10 @@
+---
+title: "Sermon 2269 — Impotence and Omnipotence"
+linkTitle: "Sermon 2269"
+description: "And a certain man was there, which had an infirmity thirty-eight years. When Jesus saw him lying there, and knew that he had been in that case a long... (John 5:5-9) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2269 | Impotence and Omnipotence
 
 > And a certain man was there, which had an infirmity thirty-eight years. When Jesus saw him lying there, and knew that he had been in that case a long time, He said to him, Will you be made whole? The impotent man answered him, Sir, I have no man, when the water is troubled, to put me into the pool; but while I am coming, another steps down before me. Jesus said to him, Rise, take up your bed, and walk. And immediately the man was made whole, and took up his bed and walked.  

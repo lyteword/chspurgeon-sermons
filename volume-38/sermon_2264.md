@@ -1,3 +1,10 @@
+---
+title: "Sermon 2264 — Sowing in the Wind, Reaping Under Clouds"
+linkTitle: "Sermon 2264"
+description: "He that observes the wind shall not sow; and he that regards the clouds shall not reap. (Ecclesiastes 11:4) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2264 | Sowing in the Wind, Reaping Under Clouds
 
 > He that observes the wind shall not sow; and he that regards the clouds shall not reap.  

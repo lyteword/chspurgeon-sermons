@@ -1,3 +1,10 @@
+---
+title: "Sermon 2280 — God's Handwriting Upon David"
+linkTitle: "Sermon 2280"
+description: "All this, said David, the Lord made me understand in writing by His hand upon me, even all the works of this pattern. (1 Chronicles 28:19) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2280 | God's Handwriting Upon David
 
 > All this, said David, the Lord made me understand in writing by His hand upon me, even all the works of this pattern.  

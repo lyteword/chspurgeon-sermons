@@ -1,3 +1,10 @@
+---
+title: "Sermon 2258 — Where Is the Lord?"
+linkTitle: "Sermon 2258"
+description: "Then he remembered the days of old, Moses, and his people, saying, Where is He that brought them up out of the sea with the shepherd of His flock?... (Isaiah 63:11-14) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2258 | Where Is the Lord?
 
 > Then he remembered the days of old, Moses, and his people, saying, Where is He that brought them up out of the sea with the shepherd of His flock? Where is He that put His holy Spirit within him? That led them by the right hand of Moses with His glorious arm, dividing the water before them, to make Himself an everlasting name? That led them through the deep, as an horse in the wilderness, that they should not stumble? As a beast goes down into the valley, the Spirit of the Lord caused him to rest: so did You lead Your people, to make Yourself a glorious name.  

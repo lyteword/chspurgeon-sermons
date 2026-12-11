@@ -1,3 +1,10 @@
+---
+title: "Sermon 2251 — Our Compassionate High Priest"
+linkTitle: "Sermon 2251"
+description: "We can have compassion on the ignorant, and on them that are out of the way; for he, himself is also compassed with infirmity. (Hebrews 5:2) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2251 | Our Compassionate High Priest
 
 > We can have compassion on the ignorant, and on them that are out of the way; for he, himself is also compassed with infirmity.  

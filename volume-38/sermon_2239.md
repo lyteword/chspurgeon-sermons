@@ -1,3 +1,10 @@
+---
+title: "Sermon 2239 — \"Is God In the Camp?\""
+linkTitle: "Sermon 2239"
+description: "And the Philistines were afraid, for they said, God is come into the camp. And they said, Woe unto us! For there has not been such a thing before (1 Samuel 4:7) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2239 | "Is God In the Camp?"
 
 > And the Philistines were afraid, for they said, God is come into the camp. And they said, Woe unto us! For there has not been such a thing before  

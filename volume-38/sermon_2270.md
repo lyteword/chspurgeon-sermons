@@ -1,3 +1,10 @@
+---
+title: "Sermon 2270 — Two \"I Wills\" In Isaiah 41"
+linkTitle: "Sermon 2270"
+description: "I will open rivers in high places, and a fountain in the midst of the valleys: I will make the wilderness a pool of water, and the dry land springs... (Isaiah 41:18) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2270 | Two "I Wills" In Isaiah 41
 
 > I will open rivers in high places, and a fountain in the midst of the valleys: I will make the wilderness a pool of water, and the dry land springs of water.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2259 — The Simplicity and Sublimity of Salvation"
+linkTitle: "Sermon 2259"
+description: "He came unto His own, and His own received Him not. But as many as received Him, to them gave He power to become the sons of God, even to them that... (John 1:11-13) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2259 | The Simplicity and Sublimity of Salvation
 
 > He came unto His own, and His own received Him not. But as many as received Him, to them gave He power to become the sons of God, even to them that believe on His name: Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.  

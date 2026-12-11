@@ -1,3 +1,10 @@
+---
+title: "Sermon 2288 — The Empty Place, a Christmas Day Sermon"
+linkTitle: "Sermon 2288"
+description: "And David's place was empty. (1 Samuel 20:25) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2288 | The Empty Place, a Christmas Day Sermon
 
 > And David's place was empty.  

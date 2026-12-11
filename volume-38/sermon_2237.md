@@ -1,3 +1,10 @@
+---
+title: "Sermon 2237 — Gratitude For Deliverance from the Grave"
+linkTitle: "Sermon 2237"
+description: "I shall not die, but live, and declare the works of the Lord. The Lord has chastened me sorely: but He has not given me over unto death. (Psalm 118:17,18) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2237 | Gratitude For Deliverance from the Grave
 
 > I shall not die, but live, and declare the works of the Lord. The Lord has chastened me sorely: but He has not given me over unto death.  

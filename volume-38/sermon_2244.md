@@ -1,3 +1,10 @@
+---
+title: "Sermon 2244 — Members Of Christ"
+linkTitle: "Sermon 2244"
+description: "For we are members of His body, of His flesh, and of His bones. (Ephesians 5:30) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2244 | Members Of Christ
 
 > For we are members of His body, of His flesh, and of His bones.  

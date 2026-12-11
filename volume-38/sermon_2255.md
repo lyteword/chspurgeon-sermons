@@ -1,3 +1,10 @@
+---
+title: "Sermon 2255 — God Justified, Though Man Believes Not"
+linkTitle: "Sermon 2255"
+description: "For what if some did not believe? Shall their unbelief make the faith of God without effect? God forbid: yes, let God be true, and every man a liar... (Romans 3:3,4) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2255 | God Justified, Though Man Believes Not
 
 > For what if some did not believe? Shall their unbelief make the faith of God without effect? God forbid: yes, let God be true, and every man a liar; as it is written, That You might be justified in Your sayings, and might overcome when You are judged.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2261 — One Worker Preparing For Another"
+linkTitle: "Sermon 2261"
+description: "Now behold, in my trouble I have prepared for the House of the Lord an hundred thousand talents of gold, and a thousand talents of silver; and... (1 Chronicles 22:14) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2261 | One Worker Preparing For Another
 
 > Now behold, in my trouble I have prepared for the House of the Lord an hundred thousand talents of gold, and a thousand talents of silver; and of brass and iron without weight: for it is in abundance: timber also and stone have I prepared; and you may add thereto.  

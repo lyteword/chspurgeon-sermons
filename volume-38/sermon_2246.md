@@ -1,3 +1,10 @@
+---
+title: "Sermon 2246 — Come From the Four Winds, O Breath!"
+linkTitle: "Sermon 2246"
+description: "He said to me, Prophesy unto the wind, son of man, and say to the wind, Thus says the Lord God; Come from the four winds, O Breath, and breathe upon... (Ezekiel 37:9) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2246 | Come From the Four Winds, O Breath!
 
 > He said to me, Prophesy unto the wind, son of man, and say to the wind, Thus says the Lord God; Come from the four winds, O Breath, and breathe upon these slain, that they may live.  

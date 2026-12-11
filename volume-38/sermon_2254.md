@@ -1,3 +1,10 @@
+---
+title: "Sermon 2254 — The Two Guards Praying and Watching"
+linkTitle: "Sermon 2254"
+description: "Nevertheless we made our prayer unto our God, and set a watch against them day and night, because of them. (Nehemiah 4:9) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2254 | The Two Guards Praying and Watching
 
 > Nevertheless we made our prayer unto our God, and set a watch against them day and night, because of them.  
