@@ -1,3 +1,10 @@
+---
+title: "Sermon 3532 — Christ's Great Mission"
+linkTitle: "Sermon 3532"
+description: "Even as the Son of Man came not to be served, but to serve, and to give His Life a ransom for many. (Matthew 20:28) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3532 | Christ's Great Mission
 
 > Even as the Son of Man came not to be served, but to serve, and to give His Life a ransom for many.  

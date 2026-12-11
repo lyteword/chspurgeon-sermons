@@ -1,3 +1,10 @@
+---
+title: "Sermon 3510 — The Fainting Soul Revived"
+linkTitle: "Sermon 3510"
+description: "When my soul fainted within me, I remembered the Lord (Jonah 2:7) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 3510 | The Fainting Soul Revived
 
 > When my soul fainted within me, I remembered the Lord  

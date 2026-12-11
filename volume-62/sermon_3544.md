@@ -1,3 +1,10 @@
+---
+title: "Sermon 3544 — The Only Road"
+linkTitle: "Sermon 3544"
+description: "Jesus said to Him, I am the way, the truth, and the life; no man comes to the Father but by Me. (John 14:6) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3544 | The Only Road
 
 > Jesus said to Him, I am the way, the truth, and the life; no man comes to the Father but by Me.  

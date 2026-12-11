@@ -1,3 +1,10 @@
+---
+title: "Sermon 3513 — Christ's Marvellous Giving"
+linkTitle: "Sermon 3513"
+description: "Who gave himself for us. (Titus 2:14) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 3513 | Christ's Marvellous Giving
 
 > Who gave himself for us.  

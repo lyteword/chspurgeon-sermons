@@ -1,3 +1,10 @@
+---
+title: "Sermon 3540 — A Remarkable Benediction"
+linkTitle: "Sermon 3540"
+description: "And for the good will of Him that dwelt in the bush. (Deuteronomy 33:16) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3540 | A Remarkable Benediction
 
 > And for the good will of Him that dwelt in the bush.  

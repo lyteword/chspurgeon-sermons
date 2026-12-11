@@ -1,3 +1,10 @@
+---
+title: "Sermon 3508 — Light at Evening Time"
+linkTitle: "Sermon 3508"
+description: "And it shall come to pass in that day, that the light shall not be clear nor dark: But it shall be one day which shall be known to the Lord, not... (Zechariah 14:6-7) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 3508 | Light at Evening Time
 
 > And it shall come to pass in that day, that the light shall not be clear nor dark: But it shall be one day which shall be known to the Lord, not day, nor night; but it shall come to pass, that at evening time it shall be light.  

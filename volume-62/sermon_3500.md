@@ -1,3 +1,10 @@
+---
+title: "Sermon 3500 — Two Coverings and Two Consequences"
+linkTitle: "Sermon 3500"
+description: "He that covereth his sins shall not prosper. (Proverbs 28:13) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3500 | Two Coverings and Two Consequences
 
 > He that covereth his sins shall not prosper.  

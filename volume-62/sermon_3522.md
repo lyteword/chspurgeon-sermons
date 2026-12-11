@@ -1,3 +1,10 @@
+---
+title: "Sermon 3522 — Christ a Sanctuary"
+linkTitle: "Sermon 3522"
+description: "And He will be as a sanctuary. (Isaiah 8:14) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 3522 | Christ a Sanctuary
 
 > And He will be as a sanctuary.  

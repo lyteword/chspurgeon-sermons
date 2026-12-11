@@ -1,3 +1,10 @@
+---
+title: "Sermon 3543 — Speaking on God's Behalf"
+linkTitle: "Sermon 3543"
+description: "I have yet to speak on God's behalf. (Job 36:2) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3543 | Speaking on God's Behalf
 
 > I have yet to speak on God's behalf.  

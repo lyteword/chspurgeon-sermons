@@ -1,3 +1,10 @@
+---
+title: "Sermon 3533 — Recruits for the King"
+linkTitle: "Sermon 3533"
+description: "David, therefore, departed from there, and escaped to the Cave Adullam; and when his brothers and all his father's house heard it, they went down... (1 Samuel 22:1-2) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 3533 | Recruits for the King
 
 > David, therefore, departed from there, and escaped to the Cave Adullam; and when his brothers and all his father's house heard it, they went down there to him. And everyone that was in distress, and everyone that was in debt, and everyone that was discontented, gathered themselves unto him, and he became captain over them: and there were with him about four hundred men.  

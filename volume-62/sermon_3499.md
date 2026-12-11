@@ -1,3 +1,10 @@
+---
+title: "Sermon 3499 — The Bliss of the Glorified"
+linkTitle: "Sermon 3499"
+description: "They shall hunger no more, neither thirst any more, neither shall the sun light on them, nor any heat. (Revelation 7:16) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3499 | The Bliss of the Glorified
 
 > They shall hunger no more, neither thirst any more, neither shall the sun light on them, nor any heat.  

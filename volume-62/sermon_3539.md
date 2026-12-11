@@ -1,3 +1,10 @@
+---
+title: "Sermon 3539 — Fine Pleading"
+linkTitle: "Sermon 3539"
+description: "Remember me, O Lord, with the favor that You have toward Your people; O visit me with Your salvation. (Psalm 106:4) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 3539 | Fine Pleading
 
 > Remember me, O Lord, with the favor that You have toward Your people; O visit me with Your salvation.  

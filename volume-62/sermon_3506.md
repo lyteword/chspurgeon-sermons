@@ -1,3 +1,10 @@
+---
+title: "Sermon 3506 — What Self Deserves"
+linkTitle: "Sermon 3506"
+description: "Ye shall loathe yourselves in your own sight for your iniquities, and for your abominations. (Ezekiel 36:31) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 3506 | What Self Deserves
 
 > Ye shall loathe yourselves in your own sight for your iniquities, and for your abominations.  

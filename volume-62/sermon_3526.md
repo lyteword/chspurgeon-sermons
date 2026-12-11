@@ -1,3 +1,10 @@
+---
+title: "Sermon 3526 — The New Wine of the Kingdom"
+linkTitle: "Sermon 3526"
+description: "I will not drink henceforth of this fruit of the vine, until that day when I drink it new with you in My Father's Kingdom. (Matthew 26:29) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 3526 | The New Wine of the Kingdom
 
 > I will not drink henceforth of this fruit of the vine, until that day when I drink it new with you in My Father's Kingdom.  

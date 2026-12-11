@@ -1,3 +1,10 @@
+---
+title: "Sermon 3524 — \"Do I Love the Lord or Not?\""
+linkTitle: "Sermon 3524"
+description: "Peter was grieved because He said unto Aim the third time, Do you love Me? (John 21:17) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 3524 | "Do I Love the Lord or Not?"
 
 > Peter was grieved because He said unto Aim the third time, Do you love Me?  

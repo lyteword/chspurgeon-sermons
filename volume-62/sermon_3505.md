@@ -1,3 +1,10 @@
+---
+title: "Sermon 3505 — A Miracle of Grace"
+linkTitle: "Sermon 3505"
+description: "So Manasseh made Judah and the inhabitants of Jerusalem to err, and to do worse than the heathen, whom the Lord had destroyed before the... (2 Chronicles 33:9-13) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 3505 | A Miracle of Grace
 
 > So Manasseh made Judah and the inhabitants of Jerusalem to err, and to do worse than the heathen, whom the Lord had destroyed before the children of Israel. And the Lord spake to Manasseh and to his people; but they would not hearken. Wherefore the Lord brought upon them the captains of the host of the king of Assyria, which took Manasseh among the thorns, and bound him with fetters, and carried him to Babylon. And when he was in affliction, he besought the Lord, his God, and humbled himself greatly before the God of his fathers, and prayed unto him and he was entreated of him, and heard his supplication, and brought him again to Jerusalem into his kingdom. Then Manasseh knew that the Lord he was God.  

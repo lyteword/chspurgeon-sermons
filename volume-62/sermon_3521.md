@@ -1,3 +1,10 @@
+---
+title: "Sermon 3521 — A Searching Test"
+linkTitle: "Sermon 3521"
+description: "Unto the pure all things are pure, but unto them who are defiled and unbelieving, nothing is pure, but even their mind and conscience are defiled. (Titus 1:15) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 3521 | A Searching Test
 
 > Unto the pure all things are pure, but unto them who are defiled and unbelieving, nothing is pure, but even their mind and conscience are defiled.  

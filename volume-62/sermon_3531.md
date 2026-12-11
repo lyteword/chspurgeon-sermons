@@ -1,3 +1,10 @@
+---
+title: "Sermon 3531 — 'That Day' and Its Disclosure"
+linkTitle: "Sermon 3531"
+description: "The Lord grant unto him that he may find mercy from the Lord in that day. (2 Timothy 1:18) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3531 | 'That Day' and Its Disclosure
 
 > The Lord grant unto him that he may find mercy from the Lord in that day.  

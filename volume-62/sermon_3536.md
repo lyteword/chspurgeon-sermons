@@ -1,3 +1,10 @@
+---
+title: "Sermon 3536 — A Threefold Slogan"
+linkTitle: "Sermon 3536"
+description: "One thing is necessary. (Luke 10:42) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 3536 | A Threefold Slogan
 
 > One thing is necessary.  

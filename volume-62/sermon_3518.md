@@ -1,3 +1,10 @@
+---
+title: "Sermon 3518 — The Powerful Truth of God"
+linkTitle: "Sermon 3518"
+description: "Many of them also which used curious arts brought their books together and burned them before all men and they counted the price of them, and found... (Acts 19:19,20) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 3518 | The Powerful Truth of God
 
 > Many of them also which used curious arts brought their books together and burned them before all men and they counted the price of them, and found it fifty thousand pieces of silver. So mightily grew the Word of God and prevailed.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3514 — A Prospect of Revival"
+linkTitle: "Sermon 3514"
+description: "For the Lord shall comfort Zion: he will comfort all her waste places and he will make her wilderness like Eden, and her desert like the garden of the... (Isaiah 51:3) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 3514 | A Prospect of Revival
 
 > For the Lord shall comfort Zion: he will comfort all her waste places and he will make her wilderness like Eden, and her desert like the garden of the Lord; joy and gladness shall be found therein, thanksgiving, and the voice of melody.  

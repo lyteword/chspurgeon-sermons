@@ -1,3 +1,10 @@
+---
+title: "Sermon 3519 — A Gospel Promise"
+linkTitle: "Sermon 3519"
+description: "And I will put My Spirit within you, and cause you to walk in My statutes, and you will keep My judgments, and do them. (Ezekiel 36:27) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 3519 | A Gospel Promise
 
 > And I will put My Spirit within you, and cause you to walk in My statutes, and you will keep My judgments, and do them.  

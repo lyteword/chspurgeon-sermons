@@ -1,3 +1,10 @@
+---
+title: "Sermon 3512 — Are You Mocked?"
+linkTitle: "Sermon 3512"
+description: "Ye have shamed the counsel of the poor, because the Lord is his refuge. (Psalm 14:6) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 3512 | Are You Mocked?
 
 > Ye have shamed the counsel of the poor, because the Lord is his refuge.  

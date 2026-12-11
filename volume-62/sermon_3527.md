@@ -1,3 +1,10 @@
+---
+title: "Sermon 3527 — The Divided Heart"
+linkTitle: "Sermon 3527"
+description: "Their heart is divided; now they are held guilty. (Hosea 10:2) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3527 | The Divided Heart
 
 > Their heart is divided; now they are held guilty.  

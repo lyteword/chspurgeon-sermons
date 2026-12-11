@@ -1,3 +1,10 @@
+---
+title: "Sermon 3535 — Safe, Though Surrounded By Sin"
+linkTitle: "Sermon 3535"
+description: "Unto You will I cry, O Lord, my Rock. Do not be silent to me, lest if You are silent to me, I become like those who go down to the pit. (Psalm 28:1) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 3535 | Safe, Though Surrounded By Sin
 
 > Unto You will I cry, O Lord, my Rock. Do not be silent to me, lest if You are silent to me, I become like those who go down to the pit.  

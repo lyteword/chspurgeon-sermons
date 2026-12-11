@@ -1,3 +1,10 @@
+---
+title: "Sermon 3538 — Preparation for Heaven"
+linkTitle: "Sermon 3538"
+description: "Now He who has prepared us for this very thing is God, who has also given us the earnest of the Spirit. (2 Corinthians 5:5) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 3538 | Preparation for Heaven
 
 > Now He who has prepared us for this very thing is God, who has also given us the earnest of the Spirit.  

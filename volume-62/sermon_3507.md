@@ -1,3 +1,10 @@
+---
+title: "Sermon 3507 — Our Lord's Solemn Enquiry"
+linkTitle: "Sermon 3507"
+description: "Eli, Eli, lama sabachthani? That is to say, My God, my God, why hast thou forsaken me? (Matthew 27:46) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 3507 | Our Lord's Solemn Enquiry
 
 > Eli, Eli, lama sabachthani? That is to say, My God, my God, why hast thou forsaken me?  
