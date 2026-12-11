@@ -1,3 +1,10 @@
+---
+title: "Sermon 2720 — The Savior Resting in His Love"
+linkTitle: "Sermon 2720"
+description: "He will rest in His love. (Zephaniah 3:17) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2720 | The Savior Resting in His Love
 
 > He will rest in His love.  

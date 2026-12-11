@@ -1,3 +1,10 @@
+---
+title: "Sermon 2751 — \"A Prepared Place for a Prepared People\""
+linkTitle: "Sermon 2751"
+description: "I go to prepare a place for you. (John 14:2) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2751 | "A Prepared Place for a Prepared People"
 
 > I go to prepare a place for you.  

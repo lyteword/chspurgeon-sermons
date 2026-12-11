@@ -1,3 +1,10 @@
+---
+title: "Sermon 2714 — Those Who Desire"
+linkTitle: "Sermon 2714"
+description: "O Lord, I beseech You, let now Your ear be attentive to the prayer of Your servant, and to the prayer of Your servants, who desire to fear Your name. (Nehemiah 1:11) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2714 | Those Who Desire
 
 > O Lord, I beseech You, let now Your ear be attentive to the prayer of Your servant, and to the prayer of Your servants, who desire to fear Your name.  

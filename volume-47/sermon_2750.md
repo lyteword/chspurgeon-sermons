@@ -1,3 +1,10 @@
+---
+title: "Sermon 2750 — A Door of Hope"
+linkTitle: "Sermon 2750"
+description: "The Valley of Achor as a door of hope. (Hosea 2:15) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2750 | A Door of Hope
 
 > The Valley of Achor as a door of hope.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2721 — Faith Without Sight"
+linkTitle: "Sermon 2721"
+description: "Jesus said to him, Thomas, because you have seen Me, you have believed: blessed are they that have not seen, and yet have believed. (John 20:29) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2721 | Faith Without Sight
 
 > Jesus said to him, Thomas, because you have seen Me, you have believed: blessed are they that have not seen, and yet have believed.  

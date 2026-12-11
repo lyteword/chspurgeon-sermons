@@ -1,3 +1,10 @@
+---
+title: "Sermon 2741 — Salvation by Grace"
+linkTitle: "Sermon 2741"
+description: "By Grace you are saved. (Ephesians 2:5) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2741 | Salvation by Grace
 
 > By Grace you are saved.  

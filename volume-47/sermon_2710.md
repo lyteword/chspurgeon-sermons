@@ -1,3 +1,10 @@
+---
+title: "Sermon 2710 — Christ the Cause of Division"
+linkTitle: "Sermon 2710"
+description: "So there was a division among the people because of Him. (John 7:43) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2710 | Christ the Cause of Division
 
 > So there was a division among the people because of Him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2759 — The Pleasures of Piety"
+linkTitle: "Sermon 2759"
+description: "My meditation of Him shall be sweet. (Psalm 104:34) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2759 | The Pleasures of Piety
 
 > My meditation of Him shall be sweet.  

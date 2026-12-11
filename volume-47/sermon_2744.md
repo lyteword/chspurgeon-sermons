@@ -1,3 +1,10 @@
+---
+title: "Sermon 2744 — Lost Through One, Saved Through One"
+linkTitle: "Sermon 2744"
+description: "And not as it was by one that sinned, so is the gift: for the judgment was by one to condemnation, but the free gift which came from many offenses... (Romans 5:16) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2744 | Lost Through One, Saved Through One
 
 > And not as it was by one that sinned, so is the gift: for the judgment was by one to condemnation, but the free gift which came from many offenses resulted in justification.  

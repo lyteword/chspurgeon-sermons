@@ -1,3 +1,10 @@
+---
+title: "Sermon 2742 — Question and Exclamation"
+linkTitle: "Sermon 2742"
+description: "But I said, How can I put you among the children, and give you a pleasant land, a godly heritage of the hosts of nations? And I said, You shall call... (Jeremiah 3:19) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2742 | Question and Exclamation
 
 > But I said, How can I put you among the children, and give you a pleasant land, a godly heritage of the hosts of nations? And I said, You shall call Me, My Father; and shall not turn away from Me.  

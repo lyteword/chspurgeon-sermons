@@ -1,3 +1,10 @@
+---
+title: "Sermon 2709 — Christ's Past and Present Witnesses"
+linkTitle: "Sermon 2709"
+description: "And you also shall bear witness, because you have been with Me from the beginning. (John 15:27) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2709 | Christ's Past and Present Witnesses
 
 > And you also shall bear witness, because you have been with Me from the beginning.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2723 — God's Dealings With Egypt and Israel"
+linkTitle: "Sermon 2723"
+description: "And smote all the first-born in Egypt; the chief of their strength in the tabernacles of Ham: but made His own people to go forth like sheep, and... (Psalm 78:51, 52) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2723 | God's Dealings With Egypt and Israel
 
 > And smote all the first-born in Egypt; the chief of their strength in the tabernacles of Ham: but made His own people to go forth like sheep, and guided them in the wilderness like a flock.  

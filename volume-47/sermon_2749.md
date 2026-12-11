@@ -1,3 +1,10 @@
+---
+title: "Sermon 2749 — Rehoboam the Unready"
+linkTitle: "Sermon 2749"
+description: "And he did evil, because he did not prepare his heart to seek the Lord. (2 Chronicles 12:14) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2749 | Rehoboam the Unready
 
 > And he did evil, because he did not prepare his heart to seek the Lord.  

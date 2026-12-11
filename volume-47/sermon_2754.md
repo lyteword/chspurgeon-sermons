@@ -1,3 +1,10 @@
+---
+title: "Sermon 2754 — Strange Dispensations and Matchless Consolations"
+linkTitle: "Sermon 2754"
+description: "Therefore, behold, I will allure her, and bring her into the wilderness, and speak comfortably to her. (Hosea 2:14) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2754 | Strange Dispensations and Matchless Consolations
 
 > Therefore, behold, I will allure her, and bring her into the wilderness, and speak comfortably to her.  

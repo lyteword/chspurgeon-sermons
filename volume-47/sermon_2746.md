@@ -1,3 +1,10 @@
+---
+title: "Sermon 2746 — The Nature and Design of Divine Chastening"
+linkTitle: "Sermon 2746"
+description: "When we are judged, we are chastened of the Lord, that we should not be condemned with the world. (1 Corinthians 11:32) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2746 | The Nature and Design of Divine Chastening
 
 > When we are judged, we are chastened of the Lord, that we should not be condemned with the world.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2743 — Mistaken Notions About Repentance"
+linkTitle: "Sermon 2743"
+description: "Then you will remember your evil ways, and your deeds that were not good, and you will loathe yourselves in your own sight for your iniquities and... (Ezekiel 36:31) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2743 | Mistaken Notions About Repentance
 
 > Then you will remember your evil ways, and your deeds that were not good, and you will loathe yourselves in your own sight for your iniquities and for your abominations.  

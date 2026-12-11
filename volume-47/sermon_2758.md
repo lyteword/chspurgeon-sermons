@@ -1,3 +1,10 @@
+---
+title: "Sermon 2758 — \"Return Unto Your Rest\""
+linkTitle: "Sermon 2758"
+description: "Return to your rest, O my soul; for the Lord has dealt bountifully with you. (Psalm 116:7) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2758 | "Return Unto Your Rest"
 
 > Return to your rest, O my soul; for the Lord has dealt bountifully with you.  

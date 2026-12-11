@@ -1,3 +1,10 @@
+---
+title: "Sermon 2732 — Believers Tested by Trials"
+linkTitle: "Sermon 2732"
+description: "Behold, I go forward, but He is not there; and backward, but I cannot perceive Him: on the left hand, where He works, but I cannot behold Him: He... (Job 23:8-10) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2732 | Believers Tested by Trials
 
 > Behold, I go forward, but He is not there; and backward, but I cannot perceive Him: on the left hand, where He works, but I cannot behold Him: He hides Himself on the right hand, that I cannot see Him: but He knows the way that I take: when He has tried me, I shall come forth as gold.  

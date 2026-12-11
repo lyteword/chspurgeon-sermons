@@ -1,3 +1,10 @@
+---
+title: "Sermon 2730 — The Secret of Love to God"
+linkTitle: "Sermon 2730"
+description: "We love Him, because He first loved us. (1 John 4:19) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2730 | The Secret of Love to God
 
 > We love Him, because He first loved us.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2722 — The Education of Sons of God"
+linkTitle: "Sermon 2722"
+description: "Though He were a Son, yet learned He obedience by the things which He suffered. (Hebrews 5:8) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2722 | The Education of Sons of God
 
 > Though He were a Son, yet learned He obedience by the things which He suffered.  
