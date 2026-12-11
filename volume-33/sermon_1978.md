@@ -1,3 +1,10 @@
+---
+title: "Sermon 1978 — Trust"
+linkTitle: "Sermon 1978"
+description: "That we should be to the praise of His glory, who first trusted in Christ. In whom you also trusted, after you heard the Word of truth, the... (Ephesians 1:12,13) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1978 | Trust
 
 > That we should be to the praise of His glory, who first trusted in Christ. In whom you also trusted, after you heard the Word of truth, the Gospel of your salvation.  

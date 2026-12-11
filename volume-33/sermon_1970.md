@@ -1,3 +1,10 @@
+---
+title: "Sermon 1970 — Loving Persuasion"
+linkTitle: "Sermon 1970"
+description: "Persuading them concerning Jesus. (Acts 28:23) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1970 | Loving Persuasion
 
 > Persuading them concerning Jesus.  

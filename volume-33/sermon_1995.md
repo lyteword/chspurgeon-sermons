@@ -1,3 +1,10 @@
+---
+title: "Sermon 1995 — The Heart: a Gift for God"
+linkTitle: "Sermon 1995"
+description: "My son, give Me your heart. (Proverbs 23:26) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1995 | The Heart: a Gift for God
 
 > My son, give Me your heart.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1987 — \"Behold the Lamb of God\""
+linkTitle: "Sermon 1987"
+description: "The next day John saw Jesus coming toward him, and said, Behold! The Lamb of God who takes away the sin of the world. (John 1:29) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1987 | "Behold the Lamb of God"
 
 > The next day John saw Jesus coming toward him, and said, Behold! The Lamb of God who takes away the sin of the world.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1981 — God the Wonder-Worker"
+linkTitle: "Sermon 1981"
+description: "To him who alone doeth great wonders: for his mercy endureth for ever. (Psalm 136:4) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1981 | God the Wonder-Worker
 
 > To him who alone doeth great wonders: for his mercy endureth for ever.  

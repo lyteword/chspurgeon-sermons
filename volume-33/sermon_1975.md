@@ -1,3 +1,10 @@
+---
+title: "Sermon 1975 — The Covenanter"
+linkTitle: "Sermon 1975"
+description: "All the paths of the Lord are mercy and truth unto such as keep His Covenant and His testimonies. (Psalm 25:10) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1975 | The Covenanter
 
 > All the paths of the Lord are mercy and truth unto such as keep His Covenant and His testimonies.  

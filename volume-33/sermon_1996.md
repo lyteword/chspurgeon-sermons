@@ -1,3 +1,10 @@
+---
+title: "Sermon 1996 — Public Testimony, a Debt To God and Man"
+linkTitle: "Sermon 1996"
+description: "Then they said to one another, We are not doing right. This day is a day of good news, and we remain silent. If we wait until morning light, some... (2 Kings 7:9) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1996 | Public Testimony, a Debt To God and Man
 
 > Then they said to one another, We are not doing right. This day is a day of good news, and we remain silent. If we wait until morning light, some punishment will come upon us. Now therefore, come, let us go and tell the king's household.  

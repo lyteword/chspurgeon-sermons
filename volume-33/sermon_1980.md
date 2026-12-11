@@ -1,3 +1,10 @@
+---
+title: "Sermon 1980 — Folly of Unbelief"
+linkTitle: "Sermon 1980"
+description: "Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken. (Luke 24:25) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1980 | Folly of Unbelief
 
 > Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken.  

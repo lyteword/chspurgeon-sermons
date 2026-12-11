@@ -1,3 +1,10 @@
+---
+title: "Sermon 2000 — Number Two-thousand, Healing by the Stripes of Jesus"
+linkTitle: "Sermon 2000"
+description: "By His stripes we are healed. (Isaiah 53:5) — A sermon by Charles H. Spurgeon."
+weight: 63
+---
+
 # Sermon 2000 | Number Two-thousand, Healing by the Stripes of Jesus
 
 > By His stripes we are healed.  

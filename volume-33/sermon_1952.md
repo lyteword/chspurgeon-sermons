@@ -1,3 +1,10 @@
+---
+title: "Sermon 1952 — The Holy Spirit, the Need of the Age"
+linkTitle: "Sermon 1952"
+description: "O you that are named the House of Jacob, is the Spirit of the Lord straitened? are these His doings? Do not My words do good to him that walks uprightly? (Micah 2:7) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1952 | The Holy Spirit, the Need of the Age
 
 > O you that are named the House of Jacob, is the Spirit of the Lord straitened? are these His doings? Do not My words do good to him that walks uprightly?  

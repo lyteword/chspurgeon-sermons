@@ -1,3 +1,10 @@
+---
+title: "Sermon 1964 — Why Is Faith So Feeble?"
+linkTitle: "Sermon 1964"
+description: "And He said unto them, Why are you so fearful? How is it that you have no faith? (Mark 4:40) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1964 | Why Is Faith So Feeble?
 
 > And He said unto them, Why are you so fearful? How is it that you have no faith?  

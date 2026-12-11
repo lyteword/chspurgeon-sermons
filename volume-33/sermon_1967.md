@@ -1,3 +1,10 @@
+---
+title: "Sermon 1967 — Plain Gospel For Plain People"
+linkTitle: "Sermon 1967"
+description: "For this commandment which I command you this day, it is not hidden from you, neither is it far off. It is not in Heaven, that you should... (Deuteronomy 30:11-14) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1967 | Plain Gospel For Plain People
 
 > For this commandment which I command you this day, it is not hidden from you, neither is it far off. It is not in Heaven, that you should say, Who shall go up for us to Heaven and bring it unto us, that we may hear it and do it? Neither is it beyond the sea, that you should say, Who shall go over the sea for us and bring it unto us, that we may hear it and do it? But the Word is very near unto you, in your mouth, and in your heart, that you may do it.  

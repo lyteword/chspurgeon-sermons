@@ -1,3 +1,10 @@
+---
+title: "Sermon 1946 — Eternal Life Within Present Grasp"
+linkTitle: "Sermon 1946"
+description: "Lay hold on eternal life. (1 Timothy 6:12) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1946 | Eternal Life Within Present Grasp
 
 > Lay hold on eternal life.  

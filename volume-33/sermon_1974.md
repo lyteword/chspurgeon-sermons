@@ -1,3 +1,10 @@
+---
+title: "Sermon 1974 — The Suffering Savior's Sympathy"
+linkTitle: "Sermon 1974"
+description: "For in that He Himself has suffered being tempted, He is able to succor them that are tempted. (Hebrews 2:18) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1974 | The Suffering Savior's Sympathy
 
 > For in that He Himself has suffered being tempted, He is able to succor them that are tempted.  

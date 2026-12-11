@@ -1,3 +1,10 @@
+---
+title: "Sermon 1939 — Shaved and Shorn, But Not Beyond Hope"
+linkTitle: "Sermon 1939"
+description: "However, the hair of his head began to grow again after he was shaved. (Judges 16:22) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1939 | Shaved and Shorn, But Not Beyond Hope
 
 > However, the hair of his head began to grow again after he was shaved.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1966 — The Death of Moses"
+linkTitle: "Sermon 1966"
+description: "So Moses, the servant of the Lord, died there in the land of Moab, according to the Word of the Lord. (Deuteronomy 34:5) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1966 | The Death of Moses
 
 > So Moses, the servant of the Lord, died there in the land of Moab, according to the Word of the Lord.  

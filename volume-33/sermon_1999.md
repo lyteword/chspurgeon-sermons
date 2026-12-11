@@ -1,3 +1,10 @@
+---
+title: "Sermon 1999 — Small Rain for Tender Herbs"
+linkTitle: "Sermon 1999"
+description: "As the small rain upon the tender herb. (Deuteronomy 32:2) — A sermon by Charles H. Spurgeon."
+weight: 62
+---
+
 # Sermon 1999 | Small Rain for Tender Herbs
 
 > As the small rain upon the tender herb.  

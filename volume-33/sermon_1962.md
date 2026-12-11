@@ -1,3 +1,10 @@
+---
+title: "Sermon 1962 — The Friend of God"
+linkTitle: "Sermon 1962"
+description: "You, Israel, are My servant, Jacob whom I have chosen, the seed of Abraham My friend. (Isaiah 41:8) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1962 | The Friend of God
 
 > You, Israel, are My servant, Jacob whom I have chosen, the seed of Abraham My friend.  

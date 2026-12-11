@@ -1,3 +1,10 @@
+---
+title: "Sermon 1963 — The Search For Faith"
+linkTitle: "Sermon 1963"
+description: "Nevertheless, when the Son of Man comes, will He find faith on the earth? (Luke 18:8) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1963 | The Search For Faith
 
 > Nevertheless, when the Son of Man comes, will He find faith on the earth?  

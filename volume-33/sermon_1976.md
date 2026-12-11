@@ -1,3 +1,10 @@
+---
+title: "Sermon 1976 — Lessons from the Christ of Patmos"
+linkTitle: "Sermon 1976"
+description: "And He had in His right hand seven stars: and out of His mouth went a sharp two-edged sword: and His Countenance was as the sun shines in its... (Revelation 1:16) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1976 | Lessons from the Christ of Patmos
 
 > And He had in His right hand seven stars: and out of His mouth went a sharp two-edged sword: and His Countenance was as the sun shines in its strength.  

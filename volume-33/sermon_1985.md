@@ -1,3 +1,10 @@
+---
+title: "Sermon 1985 — The Child Of Light Walking In Darkness"
+linkTitle: "Sermon 1985"
+description: "Who among you fears the Lord? Who obeys the voice of His servant? Who walks in darkness and has no Light? Let him trust in the name of the Lord, and... (Isaiah 50:10) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1985 | The Child Of Light Walking In Darkness
 
 > Who among you fears the Lord? Who obeys the voice of His servant? Who walks in darkness and has no Light? Let him trust in the name of the Lord, and rely upon his God.  
