@@ -1,3 +1,10 @@
+---
+title: "Sermon 488 — The Voice From Heaven"
+linkTitle: "Sermon 488"
+description: "And they heard a great voice from Heaven, saying unto them, Come up here. (Revelation 11:12) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 488 | The Voice From Heaven
 
 > And they heard a great voice from Heaven, saying unto them, Come up here.  

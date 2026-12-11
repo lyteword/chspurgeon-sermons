@@ -1,3 +1,10 @@
+---
+title: "Sermon 505 — The Root Of The Matter"
+linkTitle: "Sermon 505"
+description: "The root of the matter is found in me. (Job 19:28) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 505 | The Root Of The Matter
 
 > The root of the matter is found in me.  

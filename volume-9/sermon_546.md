@@ -1,3 +1,10 @@
+---
+title: "Sermon 546 — Alpha And Omega"
+linkTitle: "Sermon 546"
+description: "I am Alpha and Omega, the Beginning and the End, the First and the Last. (Revelation 22:13) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 546 | Alpha And Omega
 
 > I am Alpha and Omega, the Beginning and the End, the First and the Last.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 508 — Comfort To Seekers From What The Lord Has Not Said"
+linkTitle: "Sermon 508"
+description: "I have not spoken in secret, in a dark place of the earth: I said not unto the seed of Jacob, Seek you Me in vain. (Isaiah 45:19) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 508 | Comfort To Seekers From What The Lord Has Not Said
 
 > I have not spoken in secret, in a dark place of the earth: I said not unto the seed of Jacob, Seek you Me in vain.  

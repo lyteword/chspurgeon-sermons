@@ -1,3 +1,10 @@
+---
+title: "Sermon 526 — No Illusion"
+linkTitle: "Sermon 526"
+description: "And did not know that what was done by the angel was real, but thought he was seeing a vision. (Acts 12:9) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 526 | No Illusion
 
 > And did not know that what was done by the angel was real, but thought he was seeing a vision.  

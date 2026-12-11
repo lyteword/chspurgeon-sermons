@@ -1,3 +1,10 @@
+---
+title: "Sermon 490 — Gracious Renewal"
+linkTitle: "Sermon 490"
+description: "Renew a right spirit within me. (Psalm 51:10) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 490 | Gracious Renewal
 
 > Renew a right spirit within me.  

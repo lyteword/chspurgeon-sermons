@@ -1,3 +1,10 @@
+---
+title: "Sermon 491 — Our Stronghold"
+linkTitle: "Sermon 491"
+description: "The name of the Lord is a strong tower: the righteous run into it, and are safe. (Proverbs 18:10) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 491 | Our Stronghold
 
 > The name of the Lord is a strong tower: the righteous run into it, and are safe.  

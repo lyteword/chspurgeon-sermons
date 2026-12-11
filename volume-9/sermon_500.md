@@ -1,3 +1,10 @@
+---
+title: "Sermon 500 — Ebenezer!"
+linkTitle: "Sermon 500"
+description: "Then Samuel took a stone, and set it between Mizpeh and Shen, and called the name of it Eben-ezer, saying, Hitherto hath the Lord helped us. (1 Samuel 7:12) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 500 | Ebenezer!
 
 > Then Samuel took a stone, and set it between Mizpeh and Shen, and called the name of it Eben-ezer, saying, Hitherto hath the Lord helped us.  

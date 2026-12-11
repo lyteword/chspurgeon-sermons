@@ -1,3 +1,10 @@
+---
+title: "Sermon 525 — Am I Sought Out?"
+linkTitle: "Sermon 525"
+description: "You shall be called, Sought Out. (Isaiah 62:12) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 525 | Am I Sought Out?
 
 > You shall be called, Sought Out.  

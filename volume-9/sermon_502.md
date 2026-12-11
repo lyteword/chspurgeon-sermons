@@ -1,3 +1,10 @@
+---
+title: "Sermon 502 — A Jealous God"
+linkTitle: "Sermon 502"
+description: "For the Lord, whose name is jealous, is a jealous God. (Exodus 34:14) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 502 | A Jealous God
 
 > For the Lord, whose name is jealous, is a jealous God.  

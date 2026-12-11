@@ -1,3 +1,10 @@
+---
+title: "Sermon 539 — Heavenly Lovesickness!"
+linkTitle: "Sermon 539"
+description: "I charge you, O daughters of Jerusalem, if you find my Beloved, that you tell Him that I am sick of love. (Song of Solomon 5:8) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 539 | Heavenly Lovesickness!
 
 > I charge you, O daughters of Jerusalem, if you find my Beloved, that you tell Him that I am sick of love.  

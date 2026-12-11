@@ -1,3 +1,10 @@
+---
+title: "Sermon 518 — The Bridgeless Gulf"
+linkTitle: "Sermon 518"
+description: "Beside all this, between us and you there is a great gulf fixed: so that they which would pass from here to you cannot; neither can they pass to us... (Luke 16:26) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 518 | The Bridgeless Gulf
 
 > Beside all this, between us and you there is a great gulf fixed: so that they which would pass from here to you cannot; neither can they pass to us, that would come from there.  

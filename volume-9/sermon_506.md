@@ -1,3 +1,10 @@
+---
+title: "Sermon 506 — Strong Meat"
+linkTitle: "Sermon 506"
+description: "But strong meat belongs to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil. (Hebrews 5:14) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 506 | Strong Meat
 
 > But strong meat belongs to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil.  

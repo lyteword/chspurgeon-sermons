@@ -1,3 +1,10 @@
+---
+title: "Sermon 521 — The Power Of Aaron's Rod"
+linkTitle: "Sermon 521"
+description: "But Aaron's rod swallowed up their rods. (Exodus 7:12) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 521 | The Power Of Aaron's Rod
 
 > But Aaron's rod swallowed up their rods.  

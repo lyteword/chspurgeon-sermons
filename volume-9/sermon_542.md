@@ -1,3 +1,10 @@
+---
+title: "Sermon 542 — Paul: His Cloak And His Books"
+linkTitle: "Sermon 542"
+description: "The cloak that I left at Troas with Carpus, when you come, bring with you, and the books, but especially the parchments. (2 Timothy 4:13) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 542 | Paul: His Cloak And His Books
 
 > The cloak that I left at Troas with Carpus, when you come, bring with you, and the books, but especially the parchments.  

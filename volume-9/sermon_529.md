@@ -1,3 +1,10 @@
+---
+title: "Sermon 529 — The Cedars Of Lebanon"
+linkTitle: "Sermon 529"
+description: "The trees of the Lord are full of sap. The cedars of Lebanon, which He has planted. (Psalm 104:16) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 529 | The Cedars Of Lebanon
 
 > The trees of the Lord are full of sap. The cedars of Lebanon, which He has planted.  

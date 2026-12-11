@@ -1,3 +1,10 @@
+---
+title: "Sermon 497 — The Procession of Sorrow"
+linkTitle: "Sermon 497"
+description: "And they took Jesus, and led him away. (John 19:16) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 497 | The Procession of Sorrow
 
 > And they took Jesus, and led him away.  

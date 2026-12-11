@@ -1,3 +1,10 @@
+---
+title: "Sermon 531 — The Warrant of Faith"
+linkTitle: "Sermon 531"
+description: "And this is his commandment, That we should believe on the name of his Son Jesus Christ. (1 John 3:23) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 531 | The Warrant of Faith
 
 > And this is his commandment, That we should believe on the name of his Son Jesus Christ.  

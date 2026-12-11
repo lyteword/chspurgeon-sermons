@@ -1,3 +1,10 @@
+---
+title: "Sermon 516 — The Minister's Stock-Taking"
+linkTitle: "Sermon 516"
+description: "And some believed the things which were spoken and some believed not. (Acts 28:24) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 516 | The Minister's Stock-Taking
 
 > And some believed the things which were spoken and some believed not.  

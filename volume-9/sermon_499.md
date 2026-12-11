@@ -1,3 +1,10 @@
+---
+title: "Sermon 499 — The Clean and the Unclean"
+linkTitle: "Sermon 499"
+description: "Speak unto the children of Israel, saying, These are the beasts which ye shall eat among all the beasts that are on the earth. Whatsoever... (Leviticus 11:2, 3) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 499 | The Clean and the Unclean
 
 > Speak unto the children of Israel, saying, These are the beasts which ye shall eat among all the beasts that are on the earth. Whatsoever parteth the hoof, and is clovenfooted, and cheweth the cud, among the beasts, that shall ye eat.  
