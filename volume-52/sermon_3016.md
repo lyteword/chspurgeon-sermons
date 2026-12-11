@@ -1,3 +1,10 @@
+---
+title: "Sermon 3016 — Good Cheer From Forgiven Sin"
+linkTitle: "Sermon 3016"
+description: "And, behold they brought to Him a man sick of the palsy lying on a bed: and Jesus seeing their faith said unto the sick of the palsy; Son, be of good... (Matthew 9:2) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 3016 | Good Cheer From Forgiven Sin
 
 > And, behold they brought to Him a man sick of the palsy lying on a bed: and Jesus seeing their faith said unto the sick of the palsy; Son, be of good cheer; your sins are forgiven you.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2991 — What We Have, and Are to Have"
+linkTitle: "Sermon 2991"
+description: "Now our Lord Jesus Christ Himself, and God, our Father, who has loved us, and has given us everlasting consolation and good hope through... (2 Thessalonians 2:16,17) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2991 | What We Have, and Are to Have
 
 > Now our Lord Jesus Christ Himself, and God, our Father, who has loved us, and has given us everlasting consolation and good hope through Grace, comfort your hearts and establish you in every good word and work.  

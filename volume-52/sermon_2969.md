@@ -1,3 +1,10 @@
+---
+title: "Sermon 2969 — Angelic Protection in Appointed Ways"
+linkTitle: "Sermon 2969"
+description: "For He shall give His angels charge over you to keep you in all your ways. (Psalm 91:11) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2969 | Angelic Protection in Appointed Ways
 
 > For He shall give His angels charge over you to keep you in all your ways.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3017 — Seeing God's Goodness Here"
+linkTitle: "Sermon 3017"
+description: "I had fainted, unless I had believed to see the goodness of the Lord in the land of the living. (Psalm 27:13) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3017 | Seeing God's Goodness Here
 
 > I had fainted, unless I had believed to see the goodness of the Lord in the land of the living.  

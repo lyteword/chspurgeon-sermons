@@ -1,3 +1,10 @@
+---
+title: "Sermon 2984 — A Silly Dove"
+linkTitle: "Sermon 2984"
+description: "Ephraim is like a silly dove without heart. (Hosea 7:11) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2984 | A Silly Dove
 
 > Ephraim is like a silly dove without heart.  

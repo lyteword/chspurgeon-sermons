@@ -1,3 +1,10 @@
+---
+title: "Sermon 2993 — \"That King Ahaz\""
+linkTitle: "Sermon 2993"
+description: "And in the time of his distress did he trespass yet more against the Lord: this is that king Ahaz. (2 Chronicles 28:22) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2993 | "That King Ahaz"
 
 > And in the time of his distress did he trespass yet more against the Lord: this is that king Ahaz.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2985 — Messages to Sinners and Saints"
+linkTitle: "Sermon 2985"
+description: "For thus says the Lord GOD, the Holy One of Israel, In returning and rest shall you be saved; in quietness and in confidence shall be your strength.... (Isaiah 30:15) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2985 | Messages to Sinners and Saints
 
 > For thus says the Lord GOD, the Holy One of Israel, In returning and rest shall you be saved; in quietness and in confidence shall be your strength. But you would not.  

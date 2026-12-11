@@ -1,3 +1,10 @@
+---
+title: "Sermon 2990 — The Believer Not An Orphan"
+linkTitle: "Sermon 2990"
+description: "I will not leave you comfortless: I will come to you. (John 14:18) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2990 | The Believer Not An Orphan
 
 > I will not leave you comfortless: I will come to you.  

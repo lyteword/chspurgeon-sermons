@@ -1,3 +1,10 @@
+---
+title: "Sermon 2997 — \"Tempted of the Devil\""
+linkTitle: "Sermon 2997"
+description: "Then Jesus was led up by the Spirit into the wilderness to be tempted of the devil. (Matthew 4:1) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2997 | "Tempted of the Devil"
 
 > Then Jesus was led up by the Spirit into the wilderness to be tempted of the devil.  

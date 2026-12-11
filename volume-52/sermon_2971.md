@@ -1,3 +1,10 @@
+---
+title: "Sermon 2971 — The Right Kind of Fear"
+linkTitle: "Sermon 2971"
+description: "Happy is the man who fears always. (Proverbs 28:14) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2971 | The Right Kind of Fear
 
 > Happy is the man who fears always.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2996 — Enquiring of God"
+linkTitle: "Sermon 2996"
+description: "And it came to pass after this, that David enquired of the LORD, saying, Shall I go up to any of the cities of Judah? (2 Samuel 2:1) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2996 | Enquiring of God
 
 > And it came to pass after this, that David enquired of the LORD, saying, Shall I go up to any of the cities of Judah?  

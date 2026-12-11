@@ -1,3 +1,10 @@
+---
+title: "Sermon 3019 — The Hungry Filled, the Rich Emptied"
+linkTitle: "Sermon 3019"
+description: "He has filled the hungry with good things; and the rich He has sent away empty. (Luke 1:53) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3019 | The Hungry Filled, the Rich Emptied
 
 > He has filled the hungry with good things; and the rich He has sent away empty.  

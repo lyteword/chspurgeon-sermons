@@ -1,3 +1,10 @@
+---
+title: "Sermon 2978 — Power With God"
+linkTitle: "Sermon 2978"
+description: "As a prince have you power with God. (Genesis 32:28) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2978 | Power With God
 
 > As a prince have you power with God.  

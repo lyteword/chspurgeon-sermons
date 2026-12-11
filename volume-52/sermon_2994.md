@@ -1,3 +1,10 @@
+---
+title: "Sermon 2994 — Jude's Doxology"
+linkTitle: "Sermon 2994"
+description: "Now unto Him who is able to keep you from falling, and to present you faultless before the presence of His glory with exceeding joy, to the only wise... (Jude 1:24,25) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2994 | Jude's Doxology
 
 > Now unto Him who is able to keep you from falling, and to present you faultless before the presence of His glory with exceeding joy, to the only wise God our Savior, be glory and majesty, dominion and power, both now and forever. Amen.  

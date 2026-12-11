@@ -1,3 +1,10 @@
+---
+title: "Sermon 2975 — Forgetting God"
+linkTitle: "Sermon 2975"
+description: "Therefore have they forgotten Me. (Hosea 13:6) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2975 | Forgetting God
 
 > Therefore have they forgotten Me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3004 — The Christian's Manifestation"
+linkTitle: "Sermon 3004"
+description: "Beloved, now are we the sons of God, and it does not yet appear what we shall be; but we know that when He shall appear, we shall be like Him; for we... (1 John 3:2) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 3004 | The Christian's Manifestation
 
 > Beloved, now are we the sons of God, and it does not yet appear what we shall be; but we know that when He shall appear, we shall be like Him; for we shall see Him as He is.  

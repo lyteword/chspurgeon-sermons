@@ -1,3 +1,10 @@
+---
+title: "Sermon 3012 — God Comforting His People"
+linkTitle: "Sermon 3012"
+description: "The Lord has comforted His people. (Isaiah 49:13) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3012 | God Comforting His People
 
 > The Lord has comforted His people.  

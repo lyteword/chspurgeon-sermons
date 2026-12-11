@@ -1,3 +1,10 @@
+---
+title: "Sermon 3018 — The True Lineage"
+linkTitle: "Sermon 3018"
+description: "And it came to pass, as He spoke these things, a certain woman of the company lifted up her voice, and said unto Him, Blessed is the womb that bore... (Luke 11:27,28) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3018 | The True Lineage
 
 > And it came to pass, as He spoke these things, a certain woman of the company lifted up her voice, and said unto Him, Blessed is the womb that bore You, and the breasts which nursed You. But He said, More than that, blessed are they that hear the Word of God, and keep it.  

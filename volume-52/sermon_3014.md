@@ -1,3 +1,10 @@
+---
+title: "Sermon 3014 — A Sermon From a Sick Preacher"
+linkTitle: "Sermon 3014"
+description: "Therefore, to you who believe, He is precious. (1 Peter 2:7) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 3014 | A Sermon From a Sick Preacher
 
 > Therefore, to you who believe, He is precious.  

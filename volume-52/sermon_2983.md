@@ -1,3 +1,10 @@
+---
+title: "Sermon 2983 — A Wonderful Transformation"
+linkTitle: "Sermon 2983"
+description: "Your sorrow shall be turned into joy. (John 16:20) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2983 | A Wonderful Transformation
 
 > Your sorrow shall be turned into joy.  

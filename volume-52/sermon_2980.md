@@ -1,3 +1,10 @@
+---
+title: "Sermon 2980 — A Lift for the Prostrate"
+linkTitle: "Sermon 2980"
+description: "And he (that is, Jesus) came and took her by the hand, and lifted her up; and immediately the fever left her, and she ministered unto them. (Mark 1:31) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2980 | A Lift for the Prostrate
 
 > And he (that is, Jesus) came and took her by the hand, and lifted her up; and immediately the fever left her, and she ministered unto them.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2968 — \"His Great Love\""
+linkTitle: "Sermon 2968"
+description: "His great love with which He loved us, even when we were dead in sins. (Ephesians 2:4,5) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2968 | "His Great Love"
 
 > His great love with which He loved us, even when we were dead in sins.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2995 — Very Singular"
+linkTitle: "Sermon 2995"
+description: "He... put his household in order, and hanged himself. (2 Samuel 17:23) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2995 | Very Singular
 
 > He... put his household in order, and hanged himself.  

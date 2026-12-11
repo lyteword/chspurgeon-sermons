@@ -1,3 +1,10 @@
+---
+title: "Sermon 3009 — Our Champion"
+linkTitle: "Sermon 3009"
+description: "And Samson lay till midnight, and arose at midnight, and took the doors of the gate of the city, and the two posts, and went away with them, bar and... (Judges 16:3) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 3009 | Our Champion
 
 > And Samson lay till midnight, and arose at midnight, and took the doors of the gate of the city, and the two posts, and went away with them, bar and all, and put them upon his shoulders, and carried them up to the top of the hill that faces Hebron.  

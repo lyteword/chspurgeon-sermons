@@ -1,3 +1,10 @@
+---
+title: "Sermon 2973 — Thought Condemned, Yet Commanded"
+linkTitle: "Sermon 2973"
+description: "Therefore take no thought, saying, What shall we eat? Or, What shall we drink? Or, What shall we wear? (For after all these things do the Gentiles... (Matthew 6:31-33) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2973 | Thought Condemned, Yet Commanded
 
 > Therefore take no thought, saying, What shall we eat? Or, What shall we drink? Or, What shall we wear? (For after all these things do the Gentiles seek) for your heavenly Father knows that you have need of all these things. But seek you first the Kingdom of God, and His righteousness; and all these things shall be added unto you.  
