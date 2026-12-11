@@ -1,3 +1,10 @@
+---
+title: "Sermon 1199 — The Agony in Gethsemane"
+linkTitle: "Sermon 1199"
+description: "And being in an agony He prayed more earnestly: and His sweat was, as it were, great drops of blood falling down to the ground. (Luke 22:44) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1199 | The Agony in Gethsemane
 
 > And being in an agony He prayed more earnestly: and His sweat was, as it were, great drops of blood falling down to the ground.  

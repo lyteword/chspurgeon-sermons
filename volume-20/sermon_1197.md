@@ -1,3 +1,10 @@
+---
+title: "Sermon 1197 — The Claims of God"
+linkTitle: "Sermon 1197"
+description: "Know you that the Lord, He is God: it is He that has made us, and not we, ourselves; we are His people, and the sheep of His pasture. Enter into... (Psalm 100:3,4,5) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1197 | The Claims of God
 
 > Know you that the Lord, He is God: it is He that has made us, and not we, ourselves; we are His people, and the sheep of His pasture. Enter into His gates with thanksgiving, and into His courts with praise: be thankful unto Him, and bless His name. For the Lord is good; His mercy is everlasting: and His Truth endures to all generations.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1191 — For Whom Did Christ Die?"
+linkTitle: "Sermon 1191"
+description: "Christ died for the ungodly. (Romans 5:6) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1191 | For Whom Did Christ Die?
 
 > Christ died for the ungodly.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1162-3 — Saving Faith"
+linkTitle: "Sermon 1162-3"
+description: "Thy faith hath saved thee. (Luke 7:50 and Luke 18:42) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1162-3 | Saving Faith
 
 > Thy faith hath saved thee.  

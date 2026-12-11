@@ -1,3 +1,10 @@
+---
+title: "Sermon 1165 — The Christian's Motto"
+linkTitle: "Sermon 1165"
+description: "I always do those things that please Him. (John 8:29) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1165 | The Christian's Motto
 
 > I always do those things that please Him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1163 — Redemption and Its Claims"
+linkTitle: "Sermon 1163"
+description: "\"You are bought with a price.\" 1 Corinthians 6:20. \"You are bought with a price.\" (1 Corinthians 7:23) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1163 | Redemption and Its Claims
 
 > "You are bought with a price." 1 Corinthians 6:20. "You are bought with a price."  

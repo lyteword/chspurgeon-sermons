@@ -1,3 +1,10 @@
+---
+title: "Sermon 1155 — The Chariots Of Amminadib"
+linkTitle: "Sermon 1155"
+description: "Before I was even aware, my soul made me like the chariots of Amminadib. (Song of Solomon 6:12) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1155 | The Chariots Of Amminadib
 
 > Before I was even aware, my soul made me like the chariots of Amminadib.  

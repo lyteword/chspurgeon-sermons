@@ -1,3 +1,10 @@
+---
+title: "Sermon 1177 — Fearful Of Coming Short"
+linkTitle: "Sermon 1177"
+description: "Let us therefore fear, lest, a promise being left us of entering into His rest, any of you should seem to come short of it. For unto us was the... (Hebrews 4:1,2) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1177 | Fearful Of Coming Short
 
 > Let us therefore fear, lest, a promise being left us of entering into His rest, any of you should seem to come short of it. For unto us was the Gospel preached, as well as unto them: but the word preached did not profit them, not being mixed with faith in them that heard it.  

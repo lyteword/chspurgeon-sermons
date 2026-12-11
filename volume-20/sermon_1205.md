@@ -1,3 +1,10 @@
+---
+title: "Sermon 1205 — All For Jesus!"
+linkTitle: "Sermon 1205"
+description: "You serve the Lord Christ. (Colossians 3:24) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1205 | All For Jesus!
 
 > You serve the Lord Christ.  

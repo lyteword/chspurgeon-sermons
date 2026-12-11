@@ -1,3 +1,10 @@
+---
+title: "Sermon 1151 — A Revival Promise"
+linkTitle: "Sermon 1151"
+description: "For I will pour water upon him that is thirsty, and floods upon the dry ground: I will pour My Spirit upon your seed, and My blessing upon your... (Isaiah 44:3-6) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1151 | A Revival Promise
 
 > For I will pour water upon him that is thirsty, and floods upon the dry ground: I will pour My Spirit upon your seed, and My blessing upon your offspring: and they shall spring up as among the grass, as willows by the watercourses. One shall say, I am the Lord's; and another shall call himself by the name of Jacob; and another shall subscribe with his hand unto the Lord, and surname himself by the name of Israel.  

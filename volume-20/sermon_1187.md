@@ -1,3 +1,10 @@
+---
+title: "Sermon 1187 — The Three Witnesses"
+linkTitle: "Sermon 1187"
+description: "There are three that bear witness on earth, the Spirit, and the water, and the blood: and these three agree in one. (1 John 5:8) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1187 | The Three Witnesses
 
 > There are three that bear witness on earth, the Spirit, and the water, and the blood: and these three agree in one.  

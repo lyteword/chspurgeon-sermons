@@ -1,3 +1,10 @@
+---
+title: "Sermon 1200 — The Power of the Risen Savior"
+linkTitle: "Sermon 1200"
+description: "And Jesus came and spoke unto them, saying, All power is given unto Me in Heaven and in earth. Go you, therefore, and teach all nations... (Matthew 28:18-20) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1200 | The Power of the Risen Savior
 
 > And Jesus came and spoke unto them, saying, All power is given unto Me in Heaven and in earth. Go you, therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Spirit teaching them to observe all things whatever I have commanded you: and, lo, I am with you always, even unto the end of the world. Amen.  

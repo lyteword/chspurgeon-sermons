@@ -1,3 +1,10 @@
+---
+title: "Sermon 1201 — Providence, as Seen in the Book of Esther"
+linkTitle: "Sermon 1201"
+description: "Though it was turned to the contrary, that the Jews had rule over them that hated them. (Esther 9:1) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1201 | Providence, as Seen in the Book of Esther
 
 > Though it was turned to the contrary, that the Jews had rule over them that hated them.  

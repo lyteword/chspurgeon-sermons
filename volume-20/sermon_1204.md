@@ -1,3 +1,10 @@
+---
+title: "Sermon 1204 — The Reception of Sinners"
+linkTitle: "Sermon 1204"
+description: "But the father said to his servants, Bring forth the best robe, and put it on him, and put a ring on his hand, and shoes on his feet: And bring here... (Luke 15:22,23) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1204 | The Reception of Sinners
 
 > But the father said to his servants, Bring forth the best robe, and put it on him, and put a ring on his hand, and shoes on his feet: And bring here the fatted calf, and kill it; and let us eat and be merry.  

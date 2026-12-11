@@ -1,3 +1,10 @@
+---
+title: "Sermon 1182 — A Singular Title and a Special Favor"
+linkTitle: "Sermon 1182"
+description: "The God of my mercy shall prevent me. (Psalm 59:10) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1182 | A Singular Title and a Special Favor
 
 > The God of my mercy shall prevent me.  

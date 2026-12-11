@@ -1,3 +1,10 @@
+---
+title: "Sermon 1153 — The Matchless Mystery"
+linkTitle: "Sermon 1153"
+description: "For we are members of His body, of His flesh, and of His bones (Ephesians 5:30) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1153 | The Matchless Mystery
 
 > For we are members of His body, of His flesh, and of His bones  

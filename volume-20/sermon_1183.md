@@ -1,3 +1,10 @@
+---
+title: "Sermon 1183 — Is Conversion Necessary?"
+linkTitle: "Sermon 1183"
+description: "Therefore if any man is in Christ, he is a new creature: old things are passed away; behold, all things are become new. (2 Corinthians 5:17) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1183 | Is Conversion Necessary?
 
 > Therefore if any man is in Christ, he is a new creature: old things are passed away; behold, all things are become new.  

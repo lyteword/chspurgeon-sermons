@@ -1,3 +1,10 @@
+---
+title: "Sermon 1196 — The Stern Teacher"
+linkTitle: "Sermon 1196"
+description: "Therefore the Law was our schoolmaster to bring us unto Christ, that we might be justified by faith. But after faith has come, we are no longer... (Galatians 3:24-26) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1196 | The Stern Teacher
 
 > Therefore the Law was our schoolmaster to bring us unto Christ, that we might be justified by faith. But after faith has come, we are no longer under a schoolmaster.  

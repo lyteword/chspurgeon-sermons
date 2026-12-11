@@ -1,3 +1,10 @@
+---
+title: "Sermon 1209 — A Grateful Summary of Twenty Volumes"
+linkTitle: "Sermon 1209"
+description: "Unto me, who am less than the least of all saints, is this Grace given, that I should preach among the Gentiles the unsearchable riches of Christ. (Ephesians 3:8) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1209 | A Grateful Summary of Twenty Volumes
 
 > Unto me, who am less than the least of all saints, is this Grace given, that I should preach among the Gentiles the unsearchable riches of Christ.  

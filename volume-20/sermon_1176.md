@@ -1,3 +1,10 @@
+---
+title: "Sermon 1176 — The Eternal Day"
+linkTitle: "Sermon 1176"
+description: "Your sun shall no more go down, neither shall your moon withdraw itself: for the Lord shall be your everlasting light, and the days of your mourning... (Isaiah 60:20) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1176 | The Eternal Day
 
 > Your sun shall no more go down, neither shall your moon withdraw itself: for the Lord shall be your everlasting light, and the days of your mourning shall be ended.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1157 — Shiloh"
+linkTitle: "Sermon 1157"
+description: "Until Shiloh comes; and unto Him shall the gathering of the people be. (Genesis 49:10) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1157 | Shiloh
 
 > Until Shiloh comes; and unto Him shall the gathering of the people be.  

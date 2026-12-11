@@ -1,3 +1,10 @@
+---
+title: "Sermon 1206 — Heart-Knowledge of God"
+linkTitle: "Sermon 1206"
+description: "I will give them a heart to know Me, that I am the Lord. (Jeremiah 24:7) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1206 | Heart-Knowledge of God
 
 > I will give them a heart to know Me, that I am the Lord.  

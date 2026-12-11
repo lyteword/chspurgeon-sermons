@@ -1,3 +1,10 @@
+---
+title: "Sermon 1164 — Now, a Sermon for Young Men and Young Women"
+linkTitle: "Sermon 1164"
+description: "Son of man, behold, they of the house of Israel say, The vision that he sees is for many days to come, and he prophesies of the times that are far... (Ezekiel 12:27) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1164 | Now, a Sermon for Young Men and Young Women
 
 > Son of man, behold, they of the house of Israel say, The vision that he sees is for many days to come, and he prophesies of the times that are far off  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1172 — The Savior You Need"
+linkTitle: "Sermon 1172"
+description: "And being made perfect, He became the Author of eternal salvation unto all them that obey Him. (Hebrews 5:9) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1172 | The Savior You Need
 
 > And being made perfect, He became the Author of eternal salvation unto all them that obey Him.  

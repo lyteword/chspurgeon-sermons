@@ -1,3 +1,10 @@
+---
+title: "Sermon 1192 — Hindrances to Prayer"
+linkTitle: "Sermon 1192"
+description: "That your prayers be not hindered. (1 Peter 3:7) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1192 | Hindrances to Prayer
 
 > That your prayers be not hindered.  

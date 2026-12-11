@@ -1,3 +1,10 @@
+---
+title: "Sermon 1202 — Holy Water"
+linkTitle: "Sermon 1202"
+description: "Whoever drinks of the water that I shall give him shall never thirst. But the water that I shall give him shall be in him a well of water springing up... (John 4:14) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1202 | Holy Water
 
 > Whoever drinks of the water that I shall give him shall never thirst. But the water that I shall give him shall be in him a well of water springing up into everlasting life.  
