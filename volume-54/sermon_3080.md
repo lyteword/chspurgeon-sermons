@@ -1,3 +1,10 @@
+---
+title: "Sermon 3080 — Two Ancient Proverbs"
+linkTitle: "Sermon 3080"
+description: "The fear of man brings a snare; but whoever puts his trust in the Lord shall be safe. (Proverbs 29:25) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3080 | Two Ancient Proverbs
 
 > The fear of man brings a snare; but whoever puts his trust in the Lord shall be safe.  

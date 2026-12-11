@@ -1,3 +1,10 @@
+---
+title: "Sermon 3094 — Heart Piercing"
+linkTitle: "Sermon 3094"
+description: "Now when they heard this, they were pricked in their heart, and said unto Peter and to the rest of the Apostles, Men and brethren, what shall we do? (Acts 2:37) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 3094 | Heart Piercing
 
 > Now when they heard this, they were pricked in their heart, and said unto Peter and to the rest of the Apostles, Men and brethren, what shall we do?  

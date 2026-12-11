@@ -1,3 +1,10 @@
+---
+title: "Sermon 3115 — Sin and Grace"
+linkTitle: "Sermon 3115"
+description: "Where sin abounded, Grace did much more abound. (Romans 5:20) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 3115 | Sin and Grace
 
 > Where sin abounded, Grace did much more abound.  

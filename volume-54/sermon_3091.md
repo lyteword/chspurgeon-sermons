@@ -1,3 +1,10 @@
+---
+title: "Sermon 3091 — Pedigree"
+linkTitle: "Sermon 3091"
+description: "Are they Israelites? So am I. (2 Corinthians 11:22) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 3091 | Pedigree
 
 > Are they Israelites? So am I.  

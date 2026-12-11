@@ -1,3 +1,10 @@
+---
+title: "Sermon 3087 — A Time of Finding for Lost Sheep"
+linkTitle: "Sermon 3087"
+description: "I will seek that which was lost, and bring again that which was driven away, and will bind up that which was broken, and will strengthen that which... (Ezekiel 34:16) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 3087 | A Time of Finding for Lost Sheep
 
 > I will seek that which was lost, and bring again that which was driven away, and will bind up that which was broken, and will strengthen that which was sick: but I will destroy the fat and the strong; I will feed them with judgment  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3099 — The Double Forget-me-not"
+linkTitle: "Sermon 3099"
+description: "This do in remembrance of Me. (1 Corinthians 11:24) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 3099 | The Double Forget-me-not
 
 > This do in remembrance of Me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3097 — A Suitable Watchword"
+linkTitle: "Sermon 3097"
+description: "Help, Lord. (Psalm 12:1) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 3097 | A Suitable Watchword
 
 > Help, Lord.  

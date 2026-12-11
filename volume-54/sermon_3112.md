@@ -1,3 +1,10 @@
+---
+title: "Sermon 3112 — A Sermon and a Reminiscence"
+linkTitle: "Sermon 3112"
+description: "Unto you therefore who believe, He is precious. (1 Peter 2:7) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3112 | A Sermon and a Reminiscence
 
 > Unto you therefore who believe, He is precious.  

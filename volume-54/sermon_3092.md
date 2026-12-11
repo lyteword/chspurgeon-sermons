@@ -1,3 +1,10 @@
+---
+title: "Sermon 3092 — Knowing and Doing"
+linkTitle: "Sermon 3092"
+description: "For you know the Grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor, that you, through His poverty... (2 Corinthians 8:9) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 3092 | Knowing and Doing
 
 > For you know the Grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor, that you, through His poverty, might be rich.  

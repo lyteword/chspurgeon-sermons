@@ -1,3 +1,10 @@
+---
+title: "Sermon 3108 — The House of Mourning and The House of Feasting"
+linkTitle: "Sermon 3108"
+description: "It is better to go to the house of mourning, than to go to the house of feasting. (Ecclesiastes 7:2) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3108 | The House of Mourning and The House of Feasting
 
 > It is better to go to the house of mourning, than to go to the house of feasting.  

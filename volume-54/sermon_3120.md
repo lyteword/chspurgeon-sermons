@@ -1,3 +1,10 @@
+---
+title: "Sermon 3120 — A View of God's Glory"
+linkTitle: "Sermon 3120"
+description: "And he said, I beseech You, show me Your Glory. (Exodus 33:18) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3120 | A View of God's Glory
 
 > And he said, I beseech You, show me Your Glory.  

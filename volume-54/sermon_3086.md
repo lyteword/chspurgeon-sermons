@@ -1,3 +1,10 @@
+---
+title: "Sermon 3086 — \"Marvelous Things\""
+linkTitle: "Sermon 3086"
+description: "O sing unto the Lord a new song, for He has done marvelous things: His right hand and His holy arm have gotten Him the victory. The Lord has made... (Psalm 98:1,2) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 3086 | "Marvelous Things"
 
 > O sing unto the Lord a new song, for He has done marvelous things: His right hand and His holy arm have gotten Him the victory. The Lord has made known His salvation: His righteousness has He openly showed in the sight of the heathen.  

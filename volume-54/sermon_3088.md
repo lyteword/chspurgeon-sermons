@@ -1,3 +1,10 @@
+---
+title: "Sermon 3088 — The Storm and the Shower"
+linkTitle: "Sermon 3088"
+description: "Awake, O sword, against My Shepherd, and against the Man that is My Fellow, says the Lord of Hosts: smite the Shepherd, and the sheep shall be... (Zechariah 13:7) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 3088 | The Storm and the Shower
 
 > Awake, O sword, against My Shepherd, and against the Man that is My Fellow, says the Lord of Hosts: smite the Shepherd, and the sheep shall be scattered: and I will turn My hand upon the little ones.  

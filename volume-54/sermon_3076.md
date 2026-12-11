@@ -1,3 +1,10 @@
+---
+title: "Sermon 3076 — The Cause and Effect of Heart Trouble"
+linkTitle: "Sermon 3076"
+description: "Let not your heart be troubled, neither let it be afraid. (John 14:27) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 3076 | The Cause and Effect of Heart Trouble
 
 > Let not your heart be troubled, neither let it be afraid.  

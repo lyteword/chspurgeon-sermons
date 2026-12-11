@@ -1,3 +1,10 @@
+---
+title: "Sermon 3074 — Danger. Safety. Gratitude."
+linkTitle: "Sermon 3074"
+description: "Now unto Him that is able to keep you from falling, and to present you faultless before the presence of His glory with exceeding joy, to the only... (Jude 1:24,25) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3074 | Danger. Safety. Gratitude.
 
 > Now unto Him that is able to keep you from falling, and to present you faultless before the presence of His glory with exceeding joy, to the only wise God our Savior, be glory and majesty, dominion and power, both now and ever. Amen.  

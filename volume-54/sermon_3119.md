@@ -1,3 +1,10 @@
+---
+title: "Sermon 3119 — Mistakes Concerning God"
+linkTitle: "Sermon 3119"
+description: "You thought that I was altogether like you. (Psalm 50:21) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 3119 | Mistakes Concerning God
 
 > You thought that I was altogether like you.  

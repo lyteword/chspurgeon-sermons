@@ -1,3 +1,10 @@
+---
+title: "Sermon 3073 — Thrice Happy Day!"
+linkTitle: "Sermon 3073"
+description: "From this day will I bless you. (Haggai 2:19) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3073 | Thrice Happy Day!
 
 > From this day will I bless you.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3106 — Freedom Through Christ's Blood"
+linkTitle: "Sermon 3106"
+description: "As for you also, by the blood of your covenant have set forth your prisoners out of the pit wherein is no water. Turn you to the stronghold, you... (Zechariah 9:11,12) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 3106 | Freedom Through Christ's Blood
 
 > As for you also, by the blood of your covenant have set forth your prisoners out of the pit wherein is no water. Turn you to the stronghold, you prisoners of hope: even today do I declare that I will render double unto you.  

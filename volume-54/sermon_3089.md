@@ -1,3 +1,10 @@
+---
+title: "Sermon 3089 — A Sermon on a Grand Old Text"
+linkTitle: "Sermon 3089"
+description: "This is a faithful saying and worthy of all acceptation, that Christ Jesus came into the world to save sinners; of whom I am chief. (1 Timothy 1:15) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3089 | A Sermon on a Grand Old Text
 
 > This is a faithful saying and worthy of all acceptation, that Christ Jesus came into the world to save sinners; of whom I am chief.  

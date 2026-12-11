@@ -1,3 +1,10 @@
+---
+title: "Sermon 3105 — The Search after Happiness"
+linkTitle: "Sermon 3105"
+description: "There are many who say, Who will show us any good? Lord, lift up the light of Your Countenance upon us. (Psalm 4:6) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3105 | The Search after Happiness
 
 > There are many who say, Who will show us any good? Lord, lift up the light of Your Countenance upon us.  

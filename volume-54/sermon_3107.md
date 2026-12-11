@@ -1,3 +1,10 @@
+---
+title: "Sermon 3107 — Christ and His Table Companions"
+linkTitle: "Sermon 3107"
+description: "And when the hour was come, He sat down, and the twelve Apostles with Him. (Luke 22:14) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3107 | Christ and His Table Companions
 
 > And when the hour was come, He sat down, and the twelve Apostles with Him.  

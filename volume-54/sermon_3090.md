@@ -1,3 +1,10 @@
+---
+title: "Sermon 3090 — Loving the Law of the Lord"
+linkTitle: "Sermon 3090"
+description: "O how I love Your Law! It is my meditation all the day. You, through Your commandments, have made me wiser than my enemies: for they are ever... (Psalm 119:97-100) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 3090 | Loving the Law of the Lord
 
 > O how I love Your Law! It is my meditation all the day. You, through Your commandments, have made me wiser than my enemies: for they are ever with me. I have more understanding than all my teachers: for Your testimonies are my meditation. I understand more than the ancients because I keep Your precepts.  
