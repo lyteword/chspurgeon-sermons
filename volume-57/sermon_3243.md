@@ -1,3 +1,10 @@
+---
+title: "Sermon 3243 — The Vine of Israel"
+linkTitle: "Sermon 3243"
+description: "Return, we beseech You, O God of Hosts: look down from Heaven, and behold, and visit this vine. (Psalm 80:14) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 3243 | The Vine of Israel
 
 > Return, we beseech You, O God of Hosts: look down from Heaven, and behold, and visit this vine.  

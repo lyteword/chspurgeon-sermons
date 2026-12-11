@@ -1,3 +1,10 @@
+---
+title: "Sermon 3258 — Stumbling at the Word"
+linkTitle: "Sermon 3258"
+description: "And a stone of stumbling, and a rock of offense, even to them which stumble at the Word, being disobedient. (1 Peter 2:8) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 3258 | Stumbling at the Word
 
 > And a stone of stumbling, and a rock of offense, even to them which stumble at the Word, being disobedient.  

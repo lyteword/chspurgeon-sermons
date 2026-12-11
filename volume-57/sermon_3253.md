@@ -1,3 +1,10 @@
+---
+title: "Sermon 3253 — Faith Hand in Hand With Fear"
+linkTitle: "Sermon 3253"
+description: "What time I am afraid, I will trust in You. (Psalm 56:3) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 3253 | Faith Hand in Hand With Fear
 
 > What time I am afraid, I will trust in You.  

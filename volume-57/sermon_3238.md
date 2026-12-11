@@ -1,3 +1,10 @@
+---
+title: "Sermon 3238 — A Vision of the King"
+linkTitle: "Sermon 3238"
+description: "Your eyes shall see the King in His beauty: they shall behold the land that is very far off. (Isaiah 33:17) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3238 | A Vision of the King
 
 > Your eyes shall see the King in His beauty: they shall behold the land that is very far off.  

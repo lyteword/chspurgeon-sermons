@@ -1,3 +1,10 @@
+---
+title: "Sermon 3259 — Faith's Way of Approach"
+linkTitle: "Sermon 3259"
+description: "So then faith comes by hearing, and hearing by the Word of God. (Romans 10:17) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 3259 | Faith's Way of Approach
 
 > So then faith comes by hearing, and hearing by the Word of God.  

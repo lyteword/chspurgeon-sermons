@@ -1,3 +1,10 @@
+---
+title: "Sermon 3268 — The Savior's Silence"
+linkTitle: "Sermon 3268"
+description: "But He answered her not a word. (Matthew 15:23) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 3268 | The Savior's Silence
 
 > But He answered her not a word.  

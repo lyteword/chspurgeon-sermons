@@ -1,3 +1,10 @@
+---
+title: "Sermon 3247 — Unreasonable Reasons"
+linkTitle: "Sermon 3247"
+description: "O you of little faith, why did you doubt? (Matthew 14:31) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3247 | Unreasonable Reasons
 
 > O you of little faith, why did you doubt?  

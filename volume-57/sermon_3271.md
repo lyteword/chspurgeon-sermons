@@ -1,3 +1,10 @@
+---
+title: "Sermon 3271 — God, the Children's Teacher"
+linkTitle: "Sermon 3271"
+description: "O God, You have taught me from my youth. (Psalm 71:17) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 3271 | God, the Children's Teacher
 
 > O God, You have taught me from my youth.  

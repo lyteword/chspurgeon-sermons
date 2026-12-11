@@ -1,3 +1,10 @@
+---
+title: "Sermon 3262 — Satan's Arrows and God's"
+linkTitle: "Sermon 3262"
+description: "He has bent His bow and set me as a mark for the arrow. He has caused the arrows of His quiver to pierce my soul. (Lamentations 3:12,13) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 3262 | Satan's Arrows and God's
 
 > He has bent His bow and set me as a mark for the arrow. He has caused the arrows of His quiver to pierce my soul.  

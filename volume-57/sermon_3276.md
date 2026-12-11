@@ -1,3 +1,10 @@
+---
+title: "Sermon 3276 — Christ's Glory Turned to Shame"
+linkTitle: "Sermon 3276"
+description: "O you sons of men, how long will you turn My Glory into shame? (Psalm 4:2) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 3276 | Christ's Glory Turned to Shame
 
 > O you sons of men, how long will you turn My Glory into shame?  

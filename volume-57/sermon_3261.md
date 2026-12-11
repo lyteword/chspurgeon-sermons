@@ -1,3 +1,10 @@
+---
+title: "Sermon 3261 — The Covenant"
+linkTitle: "Sermon 3261"
+description: "He will ever be mindful of His Covenant. (Psalm 111:5) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 3261 | The Covenant
 
 > He will ever be mindful of His Covenant.  

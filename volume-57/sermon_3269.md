@@ -1,3 +1,10 @@
+---
+title: "Sermon 3269 — A Frail Leaf"
+linkTitle: "Sermon 3269"
+description: "Will You break a leaf driven to and fro? (Job 13:25) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3269 | A Frail Leaf
 
 > Will You break a leaf driven to and fro?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3234 — Strangers and Sojourners"
+linkTitle: "Sermon 3234"
+description: "For I am a stranger with You, and a sojourner, as all my fathers were. (Psalm 39:12) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 3234 | Strangers and Sojourners
 
 > For I am a stranger with You, and a sojourner, as all my fathers were.  

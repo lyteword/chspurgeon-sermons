@@ -1,3 +1,10 @@
+---
+title: "Sermon 3264 — God's Care of Elijah"
+linkTitle: "Sermon 3264"
+description: "And it shall be that you shall drink from the brook, and I have commanded the ravens to feed you there. (1 Kings 17:4) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 3264 | God's Care of Elijah
 
 > And it shall be that you shall drink from the brook, and I have commanded the ravens to feed you there.  

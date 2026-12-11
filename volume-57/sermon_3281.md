@@ -1,3 +1,10 @@
+---
+title: "Sermon 3281 — The Broad Wall"
+linkTitle: "Sermon 3281"
+description: "The broad wall. (Nehemiah 3:8) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3281 | The Broad Wall
 
 > The broad wall.  

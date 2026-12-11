@@ -1,3 +1,10 @@
+---
+title: "Sermon 3256 — Beggars Becoming Princes"
+linkTitle: "Sermon 3256"
+description: "He raises up the poor out of the dust, and lifts up the beggar from the dunghill, to set them among princes, and to make them inherit the throne of... (1 Samuel 2:8) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 3256 | Beggars Becoming Princes
 
 > He raises up the poor out of the dust, and lifts up the beggar from the dunghill, to set them among princes, and to make them inherit the throne of glory.  

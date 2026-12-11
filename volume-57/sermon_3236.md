@@ -1,3 +1,10 @@
+---
+title: "Sermon 3236 — The Gospel Cordial"
+linkTitle: "Sermon 3236"
+description: "Give strong drink unto him that is ready to perish, and wine unto those that are of heavy heart. Let him drink and forget his poverty, and... (Proverbs 31:6,7) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 3236 | The Gospel Cordial
 
 > Give strong drink unto him that is ready to perish, and wine unto those that are of heavy heart. Let him drink and forget his poverty, and remember his misery no more.  

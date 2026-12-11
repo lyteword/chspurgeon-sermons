@@ -1,3 +1,10 @@
+---
+title: "Sermon 3252 — \"By Water and Blood\""
+linkTitle: "Sermon 3252"
+description: "This is He that came by water and blood, even Jesus Christ, not by water only, but by water and blood. (1 John 5:6) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 3252 | "By Water and Blood"
 
 > This is He that came by water and blood, even Jesus Christ, not by water only, but by water and blood.  

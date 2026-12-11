@@ -1,3 +1,10 @@
+---
+title: "Sermon 3235 — The Hope That Purifies"
+linkTitle: "Sermon 3235"
+description: "And every man that has this hope in Him purifies himself, even as He is pure. (1 John 3:3) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3235 | The Hope That Purifies
 
 > And every man that has this hope in Him purifies himself, even as He is pure.  

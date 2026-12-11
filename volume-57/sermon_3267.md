@@ -1,3 +1,10 @@
+---
+title: "Sermon 3267 — Under His Shadow"
+linkTitle: "Sermon 3267"
+description: "He that dwells in the secret place of the Most High shall abide under the shadow of the Almighty. (Psalm 91:1) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 3267 | Under His Shadow
 
 > He that dwells in the secret place of the Most High shall abide under the shadow of the Almighty.  

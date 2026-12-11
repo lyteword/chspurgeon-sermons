@@ -1,3 +1,10 @@
+---
+title: "Sermon 3232 — Facts and Inferences"
+linkTitle: "Sermon 3232"
+description: "I have seen the wicked in great power, and spreading himself like a green bay tree, Yet he passed away, and, lo, he was not: yes, I sought him, but... (Psalm 37:35-37) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3232 | Facts and Inferences
 
 > I have seen the wicked in great power, and spreading himself like a green bay tree, Yet he passed away, and, lo, he was not: yes, I sought him, but he could not be found. Mark the perfect man, and behold the upright for the end of that man is peace.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3260 — Spiritual Convalescence"
+linkTitle: "Sermon 3260"
+description: "And I will strengthen them in the Lord; and they shall walk up and down in His name, says the Lord. (Zechariah 10:12) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 3260 | Spiritual Convalescence
 
 > And I will strengthen them in the Lord; and they shall walk up and down in His name, says the Lord.  

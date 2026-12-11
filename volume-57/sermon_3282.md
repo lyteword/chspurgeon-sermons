@@ -1,3 +1,10 @@
+---
+title: "Sermon 3282 — Preparing for the Week of Prayer"
+linkTitle: "Sermon 3282"
+description: "And another angel came and stood at the altar, having a golden censer; and then was given unto him much incense, that he should offer it with the... (Revelation 8:3,4) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3282 | Preparing for the Week of Prayer
 
 > And another angel came and stood at the altar, having a golden censer; and then was given unto him much incense, that he should offer it with the prayers of all saints upon the golden altar which was before the throne. And the smoke of the incense which came with the prayers of the saints, ascended up before God out of the angel's hand.  
