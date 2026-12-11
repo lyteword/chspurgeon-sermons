@@ -1,3 +1,10 @@
+---
+title: "Sermon 3223 — Salvation As It Is Now Received"
+linkTitle: "Sermon 3223"
+description: "Whom having not seen, you love. Though now you do not see Him, yet believing, you rejoice with joy unspeakable and full of glory, receiving the end... (1 Peter 1:8,9) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 3223 | Salvation As It Is Now Received
 
 > Whom having not seen, you love. Though now you do not see Him, yet believing, you rejoice with joy unspeakable and full of glory, receiving the end of your faith, even the salvation of your souls.  

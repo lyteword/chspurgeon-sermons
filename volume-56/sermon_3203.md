@@ -1,3 +1,10 @@
+---
+title: "Sermon 3203 — Christ Made Sin"
+linkTitle: "Sermon 3203"
+description: "For He has made Him who knew no sin to be sin for us, that we might be made the righteousness of God in Him. (2 Corinthians 5:21) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 3203 | Christ Made Sin
 
 > For He has made Him who knew no sin to be sin for us, that we might be made the righteousness of God in Him.  

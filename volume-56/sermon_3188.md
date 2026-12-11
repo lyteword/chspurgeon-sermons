@@ -1,3 +1,10 @@
+---
+title: "Sermon 3188 — Discipline in Christ's Army"
+linkTitle: "Sermon 3188"
+description: "Pass through the host, and command the people. (Joshua 1:11) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 3188 | Discipline in Christ's Army
 
 > Pass through the host, and command the people.  

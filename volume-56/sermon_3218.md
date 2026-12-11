@@ -1,3 +1,10 @@
+---
+title: "Sermon 3218 — Preaching Christ Crucified"
+linkTitle: "Sermon 3218"
+description: "But we preach Christ crucified. (1 Corinthians 1:23) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 3218 | Preaching Christ Crucified
 
 > But we preach Christ crucified.  

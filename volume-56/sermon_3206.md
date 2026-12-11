@@ -1,3 +1,10 @@
+---
+title: "Sermon 3206 — \"The Church of the First-born\""
+linkTitle: "Sermon 3206"
+description: "The general assembly and Church of the First-Born, which are written in Heaven. (Hebrews 12:23) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 3206 | "The Church of the First-born"
 
 > The general assembly and Church of the First-Born, which are written in Heaven.  

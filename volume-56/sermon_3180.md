@@ -1,3 +1,10 @@
+---
+title: "Sermon 3180 — Christ the Creator"
+linkTitle: "Sermon 3180"
+description: "All things were created by Him and for Him. (Colossians 1:16) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3180 | Christ the Creator
 
 > All things were created by Him and for Him.  

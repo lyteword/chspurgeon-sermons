@@ -1,3 +1,10 @@
+---
+title: "Sermon 3215 — Black Clouds and Bright Blessings"
+linkTitle: "Sermon 3215"
+description: "If the clouds are full of rain, they empty themselves upon the earth. (Ecclesiastes 11:3) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 3215 | Black Clouds and Bright Blessings
 
 > If the clouds are full of rain, they empty themselves upon the earth.  

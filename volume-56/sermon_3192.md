@@ -1,3 +1,10 @@
+---
+title: "Sermon 3192 — The Soul's Food and Drink"
+linkTitle: "Sermon 3192"
+description: "For My flesh is food, indeed, and My blood is drink, indeed. (John 6:55) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 3192 | The Soul's Food and Drink
 
 > For My flesh is food, indeed, and My blood is drink, indeed.  

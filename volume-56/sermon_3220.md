@@ -1,3 +1,10 @@
+---
+title: "Sermon 3220 — \"A Time to Love\""
+linkTitle: "Sermon 3220"
+description: "A time to love. (Ecclesiastes 3:8) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 3220 | "A Time to Love"
 
 > A time to love.  

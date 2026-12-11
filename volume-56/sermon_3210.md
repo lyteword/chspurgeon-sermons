@@ -1,3 +1,10 @@
+---
+title: "Sermon 3210 — Clinging to Christ"
+linkTitle: "Sermon 3210"
+description: "Then Jesus said unto the twelve, Will you also go away? Then Simon Peter answered Him, Lord, to whom shall we go? You have the words of eternal life. (John 6:67, 68) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3210 | Clinging to Christ
 
 > Then Jesus said unto the twelve, Will you also go away? Then Simon Peter answered Him, Lord, to whom shall we go? You have the words of eternal life.  

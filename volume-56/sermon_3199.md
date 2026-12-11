@@ -1,3 +1,10 @@
+---
+title: "Sermon 3199 — How the Lambs Feed"
+linkTitle: "Sermon 3199"
+description: "Then shall the lambs feed in their pasture. (Isaiah 5:17) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 3199 | How the Lambs Feed
 
 > Then shall the lambs feed in their pasture.  

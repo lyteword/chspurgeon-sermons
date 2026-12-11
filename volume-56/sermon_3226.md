@@ -1,3 +1,10 @@
+---
+title: "Sermon 3226 — Figs and Olives"
+linkTitle: "Sermon 3226"
+description: "Can the fig tree, my brethren, bear olives? (James 3:12) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 3226 | Figs and Olives
 
 > Can the fig tree, my brethren, bear olives?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3217 — An Earnest Warning Against Unbelief"
+linkTitle: "Sermon 3217"
+description: "And to whom swore He that they should not enter into His rest, but to them that believed not? So we see that they could not enter in because of... (Hebrews 3:18-19) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3217 | An Earnest Warning Against Unbelief
 
 > And to whom swore He that they should not enter into His rest, but to them that believed not? So we see that they could not enter in because of unbelief.  

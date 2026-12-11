@@ -1,3 +1,10 @@
+---
+title: "Sermon 3207 — Secret Disciples Encouraged"
+linkTitle: "Sermon 3207"
+description: "Are not you also one of His disciples? (John 18:25) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 3207 | Secret Disciples Encouraged
 
 > Are not you also one of His disciples?  

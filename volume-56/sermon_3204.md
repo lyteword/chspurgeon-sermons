@@ -1,3 +1,10 @@
+---
+title: "Sermon 3204 — The Saints' Riches"
+linkTitle: "Sermon 3204"
+description: "He that spared not His own Son, but delivered Him up for us all, how shall He not with Him also freely give us all things? (Romans 8:32) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 3204 | The Saints' Riches
 
 > He that spared not His own Son, but delivered Him up for us all, how shall He not with Him also freely give us all things?  

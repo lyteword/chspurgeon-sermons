@@ -1,3 +1,10 @@
+---
+title: "Sermon 3186 — Peter's Shortest Prayer"
+linkTitle: "Sermon 3186"
+description: "Lord, save me. (Matthew 14:30) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3186 | Peter's Shortest Prayer
 
 > Lord, save me.  

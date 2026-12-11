@@ -1,3 +1,10 @@
+---
+title: "Sermon 3224 — \"Repentance and Remission\""
+linkTitle: "Sermon 3224"
+description: "And that repentance and remission of sins should be preached in His name among all nations, beginning at Jerusalem. (Luke 24:47) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 3224 | "Repentance and Remission"
 
 > And that repentance and remission of sins should be preached in His name among all nations, beginning at Jerusalem.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3194 — A Look and Its Lessons"
+linkTitle: "Sermon 3194"
+description: "Hearken to Me, you that follow after righteousness, you that seek the Lord: look unto the rock where you were hewn, and to the hole of the pit where... (Isaiah 51:1) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3194 | A Look and Its Lessons
 
 > Hearken to Me, you that follow after righteousness, you that seek the Lord: look unto the rock where you were hewn, and to the hole of the pit where you were dug.  

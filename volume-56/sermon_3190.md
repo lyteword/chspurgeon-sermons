@@ -1,3 +1,10 @@
+---
+title: "Sermon 3190 — Christ in Gethsemane"
+linkTitle: "Sermon 3190"
+description: "And they came to a place which was named Gethsemane. (Mark 14:32) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 3190 | Christ in Gethsemane
 
 > And they came to a place which was named Gethsemane.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3213 — Blessings Traced to Their Source"
+linkTitle: "Sermon 3213"
+description: "All my springs are in You. (Psalm 87:7) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3213 | Blessings Traced to Their Source
 
 > All my springs are in You.  

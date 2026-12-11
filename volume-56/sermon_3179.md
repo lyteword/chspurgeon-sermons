@@ -1,3 +1,10 @@
+---
+title: "Sermon 3179 — A Comprehensive Benediction"
+linkTitle: "Sermon 3179"
+description: "Now our Lord Jesus Christ Himself, and God, even our Father, who has loved us, and has given us everlasting consolation and good hope... (2 Thessalonians 2:16-17) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3179 | A Comprehensive Benediction
 
 > Now our Lord Jesus Christ Himself, and God, even our Father, who has loved us, and has given us everlasting consolation and good hope through Grace, comfort your hearts, and establish you in every good word and work.  

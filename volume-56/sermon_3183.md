@@ -1,3 +1,10 @@
+---
+title: "Sermon 3183 — Cheer for Despondency"
+linkTitle: "Sermon 3183"
+description: "You know not what a day may bring forth. (Proverbs 27:1) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 3183 | Cheer for Despondency
 
 > You know not what a day may bring forth.  

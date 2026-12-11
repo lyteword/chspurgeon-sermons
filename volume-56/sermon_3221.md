@@ -1,3 +1,10 @@
+---
+title: "Sermon 3221 — \"Yet There Is Room\""
+linkTitle: "Sermon 3221"
+description: "And yet there is room. (Luke 14:22) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 3221 | "Yet There Is Room"
 
 > And yet there is room.  

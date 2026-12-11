@@ -1,3 +1,10 @@
+---
+title: "Sermon 3205 — Scales Taken From the Eyes"
+linkTitle: "Sermon 3205"
+description: "And immediately there fell from his eyes as it had been scales. (Acts 9:18) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 3205 | Scales Taken From the Eyes
 
 > And immediately there fell from his eyes as it had been scales.  

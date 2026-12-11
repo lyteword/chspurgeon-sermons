@@ -1,3 +1,10 @@
+---
+title: "Sermon 3182 — Boldness at the Throne"
+linkTitle: "Sermon 3182"
+description: "Let us therefore come boldly unto the Throne of Grace. (Hebrews 4:16) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3182 | Boldness at the Throne
 
 > Let us therefore come boldly unto the Throne of Grace.  

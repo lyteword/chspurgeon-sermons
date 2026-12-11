@@ -1,3 +1,10 @@
+---
+title: "Sermon 3202 — \"It Pleased God\""
+linkTitle: "Sermon 3202"
+description: "It pleased God. (Galatians 1:15) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 3202 | "It Pleased God"
 
 > It pleased God.  

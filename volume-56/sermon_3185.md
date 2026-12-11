@@ -1,3 +1,10 @@
+---
+title: "Sermon 3185 — \"A Song of My Beloved\""
+linkTitle: "Sermon 3185"
+description: "My Beloved is mine, and I am His: He feeds among the lilies. Until the day breaks and the shadows flee away, turn, my Beloved, and be You... (Song of Solomon 2:16-17) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3185 | "A Song of My Beloved"
 
 > My Beloved is mine, and I am His: He feeds among the lilies. Until the day breaks and the shadows flee away, turn, my Beloved, and be You like a roe or a young hart upon the mountains of Bether.  

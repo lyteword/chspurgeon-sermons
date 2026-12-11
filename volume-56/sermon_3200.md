@@ -1,3 +1,10 @@
+---
+title: "Sermon 3200 — Faith Justifying Speech"
+linkTitle: "Sermon 3200"
+description: "I believed, therefore have I spoken. (Psalm 116:10) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 3200 | Faith Justifying Speech
 
 > I believed, therefore have I spoken.  

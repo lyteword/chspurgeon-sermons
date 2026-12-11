@@ -1,3 +1,10 @@
+---
+title: "Sermon 3228 — \"Oh, How He Loves!\""
+linkTitle: "Sermon 3228"
+description: "Then said the Jews, Behold how He loved him! (John 11:36) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3228 | "Oh, How He Loves!"
 
 > Then said the Jews, Behold how He loved him!  

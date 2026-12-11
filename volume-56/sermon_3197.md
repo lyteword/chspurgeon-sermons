@@ -1,3 +1,10 @@
+---
+title: "Sermon 3197 — The Sweetness of God's Word"
+linkTitle: "Sermon 3197"
+description: "How sweet are Your Words to my taste! Yes, sweeter than honey to my mouth! (Psalm 119:103) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 3197 | The Sweetness of God's Word
 
 > How sweet are Your Words to my taste! Yes, sweeter than honey to my mouth!  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3184 — Maroth, or, the Disappointed"
+linkTitle: "Sermon 3184"
+description: "For the inhabitant of Maroth waited carefully for good: but evil came down from the Lord unto the gate of Jerusalem. (Micah 1:12) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3184 | Maroth, or, the Disappointed
 
 > For the inhabitant of Maroth waited carefully for good: but evil came down from the Lord unto the gate of Jerusalem.  

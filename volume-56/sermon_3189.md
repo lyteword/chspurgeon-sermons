@@ -1,3 +1,10 @@
+---
+title: "Sermon 3189 — The Tenderness of God's Comfort"
+linkTitle: "Sermon 3189"
+description: "As one whom his mother comforts, so will I comfort you; and you shall be comforted in Jerusalem. (Isaiah 66:13) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3189 | The Tenderness of God's Comfort
 
 > As one whom his mother comforts, so will I comfort you; and you shall be comforted in Jerusalem.  

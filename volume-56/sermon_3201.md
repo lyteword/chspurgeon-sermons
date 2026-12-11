@@ -1,3 +1,10 @@
+---
+title: "Sermon 3201 — Mercy for the Meanest of the Flock"
+linkTitle: "Sermon 3201"
+description: "In that day, says the Lord, will I assemble the lame, and I will gather the outcast, and those whom I have afflicted. (Micah 4:6) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 3201 | Mercy for the Meanest of the Flock
 
 > In that day, says the Lord, will I assemble the lame, and I will gather the outcast, and those whom I have afflicted.  
