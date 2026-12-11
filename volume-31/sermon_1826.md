@@ -1,3 +1,10 @@
+---
+title: "Sermon 1826 — The Horns of the Altar"
+linkTitle: "Sermon 1826"
+description: "And he said, Nay; but I will die here. (1 Kings 2:30) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1826 | The Horns of the Altar
 
 > And he said, Nay; but I will die here.  

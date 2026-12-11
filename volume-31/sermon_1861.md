@@ -1,3 +1,10 @@
+---
+title: "Sermon 1861 — The Lowly King"
+linkTitle: "Sermon 1861"
+description: "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and... (Zechariah 9:9) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1861 | The Lowly King
 
 > Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1841 — Divine Forgiveness Admired and Imitated"
+linkTitle: "Sermon 1841"
+description: "Forbearing one another, and forgiving one another, if anyone has a quarrel against any: even as Christ forgave you, so also do you. (Colossians 3:13) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1841 | Divine Forgiveness Admired and Imitated
 
 > Forbearing one another, and forgiving one another, if anyone has a quarrel against any: even as Christ forgave you, so also do you.  

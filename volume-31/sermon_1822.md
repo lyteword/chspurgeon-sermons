@@ -1,3 +1,10 @@
+---
+title: "Sermon 1822 — Certain Curious Calculations About Loaves and Fishes"
+linkTitle: "Sermon 1822"
+description: "When I broke the five loaves among five thousand, how many baskets full of fragments did you take up? They said unto Him, Twelve. And when the seven... (Mark 8:19-21) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1822 | Certain Curious Calculations About Loaves and Fishes
 
 > When I broke the five loaves among five thousand, how many baskets full of fragments did you take up? They said unto Him, Twelve. And when the seven among four thousand, how many baskets full of fragments did you take up? And they said, Seven. And He said unto them, How is it that you do not understand?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1838 — The Good Ananias: A Lesson for Believers"
+linkTitle: "Sermon 1838"
+description: "And there was a certain disciple at Damascus, named Ananias, and to him said the Lord in a vision, Ananias. And he said, Behold, I am here, Lord. (Acts 9:10) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1838 | The Good Ananias: A Lesson for Believers
 
 > And there was a certain disciple at Damascus, named Ananias, and to him said the Lord in a vision, Ananias. And he said, Behold, I am here, Lord.  

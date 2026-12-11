@@ -1,3 +1,10 @@
+---
+title: "Sermon 1827 — Exceeding Gladness"
+linkTitle: "Sermon 1827"
+description: "For You have made Him most blessed forever: You have made Him exceedingly glad with Your countenance. (Psalm 21:6) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1827 | Exceeding Gladness
 
 > For You have made Him most blessed forever: You have made Him exceedingly glad with Your countenance.  

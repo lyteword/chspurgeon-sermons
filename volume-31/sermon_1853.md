@@ -1,3 +1,10 @@
+---
+title: "Sermon 1853 — Up from the Country and Pressed Into Service"
+linkTitle: "Sermon 1853"
+description: "And they compelled one Simon, a Cyrenian, who passed by, coming out of the country, the father of Alexander and Rufus, to bear His Cross. (Mark 15:21) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1853 | Up from the Country and Pressed Into Service
 
 > And they compelled one Simon, a Cyrenian, who passed by, coming out of the country, the father of Alexander and Rufus, to bear His Cross.  

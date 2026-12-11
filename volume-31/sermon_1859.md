@@ -1,3 +1,10 @@
+---
+title: "Sermon 1859 — The Cross Our Glory"
+linkTitle: "Sermon 1859"
+description: "But God forbid that I should glory except in the Cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world. (Galatians 6:14) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1859 | The Cross Our Glory
 
 > But God forbid that I should glory except in the Cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world.  

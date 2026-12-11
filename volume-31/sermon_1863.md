@@ -1,3 +1,10 @@
+---
+title: "Sermon 1863 — Departed Saints Yet Living"
+linkTitle: "Sermon 1863"
+description: "But even Moses showed in the burning bush passage that the dead are raised, when he called the Lord, 'the God of Abraham, the God of Isaac, and the... (Luke 20:37,38) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1863 | Departed Saints Yet Living
 
 > But even Moses showed in the burning bush passage that the dead are raised, when he called the Lord, 'the God of Abraham, the God of Isaac, and the God of Jacob.' For He is not the God of the dead but of the living, for all live to Him.  

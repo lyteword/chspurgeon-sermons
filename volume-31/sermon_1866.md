@@ -1,3 +1,10 @@
+---
+title: "Sermon 1866 — The Sunday School and the Scriptures"
+linkTitle: "Sermon 1866"
+description: "And that from childhood you have known the Holy Scriptures, which are able to make you wise unto salvation through faith which is in Christ Jesus. (2 Timothy 3:15) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1866 | The Sunday School and the Scriptures
 
 > And that from childhood you have known the Holy Scriptures, which are able to make you wise unto salvation through faith which is in Christ Jesus.  

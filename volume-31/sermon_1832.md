@@ -1,3 +1,10 @@
+---
+title: "Sermon 1832 — Elijah's Plea"
+linkTitle: "Sermon 1832"
+description: "Let it be known that I have done all these things at Your word. (1 Kings 18:36) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1832 | Elijah's Plea
 
 > Let it be known that I have done all these things at Your word.  

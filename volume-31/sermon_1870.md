@@ -1,3 +1,10 @@
+---
+title: "Sermon 1870 — But a Step"
+linkTitle: "Sermon 1870"
+description: "There is but a step between me and death. (1 Samuel 20:3) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1870 | But a Step
 
 > There is but a step between me and death.  

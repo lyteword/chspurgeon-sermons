@@ -1,3 +1,10 @@
+---
+title: "Sermon 1854 — The Foundation and Its Seal: A Sermon for the Times"
+linkTitle: "Sermon 1854"
+description: "Nevertheless the foundation of God stands sure, having this seal, The Lord knows them that are His, and, Let everyone that names the name of Christ... (2 Timothy 2:19) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1854 | The Foundation and Its Seal: A Sermon for the Times
 
 > Nevertheless the foundation of God stands sure, having this seal, The Lord knows them that are His, and, Let everyone that names the name of Christ depart from iniquity.  

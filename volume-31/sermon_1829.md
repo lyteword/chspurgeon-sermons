@@ -1,3 +1,10 @@
+---
+title: "Sermon 1829 — The Singular Origin of a Christian"
+linkTitle: "Sermon 1829"
+description: "For we are His workmanship, created in Christ Jesus unto good works, which God has before ordained that we should walk in them. (Ephesians 2:10) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1829 | The Singular Origin of a Christian
 
 > For we are His workmanship, created in Christ Jesus unto good works, which God has before ordained that we should walk in them.  

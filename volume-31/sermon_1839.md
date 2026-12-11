@@ -1,3 +1,10 @@
+---
+title: "Sermon 1839 — Delight in the Almighty"
+linkTitle: "Sermon 1839"
+description: "For then shall you have your delight in the Almighty, and shall lift up your face unto God. (Job 22:26) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1839 | Delight in the Almighty
 
 > For then shall you have your delight in the Almighty, and shall lift up your face unto God.  

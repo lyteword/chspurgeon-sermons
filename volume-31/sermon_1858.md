@@ -1,3 +1,10 @@
+---
+title: "Sermon 1858 — God Our Continual Resort"
+linkTitle: "Sermon 1858"
+description: "Be You my strong habitation, whereunto I may continually resort. (Psalm 71:3) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1858 | God Our Continual Resort
 
 > Be You my strong habitation, whereunto I may continually resort.  

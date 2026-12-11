@@ -1,3 +1,10 @@
+---
+title: "Sermon 1836 — First Healing and then Service"
+linkTitle: "Sermon 1836"
+description: "And when Jesus was come into Peter's house, He saw his wife's mother lying sick with a fever. So He touched her hand and the fever left her. And... (Matthew 8:14,15) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1836 | First Healing and then Service
 
 > And when Jesus was come into Peter's house, He saw his wife's mother lying sick with a fever. So He touched her hand and the fever left her. And she arose and served them.  

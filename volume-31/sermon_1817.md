@@ -1,3 +1,10 @@
+---
+title: "Sermon 1817 — The Ascension and the Second Advent Practically Considered"
+linkTitle: "Sermon 1817"
+description: "And while they looked steadfastly toward heaven as he went up, behold, two men stood by them in white apparel; which also said, Ye men of Galilee... (Acts 1:10-11) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1817 | The Ascension and the Second Advent Practically Considered
 
 > And while they looked steadfastly toward heaven as he went up, behold, two men stood by them in white apparel; which also said, Ye men of Galilee, why stand ye gazing up into heaven? this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven.  

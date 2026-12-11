@@ -1,3 +1,10 @@
+---
+title: "Sermon 1857 — The Necessity of Growing Faith"
+linkTitle: "Sermon 1857"
+description: "We are bound to thank God always for you, Brethren, as it is fitting, because your faith grows exceedingly, and the charity of every one of... (2 Thessalonians 1:3) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1857 | The Necessity of Growing Faith
 
 > We are bound to thank God always for you, Brethren, as it is fitting, because your faith grows exceedingly, and the charity of every one of you all abounds toward each other.  

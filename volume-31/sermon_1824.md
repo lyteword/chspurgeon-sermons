@@ -1,3 +1,10 @@
+---
+title: "Sermon 1824 — The History of Sundry Fools"
+linkTitle: "Sermon 1824"
+description: "Fools because of their transgression, and because of their iniquities, are afflicted. Their soul abhorreth all manner of meat, and they draw near... (Psalm 107:17-20) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1824 | The History of Sundry Fools
 
 > Fools because of their transgression, and because of their iniquities, are afflicted. Their soul abhorreth all manner of meat, and they draw near unto the gates of death. Then they cry unto the Lord in their trouble and he saveth them out of their distresses. He sent his word, and healed them, and delivered them from their destruction.  

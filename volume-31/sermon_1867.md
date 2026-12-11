@@ -1,3 +1,10 @@
+---
+title: "Sermon 1867 — Untitled Sermon"
+linkTitle: "Sermon 1867"
+description: "Then sang Moses and the children of Israel this song unto the Lord, and spoke, saying, I will sing unto the Lord, for He has triumphed gloriously... (Exodus 15:1,2) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1867 | Untitled Sermon
 
 > Then sang Moses and the children of Israel this song unto the Lord, and spoke, saying, I will sing unto the Lord, for He has triumphed gloriously: the horse and his rider has He thrown into the sea. The Lord is my strength and song, and He is become my salvation: He is my God, and I will prepare Him an habitation, my father's God, and I will exalt him.  

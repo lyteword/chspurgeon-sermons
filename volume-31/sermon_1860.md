@@ -1,3 +1,10 @@
+---
+title: "Sermon 1860 — \"Behold, He Prays\""
+linkTitle: "Sermon 1860"
+description: "Inquire in the house of Judas for one called Saul, of Tarsus, for, behold, he prays. (Acts 9:11) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1860 | "Behold, He Prays"
 
 > Inquire in the house of Judas for one called Saul, of Tarsus, for, behold, he prays.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1848 — The Looking Glass"
+linkTitle: "Sermon 1848"
+description: "For if anyone is a hearer of the Word, and not a doer, he is like unto a man beholding his natural face in a glass: for he beholds himself, and goes... (James 1:23-25) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1848 | The Looking Glass
 
 > For if anyone is a hearer of the Word, and not a doer, he is like unto a man beholding his natural face in a glass: for he beholds himself, and goes his way, and straightway forgets what manner of man he was. But he who looks into the perfect Law of liberty, and continues in it, he being not a forgetful hearer, but a doer of the work, this man shall be blessed in his deed.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1843 — A Question for a Questioner"
+linkTitle: "Sermon 1843"
+description: "Hath God forgotten to be gracious? (Psalm 77:9) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1843 | A Question for a Questioner
 
 > Hath God forgotten to be gracious?  

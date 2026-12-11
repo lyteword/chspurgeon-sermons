@@ -1,3 +1,10 @@
+---
+title: "Sermon 1855 — What is the Verdict?"
+linkTitle: "Sermon 1855"
+description: "Beloved, if our heart condemns us not, then have we confidence toward God. (1 John 3:21) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1855 | What is the Verdict?
 
 > Beloved, if our heart condemns us not, then have we confidence toward God.  
