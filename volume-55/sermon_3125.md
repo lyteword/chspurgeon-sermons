@@ -1,3 +1,10 @@
+---
+title: "Sermon 3125 — Fear of Death"
+linkTitle: "Sermon 3125"
+description: "And deliver them who through fear of death were all their lifetime subject to bondage. (Hebrews 2:15) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3125 | Fear of Death
 
 > And deliver them who through fear of death were all their lifetime subject to bondage.  

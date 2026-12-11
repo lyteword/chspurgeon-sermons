@@ -1,3 +1,10 @@
+---
+title: "Sermon 3154 — Concerning The Forbearance Of God"
+linkTitle: "Sermon 3154"
+description: "Or do you despise the riches of His goodness and forbearance and long-suffering, not knowing that the goodness of God leads you to repentance? (Romans 2:4) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 3154 | Concerning The Forbearance Of God
 
 > Or do you despise the riches of His goodness and forbearance and long-suffering, not knowing that the goodness of God leads you to repentance?  

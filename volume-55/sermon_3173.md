@@ -1,3 +1,10 @@
+---
+title: "Sermon 3173 — \"As\" and \"So\""
+linkTitle: "Sermon 3173"
+description: "As you have therefore received Christ Jesus the Lord, so walk you in Him. (Colossians 2:6) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 3173 | "As" and "So"
 
 > As you have therefore received Christ Jesus the Lord, so walk you in Him.  

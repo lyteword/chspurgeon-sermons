@@ -1,3 +1,10 @@
+---
+title: "Sermon 3176 — The Beauty Of The Olive Tree"
+linkTitle: "Sermon 3176"
+description: "His beauty shall be as the olive tree. (Hosea 14:6) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3176 | The Beauty Of The Olive Tree
 
 > His beauty shall be as the olive tree.  

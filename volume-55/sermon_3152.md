@@ -1,3 +1,10 @@
+---
+title: "Sermon 3152 — The Lower Courts"
+linkTitle: "Sermon 3152"
+description: "For if our heart condemns, God is greater than our heart, and knows all things. Beloved, if our heart condemn us not, then have we confidence... (1 John 3:20,21) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 3152 | The Lower Courts
 
 > For if our heart condemns, God is greater than our heart, and knows all things. Beloved, if our heart condemn us not, then have we confidence toward God.  

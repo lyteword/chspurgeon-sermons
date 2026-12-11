@@ -1,3 +1,10 @@
+---
+title: "Sermon 3146 — The Power of Christ's Presence"
+linkTitle: "Sermon 3146"
+description: "Therefore that disciple whom Jesus loved said unto Peter, It is the Lord. (John 21:7) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 3146 | The Power of Christ's Presence
 
 > Therefore that disciple whom Jesus loved said unto Peter, It is the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3129 — The King's Mowings"
+linkTitle: "Sermon 3129"
+description: "The king's mowings. (Amos 7:1) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3129 | The King's Mowings
 
 > The king's mowings.  

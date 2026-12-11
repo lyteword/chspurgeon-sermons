@@ -1,3 +1,10 @@
+---
+title: "Sermon 3161 — Positivism"
+linkTitle: "Sermon 3161"
+description: "We know...And we know...And we know. (1 John 5:18-20) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 3161 | Positivism
 
 > We know...And we know...And we know.  

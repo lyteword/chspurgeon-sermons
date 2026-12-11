@@ -1,3 +1,10 @@
+---
+title: "Sermon 3158 — The Fifth Beatitude"
+linkTitle: "Sermon 3158"
+description: "Blessed are the merciful: for they shall obtain mercy. (Matthew 5:7) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 3158 | The Fifth Beatitude
 
 > Blessed are the merciful: for they shall obtain mercy.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3143 — Shoes for Pilgrims and Warriors"
+linkTitle: "Sermon 3143"
+description: "And your feet shod with the preparation of the Gospel of Peace. (Ephesians 6:15) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 3143 | Shoes for Pilgrims and Warriors
 
 > And your feet shod with the preparation of the Gospel of Peace.  

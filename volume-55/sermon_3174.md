@@ -1,3 +1,10 @@
+---
+title: "Sermon 3174 — Concentration and Diffusion"
+linkTitle: "Sermon 3174"
+description: "Then took Mary a pound of ointment of spikenard, very costly, and anointed the feet of Jesus, and wiped His feet with her hair: and the house was filled... (John 12:3) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3174 | Concentration and Diffusion
 
 > Then took Mary a pound of ointment of spikenard, very costly, and anointed the feet of Jesus, and wiped His feet with her hair: and the house was filled with the odor of the ointment.  

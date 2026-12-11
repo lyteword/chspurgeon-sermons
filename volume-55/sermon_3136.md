@@ -1,3 +1,10 @@
+---
+title: "Sermon 3136 — Lessons From the Malta Fire"
+linkTitle: "Sermon 3136"
+description: "They kindled a fire, and received us, every one, because of the present rain, and because of the cold. (Acts 28:2) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3136 | Lessons From the Malta Fire
 
 > They kindled a fire, and received us, every one, because of the present rain, and because of the cold.  

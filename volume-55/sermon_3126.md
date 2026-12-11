@@ -1,3 +1,10 @@
+---
+title: "Sermon 3126 — Pictures of Life"
+linkTitle: "Sermon 3126"
+description: "What is your life? (James 4:14) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3126 | Pictures of Life
 
 > What is your life?  

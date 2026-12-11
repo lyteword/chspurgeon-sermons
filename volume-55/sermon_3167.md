@@ -1,3 +1,10 @@
+---
+title: "Sermon 3167 — The Christian's Helmet"
+linkTitle: "Sermon 3167"
+description: "And for a helmet the hope of salvation. (1 Thessalonians 5:8) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 3167 | The Christian's Helmet
 
 > And for a helmet the hope of salvation.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3169 — The Believer's Present Rest"
+linkTitle: "Sermon 3169"
+description: "We who have believed do enter into rest. (Hebrews 4:3) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3169 | The Believer's Present Rest
 
 > We who have believed do enter into rest.  

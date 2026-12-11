@@ -1,3 +1,10 @@
+---
+title: "Sermon 3164 — The Mission of Affliction"
+linkTitle: "Sermon 3164"
+description: "Let him alone, and let him curse, for so the Lord has ordered him. It may be that the Lord will look on my affliction, and that the Lord will... (2 Samuel 16:11,12) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3164 | The Mission of Affliction
 
 > Let him alone, and let him curse, for so the Lord has ordered him. It may be that the Lord will look on my affliction, and that the Lord will repay me with good for his cursing this day.  

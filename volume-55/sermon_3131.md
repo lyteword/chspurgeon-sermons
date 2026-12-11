@@ -1,3 +1,10 @@
+---
+title: "Sermon 3131 — The Fainting Hero"
+linkTitle: "Sermon 3131"
+description: "He was very thirsty, and called on the Lord, and said, You have given this great deliverance into the hand of Your servant: and now shall I die of... (Judges 15:18) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3131 | The Fainting Hero
 
 > He was very thirsty, and called on the Lord, and said, You have given this great deliverance into the hand of Your servant: and now shall I die of thirst, and fall into the hand of the uncircumcised?  

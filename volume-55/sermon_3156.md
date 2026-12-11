@@ -1,3 +1,10 @@
+---
+title: "Sermon 3156 — The First Beatitude"
+linkTitle: "Sermon 3156"
+description: "Blessed are the poor in spirit: for theirs is the Kingdom of Heaven. (Matthew 5:3) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 3156 | The First Beatitude
 
 > Blessed are the poor in spirit: for theirs is the Kingdom of Heaven.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3128 — Good Cheer From Christ's Real Presence"
+linkTitle: "Sermon 3128"
+description: "Immediately He constrained His disciples to get into the boat, and to go before Him to the other side to Bethsaida, while He sent away the people.... (Mark 6:45-52) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 3128 | Good Cheer From Christ's Real Presence
 
 > Immediately He constrained His disciples to get into the boat, and to go before Him to the other side to Bethsaida, while He sent away the people. And when He had sent them away, He departed into a mountain to pray. And when evening was come, the boat was in the midst of the sea, and He alone on the land. And He saw them toiling in rowing, for the wind was contrary unto them: and about the fourth watch of the night He came to them, walking upon the sea, and would have passed by them. But when they saw Him walking upon the sea, they supposed it had been a spirit, and cried out: for they all saw Him, and were troubled. And immediately He talked with them, and said unto them, Be of good cheer: it is I, be not afraid. And He went up unto them into the boat, and the wind ceased: and they were sorely amazed among themselves beyond measure, and wondered. For they considered not the miracle of the loaves: for their hearts were hardened.  

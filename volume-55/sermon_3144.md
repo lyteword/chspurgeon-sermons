@@ -1,3 +1,10 @@
+---
+title: "Sermon 3144 — \"The True Sayings of God\""
+linkTitle: "Sermon 3144"
+description: "These are the true sayings of God. (Revelation 19:9) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 3144 | "The True Sayings of God"
 
 > These are the true sayings of God.  

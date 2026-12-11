@@ -1,3 +1,10 @@
+---
+title: "Sermon 3141 — Women's Rights: A Parable"
+linkTitle: "Sermon 3141"
+description: "And Moses brought their cause before the Lord. (Numbers 17:5) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3141 | Women's Rights: A Parable
 
 > And Moses brought their cause before the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3148 — Christ's Ambassadors"
+linkTitle: "Sermon 3148"
+description: "Now, then, we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ's place, be you reconciled to God. (2 Corinthians 5:20) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 3148 | Christ's Ambassadors
 
 > Now, then, we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ's place, be you reconciled to God.  

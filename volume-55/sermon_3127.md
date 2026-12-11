@@ -1,3 +1,10 @@
+---
+title: "Sermon 3127 — A Promise and Precedent"
+linkTitle: "Sermon 3127"
+description: "He shall glorify Me: for He shall receive of Mine, and shall show it unto you. (John 16:14) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3127 | A Promise and Precedent
 
 > He shall glorify Me: for He shall receive of Mine, and shall show it unto you.  

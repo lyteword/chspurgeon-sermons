@@ -1,3 +1,10 @@
+---
+title: "Sermon 3135 — A Golden Sentence"
+linkTitle: "Sermon 3135"
+description: "Jesus said unto them, My meat is to do the will of Him that sent Me, and to finish His work. (John 4:34) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 3135 | A Golden Sentence
 
 > Jesus said unto them, My meat is to do the will of Him that sent Me, and to finish His work.  

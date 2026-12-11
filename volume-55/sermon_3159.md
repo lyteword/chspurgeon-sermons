@@ -1,3 +1,10 @@
+---
+title: "Sermon 3159 — The Sixth Beatitude"
+linkTitle: "Sermon 3159"
+description: "Blessed are the pure in heart: for they shall see God. (Matthew 5:8) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3159 | The Sixth Beatitude
 
 > Blessed are the pure in heart: for they shall see God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3170 — The Novelties of Divine Mercy"
+linkTitle: "Sermon 3170"
+description: "His compassions...are new every morning: great is Your faithfulness. (Lamentations 3:22,23) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 3170 | The Novelties of Divine Mercy
 
 > His compassions...are new every morning: great is Your faithfulness.  

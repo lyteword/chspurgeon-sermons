@@ -1,3 +1,10 @@
+---
+title: "Sermon 3157 — The Fourth Beatitude"
+linkTitle: "Sermon 3157"
+description: "Blessed are they who hunger and thirst after righteousness: for they shall be filled. (Matthew 5:6) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3157 | The Fourth Beatitude
 
 > Blessed are they who hunger and thirst after righteousness: for they shall be filled.  
