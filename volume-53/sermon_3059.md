@@ -1,3 +1,10 @@
+---
+title: "Sermon 3059 — The Poor Man's Friend"
+linkTitle: "Sermon 3059"
+description: "The poor commits himself unto You. (Psalm 10:14) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3059 | The Poor Man's Friend
 
 > The poor commits himself unto You.  

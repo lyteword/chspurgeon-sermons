@@ -1,3 +1,10 @@
+---
+title: "Sermon 3029 — God's Tender Mercy"
+linkTitle: "Sermon 3029"
+description: "The tender mercy of our God. (Luke 1:78) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 3029 | God's Tender Mercy
 
 > The tender mercy of our God.  

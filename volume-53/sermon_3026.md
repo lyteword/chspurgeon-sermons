@@ -1,3 +1,10 @@
+---
+title: "Sermon 3026 — Vanity Deprecated"
+linkTitle: "Sermon 3026"
+description: "Turn away my eyes from beholding vanity; and quicken me in Your way. (Psalm 119:37) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3026 | Vanity Deprecated
 
 > Turn away my eyes from beholding vanity; and quicken me in Your way.  

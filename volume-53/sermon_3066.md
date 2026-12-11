@@ -1,3 +1,10 @@
+---
+title: "Sermon 3066 — The Everlasting Counselor"
+linkTitle: "Sermon 3066"
+description: "Has your Counselor perished? (Micah 4:9) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 3066 | The Everlasting Counselor
 
 > Has your Counselor perished?  

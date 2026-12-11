@@ -1,3 +1,10 @@
+---
+title: "Sermon 3051 — Lessons From a Dovecot"
+linkTitle: "Sermon 3051"
+description: "Who are these that fly as a cloud, and as the doves to their windows? (Isaiah 60:8) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 3051 | Lessons From a Dovecot
 
 > Who are these that fly as a cloud, and as the doves to their windows?  

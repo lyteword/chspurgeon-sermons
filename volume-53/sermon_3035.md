@@ -1,3 +1,10 @@
+---
+title: "Sermon 3035 — Enquiring the Way to Zion"
+linkTitle: "Sermon 3035"
+description: "They shall ask the way to Zion with their faces toward it. (Jeremiah 50:5) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 3035 | Enquiring the Way to Zion
 
 > They shall ask the way to Zion with their faces toward it.  

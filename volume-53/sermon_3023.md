@@ -1,3 +1,10 @@
+---
+title: "Sermon 3023 — John Mark, or, Haste in Religion"
+linkTitle: "Sermon 3023"
+description: "And they all forsook Him, and fled. And there followed Him a certain young man, having a linen cloth cast about his naked body; and the young men... (Mark 14:50-52) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 3023 | John Mark, or, Haste in Religion
 
 > And they all forsook Him, and fled. And there followed Him a certain young man, having a linen cloth cast about his naked body; and the young men laid hold on him: and he left the linen cloth, and fled from them naked.  

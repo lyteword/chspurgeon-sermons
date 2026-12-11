@@ -1,3 +1,10 @@
+---
+title: "Sermon 3028 — God's Glory Our Rereward"
+linkTitle: "Sermon 3028"
+description: "The glory of the Lord shall be your rereward. (Isaiah 58:8) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3028 | God's Glory Our Rereward
 
 > The glory of the Lord shall be your rereward.  

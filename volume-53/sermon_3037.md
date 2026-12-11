@@ -1,3 +1,10 @@
+---
+title: "Sermon 3037 — Christians Kept From Sin"
+linkTitle: "Sermon 3037"
+description: "And David said to Abigail, Blessed be the Lord God of Israel, which sent you this day to meet me: and blessed be your advice, and blessed be... (1 Samuel 25:32,33) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3037 | Christians Kept From Sin
 
 > And David said to Abigail, Blessed be the Lord God of Israel, which sent you this day to meet me: and blessed be your advice, and blessed be you, which has kept me this day from coming to shed blood, and from avenging myself with my own hand.  

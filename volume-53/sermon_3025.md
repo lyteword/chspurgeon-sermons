@@ -1,3 +1,10 @@
+---
+title: "Sermon 3025 — Fifteen Years After!"
+linkTitle: "Sermon 3025"
+description: "The Lord gave, and the Lord has taken away; blessed be the name of the Lord. (Job 1:21) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 3025 | Fifteen Years After!
 
 > The Lord gave, and the Lord has taken away; blessed be the name of the Lord.  

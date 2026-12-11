@@ -1,3 +1,10 @@
+---
+title: "Sermon 3036 — Proving God"
+linkTitle: "Sermon 3036"
+description: "Prove Me now. (Malachi 3:10) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 3036 | Proving God
 
 > Prove Me now.  

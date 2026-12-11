@@ -1,3 +1,10 @@
+---
+title: "Sermon 3040 — The Happy Beggar"
+linkTitle: "Sermon 3040"
+description: "But I am poor and needy; yet the Lord thinks upon me. (Psalm 40:17) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 3040 | The Happy Beggar
 
 > But I am poor and needy; yet the Lord thinks upon me.  

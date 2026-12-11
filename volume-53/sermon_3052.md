@@ -1,3 +1,10 @@
+---
+title: "Sermon 3052 — Christ's Loneliness and Ours"
+linkTitle: "Sermon 3052"
+description: "Jesus answered them, Do you now believe? Behold, the hour comes, yes, is now come, that you shall be scattered, every man to his own, and shall... (John 16:31,32) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 3052 | Christ's Loneliness and Ours
 
 > Jesus answered them, Do you now believe? Behold, the hour comes, yes, is now come, that you shall be scattered, every man to his own, and shall leave Me alone: and yet I am not alone, because the Father is with Me.  

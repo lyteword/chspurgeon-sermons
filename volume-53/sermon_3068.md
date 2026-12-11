@@ -1,3 +1,10 @@
+---
+title: "Sermon 3068 — Unknown Depths and Heights"
+linkTitle: "Sermon 3068"
+description: "Then said Jesus, Father, forgive them; for they know not what they do. (Luke 23:34) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3068 | Unknown Depths and Heights
 
 > Then said Jesus, Father, forgive them; for they know not what they do.  

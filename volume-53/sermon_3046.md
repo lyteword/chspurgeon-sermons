@@ -1,3 +1,10 @@
+---
+title: "Sermon 3046 — One of the Master's Choice Sayings"
+linkTitle: "Sermon 3046"
+description: "But Jesus said unto them, They need not depart. (Matthew 14:16) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 3046 | One of the Master's Choice Sayings
 
 > But Jesus said unto them, They need not depart.  

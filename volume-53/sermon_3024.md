@@ -1,3 +1,10 @@
+---
+title: "Sermon 3024 — Christ's Death And Ours"
+linkTitle: "Sermon 3024"
+description: "And Jesus answered them, saying, The hour is come that the Son of Man should be glorified. Verily, verily, I say unto you, Except a corn of wheat... (John 12:23-24) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3024 | Christ's Death And Ours
 
 > And Jesus answered them, saying, The hour is come that the Son of Man should be glorified. Verily, verily, I say unto you, Except a corn of wheat falls into the ground and dies, it abides alone: but if it dies, it brings forth much fruit.  

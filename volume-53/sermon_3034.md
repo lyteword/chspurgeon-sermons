@@ -1,3 +1,10 @@
+---
+title: "Sermon 3034 — Reasons for Seeking God"
+linkTitle: "Sermon 3034"
+description: "Seek Him that makes the seven stars and Orion, and turns the shadow of death into the morning, and makes the day dark with night: that calls for the... (Amos 5:8) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 3034 | Reasons for Seeking God
 
 > Seek Him that makes the seven stars and Orion, and turns the shadow of death into the morning, and makes the day dark with night: that calls for the waters of the sea, and pours them out upon the face of the earth: The Lord is His name.  

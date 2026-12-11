@@ -1,3 +1,10 @@
+---
+title: "Sermon 3043 — Filling Up the Measure of Iniquity"
+linkTitle: "Sermon 3043"
+description: "The iniquity of the Amorites is not yet full. (Genesis 15:16) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 3043 | Filling Up the Measure of Iniquity
 
 > The iniquity of the Amorites is not yet full.  

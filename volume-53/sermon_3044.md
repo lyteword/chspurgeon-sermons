@@ -1,3 +1,10 @@
+---
+title: "Sermon 3044 — Spiritual Transformations"
+linkTitle: "Sermon 3044"
+description: "Instead of the thorn shall come up the fir tree, and instead of the brier shall come up the myrtle tree: and it shall be to the Lord for a name, for... (Isaiah 55:13) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 3044 | Spiritual Transformations
 
 > Instead of the thorn shall come up the fir tree, and instead of the brier shall come up the myrtle tree: and it shall be to the Lord for a name, for an everlasting sign that shall not be cut off  

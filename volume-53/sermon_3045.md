@@ -1,3 +1,10 @@
+---
+title: "Sermon 3045 — Believers a Blessing"
+linkTitle: "Sermon 3045"
+description: "You shall be a blessing, (Zechariah 8:13) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 3045 | Believers a Blessing
 
 > You shall be a blessing,  

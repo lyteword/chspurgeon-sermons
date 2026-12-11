@@ -1,3 +1,10 @@
+---
+title: "Sermon 3060 — The Good Shepherd"
+linkTitle: "Sermon 3060"
+description: "The Lord is my shepherd; I shall not want. (Psalm 23:1) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3060 | The Good Shepherd
 
 > The Lord is my shepherd; I shall not want.  

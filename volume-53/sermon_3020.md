@@ -1,3 +1,10 @@
+---
+title: "Sermon 3020 — Good Cheer From Grace Received"
+linkTitle: "Sermon 3020"
+description: "And, behold, a woman, which was diseased with an issue of blood twelve years, came behind Him, and touched the hem of His garment: for she said... (Matthew 9:20-22) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3020 | Good Cheer From Grace Received
 
 > And, behold, a woman, which was diseased with an issue of blood twelve years, came behind Him, and touched the hem of His garment: for she said within herself, If I may but touch His garment, I shall be whole. But Jesus turned Him about, and when He saw her, He said, Daughter, be of good comfort; your faith has made you whole. And the woman was made whole from that hour.  

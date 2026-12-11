@@ -1,3 +1,10 @@
+---
+title: "Sermon 3071 — Idolatry Condemned"
+linkTitle: "Sermon 3071"
+description: "Little children, keep yourselves from idols. Amen. (1 John 5:21) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3071 | Idolatry Condemned
 
 > Little children, keep yourselves from idols. Amen.  

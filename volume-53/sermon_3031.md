@@ -1,3 +1,10 @@
+---
+title: "Sermon 3031 — \"The Shadow of a Great Rock\""
+linkTitle: "Sermon 3031"
+description: "A man shall be as the shadow of a great rock in a weary land. (Isaiah 32:2) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3031 | "The Shadow of a Great Rock"
 
 > A man shall be as the shadow of a great rock in a weary land.  

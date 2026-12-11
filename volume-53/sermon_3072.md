@@ -1,3 +1,10 @@
+---
+title: "Sermon 3072 — An Observation of the Preacher"
+linkTitle: "Sermon 3072"
+description: "Better is the end of a thing than the beginning thereof. (Ecclesiastes 7:8) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3072 | An Observation of the Preacher
 
 > Better is the end of a thing than the beginning thereof.  

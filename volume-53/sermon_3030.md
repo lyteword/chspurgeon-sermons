@@ -1,3 +1,10 @@
+---
+title: "Sermon 3030 — A Consistent Walk for Time to Come"
+linkTitle: "Sermon 3030"
+description: "As you have therefore received Christ Jesus the Lord, so walk in Him. (Colossians 2:6) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 3030 | A Consistent Walk for Time to Come
 
 > As you have therefore received Christ Jesus the Lord, so walk in Him.  
