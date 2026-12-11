@@ -1,3 +1,10 @@
+---
+title: "Sermon 78 — The Character of Christ's People"
+linkTitle: "Sermon 78"
+description: "They are not of the world, even as I am not of the world. (John 17:16) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 78 | The Character of Christ's People
 
 > They are not of the world, even as I am not of the world.  

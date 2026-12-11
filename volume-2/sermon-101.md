@@ -1,3 +1,10 @@
+---
+title: "Sermon 101 — The Exaltation of Christ"
+linkTitle: "Sermon 101"
+description: "Wherefore God also hath highly exalted him, and given him a name which is above every name: That at the name of Jesus every knee should bow, of... (Philippians 2:9-11) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 101 | The Exaltation of Christ
 
 > Wherefore God also hath highly exalted him, and given him a name which is above every name: That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth; And that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.  

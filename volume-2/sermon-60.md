@@ -1,3 +1,10 @@
+---
+title: "Sermon 60 — Sovereignty and Salvation"
+linkTitle: "Sermon 60"
+description: "Look unto me and be ye saved, all the ends of the earth: for I am God, and there is none else. (Isaiah 45:22) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 60 | Sovereignty and Salvation
 
 > Look unto me and be ye saved, all the ends of the earth: for I am God, and there is none else.  

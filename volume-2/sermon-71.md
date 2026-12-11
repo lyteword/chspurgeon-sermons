@@ -1,3 +1,10 @@
+---
+title: "Sermon 71 — A Bottle in the Smoke"
+linkTitle: "Sermon 71"
+description: "For I am become like a bottle in the smoke; yet do I not forget they statutes. (Psalm 119:83) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 71 | A Bottle in the Smoke
 
 > For I am become like a bottle in the smoke; yet do I not forget they statutes.  

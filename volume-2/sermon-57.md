@@ -1,3 +1,10 @@
+---
+title: "Sermon 57 — The Incarnation and Birth of Christ"
+linkTitle: "Sermon 57"
+description: "But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in... (Micah 5:2) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 57 | The Incarnation and Birth of Christ
 
 > But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.  

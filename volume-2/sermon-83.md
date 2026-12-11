@@ -1,3 +1,10 @@
+---
+title: "Sermon 83 — Indwelling Sin"
+linkTitle: "Sermon 83"
+description: "Then Job answered the Lord and said, Behold, I am vile. (Job 40:3-4) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 83 | Indwelling Sin
 
 > Then Job answered the Lord and said, Behold, I am vile.  

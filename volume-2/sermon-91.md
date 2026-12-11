@@ -1,3 +1,10 @@
+---
+title: "Sermon 91 — Christ Exalted"
+linkTitle: "Sermon 91"
+description: "This man, after he had offered on sacrifice for sins for ever, sat down on the right hand of God; From henceforth expecting till his enemies be... (Hebrews 10:12-13) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 91 | Christ Exalted
 
 > This man, after he had offered on sacrifice for sins for ever, sat down on the right hand of God; From henceforth expecting till his enemies be made his footstool.  

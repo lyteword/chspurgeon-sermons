@@ -1,3 +1,10 @@
+---
+title: "Sermon 100 — The Comer's Conflict with Satan"
+linkTitle: "Sermon 100"
+description: "And as he was yet a coming, the devil threw him down, and tare him. And Jesus rebuked the unclean spirit, and healed the child, and delivered him again... (Luke 9:42) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 100 | The Comer's Conflict with Satan
 
 > And as he was yet a coming, the devil threw him down, and tare him. And Jesus rebuked the unclean spirit, and healed the child, and delivered him again to his father.  

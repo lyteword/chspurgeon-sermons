@@ -1,3 +1,10 @@
+---
+title: "Sermon 104 — Love's Commendation"
+linkTitle: "Sermon 104"
+description: "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us. (Romans 5:8) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 104 | Love's Commendation
 
 > But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.  

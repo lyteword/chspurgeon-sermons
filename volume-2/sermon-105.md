@@ -1,3 +1,10 @@
+---
+title: "Sermon 105 — Manasseh"
+linkTitle: "Sermon 105"
+description: "Then Manasseh knew that the Lord he was God. (2 Chronicles 33:13) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 105 | Manasseh
 
 > Then Manasseh knew that the Lord he was God.  

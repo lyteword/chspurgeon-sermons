@@ -1,3 +1,10 @@
+---
+title: "Sermon 81 & 82 — The God of the Aged"
+linkTitle: "Sermon 81 & 82"
+description: "Even to your old age I am he; and even to hoar hairs will I carry you. I have made, and I will bear; even I will carry, and will deliver you. (Isaiah 46:4) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 81 & 82 | The God of the Aged
 
 > Even to your old age I am he; and even to hoar hairs will I carry you. I have made, and I will bear; even I will carry, and will deliver you.  

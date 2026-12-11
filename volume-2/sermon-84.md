@@ -1,3 +1,10 @@
+---
+title: "Sermon 84 — Salvation to the Uttermost"
+linkTitle: "Sermon 84"
+description: "Where he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them. (Hebrews 7:25) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 84 | Salvation to the Uttermost
 
 > Where he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them.  

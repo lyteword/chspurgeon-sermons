@@ -1,3 +1,10 @@
+---
+title: "Sermon 94 — Tomorrow"
+linkTitle: "Sermon 94"
+description: "Boast not thyself of tomorrow; for thou knowest not what a day may bring forth. (Proverbs 27:1) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 94 | Tomorrow
 
 > Boast not thyself of tomorrow; for thou knowest not what a day may bring forth.  

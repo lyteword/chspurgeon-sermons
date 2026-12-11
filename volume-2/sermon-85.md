@@ -1,3 +1,10 @@
+---
+title: "Sermon 85 — Omniscience"
+linkTitle: "Sermon 85"
+description: "Thou God seest me. (Genesis 16:13) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 85 | Omniscience
 
 > Thou God seest me.  

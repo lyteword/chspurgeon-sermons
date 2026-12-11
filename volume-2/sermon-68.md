@@ -1,3 +1,10 @@
+---
+title: "Sermon 68 — A Solemn Warning for All Churches"
+linkTitle: "Sermon 68"
+description: "Thou hast a few names even in Sardis which have not defiled their garments; and they shall walk with me in white; for they are worthy. (Revelation 3:4) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 68 | A Solemn Warning for All Churches
 
 > Thou hast a few names even in Sardis which have not defiled their garments; and they shall walk with me in white; for they are worthy.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 102 — False Professors Solemnly Warned"
+linkTitle: "Sermon 102"
+description: "For many walk, of whom I have told you often, and now tell you even weeping, that they are the enemies of the cross of Christ: Whose end is... (Philippians 3:18-19) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 102 | False Professors Solemnly Warned
 
 > For many walk, of whom I have told you often, and now tell you even weeping, that they are the enemies of the cross of Christ: Whose end is destruction, whose God is their belly, and whose glory is in their shame, who mind earthly things.  

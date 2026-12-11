@@ -1,3 +1,10 @@
+---
+title: "Sermon 54 — Christ Our Passover"
+linkTitle: "Sermon 54"
+description: "For even Christ our passover is sacrificed for us. (1 Corinthians 5:7) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 54 | Christ Our Passover
 
 > For even Christ our passover is sacrificed for us.  

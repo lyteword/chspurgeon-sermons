@@ -1,3 +1,10 @@
+---
+title: "Sermon 73 — Effectual Calling"
+linkTitle: "Sermon 73"
+description: "When Jesus came to the place, he looked up, and saw him, and said unto him, Zaccheus, make haste and come down; for to-day I must abide at thy house. (Luke 19:5) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 73 | Effectual Calling
 
 > When Jesus came to the place, he looked up, and saw him, and said unto him, Zaccheus, make haste and come down; for to-day I must abide at thy house.  

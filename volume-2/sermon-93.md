@@ -1,3 +1,10 @@
+---
+title: "Sermon 93 — God in the Covenant"
+linkTitle: "Sermon 93"
+description: "I will be their God. (Jeremiah 31:33) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 93 | God in the Covenant
 
 > I will be their God.  
