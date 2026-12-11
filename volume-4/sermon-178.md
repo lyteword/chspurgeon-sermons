@@ -1,3 +1,10 @@
+---
+title: "Sermon 178 — The Work of the Holy Spirit"
+linkTitle: "Sermon 178"
+description: "Are ye so foolish? having begun in the Spirit, are ye now made perfect by the flesh? (Galatians 3:3) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 178 | The Work of the Holy Spirit
 
 > Are ye so foolish? having begun in the Spirit, are ye now made perfect by the flesh?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 206 — Everybody's Sermon"
+linkTitle: "Sermon 206"
+description: "I have multiplied visions, and used similitudes. (Hosea 12:10) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 206 | Everybody's Sermon
 
 > I have multiplied visions, and used similitudes.  

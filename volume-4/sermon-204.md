@@ -1,3 +1,10 @@
+---
+title: "Sermon 204 — The Mission of the Son of Man"
+linkTitle: "Sermon 204"
+description: "For the Son of man is come to seek and to save that which was lost. (Luke 19:10) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 204 | The Mission of the Son of Man
 
 > For the Son of man is come to seek and to save that which was lost.  

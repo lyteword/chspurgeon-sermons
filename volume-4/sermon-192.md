@@ -1,3 +1,10 @@
+---
+title: "Sermon 192 — The Sunday-School Teacher: A Steward"
+linkTitle: "Sermon 192"
+description: "Give an account of thy stewardship (Luke 16:2) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 192 | The Sunday-School Teacher: A Steward
 
 > Give an account of thy stewardship  

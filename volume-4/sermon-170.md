@@ -1,3 +1,10 @@
+---
+title: "Sermon 170 — The Immutability of Christ"
+linkTitle: "Sermon 170"
+description: "Jesus Christ the same yesterday, and to-day, and for ever. (Hebrews 13:8) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 170 | The Immutability of Christ
 
 > Jesus Christ the same yesterday, and to-day, and for ever.  

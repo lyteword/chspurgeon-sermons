@@ -1,3 +1,10 @@
+---
+title: "Sermon 203 — The Sympathy of the Two Worlds"
+linkTitle: "Sermon 203"
+description: "There is joy in the presence of the angels of God over one sinner that repenteth. (Luke 15:10) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 203 | The Sympathy of the Two Worlds
 
 > There is joy in the presence of the angels of God over one sinner that repenteth.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 220 — God's Barriers Against Man's Sin"
+linkTitle: "Sermon 220"
+description: "Beloved friends and kindred in Christ, The days seem like weeks and the weeks seem like months since I went up to the house of the Lord. My heart and my flesh are crying out for..."
+weight: 56
+---
+
 # Sermon 220 | God's Barriers Against Man's Sin
 
 > Beloved friends and kindred in Christ,  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 221 — Comfort Proclaimed"
+linkTitle: "Sermon 221"
+description: "Comfort ye, comfort ye my people, saith your God. (Isaiah 40:1) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 221 | Comfort Proclaimed
 
 > Comfort ye, comfort ye my people, saith your God.  

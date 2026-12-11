@@ -1,3 +1,10 @@
+---
+title: "Sermon 193 — The World Turned Upside Down"
+linkTitle: "Sermon 193"
+description: "These that have turned the world upside down are come hither also. (Acts 17:6) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 193 | The World Turned Upside Down
 
 > These that have turned the world upside down are come hither also.  

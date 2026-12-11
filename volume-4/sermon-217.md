@@ -1,3 +1,10 @@
+---
+title: "Sermon 217 — Declension from First Love"
+linkTitle: "Sermon 217"
+description: "Nevertheless I have somewhat against thee, because thou hast left thy first love. (Revelation 2:4) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 217 | Declension from First Love
 
 > Nevertheless I have somewhat against thee, because thou hast left thy first love.  

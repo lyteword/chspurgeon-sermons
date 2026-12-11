@@ -1,3 +1,10 @@
+---
+title: "Sermon 184 — The Glorious Gospel"
+linkTitle: "Sermon 184"
+description: "This is a faithful saying, and worthy of all acceptation that Christ Jesus came into the world to save sinners; of whom I am chief. (1 Timothy 1:15) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 184 | The Glorious Gospel
 
 > This is a faithful saying, and worthy of all acceptation that Christ Jesus came into the world to save sinners; of whom I am chief.  

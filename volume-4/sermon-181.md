@@ -1,3 +1,10 @@
+---
+title: "Sermon 181 — Particular Redemption"
+linkTitle: "Sermon 181"
+description: "Even as the Son of man came not to be ministered unto, but to minister, and to give His life a ransom for many. (Matthew 20:28) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 181 | Particular Redemption
 
 > Even as the Son of man came not to be ministered unto, but to minister, and to give His life a ransom for many.  

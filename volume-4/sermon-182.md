@@ -1,3 +1,10 @@
+---
+title: "Sermon 182 — Human Inability"
+linkTitle: "Sermon 182"
+description: "No man can come to me, except the Father which hath sent me draw him. (John 6:44) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 182 | Human Inability
 
 > No man can come to me, except the Father which hath sent me draw him.  

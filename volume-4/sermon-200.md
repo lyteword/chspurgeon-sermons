@@ -1,3 +1,10 @@
+---
+title: "Sermon 200 — The Wicked Man's Life, Funeral, and Epitaph"
+linkTitle: "Sermon 200"
+description: "And so I saw the wicked buried, who had come and gone from the place of the holy and they were forgotten in the city where they had so done... (Ecclesiastes 8:10) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 200 | The Wicked Man's Life, Funeral, and Epitaph
 
 > And so I saw the wicked buried, who had come and gone from the place of the holy and they were forgotten in the city where they had so done: this is also vanity.  

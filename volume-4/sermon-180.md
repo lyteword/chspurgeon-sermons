@@ -1,3 +1,10 @@
+---
+title: "Sermon 180 — How To Keep the Heart"
+linkTitle: "Sermon 180"
+description: "The peace of God, which passeth all understanding, shall keep your hearts and minds, through Christ Jesus. (Philippians 4:7) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 180 | How To Keep the Heart
 
 > The peace of God, which passeth all understanding, shall keep your hearts and minds, through Christ Jesus.  

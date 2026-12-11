@@ -1,3 +1,10 @@
+---
+title: "Sermon 216 — Confession and Absolution"
+linkTitle: "Sermon 216"
+description: "And the publican, standing afar off would not lift up so much as his eyes unto heaven, but smote upon his breast, saying, God be merciful to me a... (Luke 18:13) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 216 | Confession and Absolution
 
 > And the publican, standing afar off would not lift up so much as his eyes unto heaven, but smote upon his breast, saying, God be merciful to me a sinner.  

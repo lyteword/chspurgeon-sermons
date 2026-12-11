@@ -1,3 +1,10 @@
+---
+title: "Sermon 167 — The Holy Spirit and the One Church"
+linkTitle: "Sermon 167"
+description: "These be they who separate themselves, sensual, having not the Spirit. (Jude 1:19) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 167 | The Holy Spirit and the One Church
 
 > These be they who separate themselves, sensual, having not the Spirit.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 210 — \"As Thy Days, So Shall Thy Strength Be\""
+linkTitle: "Sermon 210"
+description: "As thy days, so shall thy strength be; (Deuteronomy 33:25) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 210 | "As Thy Days, So Shall Thy Strength Be"
 
 > As thy days, so shall thy strength be;  

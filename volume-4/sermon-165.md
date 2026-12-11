@@ -1,3 +1,10 @@
+---
+title: "Sermon 165 — The Warning Neglected"
+linkTitle: "Sermon 165"
+description: "He heard the sound of the trumpet, and took not warning; his blood shall be upon him. (Ezekiel 33:5) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 165 | The Warning Neglected
 
 > He heard the sound of the trumpet, and took not warning; his blood shall be upon him.  

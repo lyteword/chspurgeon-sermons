@@ -1,3 +1,10 @@
+---
+title: "Sermon 194 — Human Responsibility"
+linkTitle: "Sermon 194"
+description: "If I had not come and spoken unto them, they had not had sin: but now they have no cloke for their sin. (John 15:22) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 194 | Human Responsibility
 
 > If I had not come and spoken unto them, they had not had sin: but now they have no cloke for their sin.  

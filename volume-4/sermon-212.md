@@ -1,3 +1,10 @@
+---
+title: "Sermon 212 — The New Heart"
+linkTitle: "Sermon 212"
+description: "A new heart also will I give you, and a new spirit will I put within you, and I will take away the stony heart out of your flesh, and I will give... (Ezekiel 36:26) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 212 | The New Heart
 
 > A new heart also will I give you, and a new spirit will I put within you, and I will take away the stony heart out of your flesh, and I will give you an heart of flesh.  

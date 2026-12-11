@@ -1,3 +1,10 @@
+---
+title: "Sermon 187 — Providence"
+linkTitle: "Sermon 187"
+description: "But the very hairs of your head are all numbered. (Matthew 10:30) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 187 | Providence
 
 > But the very hairs of your head are all numbered.  

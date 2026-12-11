@@ -1,3 +1,10 @@
+---
+title: "Sermon 185 — The Great Revival"
+linkTitle: "Sermon 185"
+description: "The Lord hath made bare his holy arm in the eyes of all the nations; and all the ends of the earth shall see the salvation of our God. (Isaiah 52:10) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 185 | The Great Revival
 
 > The Lord hath made bare his holy arm in the eyes of all the nations; and all the ends of the earth shall see the salvation of our God.  

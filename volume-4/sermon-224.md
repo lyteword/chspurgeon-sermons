@@ -1,3 +1,10 @@
+---
+title: "Sermon 224 — Samson Conquered"
+linkTitle: "Sermon 224"
+description: "And she said, the Philistines be upon thee, Samson. And he awoke out of his sleep, and said, I will go out as at other times before, and shake... (Judges 16:20-21) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 224 | Samson Conquered
 
 > And she said, the Philistines be upon thee, Samson. And he awoke out of his sleep, and said, I will go out as at other times before, and shake myself. And he wist not that the Lord was departed from him. But the Philistines took him, and put out his eyes, and brought him down to Gaza, and bound him with fetters of brass; and he did grind in the prison house.  

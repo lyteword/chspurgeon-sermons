@@ -1,3 +1,10 @@
+---
+title: "Sermon 222 — The Christian's Heaviness and Rejoicing"
+linkTitle: "Sermon 222"
+description: "Wherein ye greatly rejoice, though now for a season, if need be, ye are in heaviness through manifold temptations. (1 Peter 1:6) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 222 | The Christian's Heaviness and Rejoicing
 
 > Wherein ye greatly rejoice, though now for a season, if need be, ye are in heaviness through manifold temptations.  

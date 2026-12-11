@@ -1,3 +1,10 @@
+---
+title: "Sermon 171 — Paul's Sermon Before Felix"
+linkTitle: "Sermon 171"
+description: "And as he reasoned of righteousness, temperance, and judgment to come, Felix trembled, and answered, Go thy way for this time; when I have a convenient... (Acts 24:25) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 171 | Paul's Sermon Before Felix
 
 > And as he reasoned of righteousness, temperance, and judgment to come, Felix trembled, and answered, Go thy way for this time; when I have a convenient season, I will call for thee.  

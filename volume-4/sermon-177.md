@@ -1,3 +1,10 @@
+---
+title: "Sermon 177 — God, the All-Seeing One"
+linkTitle: "Sermon 177"
+description: "Hell and destruction are before the Lord: how much more then the hearts of the children of men? (Proverbs 15:11) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 177 | God, the All-Seeing One
 
 > Hell and destruction are before the Lord: how much more then the hearts of the children of men?  

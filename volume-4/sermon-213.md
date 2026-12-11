@@ -1,3 +1,10 @@
+---
+title: "Sermon 213 — The Fatherhood of God"
+linkTitle: "Sermon 213"
+description: "Our Father which art in heaven. (Matthew 6:9) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 213 | The Fatherhood of God
 
 > Our Father which art in heaven.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 196 — A Present Religion"
+linkTitle: "Sermon 196"
+description: "Beloved, now are we the sons of God. (1 John 3:2) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 196 | A Present Religion
 
 > Beloved, now are we the sons of God.  
