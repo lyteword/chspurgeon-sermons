@@ -1,3 +1,10 @@
+---
+title: "Sermon 2671 — A Sincere Summary, and a Searching Scrutiny"
+linkTitle: "Sermon 2671"
+description: "I have kept Your precepts and Your testimonies: for all my ways are before You. (Psalm 119:168) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2671 | A Sincere Summary, and a Searching Scrutiny
 
 > I have kept Your precepts and Your testimonies: for all my ways are before You.  

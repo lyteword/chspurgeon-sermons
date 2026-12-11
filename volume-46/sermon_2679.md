@@ -1,3 +1,10 @@
+---
+title: "Sermon 2679 — Christ's Indwelling Word"
+linkTitle: "Sermon 2679"
+description: "Let the word of Christ dwell in you richly in all wisdom; teaching and admonishing one another in Psalms and hymns and spiritual songs, singing... (Colossians 3:16) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2679 | Christ's Indwelling Word
 
 > Let the word of Christ dwell in you richly in all wisdom; teaching and admonishing one another in Psalms and hymns and spiritual songs, singing with grace in your hearts to the Lord.  

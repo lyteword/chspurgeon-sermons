@@ -1,3 +1,10 @@
+---
+title: "Sermon 2680 — Ruth Deciding for God"
+linkTitle: "Sermon 2680"
+description: "And Ruth said, Entreat me not to leave you, or to return from following after you: for where you go, I will go; and where you lodge, I will lodge: your... (Ruth 1:16) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2680 | Ruth Deciding for God
 
 > And Ruth said, Entreat me not to leave you, or to return from following after you: for where you go, I will go; and where you lodge, I will lodge: your people shall be my people, and your God my God.  

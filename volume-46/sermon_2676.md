@@ -1,3 +1,10 @@
+---
+title: "Sermon 2676 — Comfort From the Future"
+linkTitle: "Sermon 2676"
+description: "You shall forget your misery, and remember it as waters that pass away. (Job 11:16) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2676 | Comfort From the Future
 
 > You shall forget your misery, and remember it as waters that pass away.  

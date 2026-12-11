@@ -1,3 +1,10 @@
+---
+title: "Sermon 2677 — Spiritual Religion"
+linkTitle: "Sermon 2677"
+description: "It is the spirit that quickens; the flesh profits nothing. (John 6:63) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2677 | Spiritual Religion
 
 > It is the spirit that quickens; the flesh profits nothing.  

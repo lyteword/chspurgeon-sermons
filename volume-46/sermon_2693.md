@@ -1,3 +1,10 @@
+---
+title: "Sermon 2693 — Priest and Victim"
+linkTitle: "Sermon 2693"
+description: "He offered up Himself. (Hebrews 7:27) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2693 | Priest and Victim
 
 > He offered up Himself.  

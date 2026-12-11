@@ -1,3 +1,10 @@
+---
+title: "Sermon 2665 — A Day to Be Remembered"
+linkTitle: "Sermon 2665"
+description: "And Jesus said unto him, This day has salvation come to this house. (Luke 19:9) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2665 | A Day to Be Remembered
 
 > And Jesus said unto him, This day has salvation come to this house.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2704 — \"Flee From the Wrath to Come\""
+linkTitle: "Sermon 2704"
+description: "Who has warned you to flee from the wrath to come? (Matthew 3:7) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2704 | "Flee From the Wrath to Come"
 
 > Who has warned you to flee from the wrath to come?  

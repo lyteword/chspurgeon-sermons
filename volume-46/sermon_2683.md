@@ -1,3 +1,10 @@
+---
+title: "Sermon 2683 — The Bitterness of the Cross"
+linkTitle: "Sermon 2683"
+description: "They... shall be in bitterness for Him. (Zechariah 12:10) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2683 | The Bitterness of the Cross
 
 > They... shall be in bitterness for Him.  

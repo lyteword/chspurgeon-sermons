@@ -1,3 +1,10 @@
+---
+title: "Sermon 2669 — Comfort From Christ's Omniscience"
+linkTitle: "Sermon 2669"
+description: "Lord, You know all things; You know that I love You. (John 21:17) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2669 | Comfort From Christ's Omniscience
 
 > Lord, You know all things; You know that I love You.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2684 — Two Arguments Against Sin"
+linkTitle: "Sermon 2684"
+description: "However I sent unto you all My servants the Prophets, rising early and sending them, saying, Oh, do not do this abominable thing that I hate! (Jeremiah 44:4) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2684 | Two Arguments Against Sin
 
 > However I sent unto you all My servants the Prophets, rising early and sending them, saying, Oh, do not do this abominable thing that I hate!  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2678 — The Lesson of the Almond Tree"
+linkTitle: "Sermon 2678"
+description: "Moreover the word of the Lord came unto me, saying, Jeremiah, what do you see? And I said, I see a branch of an almond tree. Then said the Lord... (Jeremiah 1:11,12) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2678 | The Lesson of the Almond Tree
 
 > Moreover the word of the Lord came unto me, saying, Jeremiah, what do you see? And I said, I see a branch of an almond tree. Then said the Lord unto me, You have seen well: for I am ready to perform My word.  

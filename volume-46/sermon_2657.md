@@ -1,3 +1,10 @@
+---
+title: "Sermon 2657 — All the Promises"
+linkTitle: "Sermon 2657"
+description: "For all the promises of God in Him are Yes, and in Him Amen, to the glory of God through us. (2 Corinthians 1:20) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2657 | All the Promises
 
 > For all the promises of God in Him are Yes, and in Him Amen, to the glory of God through us.  

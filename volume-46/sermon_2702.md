@@ -1,3 +1,10 @@
+---
+title: "Sermon 2702 — \"Marvelous Loving Kindness\""
+linkTitle: "Sermon 2702"
+description: "Show Your marvelous loving kindness. (Psalm 17:7) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2702 | "Marvelous Loving Kindness"
 
 > Show Your marvelous loving kindness.  

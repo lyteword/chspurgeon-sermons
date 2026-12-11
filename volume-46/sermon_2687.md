@@ -1,3 +1,10 @@
+---
+title: "Sermon 2687 — Too Good to Be Saved!"
+linkTitle: "Sermon 2687"
+description: "I tell you, this man went down to his house justified rather than the other. (Luke 18:14) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2687 | Too Good to Be Saved!
 
 > I tell you, this man went down to his house justified rather than the other.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2698 — The First and the Second"
+linkTitle: "Sermon 2698"
+description: "He takes away the first, that He may establish the second. (Hebrews 10:9) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2698 | The First and the Second
 
 > He takes away the first, that He may establish the second.  

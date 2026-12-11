@@ -1,3 +1,10 @@
+---
+title: "Sermon 2659 — Fallen Asleep"
+linkTitle: "Sermon 2659"
+description: "Some are fallen asleep. (1 Corinthians 15:6) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2659 | Fallen Asleep
 
 > Some are fallen asleep.  

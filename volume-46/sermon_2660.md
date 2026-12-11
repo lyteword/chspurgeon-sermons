@@ -1,3 +1,10 @@
+---
+title: "Sermon 2660 — Suffering Outside the Camp"
+linkTitle: "Sermon 2660"
+description: "Therefore Jesus also, that He might sanctify the people with His own blood, suffered outside the gate. (Hebrews 13:12) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2660 | Suffering Outside the Camp
 
 > Therefore Jesus also, that He might sanctify the people with His own blood, suffered outside the gate.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2656 — The Death of Christ for His People"
+linkTitle: "Sermon 2656"
+description: "He laid down His life for us. (1 John 3:16) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2656 | The Death of Christ for His People
 
 > He laid down His life for us.  

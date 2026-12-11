@@ -1,3 +1,10 @@
+---
+title: "Sermon 2700 — Growth in Grace"
+linkTitle: "Sermon 2700"
+description: "But grow in Grace, and in the knowledge of our Lord and Savior Jesus Christ. (2 Peter 3:18) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2700 | Growth in Grace
 
 > But grow in Grace, and in the knowledge of our Lord and Savior Jesus Christ.  

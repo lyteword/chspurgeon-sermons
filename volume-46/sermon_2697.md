@@ -1,3 +1,10 @@
+---
+title: "Sermon 2697 — Angelic Interest in the Gospel"
+linkTitle: "Sermon 2697"
+description: "Which things the angels desire to look into. (1 Peter 1:12) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2697 | Angelic Interest in the Gospel
 
 > Which things the angels desire to look into.  

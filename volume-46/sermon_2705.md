@@ -1,3 +1,10 @@
+---
+title: "Sermon 2705 — Why Some Sinners Are Not Pardoned"
+linkTitle: "Sermon 2705"
+description: "And why do You not pardon my transgression, and take away my iniquity? (Job 7:21) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2705 | Why Some Sinners Are Not Pardoned
 
 > And why do You not pardon my transgression, and take away my iniquity?  

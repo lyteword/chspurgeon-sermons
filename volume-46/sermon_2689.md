@@ -1,3 +1,10 @@
+---
+title: "Sermon 2689 — The Ever-Living Christ"
+linkTitle: "Sermon 2689"
+description: "I am He that lives, and was dead, and behold, I am alive forevermore, Amen. (Revelation 1:18) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2689 | The Ever-Living Christ
 
 > I am He that lives, and was dead, and behold, I am alive forevermore, Amen.  

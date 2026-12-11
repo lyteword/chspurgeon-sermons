@@ -1,3 +1,10 @@
+---
+title: "Sermon 2667 — A Pressed Man Yielding to Christ"
+linkTitle: "Sermon 2667"
+description: "Jesus heard that they had cast him out; and when He had found him, He said unto him, Do you believe on the Son of God? He answered and said, Who is... (John 9:35-38) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2667 | A Pressed Man Yielding to Christ
 
 > Jesus heard that they had cast him out; and when He had found him, He said unto him, Do you believe on the Son of God? He answered and said, Who is He, Lord, that I might believe on Him? And Jesus said unto him, You have both seen Him, and it is He that talks with you. And he said, Lord, I believe. And he worshipped Him.  

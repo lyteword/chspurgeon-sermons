@@ -1,3 +1,10 @@
+---
+title: "Sermon 2696 — Wordless Prayers Heard in Heaven"
+linkTitle: "Sermon 2696"
+description: "When the poor and needy seek water, and there is none, and their tongue fails for thirst, I the Lord will hear them, I the God of Israel will not... (Isaiah 41:17) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2696 | Wordless Prayers Heard in Heaven
 
 > When the poor and needy seek water, and there is none, and their tongue fails for thirst, I the Lord will hear them, I the God of Israel will not forsake them.  

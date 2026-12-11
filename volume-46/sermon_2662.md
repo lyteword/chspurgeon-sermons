@@ -1,3 +1,10 @@
+---
+title: "Sermon 2662 — Some Marks of God's People"
+linkTitle: "Sermon 2662"
+description: "Your God has commanded your strength: Strengthen, O God, what You have done for us. (Psalm 68:28) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2662 | Some Marks of God's People
 
 > Your God has commanded your strength: Strengthen, O God, what You have done for us.  

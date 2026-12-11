@@ -1,3 +1,10 @@
+---
+title: "Sermon 2681 — Covenant Blessings"
+linkTitle: "Sermon 2681"
+description: "He has given meat unto them that fear Him: He will always be mindful of His Covenant. (Psalm 111:5) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2681 | Covenant Blessings
 
 > He has given meat unto them that fear Him: He will always be mindful of His Covenant.  

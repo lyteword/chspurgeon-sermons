@@ -1,3 +1,10 @@
+---
+title: "Sermon 2682 — A Song and a Solace"
+linkTitle: "Sermon 2682"
+description: "You have granted me life and favor, and Your visitation has preserved my spirit And these things have You hid in Your heart: I know that this is with... (Job 10:12,13) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2682 | A Song and a Solace
 
 > You have granted me life and favor, and Your visitation has preserved my spirit And these things have You hid in Your heart: I know that this is with You.  
