@@ -1,3 +1,10 @@
+---
+title: "Sermon 18 — The Tomb of Jesus"
+linkTitle: "Sermon 18"
+description: "Come, see the place where the Lord lay. (Matthew 28:6) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 18 | The Tomb of Jesus
 
 > Come, see the place where the Lord lay.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 53 — Healing for the Wounded"
+linkTitle: "Sermon 53"
+description: "He healeth the broken in heart, and bindeth up their wounds. (Psalm 147:3) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 53 | Healing for the Wounded
 
 > He healeth the broken in heart, and bindeth up their wounds.  

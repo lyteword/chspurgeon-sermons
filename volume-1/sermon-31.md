@@ -1,3 +1,10 @@
+---
+title: "Sermon 31 — The Desire of the Soul in Spiritual Darkness"
+linkTitle: "Sermon 31"
+description: "With my soul have I desired thee in the night. (Isaiah 26:9) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 31 | The Desire of the Soul in Spiritual Darkness
 
 > With my soul have I desired thee in the night.  

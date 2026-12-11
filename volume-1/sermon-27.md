@@ -1,3 +1,10 @@
+---
+title: "Sermon 27 — The Eternal Name"
+linkTitle: "Sermon 27"
+description: "His name shall endure for ever. (Psalm 72:17) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 27 | The Eternal Name
 
 > His name shall endure for ever.  

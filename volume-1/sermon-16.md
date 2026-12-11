@@ -1,3 +1,10 @@
+---
+title: "Sermon 16 — Paul's First Prayer"
+linkTitle: "Sermon 16"
+description: "For behold he prayeth (Acts 9:11) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 16 | Paul's First Prayer
 
 > For behold he prayeth  

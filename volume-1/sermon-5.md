@@ -1,3 +1,10 @@
+---
+title: "Sermon 5 — The Comforter"
+linkTitle: "Sermon 5"
+description: "But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things and bring all things to your... (John 14:26) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 5 | The Comforter
 
 > But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things and bring all things to your remembrance, whatsoever I have said unto you.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 50 — The Holy Ghost: The Great Teacher"
+linkTitle: "Sermon 50"
+description: "Howbeit when he, the spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that... (John 16:13) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 50 | The Holy Ghost: The Great Teacher
 
 > Howbeit when he, the spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that shall he speak: and he will shew you things to come.  

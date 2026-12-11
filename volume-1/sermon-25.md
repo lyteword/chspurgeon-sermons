@@ -1,3 +1,10 @@
+---
+title: "Sermon 25 — The Hope of Future Bliss"
+linkTitle: "Sermon 25"
+description: "As for me, I will behold thy face in righteousness; I shall be satisfied, when I awake, with thy likeness. (Psalm 17:15) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 25 | The Hope of Future Bliss
 
 > As for me, I will behold thy face in righteousness; I shall be satisfied, when I awake, with thy likeness.  

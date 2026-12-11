@@ -1,3 +1,10 @@
+---
+title: "Sermon 10 — The Kingly Priesthood of the Saints"
+linkTitle: "Sermon 10"
+description: "And hast made us unto our God kings and priests; and we shall reign on the earth. (Revelation 5:10) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 10 | The Kingly Priesthood of the Saints
 
 > And hast made us unto our God kings and priests; and we shall reign on the earth.  

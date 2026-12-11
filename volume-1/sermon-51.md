@@ -1,3 +1,10 @@
+---
+title: "Sermon 51 — Comfort for the Desponding"
+linkTitle: "Sermon 51"
+description: "Oh that I were as in months past. (Job 29:2) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 51 | Comfort for the Desponding
 
 > Oh that I were as in months past.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 37 — Law and Grace"
+linkTitle: "Sermon 37"
+description: "Moreover the law entered, that the offence might abound. But where sin abounded, grace did much more abound. (Romans 5:20) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 37 | Law and Grace
 
 > Moreover the law entered, that the offence might abound. But where sin abounded, grace did much more abound.  

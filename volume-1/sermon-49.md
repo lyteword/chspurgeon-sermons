@@ -1,3 +1,10 @@
+---
+title: "Sermon 49 — The God of Peace"
+linkTitle: "Sermon 49"
+description: "Now the God of peace be with you all. Amen. (Romans 15:33) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 49 | The God of Peace
 
 > Now the God of peace be with you all. Amen.  

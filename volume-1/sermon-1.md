@@ -1,3 +1,10 @@
+---
+title: "Sermon 1 — The Immutability of God"
+linkTitle: "Sermon 1"
+description: "I am the Lord, I change not; therefore ye sons of Jacob are not consumed. (Malachi 3:6) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1 | The Immutability of God
 
 > I am the Lord, I change not; therefore ye sons of Jacob are not consumed.  

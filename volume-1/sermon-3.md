@@ -1,3 +1,10 @@
+---
+title: "Sermon 3 — The Sin of Unbelief"
+linkTitle: "Sermon 3"
+description: "And that lord answered the man of God, and said, Now, behold, if the Lord should make windows in heaven, might such a thing be? And he said, Behold... (2 Kings 7:19) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3 | The Sin of Unbelief
 
 > And that lord answered the man of God, and said, Now, behold, if the Lord should make windows in heaven, might such a thing be? And he said, Behold, thou shalt see it with thine eyes but shalt not eat thereof  

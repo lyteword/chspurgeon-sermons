@@ -1,3 +1,10 @@
+---
+title: "Sermon 44 — Repentance Unto Life"
+linkTitle: "Sermon 44"
+description: "Then hath God also to the Gentiles granted repentance unto life. (Acts 11:18) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 44 | Repentance Unto Life
 
 > Then hath God also to the Gentiles granted repentance unto life.  

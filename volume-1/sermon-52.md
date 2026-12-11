@@ -1,3 +1,10 @@
+---
+title: "Sermon 52 — Free Will: a Slave"
+linkTitle: "Sermon 52"
+description: "And ye will not come to me, that ye might have life. (John 5:40) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 52 | Free Will: a Slave
 
 > And ye will not come to me, that ye might have life.  
