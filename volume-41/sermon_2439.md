@@ -1,3 +1,10 @@
+---
+title: "Sermon 2439 — Five Links in a Golden Chain"
+linkTitle: "Sermon 2439"
+description: "To Titus, my own son after the common faith: Grace, mercy, and peace, from God the Father and the Lord Jesus Christ our Savior. (Titus 1:4) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2439 | Five Links in a Golden Chain
 
 > To Titus, my own son after the common faith: Grace, mercy, and peace, from God the Father and the Lord Jesus Christ our Savior.  

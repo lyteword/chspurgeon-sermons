@@ -1,3 +1,10 @@
+---
+title: "Sermon 2438 — \"Two Immutable Things\""
+linkTitle: "Sermon 2438"
+description: "Yes, I swore unto you, and entered into a Covenant with you, says the Lord God, and you became Mine. (Ezekiel 16:8) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2438 | "Two Immutable Things"
 
 > Yes, I swore unto you, and entered into a Covenant with you, says the Lord God, and you became Mine.  

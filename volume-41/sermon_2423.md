@@ -1,3 +1,10 @@
+---
+title: "Sermon 2423 — The Model Soul-winner"
+linkTitle: "Sermon 2423"
+description: "There came a woman of Samaria to draw water: Jesus said to her, Give Me a drink. (John 4:7) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2423 | The Model Soul-winner
 
 > There came a woman of Samaria to draw water: Jesus said to her, Give Me a drink.  

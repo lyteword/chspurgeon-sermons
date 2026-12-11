@@ -1,3 +1,10 @@
+---
+title: "Sermon 2406 — An Appeal to Children of Godly Parents"
+linkTitle: "Sermon 2406"
+description: "My son, keep your father's commandment, and forsake not the law of your mother: bind them continually upon your heart, and tie them about your... (Proverbs 6:20-23) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2406 | An Appeal to Children of Godly Parents
 
 > My son, keep your father's commandment, and forsake not the law of your mother: bind them continually upon your heart, and tie them about your neck. When you go, it shall lead you; when you sleep, it shall keep you; and when you awake, it shall talk with you. For the commandment is a lamp; and the law is light; and reproofs of instruction are the way of life.  

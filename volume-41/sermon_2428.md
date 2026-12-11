@@ -1,3 +1,10 @@
+---
+title: "Sermon 2428 — The Marriage Supper of the Lamb"
+linkTitle: "Sermon 2428"
+description: "And he said unto me, Write, 'Blessed are they which are called unto the marriage supper of the Lamb.' (Revelation 19:9) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2428 | The Marriage Supper of the Lamb
 
 > And he said unto me, Write, 'Blessed are they which are called unto the marriage supper of the Lamb.'  

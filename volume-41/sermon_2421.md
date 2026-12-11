@@ -1,3 +1,10 @@
+---
+title: "Sermon 2421 — Hallelujah! Hallelujah!"
+linkTitle: "Sermon 2421"
+description: "For the Lord takes pleasure in His people: He will beautify the meek with salvation. Let the saints be joyful in glory: let them sing aloud upon... (Psalm 149:4-6) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2421 | Hallelujah! Hallelujah!
 
 > For the Lord takes pleasure in His people: He will beautify the meek with salvation. Let the saints be joyful in glory: let them sing aloud upon their beds. Let the high praises of God be in their mouths and a two-edged sword in their hands.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2394 — Love's Climax"
+linkTitle: "Sermon 2394"
+description: "Herein is love, not that we loved God, but that He loved us, and sent His Son to be the propitiation for our sins. (1 John 4:10) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2394 | Love's Climax
 
 > Herein is love, not that we loved God, but that He loved us, and sent His Son to be the propitiation for our sins.  

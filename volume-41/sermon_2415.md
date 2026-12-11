@@ -1,3 +1,10 @@
+---
+title: "Sermon 2415 — The Believer's Heritage of Joy"
+linkTitle: "Sermon 2415"
+description: "Your testimonies have I taken as an heritage forever: for they are the rejoicing of my heart. (Psalm 119:111) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2415 | The Believer's Heritage of Joy
 
 > Your testimonies have I taken as an heritage forever: for they are the rejoicing of my heart.  

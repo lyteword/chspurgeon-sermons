@@ -1,3 +1,10 @@
+---
+title: "Sermon 2426 — A Prayer for Revival"
+linkTitle: "Sermon 2426"
+description: "Will You not revive us again that Your people may rejoice in You (Psalm 85:6) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2426 | A Prayer for Revival
 
 > Will You not revive us again that Your people may rejoice in You  

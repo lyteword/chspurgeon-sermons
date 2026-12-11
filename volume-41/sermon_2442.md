@@ -1,3 +1,10 @@
+---
+title: "Sermon 2442 — \"My Beloved Is Mine\""
+linkTitle: "Sermon 2442"
+description: "My beloved is mine, and I am His. (Song of Solomon 2:16) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2442 | "My Beloved Is Mine"
 
 > My beloved is mine, and I am His.  

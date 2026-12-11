@@ -1,3 +1,10 @@
+---
+title: "Sermon 2413 — Despised Light Withdrawn"
+linkTitle: "Sermon 2413"
+description: "While you have light, believe in the light, that you may be the children of light. These things spoke Jesus, and departed, and did hide Himself from... (John 12:36) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2413 | Despised Light Withdrawn
 
 > While you have light, believe in the light, that you may be the children of light. These things spoke Jesus, and departed, and did hide Himself from them.  

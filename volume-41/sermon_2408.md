@@ -1,3 +1,10 @@
+---
+title: "Sermon 2408 — Christ the Cure for Troubled Hearts"
+linkTitle: "Sermon 2408"
+description: "And He said unto them, Why are you troubled and why do doubts arise in your hearts? (Luke 24:38) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2408 | Christ the Cure for Troubled Hearts
 
 > And He said unto them, Why are you troubled and why do doubts arise in your hearts?  

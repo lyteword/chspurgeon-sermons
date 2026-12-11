@@ -1,3 +1,10 @@
+---
+title: "Sermon 2429 — Converts, and Their Confession of Faith"
+linkTitle: "Sermon 2429"
+description: "One shall say, I am the Lord's; and another shall call himself by the name of Jacob; and another shall subscribe with his hand unto the Lord, and... (Isaiah 44:5) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2429 | Converts, and Their Confession of Faith
 
 > One shall say, I am the Lord's; and another shall call himself by the name of Jacob; and another shall subscribe with his hand unto the Lord, and surname himself by the name of Israel.  

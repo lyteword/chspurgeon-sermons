@@ -1,3 +1,10 @@
+---
+title: "Sermon 2443 — The Determination of Christ to Suffer for His People"
+linkTitle: "Sermon 2443"
+description: "And they gave Him to drink wine mingled with myrrh: but He received it not. (Mark 15:23) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2443 | The Determination of Christ to Suffer for His People
 
 > And they gave Him to drink wine mingled with myrrh: but He received it not.  

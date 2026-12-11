@@ -1,3 +1,10 @@
+---
+title: "Sermon 2435 — The Everlasting Arms"
+linkTitle: "Sermon 2435"
+description: "Underneath are the everlasting arms. (Deuteronomy 33:27) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2435 | The Everlasting Arms
 
 > Underneath are the everlasting arms.  

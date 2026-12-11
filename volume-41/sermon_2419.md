@@ -1,3 +1,10 @@
+---
+title: "Sermon 2419 — Repentance after Conversion"
+linkTitle: "Sermon 2419"
+description: "The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, You will not despise. (Psalm 51:17) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2419 | Repentance after Conversion
 
 > The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, You will not despise.  

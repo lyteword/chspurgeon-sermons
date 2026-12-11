@@ -1,3 +1,10 @@
+---
+title: "Sermon 2416 — Adorning the Gospel"
+linkTitle: "Sermon 2416"
+description: "That they may adorn the doctrine of God our Savior in all things. (Titus 2:10) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2416 | Adorning the Gospel
 
 > That they may adorn the doctrine of God our Savior in all things.  

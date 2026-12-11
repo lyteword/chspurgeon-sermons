@@ -1,3 +1,10 @@
+---
+title: "Sermon 2444 — Cheering Words"
+linkTitle: "Sermon 2444"
+description: "As the Father has loved Me, so have I loved you: continue you in My love. (John 15:9) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2444 | Cheering Words
 
 > As the Father has loved Me, so have I loved you: continue you in My love.  

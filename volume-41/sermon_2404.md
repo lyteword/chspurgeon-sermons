@@ -1,3 +1,10 @@
+---
+title: "Sermon 2404 — \"A People Prepared for the Lord\""
+linkTitle: "Sermon 2404"
+description: "To make ready a people prepared for the Lord. (Luke 1:17) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2404 | "A People Prepared for the Lord"
 
 > To make ready a people prepared for the Lord.  

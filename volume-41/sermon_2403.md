@@ -1,3 +1,10 @@
+---
+title: "Sermon 2403 — The Sweet and the Sweetener"
+linkTitle: "Sermon 2403"
+description: "My meditation of Him shall be sweet. (Psalm 104:34) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2403 | The Sweet and the Sweetener
 
 > My meditation of Him shall be sweet.  

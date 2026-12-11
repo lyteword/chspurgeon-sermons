@@ -1,3 +1,10 @@
+---
+title: "Sermon 2398 — Mediation of Moses"
+linkTitle: "Sermon 2398"
+description: "And the Lord repented of the evil which He thought to do unto His people. (Exodus 32:14) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2398 | Mediation of Moses
 
 > And the Lord repented of the evil which He thought to do unto His people.  

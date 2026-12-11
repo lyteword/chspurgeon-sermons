@@ -1,3 +1,10 @@
+---
+title: "Sermon 2397 — \"Out of Darkness Into Light\""
+linkTitle: "Sermon 2397"
+description: "That You may say to the prisoners, Go forth; to them that are in darkness, Show yourselves. (Isaiah 49:9) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2397 | "Out of Darkness Into Light"
 
 > That You may say to the prisoners, Go forth; to them that are in darkness, Show yourselves.  

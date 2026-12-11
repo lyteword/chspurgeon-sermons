@@ -1,3 +1,10 @@
+---
+title: "Sermon 2431 — The Double Cleansing"
+linkTitle: "Sermon 2431"
+description: "In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness. And it shall... (Zechariah 13:1,2) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2431 | The Double Cleansing
 
 > In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness. And it shall come to pass in that day, says the Lord of Hosts, that I will cut off the names of the idols out of the land, and they shall no more be remembered: and also I will cause the prophets and the unclean spirit to pass out of the land.  

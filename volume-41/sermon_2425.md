@@ -1,3 +1,10 @@
+---
+title: "Sermon 2425 — Self-destroyed, Yet Saved"
+linkTitle: "Sermon 2425"
+description: "O Israel, you have destroyed yourself; but in Me is your help. (Hosea 13:9) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2425 | Self-destroyed, Yet Saved
 
 > O Israel, you have destroyed yourself; but in Me is your help.  
