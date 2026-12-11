@@ -1,3 +1,10 @@
+---
+title: "Sermon 3366 — Deliverance From the Power of Darkness"
+linkTitle: "Sermon 3366"
+description: "He has delivered us from the power of darkness. (Colossians 1:13) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 3366 | Deliverance From the Power of Darkness
 
 > He has delivered us from the power of darkness.  

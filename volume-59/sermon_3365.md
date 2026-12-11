@@ -1,3 +1,10 @@
+---
+title: "Sermon 3365 — Pictures of Happiness"
+linkTitle: "Sermon 3365"
+description: "Happy are the people who are in such a state; happy are the people whose God is the Lord. (Psalm 144:15) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 3365 | Pictures of Happiness
 
 > Happy are the people who are in such a state; happy are the people whose God is the Lord.  

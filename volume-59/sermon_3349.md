@@ -1,3 +1,10 @@
+---
+title: "Sermon 3349 — \"The Garment of Praise\""
+linkTitle: "Sermon 3349"
+description: "The garment of praise for the spirit of heaviness. (Isaiah 61:3) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 3349 | "The Garment of Praise"
 
 > The garment of praise for the spirit of heaviness.  

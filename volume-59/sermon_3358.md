@@ -1,3 +1,10 @@
+---
+title: "Sermon 3358 — \"Grace and Glory\""
+linkTitle: "Sermon 3358"
+description: "The Lord will give Grace and Glory. (Psalm 84:11) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 3358 | "Grace and Glory"
 
 > The Lord will give Grace and Glory.  

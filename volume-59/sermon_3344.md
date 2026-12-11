@@ -1,3 +1,10 @@
+---
+title: "Sermon 3344 — Unanswered Prayer"
+linkTitle: "Sermon 3344"
+description: "O My God, I cry in the daytime, but You hear not; and in the night season, and am not silent. (Psalm 22:2) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 3344 | Unanswered Prayer
 
 > O My God, I cry in the daytime, but You hear not; and in the night season, and am not silent.  

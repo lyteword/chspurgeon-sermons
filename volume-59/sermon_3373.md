@@ -1,3 +1,10 @@
+---
+title: "Sermon 3373 — Man's Scorn and God's Succor"
+linkTitle: "Sermon 3373"
+description: "My friends scorn me; but my eyes pour out tears unto God. (Job 16:20) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3373 | Man's Scorn and God's Succor
 
 > My friends scorn me; but my eyes pour out tears unto God.  

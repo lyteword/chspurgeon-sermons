@@ -1,3 +1,10 @@
+---
+title: "Sermon 3350 — \"Stewards\""
+linkTitle: "Sermon 3350"
+description: "Let a man so consider us, as of the ministers of Christ, and stewards of the mysteries of God. Moreover, it is required in stewards that a man... (1 Corinthians 4:1,2) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 3350 | "Stewards"
 
 > Let a man so consider us, as of the ministers of Christ, and stewards of the mysteries of God. Moreover, it is required in stewards that a man be found faithful.  

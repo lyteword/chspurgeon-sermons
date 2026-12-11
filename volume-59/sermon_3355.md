@@ -1,3 +1,10 @@
+---
+title: "Sermon 3355 — Life's Inevitable Burden"
+linkTitle: "Sermon 3355"
+description: "For every man shall bear his own burden. (Galatians 6:6) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 3355 | Life's Inevitable Burden
 
 > For every man shall bear his own burden.  

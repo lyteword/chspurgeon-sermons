@@ -1,3 +1,10 @@
+---
+title: "Sermon 3376 — God's Answer to Persistent Prayer"
+linkTitle: "Sermon 3376"
+description: "There is a sound of abundance of rain. (1 Kings 18:41) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 3376 | God's Answer to Persistent Prayer
 
 > There is a sound of abundance of rain.  

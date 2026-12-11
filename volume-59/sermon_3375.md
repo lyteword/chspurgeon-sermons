@@ -1,3 +1,10 @@
+---
+title: "Sermon 3375 — Standing and Singing"
+linkTitle: "Sermon 3375"
+description: "My foot stands in an even place; in the congregations will I bless the Lord. (Psalm 26:12) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 3375 | Standing and Singing
 
 > My foot stands in an even place; in the congregations will I bless the Lord.  

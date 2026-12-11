@@ -1,3 +1,10 @@
+---
+title: "Sermon 3341 — \"The Oil of Joy for Mourning\""
+linkTitle: "Sermon 3341"
+description: "The oil of joy for mourning. (Isaiah 61:3) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3341 | "The Oil of Joy for Mourning"
 
 > The oil of joy for mourning.  

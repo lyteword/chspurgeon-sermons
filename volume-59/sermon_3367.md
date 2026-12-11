@@ -1,3 +1,10 @@
+---
+title: "Sermon 3367 — Paul As a Pattern Convert"
+linkTitle: "Sermon 3367"
+description: "However for this cause I obtained mercy, that in me, first, Jesus Christ might show forth all long-suffering, for a pattern to them which should... (1 Timothy 1:16) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3367 | Paul As a Pattern Convert
 
 > However for this cause I obtained mercy, that in me, first, Jesus Christ might show forth all long-suffering, for a pattern to them which should hereafter believe on Him to life everlasting.  

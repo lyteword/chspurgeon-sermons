@@ -1,3 +1,10 @@
+---
+title: "Sermon 3343 — \"The Star Out of Jacob\""
+linkTitle: "Sermon 3343"
+description: "There shall come a Star out of Jacob. (Numbers 24:17) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3343 | "The Star Out of Jacob"
 
 > There shall come a Star out of Jacob.  

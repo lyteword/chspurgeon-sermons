@@ -1,3 +1,10 @@
+---
+title: "Sermon 3347 — Things to Be Remembered"
+linkTitle: "Sermon 3347"
+description: "A Psalm of David to bring to remembrance. Psalm 38"
+weight: 13
+---
+
 # Sermon 3347 | Things to Be Remembered
 
 > A Psalm of David to bring to remembrance.  

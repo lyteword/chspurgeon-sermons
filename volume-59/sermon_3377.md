@@ -1,3 +1,10 @@
+---
+title: "Sermon 3377 — The Greatest Wonder of Grace"
+linkTitle: "Sermon 3377"
+description: "And I was left (Ezekiel 9:8) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 3377 | The Greatest Wonder of Grace
 
 > And I was left  

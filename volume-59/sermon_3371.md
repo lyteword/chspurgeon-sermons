@@ -1,3 +1,10 @@
+---
+title: "Sermon 3371 — Two Choice Benedictions"
+linkTitle: "Sermon 3371"
+description: "Speak unto Aaron and unto his sons, saying, on this wise you shall bless the children of Israel, saying unto them, The Lord bless you, and keep... (Numbers 6:23-27) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 3371 | Two Choice Benedictions
 
 > Speak unto Aaron and unto his sons, saying, on this wise you shall bless the children of Israel, saying unto them, The Lord bless you, and keep you: the Lord make His face shine upon you, and be gracious unto you; the Lord lift up His countenance upon you, and give you peace. And they shall put My name upon the children of Israel; and I will bless them.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3352 — A World Wide Welcome"
+linkTitle: "Sermon 3352"
+description: "Come unto Me, all you that labor and are heavy laden, and I will give you rest. (Matthew 11:28) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 3352 | A World Wide Welcome
 
 > Come unto Me, all you that labor and are heavy laden, and I will give you rest.  

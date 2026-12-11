@@ -1,3 +1,10 @@
+---
+title: "Sermon 3353 — The Great Teacher and Remembrancer"
+linkTitle: "Sermon 3353"
+description: "But the Comforter, which is the Holy Spirit, whom the Father will send in My name, He shall teach you all things and bring all things to your... (John 14:26) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 3353 | The Great Teacher and Remembrancer
 
 > But the Comforter, which is the Holy Spirit, whom the Father will send in My name, He shall teach you all things and bring all things to your remembrance, whatever I have said unto you.  

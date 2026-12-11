@@ -1,3 +1,10 @@
+---
+title: "Sermon 3361 — God's Valiant Right Hand"
+linkTitle: "Sermon 3361"
+description: "The right hand of the Lord is exalted: the right hand of the Lord does valiantly. (Psalm 118:16) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 3361 | God's Valiant Right Hand
 
 > The right hand of the Lord is exalted: the right hand of the Lord does valiantly.  

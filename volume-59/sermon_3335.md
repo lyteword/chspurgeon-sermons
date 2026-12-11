@@ -1,3 +1,10 @@
+---
+title: "Sermon 3335 — The Divine Discipline"
+linkTitle: "Sermon 3335"
+description: "As an eagle stirs up her nest, flutters over her young, spreads abroad her wings, takes them, bears them on her wings: so the Lord alone did... (Deuteronomy 32:11,12) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3335 | The Divine Discipline
 
 > As an eagle stirs up her nest, flutters over her young, spreads abroad her wings, takes them, bears them on her wings: so the Lord alone did lead him, and there was no strange god with him.  
