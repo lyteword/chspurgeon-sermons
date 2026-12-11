@@ -1,3 +1,10 @@
+---
+title: "Sermon 1898 — Mouth and Heart"
+linkTitle: "Sermon 1898"
+description: "That if you shall confess with your mouth the Lord Jesus and shall believe in your heart that God has raised Him from the dead, you shall be saved. (Romans 10:9) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1898 | Mouth and Heart
 
 > That if you shall confess with your mouth the Lord Jesus and shall believe in your heart that God has raised Him from the dead, you shall be saved.  

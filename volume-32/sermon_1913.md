@@ -1,3 +1,10 @@
+---
+title: "Sermon 1913 — Confidence and Concern"
+linkTitle: "Sermon 1913"
+description: "For this reason I also suffer these things; nevertheless I am not ashamed, for I know whom I have believed and am persuaded that He is able to... (2 Timothy 1:12-14) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1913 | Confidence and Concern
 
 > For this reason I also suffer these things; nevertheless I am not ashamed, for I know whom I have believed and am persuaded that He is able to keep that which I have committed unto Him against that day. Hold fast the form of sound words, which you have heard of me, in faith and love which is in Christ Jesus. That good thing which was committed unto you keep by the Holy Spirit which dwells in us.  

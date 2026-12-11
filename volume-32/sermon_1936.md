@@ -1,3 +1,10 @@
+---
+title: "Sermon 1936 — The Unkept Vineyard, or, Personal Work Neglected"
+linkTitle: "Sermon 1936"
+description: "They made me the keeper of the vineyards, but my own vineyard have I not kept. (Song of Solomon 1:6) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1936 | The Unkept Vineyard, or, Personal Work Neglected
 
 > They made me the keeper of the vineyards, but my own vineyard have I not kept.  

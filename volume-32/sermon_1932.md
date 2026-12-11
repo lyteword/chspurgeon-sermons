@@ -1,3 +1,10 @@
+---
+title: "Sermon 1932 — Love's Law and Life"
+linkTitle: "Sermon 1932"
+description: "If you love Me, keep My commandments. (John 14:15) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1932 | Love's Law and Life
 
 > If you love Me, keep My commandments.  

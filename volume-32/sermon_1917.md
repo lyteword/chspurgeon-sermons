@@ -1,3 +1,10 @@
+---
+title: "Sermon 1917 — In Christ No Condemnation"
+linkTitle: "Sermon 1917"
+description: "There is therefore now no condemnation to those who are in Christ Jesus, who walk not after the flesh, but after the Spirit. (Romans 8:1) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1917 | In Christ No Condemnation
 
 > There is therefore now no condemnation to those who are in Christ Jesus, who walk not after the flesh, but after the Spirit.  

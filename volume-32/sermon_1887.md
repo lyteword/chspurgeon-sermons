@@ -1,3 +1,10 @@
+---
+title: "Sermon 1887 — Pleading For Prayer"
+linkTitle: "Sermon 1887"
+description: "Now I beseech you, Brethren, for the Lord Jesus Christ's sake, and for the love of the Spirit, that you strive together with me in your prayers to... (Romans 15:30-33) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1887 | Pleading For Prayer
 
 > Now I beseech you, Brethren, for the Lord Jesus Christ's sake, and for the love of the Spirit, that you strive together with me in your prayers to God for me; that I may be delivered from those in Judea who do not believe, and that my service which I have for Jerusalem may be accepted of the saints; that I may come unto you with joy by the will of God, and may, with you, be refreshed. Now the God of Peace be with you all. Amen.  

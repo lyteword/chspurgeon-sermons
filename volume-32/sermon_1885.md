@@ -1,3 +1,10 @@
+---
+title: "Sermon 1885 — The Problem of the Age"
+linkTitle: "Sermon 1885"
+description: "And His disciples answered Him, How can a man satisfy these men with bread here in the wilderness? (Mark 8:4) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1885 | The Problem of the Age
 
 > And His disciples answered Him, How can a man satisfy these men with bread here in the wilderness?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1901 — Mysterious Meat"
+linkTitle: "Sermon 1901"
+description: "In the meantime His disciples urged Him, saying, Master, eat. But He said to them, I have meat to eat that you know not of. Therefore the disciples... (John 4:31-38) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1901 | Mysterious Meat
 
 > In the meantime His disciples urged Him, saying, Master, eat. But He said to them, I have meat to eat that you know not of. Therefore the disciples said to one another, Has anyone brought Him anything to eat? Jesus said to them, My meat is to do the will of Him who sent Me and to finish His work Do you not say, There are yet four months, and then comes harvest? Behold, I say unto you, Lift up your eyes, and look at the fields, for they are already ripe for harvest! And he who reaps receives wages, and gathers fruit for eternal life, that both he who sows and he who reaps may rejoice together. For in this the saying is true, One sows, and another reaps. I sent you to reap that for which you have not labored; others have labored, and you have entered into their labors.  

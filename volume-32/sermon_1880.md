@@ -1,3 +1,10 @@
+---
+title: "Sermon 1880 — A Lesson and a Fortune for Christian Men of Business"
+linkTitle: "Sermon 1880"
+description: "Let your conversation be without covetousness; and be content with such things as you have: for He has said, I will never leave you, nor forsake you. (Hebrews 13:5) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1880 | A Lesson and a Fortune for Christian Men of Business
 
 > Let your conversation be without covetousness; and be content with such things as you have: for He has said, I will never leave you, nor forsake you.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1904 — The Personal Pentecost and the Glorious Hope"
+linkTitle: "Sermon 1904"
+description: "And hope makes us not ashamed, because the love of God is shed abroad in our hearts by the Holy Spirit which is given unto us. (Romans 5:5) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1904 | The Personal Pentecost and the Glorious Hope
 
 > And hope makes us not ashamed, because the love of God is shed abroad in our hearts by the Holy Spirit which is given unto us.  

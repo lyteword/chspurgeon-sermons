@@ -1,3 +1,10 @@
+---
+title: "Sermon 1883 — Prospect: \"He Will Keep\""
+linkTitle: "Sermon 1883"
+description: "Now I am no more in the world, but these are in the world, and I come to You. Holy Father, keep through Your own name those whom You have given Me... (John 17:11,12) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1883 | Prospect: "He Will Keep"
 
 > Now I am no more in the world, but these are in the world, and I come to You. Holy Father, keep through Your own name those whom You have given Me that they may be one, as We are. While I was with them in the world, I kept them in Your name: those whom You gave Me I have kept, and none of them is lost, but the son of perdition; that the Scripture might be fulfilled.  

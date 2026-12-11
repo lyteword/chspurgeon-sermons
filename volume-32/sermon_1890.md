@@ -1,3 +1,10 @@
+---
+title: "Sermon 1890 — Our Lord's Prayer for His People's Sanctification"
+linkTitle: "Sermon 1890"
+description: "Sanctify them through thy truth: thy word is truth. (John 17:17) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1890 | Our Lord's Prayer for His People's Sanctification
 
 > Sanctify them through thy truth: thy word is truth.  

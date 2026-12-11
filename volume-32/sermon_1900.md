@@ -1,3 +1,10 @@
+---
+title: "Sermon 1900 — Rejoice Evermore"
+linkTitle: "Sermon 1900"
+description: "Rejoice evermore. (1 Thessalonians 5:16) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1900 | Rejoice Evermore
 
 > Rejoice evermore.  

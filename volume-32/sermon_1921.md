@@ -1,3 +1,10 @@
+---
+title: "Sermon 1921 — Cleansing; a Covenant Blessing"
+linkTitle: "Sermon 1921"
+description: "Then will I sprinkle clean water on you and you shall be clean: from all your filthiness and from all your idols, I will cleanse you. (Ezekiel 36:25) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1921 | Cleansing; a Covenant Blessing
 
 > Then will I sprinkle clean water on you and you shall be clean: from all your filthiness and from all your idols, I will cleanse you.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1934 — \"And We Are,\" a Jewel from the Revised Version"
+linkTitle: "Sermon 1934"
+description: "Behold, what manner of love the Father has bestowed upon us, that we should be called the sons of God. (1 John 3:1) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1934 | "And We Are," a Jewel from the Revised Version
 
 > Behold, what manner of love the Father has bestowed upon us, that we should be called the sons of God.  

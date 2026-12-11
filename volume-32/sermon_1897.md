@@ -1,3 +1,10 @@
+---
+title: "Sermon 1897 — Holding Fast Our Profession"
+linkTitle: "Sermon 1897"
+description: "Let us hold fast the profession of our faith without wavering; (for He is faithful who promised). (Hebrews 10:23) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1897 | Holding Fast Our Profession
 
 > Let us hold fast the profession of our faith without wavering; (for He is faithful who promised).  

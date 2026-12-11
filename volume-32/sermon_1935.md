@@ -1,3 +1,10 @@
+---
+title: "Sermon 1935 — \"Where Are The Nine?\"; or, Praise Neglected"
+linkTitle: "Sermon 1935"
+description: "And one of them, when he saw that he was healed, turned back, and with a loud voice glorified God, and fell down on his face at His feet, giving Him... (Luke 17:15-19) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1935 | "Where Are The Nine?"; or, Praise Neglected
 
 > And one of them, when he saw that he was healed, turned back, and with a loud voice glorified God, and fell down on his face at His feet, giving Him thanks. And he was a Samaritan. And Jesus answering said, Were there not ten cleansed? But where are the nine? Were there not any found that returned to give glory to God, except this foreigner? And He said to him, Arise, go your way: your faith has made you whole.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1888 — The Blood of Sprinkling"
+linkTitle: "Sermon 1888"
+description: "And to Jesus the mediator of the new covenant, and to the blood of sprinkling, that speaketh better things than that of Abel. See that ye refuse... (Hebrews 12:24, 25) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1888 | The Blood of Sprinkling
 
 > And to Jesus the mediator of the new covenant, and to the blood of sprinkling, that speaketh better things than that of Abel. See that ye refuse not him that speaketh. For if they escaped not who refused him that spake on earth, much more shall not we escape, if we turn away from him that speaketh from heaven.  

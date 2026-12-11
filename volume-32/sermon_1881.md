@@ -1,3 +1,10 @@
+---
+title: "Sermon 1881 — The Dying Thief in a New Light"
+linkTitle: "Sermon 1881"
+description: "But the other, answering, rebuked him, saying, Do you not fear God, seeing you are in the same condemnation? And we, indeed, justly; for we receive... (Luke 23:40-42) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1881 | The Dying Thief in a New Light
 
 > But the other, answering, rebuked him, saying, Do you not fear God, seeing you are in the same condemnation? And we, indeed, justly; for we receive the due reward of our deeds: but this Man has done nothing wrong. And he said unto Jesus, Lord, remember me when You come into Your Kingdom.  

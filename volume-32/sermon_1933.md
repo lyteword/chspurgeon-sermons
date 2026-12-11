@@ -1,3 +1,10 @@
+---
+title: "Sermon 1933 — \"Your Rowers Have Brought You Into Great Waters\""
+linkTitle: "Sermon 1933"
+description: "Your rowers have brought you into great waters. (Ezekiel 27:26) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1933 | "Your Rowers Have Brought You Into Great Waters"
 
 > Your rowers have brought you into great waters.  

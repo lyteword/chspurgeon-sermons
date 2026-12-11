@@ -1,3 +1,10 @@
+---
+title: "Sermon 1915 — The Ever-Living Priest"
+linkTitle: "Sermon 1915"
+description: "And they truly were many priests, because they were not suffered to continue by reason of death: but this Man, because He continues forever, has... (Hebrews 7:23-25) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1915 | The Ever-Living Priest
 
 > And they truly were many priests, because they were not suffered to continue by reason of death: but this Man, because He continues forever, has an unchangeable priesthood. Therefore He is able to save them to the uttermost who come to God by Him, seeing He lives forever to make intercession for them.  

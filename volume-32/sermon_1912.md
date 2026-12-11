@@ -1,3 +1,10 @@
+---
+title: "Sermon 1912 — The Holy Road"
+linkTitle: "Sermon 1912"
+description: "And an highway shall be there, and a way, and it shall be called The way of Holiness; the unclean shall not pass over it, but it shall be for others.... (Isaiah 35:8) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1912 | The Holy Road
 
 > And an highway shall be there, and a way, and it shall be called The way of Holiness; the unclean shall not pass over it, but it shall be for others. The wayfaring men, though fools, shall not err in it.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1928 — Our Ascended Lord"
+linkTitle: "Sermon 1928"
+description: "Who has gone into Heaven and is at the right hand of God; angels and authorities and powers being made subject to Him. (1 Peter 3:22) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1928 | Our Ascended Lord
 
 > Who has gone into Heaven and is at the right hand of God; angels and authorities and powers being made subject to Him.  

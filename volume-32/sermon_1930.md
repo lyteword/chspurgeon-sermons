@@ -1,3 +1,10 @@
+---
+title: "Sermon 1930 — Is It True?"
+linkTitle: "Sermon 1930"
+description: "Nebuchadnezzar spoke and said to them, Is it true, O Shadrach, Meshach, and Abednego, that you do not serve my gods, nor worship the golden image... (Daniel 3:14) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1930 | Is It True?
 
 > Nebuchadnezzar spoke and said to them, Is it true, O Shadrach, Meshach, and Abednego, that you do not serve my gods, nor worship the golden image which I have set up?  

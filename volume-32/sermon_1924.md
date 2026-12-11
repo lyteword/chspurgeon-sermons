@@ -1,3 +1,10 @@
+---
+title: "Sermon 1924 — A Cheering Incident at Bethabara"
+linkTitle: "Sermon 1924"
+description: "Therefore they sought again to take Him, but He escaped out of their hands, and went away, again, beyond Jordan into the place where John at first... (John 10:39-42) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1924 | A Cheering Incident at Bethabara
 
 > Therefore they sought again to take Him, but He escaped out of their hands, and went away, again, beyond Jordan into the place where John at first baptized, and there He abode. And many came to Him, and said, John did no miracle: but all things that John spoke of this Man were true. And many believed on Him there.  
