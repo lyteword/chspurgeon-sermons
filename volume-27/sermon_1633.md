@@ -1,3 +1,10 @@
+---
+title: "Sermon 1633 — Sarah and Her Daughters"
+linkTitle: "Sermon 1633"
+description: "Look unto Abraham your father, and unto Sarah that bore you. (Isaiah 51:2) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1633 | Sarah and Her Daughters
 
 > Look unto Abraham your father, and unto Sarah that bore you.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1596 — Hearken and Look; or, Encouragement for Believers"
+linkTitle: "Sermon 1596"
+description: "Look unto Abraham your father, and unto Sarah that bare you: for I called him alone, and blessed him, and increased him. For the Lord shall comfort... (Isaiah 51:2-3) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1596 | Hearken and Look; or, Encouragement for Believers
 
 > Look unto Abraham your father, and unto Sarah that bare you: for I called him alone, and blessed him, and increased him. For the Lord shall comfort Zion: he will comfort all her waste places; and he will make her wilderness like Eden, and her desert like the garden of the Lord; joy and gladness shall be found therein, thanksgiving, and the voice of melody.  

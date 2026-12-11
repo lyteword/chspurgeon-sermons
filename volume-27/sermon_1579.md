@@ -1,3 +1,10 @@
+---
+title: "Sermon 1579 — Roads Cleared"
+linkTitle: "Sermon 1579"
+description: "Cast you up, cast you up, prepare the way, take up the stumbling block out of the way of My people. (Isaiah 57:14) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1579 | Roads Cleared
 
 > Cast you up, cast you up, prepare the way, take up the stumbling block out of the way of My people.  

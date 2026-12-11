@@ -1,3 +1,10 @@
+---
+title: "Sermon 1620 — Is It Nothing To You?"
+linkTitle: "Sermon 1620"
+description: "Is it nothing to you, all you that pass by? Behold and see if there is any sorrow like unto my sorrow, which is done unto me, with which the... (Lamentations 1:12) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1620 | Is It Nothing To You?
 
 > Is it nothing to you, all you that pass by? Behold and see if there is any sorrow like unto my sorrow, which is done unto me, with which the Lord has afflicted me in the day of His fierce anger.  

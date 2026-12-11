@@ -1,3 +1,10 @@
+---
+title: "Sermon 1577 — Sin Subdued"
+linkTitle: "Sermon 1577"
+description: "He will subdue our iniquities. (Micah 7:19) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1577 | Sin Subdued
 
 > He will subdue our iniquities.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1622 — Mongrel Religion"
+linkTitle: "Sermon 1622"
+description: "So these nations feared the Lord and served their graven images, both their children, and their children's children: as did their fathers, so do... (2 Kings 17:41) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1622 | Mongrel Religion
 
 > So these nations feared the Lord and served their graven images, both their children, and their children's children: as did their fathers, so do they unto this day.  

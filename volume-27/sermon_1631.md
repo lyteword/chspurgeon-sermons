@@ -1,3 +1,10 @@
+---
+title: "Sermon 1631 — The Main Matter"
+linkTitle: "Sermon 1631"
+description: "Many other signs truly did Jesus in the presence of His disciples, which are not written in this book: but these are written that you might believe... (John 20:30,31) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1631 | The Main Matter
 
 > Many other signs truly did Jesus in the presence of His disciples, which are not written in this book: but these are written that you might believe that Jesus is the Christ, the Son of God, and that, believing, you might have life through His name.  

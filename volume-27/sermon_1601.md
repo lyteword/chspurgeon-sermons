@@ -1,3 +1,10 @@
+---
+title: "Sermon 1601 — The Judgment Seat Of God"
+linkTitle: "Sermon 1601"
+description: "But why do you judge your brother? Or why do you set at nothing your brother? For we shall all stand before the Judgment Seat of Christ. For it is... (Romans 14:10-12) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1601 | The Judgment Seat Of God
 
 > But why do you judge your brother? Or why do you set at nothing your brother? For we shall all stand before the Judgment Seat of Christ. For it is written, As I live, says the Lord, every knee shall bow to Me, and every tongue shall confess to God. So then every one of us shall give account of himself to God.  

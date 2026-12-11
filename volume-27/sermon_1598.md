@@ -1,3 +1,10 @@
+---
+title: "Sermon 1598 — The Substance Of True Religion"
+linkTitle: "Sermon 1598"
+description: "But you should say, Why persecute we him, seeing the root of the matter is found in me? (Job 19:28) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1598 | The Substance Of True Religion
 
 > But you should say, Why persecute we him, seeing the root of the matter is found in me?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1585 — Truthfulness"
+linkTitle: "Sermon 1585"
+description: "O Lord, are not Your eyes upon the truth? (Jeremiah 5:3) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1585 | Truthfulness
 
 > O Lord, are not Your eyes upon the truth?  

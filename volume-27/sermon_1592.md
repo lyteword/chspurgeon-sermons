@@ -1,3 +1,10 @@
+---
+title: "Sermon 1592 — The Common Salvation"
+linkTitle: "Sermon 1592"
+description: "The common salvation. (Jude 1:3) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1592 | The Common Salvation
 
 > The common salvation.  

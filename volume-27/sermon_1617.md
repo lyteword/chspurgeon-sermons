@@ -1,3 +1,10 @@
+---
+title: "Sermon 1617 — Love's Labours"
+linkTitle: "Sermon 1617"
+description: "Charity beareth all things, believeth all things, hopeth all things, endureth all things. (1 Corinthians 13:7) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1617 | Love's Labours
 
 > Charity beareth all things, believeth all things, hopeth all things, endureth all things.  

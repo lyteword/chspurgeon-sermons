@@ -1,3 +1,10 @@
+---
+title: "Sermon 1627 — Baptism: A Burial"
+linkTitle: "Sermon 1627"
+description: "Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death? Therefore we are buried with him by baptism into... (Romans 6:3-4) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1627 | Baptism: A Burial
 
 > Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death? Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life.  

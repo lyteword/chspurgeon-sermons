@@ -1,3 +1,10 @@
+---
+title: "Sermon 1609 — Faith: What Is It? How Can It Be Obtained?"
+linkTitle: "Sermon 1609"
+description: "By Grace are you saved through faith. (Ephesians 2:8) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1609 | Faith: What Is It? How Can It Be Obtained?
 
 > By Grace are you saved through faith.  

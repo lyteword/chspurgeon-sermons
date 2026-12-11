@@ -1,3 +1,10 @@
+---
+title: "Sermon 1588 — The Believer's Death Day Better Than His Birthday"
+linkTitle: "Sermon 1588"
+description: "A good name is better than precious ointment; and the day of death than the day of one's birth. (Ecclesiastes 7:1) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1588 | The Believer's Death Day Better Than His Birthday
 
 > A good name is better than precious ointment; and the day of death than the day of one's birth.  

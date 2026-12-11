@@ -1,3 +1,10 @@
+---
+title: "Sermon 1621 — The Ark of the Covenant"
+linkTitle: "Sermon 1621"
+description: "And it shall come to pass, when you are multiplied and increased in the land, in those days, says the Lord, they shall say no more, The ark of the... (Jeremiah 3:16) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1621 | The Ark of the Covenant
 
 > And it shall come to pass, when you are multiplied and increased in the land, in those days, says the Lord, they shall say no more, The ark of the covenant of the Lord: neither shall it come to mind: neither shall they remember it; neither shall they visit it; neither shall that be done any more.  

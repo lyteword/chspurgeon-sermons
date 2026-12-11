@@ -1,3 +1,10 @@
+---
+title: "Sermon 1615 — Singing in the Ways of the Lord"
+linkTitle: "Sermon 1615"
+description: "Yes, they shall sing in the ways of the Lord: for great is the glory of the Lord. (Psalm 138:5) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1615 | Singing in the Ways of the Lord
 
 > Yes, they shall sing in the ways of the Lord: for great is the glory of the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1582 — The Fruit of the Spirit: Joy"
+linkTitle: "Sermon 1582"
+description: "But the fruit of the Spirit is joy. (Galatians 5:22) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1582 | The Fruit of the Spirit: Joy
 
 > But the fruit of the Spirit is joy.  

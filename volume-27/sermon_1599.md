@@ -1,3 +1,10 @@
+---
+title: "Sermon 1599 — Everyday Religion"
+linkTitle: "Sermon 1599"
+description: "The life which I now live in the flesh I live by the faith of the Son of God. (Galatians 2:20) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1599 | Everyday Religion
 
 > The life which I now live in the flesh I live by the faith of the Son of God.  

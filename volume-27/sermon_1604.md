@@ -1,3 +1,10 @@
+---
+title: "Sermon 1604 — Heart Disease Curable"
+linkTitle: "Sermon 1604"
+description: "He has sent Me to bind up the brokenhearted. (Isaiah 61:1) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1604 | Heart Disease Curable
 
 > He has sent Me to bind up the brokenhearted.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1602 — Farm Laborers"
+linkTitle: "Sermon 1602"
+description: "I have planted, Apollos watered, but God gave the increase. So then neither he who plants is anything, neither he who waters, but God that... (1 Corinthians 3:6-9) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1602 | Farm Laborers
 
 > I have planted, Apollos watered, but God gave the increase. So then neither he who plants is anything, neither he who waters, but God that gives the increase. Now he who plants and he who waters are one: and every man shall receive his own reward according to his own labor. For we are laborers together with God: you are God's husbandry.  

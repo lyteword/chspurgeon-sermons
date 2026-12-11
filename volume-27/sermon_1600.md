@@ -1,3 +1,10 @@
+---
+title: "Sermon 1600 — A Greater Than Solomon"
+linkTitle: "Sermon 1600"
+description: "Behold a greater than Solomon is here (Luke 11:31) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1600 | A Greater Than Solomon
 
 > Behold a greater than Solomon is here  

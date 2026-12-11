@@ -1,3 +1,10 @@
+---
+title: "Sermon 1589 — A Hasty Expression Penitently Retracted"
+linkTitle: "Sermon 1589"
+description: "I said in my haste, I am cut off from before Your eyes: nevertheless You heard the voice of my supplications when I cried unto You. (Psalm 31:22) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1589 | A Hasty Expression Penitently Retracted
 
 > I said in my haste, I am cut off from before Your eyes: nevertheless You heard the voice of my supplications when I cried unto You.  

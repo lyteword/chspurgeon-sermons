@@ -1,3 +1,10 @@
+---
+title: "Sermon 1626 — The Principal Wheat"
+linkTitle: "Sermon 1626"
+description: "The principal wheat. (Isaiah 28:25) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1626 | The Principal Wheat
 
 > The principal wheat.  

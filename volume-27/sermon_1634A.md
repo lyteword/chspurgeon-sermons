@@ -1,3 +1,10 @@
+---
+title: "Sermon 1634A — The Bride and Her Ornaments: The Sin of Forgetting God"
+linkTitle: "Sermon 1634A"
+description: "Can a maid forget her ornaments, or a bride her attire? Yet My people have forgotten Me days without number. (Jeremiah 2:32) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1634A | The Bride and Her Ornaments: The Sin of Forgetting God
 
 > Can a maid forget her ornaments, or a bride her attire? Yet My people have forgotten Me days without number.  
