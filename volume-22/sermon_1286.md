@@ -1,3 +1,10 @@
+---
+title: "Sermon 1286 — A Weighty Charge"
+linkTitle: "Sermon 1286"
+description: "Keep yourselves in the love of God. (Jude 1:21) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1286 | A Weighty Charge
 
 > Keep yourselves in the love of God.  

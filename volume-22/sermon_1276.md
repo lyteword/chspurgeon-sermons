@@ -1,3 +1,10 @@
+---
+title: "Sermon 1276 — Unconditional Surrender"
+linkTitle: "Sermon 1276"
+description: "Submit yourselves therefore to God. (James 4:7) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1276 | Unconditional Surrender
 
 > Submit yourselves therefore to God.  

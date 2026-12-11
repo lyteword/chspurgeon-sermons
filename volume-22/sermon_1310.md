@@ -1,3 +1,10 @@
+---
+title: "Sermon 1310 — The Blind Befriended"
+linkTitle: "Sermon 1310"
+description: "I will bring the blind by a way that they knew not: I will lead them in paths that they have not known; I will make darkness light before them, and... (Isaiah 42:16) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1310 | The Blind Befriended
 
 > I will bring the blind by a way that they knew not: I will lead them in paths that they have not known; I will make darkness light before them, and crooked things straight. These things will I do unto them, and not forsake them.  

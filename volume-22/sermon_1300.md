@@ -1,3 +1,10 @@
+---
+title: "Sermon 1300 — Life's Need and Maintenance"
+linkTitle: "Sermon 1300"
+description: "None can keep alive his own soul (Psalm 22:29) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1300 | Life's Need and Maintenance
 
 > None can keep alive his own soul  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1327 — Christ the Overcomer of the World"
+linkTitle: "Sermon 1327"
+description: "Be of good cheer; I have overcome the world. (John 16:33) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1327 | Christ the Overcomer of the World
 
 > Be of good cheer; I have overcome the world.  

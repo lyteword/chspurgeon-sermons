@@ -1,3 +1,10 @@
+---
+title: "Sermon 1284 — The Sealing of the Spirit"
+linkTitle: "Sermon 1284"
+description: "In whom you also trusted, after that you heard the word of truth, the Gospel of your salvation: in whom also after that you believed, you were... (Ephesians 1:13,14) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1284 | The Sealing of the Spirit
 
 > In whom you also trusted, after that you heard the word of truth, the Gospel of your salvation: in whom also after that you believed, you were sealed with that Holy Spirit of promise, which is the earnest of our inheritance until the redemption of the purchased possession, unto the praise of His glory.  

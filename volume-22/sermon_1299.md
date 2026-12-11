@@ -1,3 +1,10 @@
+---
+title: "Sermon 1299 — Love's Birth and Parentage"
+linkTitle: "Sermon 1299"
+description: "We love Him, because He first loved us. (1 John 4:19) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1299 | Love's Birth and Parentage
 
 > We love Him, because He first loved us.  

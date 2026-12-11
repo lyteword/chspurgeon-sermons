@@ -1,3 +1,10 @@
+---
+title: "Sermon 1302 — Good Cheer For Outcasts"
+linkTitle: "Sermon 1302"
+description: "He gathers together the outcasts of Israel. (Psalm 147:2) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1302 | Good Cheer For Outcasts
 
 > He gathers together the outcasts of Israel.  

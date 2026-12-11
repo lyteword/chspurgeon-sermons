@@ -1,3 +1,10 @@
+---
+title: "Sermon 1322 — Rest For The Laboring"
+linkTitle: "Sermon 1322"
+description: "Come unto Me, all you that labor and are heavy laden, and I will give you rest. Take My yoke upon you, and learn of Me; for I am meek and lowly... (Matthew 11:28-30) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1322 | Rest For The Laboring
 
 > Come unto Me, all you that labor and are heavy laden, and I will give you rest. Take My yoke upon you, and learn of Me; for I am meek and lowly in heart: and you shall find rest unto your souls. For My yoke is easy, and My burden is light.  

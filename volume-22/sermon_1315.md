@@ -1,3 +1,10 @@
+---
+title: "Sermon 1315 — Untitled Sermon"
+linkTitle: "Sermon 1315"
+description: "And it came to pass, as Peter passed throughout all quarters, he came down, also, to the saints which dwelt at Lydda. And there he found a certain... (Acts 9:32-35) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1315 | Untitled Sermon
 
 > And it came to pass, as Peter passed throughout all quarters, he came down, also, to the saints which dwelt at Lydda. And there he found a certain man named Aeneas, which had kept his bed eight years, and was sick of the palsy. And Peter said unto him, Aeneas, Jesus Christ makes you whole: arise, and make your bed. And he arose immediately. And all that dwelt in Lydda and Saron saw him, and turned to the Lord.  

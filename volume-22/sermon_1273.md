@@ -1,3 +1,10 @@
+---
+title: "Sermon 1273 — The Oil of Gladness"
+linkTitle: "Sermon 1273"
+description: "Thou lovest righteousness, and hatest wickedness: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows. (Psalm 45:7) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1273 | The Oil of Gladness
 
 > Thou lovest righteousness, and hatest wickedness: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows.  

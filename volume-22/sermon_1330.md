@@ -1,3 +1,10 @@
+---
+title: "Sermon 1330 — The Great Birthday"
+linkTitle: "Sermon 1330"
+description: "The angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. (Luke 2:10) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1330 | The Great Birthday
 
 > The angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.  

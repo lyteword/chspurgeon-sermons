@@ -1,3 +1,10 @@
+---
+title: "Sermon 1285 — Sihon and Og, or Mercies in Detail"
+linkTitle: "Sermon 1285"
+description: "To Him which smote great kings: for His mercy endures forever: and slew famous kings: for His mercy endures forever: Sihon king of the Amorites... (Psalm 136:17-22) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1285 | Sihon and Og, or Mercies in Detail
 
 > To Him which smote great kings: for His mercy endures forever: and slew famous kings: for His mercy endures forever: Sihon king of the Amorites: for His mercy endures forever: and Og the king of Bashan: for His mercy endures forever: and gave their land for a heritage: for His mercy endures forever: even a heritage unto Israel His servant: for His mercy endures forever.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1274 — For the Sick and Afflicted"
+linkTitle: "Sermon 1274"
+description: "Surely it is meet to be said unto God, I have borne chastisement, I will not offend any more: that which I see not teach thou me: if I have done... (Job 34:31-32) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1274 | For the Sick and Afflicted
 
 > Surely it is meet to be said unto God, I have borne chastisement, I will not offend any more: that which I see not teach thou me: if I have done iniquity, I will do no more.  

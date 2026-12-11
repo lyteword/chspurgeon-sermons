@@ -1,3 +1,10 @@
+---
+title: "Sermon 1280 — An Objection and an Answer"
+linkTitle: "Sermon 1280"
+description: "For in Jesus Christ neither circumcision avails anything, nor uncircumcision; but faith which works by love. (Galatians 5:6) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1280 | An Objection and an Answer
 
 > For in Jesus Christ neither circumcision avails anything, nor uncircumcision; but faith which works by love.  

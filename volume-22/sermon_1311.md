@@ -1,3 +1,10 @@
+---
+title: "Sermon 1311 — God of the Hills and God of the Valleys"
+linkTitle: "Sermon 1311"
+description: "And there came a man of God, and spoke unto the king of Israel, and said, Thus says the Lord, Because the Syrians have said, The Lord is God of the... (1 Kings 20:28) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1311 | God of the Hills and God of the Valleys
 
 > And there came a man of God, and spoke unto the king of Israel, and said, Thus says the Lord, Because the Syrians have said, The Lord is God of the hills, but he is not God of the valleys, therefore will I deliver all this great multitude into your hand, and you shall know that I am the Lord.  

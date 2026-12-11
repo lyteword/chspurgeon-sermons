@@ -1,3 +1,10 @@
+---
+title: "Sermon 1290 — Godly Fear and Its Goodly Consequence"
+linkTitle: "Sermon 1290"
+description: "In the fear of the Lord is strong confidence and His children shall have a place of refuge. (Proverbs 14:26) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1290 | Godly Fear and Its Goodly Consequence
 
 > In the fear of the Lord is strong confidence and His children shall have a place of refuge.  

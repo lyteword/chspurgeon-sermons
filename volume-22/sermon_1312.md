@@ -1,3 +1,10 @@
+---
+title: "Sermon 1312 — Good News for Seekers"
+linkTitle: "Sermon 1312"
+description: "They shall praise the Lord that seek Him. (Psalm 22:26) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1312 | Good News for Seekers
 
 > They shall praise the Lord that seek Him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1325 — Christ the End of the Law"
+linkTitle: "Sermon 1325"
+description: "For Christ is the end of the law for righteousness to every one that believeth. (Romans 10:4) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1325 | Christ the End of the Law
 
 > For Christ is the end of the law for righteousness to every one that believeth.  

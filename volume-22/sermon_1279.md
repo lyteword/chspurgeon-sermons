@@ -1,3 +1,10 @@
+---
+title: "Sermon 1279 — Amazing Grace"
+linkTitle: "Sermon 1279"
+description: "I have seen his ways, and will heal him: I will lead him also, and restore comfort unto him and to his mourners. (Isaiah 57:18) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1279 | Amazing Grace
 
 > I have seen his ways, and will heal him: I will lead him also, and restore comfort unto him and to his mourners.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1309 — The Little Dogs"
+linkTitle: "Sermon 1309"
+description: "But He answered and said, It is not meet to take the children's bread, and to cast it to dogs. And she said, Truth, Lord: yet the dogs eat of the... (Matthew 15:26,27) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1309 | The Little Dogs
 
 > But He answered and said, It is not meet to take the children's bread, and to cast it to dogs. And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters' table.  

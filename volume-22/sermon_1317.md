@@ -1,3 +1,10 @@
+---
+title: "Sermon 1317 — Overcome Evil With Good"
+linkTitle: "Sermon 1317"
+description: "Be not overcome of evil, but overcome evil with good. (Romans 12:21) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1317 | Overcome Evil With Good
 
 > Be not overcome of evil, but overcome evil with good.  

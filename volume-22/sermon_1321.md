@@ -1,3 +1,10 @@
+---
+title: "Sermon 1321 — Why May I Rejoice?"
+linkTitle: "Sermon 1321"
+description: "Not withstanding in this rejoice not, that the spirits are subject unto you; but rather rejoice, because your names are written in Heaven. (Luke 10:20) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1321 | Why May I Rejoice?
 
 > Not withstanding in this rejoice not, that the spirits are subject unto you; but rather rejoice, because your names are written in Heaven.  

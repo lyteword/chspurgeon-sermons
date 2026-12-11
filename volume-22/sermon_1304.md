@@ -1,3 +1,10 @@
+---
+title: "Sermon 1304 — Enquire of the Lord"
+linkTitle: "Sermon 1304"
+description: "Thus says the Lord God, I will yet for this be enquired of by the house of Israel, to do it for them; I will increase them with men like a flock.... (Ezekiel 36:37,38) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1304 | Enquire of the Lord
 
 > Thus says the Lord God, I will yet for this be enquired of by the house of Israel, to do it for them; I will increase them with men like a flock. As the holy flock, as the flock of Jerusalem in her solemn feasts; so shall the waste cities be filled with flocks of men: and they shall know that I am the Lord.  

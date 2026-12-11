@@ -1,3 +1,10 @@
+---
+title: "Sermon 1324 — Unwillingness to Come to Christ"
+linkTitle: "Sermon 1324"
+description: "And you will not come to Me, that you might have life. (John 5:40) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1324 | Unwillingness to Come to Christ
 
 > And you will not come to Me, that you might have life.  

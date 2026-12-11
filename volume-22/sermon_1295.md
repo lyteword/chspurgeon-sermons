@@ -1,3 +1,10 @@
+---
+title: "Sermon 1295 — Our Lord's Humanity a Sweet Source of Comfort"
+linkTitle: "Sermon 1295"
+description: "Then there came again and touched me one like the appearance of a man, and he strengthened me. (Daniel 10:18) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1295 | Our Lord's Humanity a Sweet Source of Comfort
 
 > Then there came again and touched me one like the appearance of a man, and he strengthened me.  

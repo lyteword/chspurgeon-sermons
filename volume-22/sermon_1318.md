@@ -1,3 +1,10 @@
+---
+title: "Sermon 1318 — Increased Faith the Strength of Peace Principles"
+linkTitle: "Sermon 1318"
+description: "The Apostle said unto the Lord, increase our faith. (Luke 17:5) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1318 | Increased Faith the Strength of Peace Principles
 
 > The Apostle said unto the Lord, increase our faith.  

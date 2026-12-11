@@ -1,3 +1,10 @@
+---
+title: "Sermon 1281 — \"Do You Love Me?\""
+linkTitle: "Sermon 1281"
+description: "Simon, son of Jonas, do you love Me? (John 21:16) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1281 | "Do You Love Me?"
 
 > Simon, son of Jonas, do you love Me?  

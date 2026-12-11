@@ -1,3 +1,10 @@
+---
+title: "Sermon 1275 — One Greater Than the Temple"
+linkTitle: "Sermon 1275"
+description: "But I say unto you, That in this place is one greater than the temple. (Matthew 12:6) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1275 | One Greater Than the Temple
 
 > But I say unto you, That in this place is one greater than the temple.  

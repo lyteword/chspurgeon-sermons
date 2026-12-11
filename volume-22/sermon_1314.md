@@ -1,3 +1,10 @@
+---
+title: "Sermon 1314 — The Mighty Arm"
+linkTitle: "Sermon 1314"
+description: "You have a mighty arm: strong is Your hand, and high is Your right hand. (Psalm 89:13) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1314 | The Mighty Arm
 
 > You have a mighty arm: strong is Your hand, and high is Your right hand.  

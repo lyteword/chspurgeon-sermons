@@ -1,3 +1,10 @@
+---
+title: "Sermon 1316 — Why the Heavenly Robes are White"
+linkTitle: "Sermon 1316"
+description: "These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb (Revelation 7:14) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1316 | Why the Heavenly Robes are White
 
 > These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb  
