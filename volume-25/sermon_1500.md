@@ -1,3 +1,10 @@
+---
+title: "Sermon 1500 — Number 1500, Or Lifting Up the Bronze Serpent"
+linkTitle: "Sermon 1500"
+description: "And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of... (Numbers 21:9) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1500 | Number 1500, Or Lifting Up the Bronze Serpent
 
 > And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived.  

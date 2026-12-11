@@ -1,3 +1,10 @@
+---
+title: "Sermon 1473 — Forts Demolished and Prisoners Taken"
+linkTitle: "Sermon 1473"
+description: "Casting down imaginations, and every high thing that exalts itself against the knowledge of God, and bringing into captivity every thought to... (2 Corinthians 10:5) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1473 | Forts Demolished and Prisoners Taken
 
 > Casting down imaginations, and every high thing that exalts itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ.  

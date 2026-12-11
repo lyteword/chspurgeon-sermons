@@ -1,3 +1,10 @@
+---
+title: "Sermon 1452A — The Sick Man Left Behind"
+linkTitle: "Sermon 1452A"
+description: "But Trophimus have I left at Miletum sick. (2 Timothy 4:20) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1452A | The Sick Man Left Behind
 
 > But Trophimus have I left at Miletum sick.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1477 — Jesus Admired In Them That Believe"
+linkTitle: "Sermon 1477"
+description: "When He shall come to be glorified in His saints, and to be admired in all them that believe (because our testimony among you was believed)... (2 Thessalonians 1:10) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1477 | Jesus Admired In Them That Believe
 
 > When He shall come to be glorified in His saints, and to be admired in all them that believe (because our testimony among you was believed) in that day.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1495 — The King-Priest"
+linkTitle: "Sermon 1495"
+description: "He shall sit and rule on His throne; and He shall be a priest on His throne: and the counsel of peace shall be between them both. (Zechariah 6:13) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1495 | The King-Priest
 
 > He shall sit and rule on His throne; and He shall be a priest on His throne: and the counsel of peace shall be between them both.  

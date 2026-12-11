@@ -1,3 +1,10 @@
+---
+title: "Sermon 1470 — A Question for Hard-hearted Hearers"
+linkTitle: "Sermon 1470"
+description: "Shall horses run upon the rock? Will one plow there with oxen? (Amos 6:12) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1470 | A Question for Hard-hearted Hearers
 
 > Shall horses run upon the rock? Will one plow there with oxen?  

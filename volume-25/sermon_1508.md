@@ -1,3 +1,10 @@
+---
+title: "Sermon 1508 — The Philosophy of Promise"
+linkTitle: "Sermon 1508"
+description: "New things do I declare: before they spring forth I tell you of them. (Isaiah 42:9) — A sermon by Charles H. Spurgeon."
+weight: 67
+---
+
 # Sermon 1508 | The Philosophy of Promise
 
 > New things do I declare: before they spring forth I tell you of them.  

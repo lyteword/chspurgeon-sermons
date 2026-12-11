@@ -1,3 +1,10 @@
+---
+title: "Sermon 1501 — Refuges of Lies and What Will Become of Them"
+linkTitle: "Sermon 1501"
+description: "Judgment also will I lay to the line, and righteousness to the plummet: and the hail shall sweep away the refuge of lies, and the waters shall... (Isaiah 28:17) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1501 | Refuges of Lies and What Will Become of Them
 
 > Judgment also will I lay to the line, and righteousness to the plummet: and the hail shall sweep away the refuge of lies, and the waters shall overflow the hiding place.  

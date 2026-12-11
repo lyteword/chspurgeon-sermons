@@ -1,3 +1,10 @@
+---
+title: "Sermon 1459A — Satan's Punctuality, Power and Purpose"
+linkTitle: "Sermon 1459A"
+description: "Then comes the devil, and takes away the Word out of their hearts, lest they should believe and be saved. (Luke 8:12) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1459A | Satan's Punctuality, Power and Purpose
 
 > Then comes the devil, and takes away the Word out of their hearts, lest they should believe and be saved.  

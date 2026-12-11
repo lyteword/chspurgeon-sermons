@@ -1,3 +1,10 @@
+---
+title: "Sermon 1451A — \"This Year Also\""
+linkTitle: "Sermon 1451A"
+description: "This year also. (Luke 13:6) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1451A | "This Year Also"
 
 > This year also.  

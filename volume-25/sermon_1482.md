@@ -1,3 +1,10 @@
+---
+title: "Sermon 1482 — Our Change of Masters"
+linkTitle: "Sermon 1482"
+description: "Being then made free from sin, you became the servants of righteousness. (Romans 6:18) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1482 | Our Change of Masters
 
 > Being then made free from sin, you became the servants of righteousness.  

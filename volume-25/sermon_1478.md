@@ -1,3 +1,10 @@
+---
+title: "Sermon 1478 — Greater Things Yet Who Shall See Them?"
+linkTitle: "Sermon 1478"
+description: "Jesus answered and said unto him, Because I said unto you, I saw you under the fig tree, do you believe? You shall see greater things than these. And... (John 1:50,51) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1478 | Greater Things Yet Who Shall See Them?
 
 > Jesus answered and said unto him, Because I said unto you, I saw you under the fig tree, do you believe? You shall see greater things than these. And He said unto him, Verily, verily, I say unto you, Henceforth you shall see Heaven open, and the angels of God ascending and descending upon the Son of Man.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1457A — Seekers Directed and Encouraged"
+linkTitle: "Sermon 1457A"
+description: "And you shall seek Me and find Me, when you shall search for Me with all your heart. (Jeremiah 29:13) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1457A | Seekers Directed and Encouraged
 
 > And you shall seek Me and find Me, when you shall search for Me with all your heart.  

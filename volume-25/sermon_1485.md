@@ -1,3 +1,10 @@
+---
+title: "Sermon 1485 — The Withered Hand"
+linkTitle: "Sermon 1485"
+description: "And, behold, there was a man which had his hand withered... Then says He to the man, Stretch forth your hand. And he stretched it forth; and it... (Matthew 12:10,13) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1485 | The Withered Hand
 
 > And, behold, there was a man which had his hand withered... Then says He to the man, Stretch forth your hand. And he stretched it forth; and it was restored whole, like as the other.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1467A — The Oil and the Vessels"
+linkTitle: "Sermon 1467A"
+description: "And it came to pass, when the vessels were full, that she said unto her son, Bring me another vessel. And he said unto her, There is not a vessel... (2 Kings 4:6) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1467A | The Oil and the Vessels
 
 > And it came to pass, when the vessels were full, that she said unto her son, Bring me another vessel. And he said unto her, There is not a vessel more. And the oil ceased.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1463A — The Gazelles and the Deer"
+linkTitle: "Sermon 1463A"
+description: "By the gazelles, and by the deer of the field. Solomon's Song 2:7"
+weight: 19
+---
+
 # Sermon 1463A | The Gazelles and the Deer
 
 > By the gazelles, and by the deer of the field.  

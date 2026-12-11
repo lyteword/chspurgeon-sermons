@@ -1,3 +1,10 @@
+---
+title: "Sermon 1476 — Jesus, the Judge"
+linkTitle: "Sermon 1476"
+description: "And He commanded us to preach unto the people and to testify that it is He which was ordained of God to be the Judge of the quick and the dead. (Acts 10:42) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1476 | Jesus, the Judge
 
 > And He commanded us to preach unto the people and to testify that it is He which was ordained of God to be the Judge of the quick and the dead.  

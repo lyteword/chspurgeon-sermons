@@ -1,3 +1,10 @@
+---
+title: "Sermon 1510 — The Hunger-Bite"
+linkTitle: "Sermon 1510"
+description: "His strength shall be starved. (Job 18:12) — A sermon by Charles H. Spurgeon."
+weight: 69
+---
+
 # Sermon 1510 | The Hunger-Bite
 
 > His strength shall be starved.  

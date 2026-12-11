@@ -1,3 +1,10 @@
+---
+title: "Sermon 1494 — The One Foundation"
+linkTitle: "Sermon 1494"
+description: "For no other Foundation can anyone lay than that which is laid, which is Jesus Christ. (1 Corinthians 3:11) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1494 | The One Foundation
 
 > For no other Foundation can anyone lay than that which is laid, which is Jesus Christ.  

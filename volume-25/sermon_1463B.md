@@ -1,3 +1,10 @@
+---
+title: "Sermon 1463B — The Rising Sun"
+linkTitle: "Sermon 1463B"
+description: "But unto you that fear My name shall the Sun of Righteousness arise with healing in His wings; and you shall go forth, and grow up as calves of the... (Malachi 4:2) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1463B | The Rising Sun
 
 > But unto you that fear My name shall the Sun of Righteousness arise with healing in His wings; and you shall go forth, and grow up as calves of the stall.  

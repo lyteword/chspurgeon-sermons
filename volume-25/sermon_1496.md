@@ -1,3 +1,10 @@
+---
+title: "Sermon 1496 — Among Lions"
+linkTitle: "Sermon 1496"
+description: "My soul is among lions. (Psalm 57:4) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1496 | Among Lions
 
 > My soul is among lions.  

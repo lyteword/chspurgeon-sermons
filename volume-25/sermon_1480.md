@@ -1,3 +1,10 @@
+---
+title: "Sermon 1480 — Constant, Instant, Expectant"
+linkTitle: "Sermon 1480"
+description: "Continuing instant in prayer. (Romans 12:12) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1480 | Constant, Instant, Expectant
 
 > Continuing instant in prayer.  

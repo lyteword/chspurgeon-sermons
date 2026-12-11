@@ -1,3 +1,10 @@
+---
+title: "Sermon 1460 — The Meat and Drink of the New Nature"
+linkTitle: "Sermon 1460"
+description: "For My flesh is meat, indeed, and My blood is drink, indeed. (John 6:55) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1460 | The Meat and Drink of the New Nature
 
 > For My flesh is meat, indeed, and My blood is drink, indeed.  

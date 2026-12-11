@@ -1,3 +1,10 @@
+---
+title: "Sermon 1502 — Satan in a Rage"
+linkTitle: "Sermon 1502"
+description: "Woe to the inhibitors of the earth and of the sea! For the devil has come down to you, having great wrath, because he knows that he has but a... (Revelation 12:12) — A sermon by Charles H. Spurgeon."
+weight: 61
+---
+
 # Sermon 1502 | Satan in a Rage
 
 > Woe to the inhibitors of the earth and of the sea! For the devil has come down to you, having great wrath, because he knows that he has but a short time.  

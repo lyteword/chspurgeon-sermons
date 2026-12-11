@@ -1,3 +1,10 @@
+---
+title: "Sermon 1461A — The Seven Sneezes"
+linkTitle: "Sermon 1461A"
+description: "The child sneezed seven times. (2 Kings 4:35) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1461A | The Seven Sneezes
 
 > The child sneezed seven times.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1488 — More and More, or Less and Less"
+linkTitle: "Sermon 1488"
+description: "For whoever has, to him shall be given, and he shall have more abundance: but whoever has not, from him shall be taken away even what he has. (Matthew 13:12) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1488 | More and More, or Less and Less
 
 > For whoever has, to him shall be given, and he shall have more abundance: but whoever has not, from him shall be taken away even what he has.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1481 — The Red Heifer"
+linkTitle: "Sermon 1481"
+description: "For if the blood of bulls and of goats, and the ashes of an heifer sprinkling the unclean, sanctifies to the purifying of the flesh: how much more... (Hebrews 9:13,14) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1481 | The Red Heifer
 
 > For if the blood of bulls and of goats, and the ashes of an heifer sprinkling the unclean, sanctifies to the purifying of the flesh: how much more shall the blood of Christ, who through the Eternal Spirit offered Himself without spot to God, purge your conscience from dead works to serve the living God?  
