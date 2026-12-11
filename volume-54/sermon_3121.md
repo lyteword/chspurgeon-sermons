@@ -1,3 +1,10 @@
+---
+title: "Sermon 3121 — The Necessity of Regeneration"
+linkTitle: "Sermon 3121"
+description: "Marvel not that I said unto you, You must be born-again. (John 3:7) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 3121 | The Necessity of Regeneration
 
 > Marvel not that I said unto you, You must be born-again.  

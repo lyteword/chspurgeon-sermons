@@ -1,3 +1,10 @@
+---
+title: "Sermon 1786 — Our Sanctuary"
+linkTitle: "Sermon 1786"
+description: "A glorious high throne from the beginning is the place of our sanctuary. O Lord, the hope of Israel, all that forsake You shall be ashamed... (Jeremiah 17:12,13,14) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1786 | Our Sanctuary
 
 > A glorious high throne from the beginning is the place of our sanctuary. O Lord, the hope of Israel, all that forsake You shall be ashamed, and they that depart from Me shall be written in the earth because they have forsaken the Lord, the fountain of living waters. Heal me, O Lord, and I shall be healed, save me, and I shall be saved: for You are my praise.  

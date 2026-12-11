@@ -1,3 +1,10 @@
+---
+title: "Sermon 1235 — How a Man's Conduct Comes Home To Him"
+linkTitle: "Sermon 1235"
+description: "The backslider in heart shall be filled with his own ways: and a good man shall be satisfied from himself. (Proverbs 14:14) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1235 | How a Man's Conduct Comes Home To Him
 
 > The backslider in heart shall be filled with his own ways: and a good man shall be satisfied from himself.  

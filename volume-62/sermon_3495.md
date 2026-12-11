@@ -1,3 +1,10 @@
+---
+title: "Sermon 3495 — The Judgment Upon Zacharias"
+linkTitle: "Sermon 3495"
+description: "Thou shalt be dumb and not able to speak until the day that these things shall be performed, because thou believest not my words, which shall be... (Luke 1:20) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3495 | The Judgment Upon Zacharias
 
 > Thou shalt be dumb and not able to speak until the day that these things shall be performed, because thou believest not my words, which shall be fulfilled in their season.  

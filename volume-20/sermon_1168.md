@@ -1,3 +1,10 @@
+---
+title: "Sermon 1168 — The Crown of Thorns"
+linkTitle: "Sermon 1168"
+description: "And when they had platted a crown of thorns, they put it upon His head. (Matthew 27:29) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1168 | The Crown of Thorns
 
 > And when they had platted a crown of thorns, they put it upon His head.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3245 — Our Position and Our Purpose"
+linkTitle: "Sermon 3245"
+description: "Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in... (2 Corinthians 7:1) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 3245 | Our Position and Our Purpose
 
 > Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God.  

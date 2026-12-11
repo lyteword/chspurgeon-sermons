@@ -1,3 +1,10 @@
+---
+title: "Sermon 1960 — The Servants and the Pounds"
+linkTitle: "Sermon 1960"
+description: "A certain nobleman went into a far country to receive for himself a kingdom and to return. So he called ten of his servants and delivered to them... (Luke 19:12,13) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1960 | The Servants and the Pounds
 
 > A certain nobleman went into a far country to receive for himself a kingdom and to return. So he called ten of his servants and delivered to them ten pounds, and said to them, Do business till I come.  

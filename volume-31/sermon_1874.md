@@ -1,3 +1,10 @@
+---
+title: "Sermon 1874 — A Discourse Upon True Blessedness Here and Hereafter"
+linkTitle: "Sermon 1874"
+description: "Blessed is the man that endures temptation: for when he is tried, he shall receive the crown of life, which the Lord has promised to them that love Him. (James 1:12) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1874 | A Discourse Upon True Blessedness Here and Hereafter
 
 > Blessed is the man that endures temptation: for when he is tried, he shall receive the crown of life, which the Lord has promised to them that love Him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3273 — A Sermon to Ministers and Other Tried Believers"
+linkTitle: "Sermon 3273"
+description: "Casting all your care upon Him, for He cares for you. (1 Peter 5:7) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 3273 | A Sermon to Ministers and Other Tried Believers
 
 > Casting all your care upon Him, for He cares for you.  

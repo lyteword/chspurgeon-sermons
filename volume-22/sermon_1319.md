@@ -1,3 +1,10 @@
+---
+title: "Sermon 1319 — The Sinner's Savior"
+linkTitle: "Sermon 1319"
+description: "And when they saw it, they all murmured, saying, He was gone to be a guest with a man that is a sinner. (Luke 19:7) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1319 | The Sinner's Savior
 
 > And when they saw it, they all murmured, saying, He was gone to be a guest with a man that is a sinner.  

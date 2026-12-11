@@ -1,3 +1,10 @@
+---
+title: "Sermon 399 — A Peal of Bells"
+linkTitle: "Sermon 399"
+description: "In that day shall there be upon the bells of the horses, Holiness unto the Lord. (Zechariah 14:20) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 399 | A Peal of Bells
 
 > In that day shall there be upon the bells of the horses, Holiness unto the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1193 — Girding on the Harness"
+linkTitle: "Sermon 1193"
+description: "And the king of Israel answered and said, Tell him, Let not him that girds on his harness boast himself as he that takes it off (1 Kings 20:11) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1193 | Girding on the Harness
 
 > And the king of Israel answered and said, Tell him, Let not him that girds on his harness boast himself as he that takes it off  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 949 — The Unconquerable King"
+linkTitle: "Sermon 949"
+description: "At the end of the days I, Nebuchadnezzar, lifted up my eyes unto Heaven, and my understanding returned unto me, and I blessed the Most High, and I... (Daniel 4:34,35) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 949 | The Unconquerable King
 
 > At the end of the days I, Nebuchadnezzar, lifted up my eyes unto Heaven, and my understanding returned unto me, and I blessed the Most High, and I praised and honored Him that lives forever, whose dominion is an everlasting dominion, and His kingdom is from generation to generation: and all the inhabitants of the earth are reputed as nothing: and He does according to His will in the army of Heaven, and among the inhabitants of the earth: and none can stay His hand, or say unto Him, What do You?  

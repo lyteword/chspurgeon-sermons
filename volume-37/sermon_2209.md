@@ -1,3 +1,10 @@
+---
+title: "Sermon 2209 — The Best Strengthening Medicine"
+linkTitle: "Sermon 2209"
+description: "Out of weakness were made strong. (Hebrews 11:34) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2209 | The Best Strengthening Medicine
 
 > Out of weakness were made strong.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2271 — Alone, Yet Not Alone"
+linkTitle: "Sermon 2271"
+description: "Jesus answered them, Do you now believe? Behold, the hour comes, yes, is now come, that you shall be scattered, every man to his own, and shall... (John 16:31,32) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2271 | Alone, Yet Not Alone
 
 > Jesus answered them, Do you now believe? Behold, the hour comes, yes, is now come, that you shall be scattered, every man to his own, and shall leave Me alone: and yet I am not alone, because the Father is with Me.  

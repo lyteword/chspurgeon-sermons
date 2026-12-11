@@ -1,3 +1,10 @@
+---
+title: "Sermon 2079 — Man Unknown To Man"
+linkTitle: "Sermon 2079"
+description: "The heart knows his own bitterness. And a stranger does not understand with his joy. (Proverbs 14:10) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2079 | Man Unknown To Man
 
 > The heart knows his own bitterness. And a stranger does not understand with his joy.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1413 — Underneath"
+linkTitle: "Sermon 1413"
+description: "Underneath are the everlasting arms. (Deuteronomy 33:27) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1413 | Underneath
 
 > Underneath are the everlasting arms.  

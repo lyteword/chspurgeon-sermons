@@ -1,3 +1,10 @@
+---
+title: "Sermon 434 — Threefold Sanctification"
+linkTitle: "Sermon 434"
+description: "Sanctified by God the Father (Jude 1:1) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 434 | Threefold Sanctification
 
 > Sanctified by God the Father  

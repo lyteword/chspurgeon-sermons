@@ -1,3 +1,10 @@
+---
+title: "Sermon 3219 — \"He Blessed Him There\""
+linkTitle: "Sermon 3219"
+description: "He blessed him there. (Genesis 32:29) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 3219 | "He Blessed Him There"
 
 > He blessed him there.  

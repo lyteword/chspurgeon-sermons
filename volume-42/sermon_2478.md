@@ -1,3 +1,10 @@
+---
+title: "Sermon 2478 — Christ's Perfection and Precedence"
+linkTitle: "Sermon 2478"
+description: "My Beloved is white and ruddy, the chiefest among ten thousand. (Song of Solomon 5:10) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2478 | Christ's Perfection and Precedence
 
 > My Beloved is white and ruddy, the chiefest among ten thousand.  

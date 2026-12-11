@@ -1,3 +1,10 @@
+---
+title: "Sermon 3461 — The Welcome Visitor"
+linkTitle: "Sermon 3461"
+description: "And when she had so said, she went her way, and secretly called Mary, her sister, saying, The Master is come, and calls for you. As soon as she... (John 11:28-32) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 3461 | The Welcome Visitor
 
 > And when she had so said, she went her way, and secretly called Mary, her sister, saying, The Master is come, and calls for you. As soon as she heard that, she arose quickly, and came unto Him. Now Jesus was not yet come into the town, but was in that place where Martha met Him. The Jews who were with her in the house, and comforted her, when they saw Mary, that she rose up hastily and went out, followed her, saying, She goes unto the grave to weep there. Then when Mary was come where Jesus was, and saw Him, she fell down at His feet, saying unto Him, Lord, if You had been here, my brother had not died.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2061 — The Evidence of Our Lord's Wounds"
+linkTitle: "Sermon 2061"
+description: "Then said he to Thomas, Reach hither thy finger, and behold my hands; and reach hither thy hand, and thrust it into my side: and be not faithless, but... (John 20:27) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 2061 | The Evidence of Our Lord's Wounds
 
 > Then said he to Thomas, Reach hither thy finger, and behold my hands; and reach hither thy hand, and thrust it into my side: and be not faithless, but believing.  

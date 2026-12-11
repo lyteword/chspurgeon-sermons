@@ -1,3 +1,10 @@
+---
+title: "Sermon 1090 — For The Troubled"
+linkTitle: "Sermon 1090"
+description: "Your wrath lies hard upon me, and You have afflicted me with all Your waves. (Psalm 88:7) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1090 | For The Troubled
 
 > Your wrath lies hard upon me, and You have afflicted me with all Your waves.  

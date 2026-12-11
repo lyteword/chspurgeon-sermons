@@ -1,3 +1,10 @@
+---
+title: "Sermon 3266 — The Priesthood of Believers"
+linkTitle: "Sermon 3266"
+description: "An holy priesthood. (1 Peter 2:5) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3266 | The Priesthood of Believers
 
 > An holy priesthood.  

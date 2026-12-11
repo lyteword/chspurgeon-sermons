@@ -1,3 +1,10 @@
+---
+title: "Sermon 2018 — Cured At Last!"
+linkTitle: "Sermon 2018"
+description: "And a woman having an issue of blood twelve years, which had spent all her living upon physicians, neither could be healed of any, came behind Him... (Luke 8:43, 44) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2018 | Cured At Last!
 
 > And a woman having an issue of blood twelve years, which had spent all her living upon physicians, neither could be healed of any, came behind Him and touched the border of His garment: and immediately her issue of blood stanched.  

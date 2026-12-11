@@ -1,3 +1,10 @@
+---
+title: "Sermon 411 — Infant Salvation"
+linkTitle: "Sermon 411"
+description: "Is it well with the child? And she answered, It is well (2 Kings 4:26) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 411 | Infant Salvation
 
 > Is it well with the child? And she answered, It is well  

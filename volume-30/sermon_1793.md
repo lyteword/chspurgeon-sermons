@@ -1,3 +1,10 @@
+---
+title: "Sermon 1793 — The Glory in the Rear"
+linkTitle: "Sermon 1793"
+description: "The glory of the Lord shall be thy rereward. (Isaiah 58:8) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1793 | The Glory in the Rear
 
 > The glory of the Lord shall be thy rereward.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2634 — \"Jesus Only\": A Communion Meditation"
+linkTitle: "Sermon 2634"
+description: "Jesus only. (Mark 9:8) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2634 | "Jesus Only": A Communion Meditation
 
 > Jesus only.  

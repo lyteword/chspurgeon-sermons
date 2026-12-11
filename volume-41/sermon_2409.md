@@ -1,3 +1,10 @@
+---
+title: "Sermon 2409 — A Great Sermon by the Greatest Preacher"
+linkTitle: "Sermon 2409"
+description: "And lo, a voice came from Heaven, saying, This is My beloved Son, in whom I am well pleased. (Matthew 3:17) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2409 | A Great Sermon by the Greatest Preacher
 
 > And lo, a voice came from Heaven, saying, This is My beloved Son, in whom I am well pleased.  

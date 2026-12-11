@@ -1,3 +1,10 @@
+---
+title: "Sermon 309 — Full Redemption"
+linkTitle: "Sermon 309"
+description: "There shall not a hoof be left behind. (Exodus 10:26) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 309 | Full Redemption
 
 > There shall not a hoof be left behind.  

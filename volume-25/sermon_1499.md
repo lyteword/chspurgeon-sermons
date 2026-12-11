@@ -1,3 +1,10 @@
+---
+title: "Sermon 1499 — The Lessons of the Foot-washing"
+linkTitle: "Sermon 1499"
+description: "Jesus knowing that the Father had given all things into His hands, and that He was come from God, and went to God; He rose from supper, and laid aside... (John 13:3-5) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1499 | The Lessons of the Foot-washing
 
 > Jesus knowing that the Father had given all things into His hands, and that He was come from God, and went to God; He rose from supper, and laid aside His garments; and took a towel, and girded Himself. After that He poured water into a basin, and began to wash the disciples' feet, and to wipe them with the towel with which He was girded.  

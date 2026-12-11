@@ -1,3 +1,10 @@
+---
+title: "Sermon 2826 — The King in Pilate's Hall"
+linkTitle: "Sermon 2826"
+description: "Pilate therefore said unto Him, Are You a king, then? Jesus answered, You say that I am a king. To this end was I born, and for this cause came I into... (John 18:37) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2826 | The King in Pilate's Hall
 
 > Pilate therefore said unto Him, Are You a king, then? Jesus answered, You say that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the Truth. Everyone that is of the Truth hears My voice.  

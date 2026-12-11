@@ -1,3 +1,10 @@
+---
+title: "Sermon 2333 — The Whole Band Against Christ"
+linkTitle: "Sermon 2333"
+description: "Then the soldiers of the governor took Jesus into the Common Hall and gathered unto Him the whole band of soldiers. (Matthew 27:27) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2333 | The Whole Band Against Christ
 
 > Then the soldiers of the governor took Jesus into the Common Hall and gathered unto Him the whole band of soldiers.  

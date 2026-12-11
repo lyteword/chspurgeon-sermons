@@ -1,3 +1,10 @@
+---
+title: "Sermon 32 — The Necessity of Increased Faith"
+linkTitle: "Sermon 32"
+description: "And the apostle said unto the Lord, increase our faith. (Luke 17:5) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 32 | The Necessity of Increased Faith
 
 > And the apostle said unto the Lord, increase our faith.  

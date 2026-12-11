@@ -1,3 +1,10 @@
+---
+title: "Sermon 1171 — The Lord Chiding His People"
+linkTitle: "Sermon 1171"
+description: "He will not always chide: neither will He keep His anger forever. (Psalm 103:9) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1171 | The Lord Chiding His People
 
 > He will not always chide: neither will He keep His anger forever.  

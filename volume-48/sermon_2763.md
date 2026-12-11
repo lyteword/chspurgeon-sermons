@@ -1,3 +1,10 @@
+---
+title: "Sermon 2763 — The Glory of Grace"
+linkTitle: "Sermon 2763"
+description: "The glory of His Grace. (Ephesians 1:6) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2763 | The Glory of Grace
 
 > The glory of His Grace.  

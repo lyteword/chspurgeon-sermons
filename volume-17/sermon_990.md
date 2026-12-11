@@ -1,3 +1,10 @@
+---
+title: "Sermon 990 — Self-humbling and Self-searching"
+linkTitle: "Sermon 990"
+description: "Look not upon me, because I am black, because the sun hath looked upon me: my mother's children were angry with me, they made me the keeper of... (Song of Solomon 1:6) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 990 | Self-humbling and Self-searching
 
 > Look not upon me, because I am black, because the sun hath looked upon me: my mother's children were angry with me, they made me the keeper of the vineyards; but mine own vineyard have I not kept.  

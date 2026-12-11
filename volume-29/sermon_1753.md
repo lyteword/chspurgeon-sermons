@@ -1,3 +1,10 @@
+---
+title: "Sermon 1753 — Blessed Promises For Dying Outcasts"
+linkTitle: "Sermon 1753"
+description: "For I will restore health unto you, and I will heal you of your wounds, says the Lord; because they called you an outcast, saying, This is Zion... (Jeremiah 30:17) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1753 | Blessed Promises For Dying Outcasts
 
 > For I will restore health unto you, and I will heal you of your wounds, says the Lord; because they called you an outcast, saying, This is Zion, whom no man seeks after.  

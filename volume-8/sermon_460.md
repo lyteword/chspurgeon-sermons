@@ -1,3 +1,10 @@
+---
+title: "Sermon 460 — Faith and Repentance Inseparable"
+linkTitle: "Sermon 460"
+description: "Repent ye, and believe the gospel. (Mark 1:15) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 460 | Faith and Repentance Inseparable
 
 > Repent ye, and believe the gospel.  

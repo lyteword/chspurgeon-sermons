@@ -1,3 +1,10 @@
+---
+title: "Sermon 2928 — Sham Conversion"
+linkTitle: "Sermon 2928"
+description: "And so it was at the beginning of their dwelling there, that they feared not the Lord: therefore the LORD sent lions among them, which slew... (2 Kings 17:25,33,34) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2928 | Sham Conversion
 
 > And so it was at the beginning of their dwelling there, that they feared not the Lord: therefore the LORD sent lions among them, which slew some of them. They feared the LORD and served their own gods, after the manner of the nations from which they were carried away. Unto this day they continue practicing the same rituals: they fear not the LORD.  

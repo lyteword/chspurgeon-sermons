@@ -1,3 +1,10 @@
+---
+title: "Sermon 64 — The Enchanted Ground"
+linkTitle: "Sermon 64"
+description: "Therefore let us not sleep, as do others: but let us watch and be sober. (1 Thessalonians 5:6) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 64 | The Enchanted Ground
 
 > Therefore let us not sleep, as do others: but let us watch and be sober.  

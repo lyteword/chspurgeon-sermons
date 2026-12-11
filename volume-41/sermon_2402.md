@@ -1,3 +1,10 @@
+---
+title: "Sermon 2402 — Under Arrest"
+linkTitle: "Sermon 2402"
+description: "But before faith came, we were kept under the Law, shut up unto the faith which should afterwards be revealed. (Galatians 3:23) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2402 | Under Arrest
 
 > But before faith came, we were kept under the Law, shut up unto the faith which should afterwards be revealed.  

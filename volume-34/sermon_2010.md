@@ -1,3 +1,10 @@
+---
+title: "Sermon 2010 — The Word a Sword"
+linkTitle: "Sermon 2010"
+description: "For the Word of God is quick and powerful and sharper than any two-edged sword, piercing even to the dividing asunder of soul and spirit and of the... (Hebrews 4:12) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2010 | The Word a Sword
 
 > For the Word of God is quick and powerful and sharper than any two-edged sword, piercing even to the dividing asunder of soul and spirit and of the joints and marrow and is a discerner of the thoughts and intents of the heart.  

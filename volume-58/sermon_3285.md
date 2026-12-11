@@ -1,3 +1,10 @@
+---
+title: "Sermon 3285 — Good Cheer From Christ's Victory Over the World"
+linkTitle: "Sermon 3285"
+description: "These things I have spoken unto you, that in Me you night have peace. In the world you shall have tribulation: but be of good cheer, I have overcome... (John 16:33) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3285 | Good Cheer From Christ's Victory Over the World
 
 > These things I have spoken unto you, that in Me you night have peace. In the world you shall have tribulation: but be of good cheer, I have overcome the world.  

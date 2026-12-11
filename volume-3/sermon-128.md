@@ -1,3 +1,10 @@
+---
+title: "Sermon 128 — The Uses of the Law"
+linkTitle: "Sermon 128"
+description: "Wherefore then serveth the law? (Galatians 3:19) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 128 | The Uses of the Law
 
 > Wherefore then serveth the law?  

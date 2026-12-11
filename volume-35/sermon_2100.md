@@ -1,3 +1,10 @@
+---
+title: "Sermon 2100 — Faith Essential to Pleasing God"
+linkTitle: "Sermon 2100"
+description: "But without faith it is impossible to please Him: for he that comes to God must believe that He is and that He is a Rewarder of them that diligently... (Hebrews 11:6) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2100 | Faith Essential to Pleasing God
 
 > But without faith it is impossible to please Him: for he that comes to God must believe that He is and that He is a Rewarder of them that diligently seek Him.  

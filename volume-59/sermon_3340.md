@@ -1,3 +1,10 @@
+---
+title: "Sermon 3340 — \"Take Away the Frogs\""
+linkTitle: "Sermon 3340"
+description: "Then Pharaoh called for Moses and Aaron, and said, Entreat the Lord, that He may take away the frogs from me, and from my people; and I will let the... (Exodus 8:8) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 3340 | "Take Away the Frogs"
 
 > Then Pharaoh called for Moses and Aaron, and said, Entreat the Lord, that He may take away the frogs from me, and from my people; and I will let the people go, that they may do sacrifice unto the Lord.  

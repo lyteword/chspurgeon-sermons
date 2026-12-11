@@ -1,3 +1,10 @@
+---
+title: "Sermon 129 — David's Dying Prayer"
+linkTitle: "Sermon 129"
+description: "Let the whole earth be filled with his glory; Amen, and Amen. (Psalm 72:19) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 129 | David's Dying Prayer
 
 > Let the whole earth be filled with his glory; Amen, and Amen.  

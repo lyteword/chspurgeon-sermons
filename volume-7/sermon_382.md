@@ -1,3 +1,10 @@
+---
+title: "Sermon 382 — The Last Census"
+linkTitle: "Sermon 382"
+description: "The Lord shall record, when He registers the people, that this man was born there. (Psalm 87:6) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 382 | The Last Census
 
 > The Lord shall record, when He registers the people, that this man was born there.  

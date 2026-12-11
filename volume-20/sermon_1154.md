@@ -1,3 +1,10 @@
+---
+title: "Sermon 1154 — Daniel Facing the Lions' Den"
+linkTitle: "Sermon 1154"
+description: "Now when Daniel knew that the writing was signed, he went into his house; and his windows being open in his chamber toward Jerusalem, he kneeled upon... (Daniel 6:10) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1154 | Daniel Facing the Lions' Den
 
 > Now when Daniel knew that the writing was signed, he went into his house; and his windows being open in his chamber toward Jerusalem, he kneeled upon his knees three times a day, and prayed, and gave thanks before his God, as he did aforetime  

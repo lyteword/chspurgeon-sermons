@@ -1,3 +1,10 @@
+---
+title: "Sermon 1410 — Believers Free from the Dominion of Sin"
+linkTitle: "Sermon 1410"
+description: "For sin shall not have dominion over you: for you are not under the Law, but under Grace. (Romans 6:14) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1410 | Believers Free from the Dominion of Sin
 
 > For sin shall not have dominion over you: for you are not under the Law, but under Grace.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 871 — To Those Who Are \"Almost Persuaded\""
+linkTitle: "Sermon 871"
+description: "Then Agrippa said unto Paul, You almost persuade me to be a Christian. (Acts 26:28) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 871 | To Those Who Are "Almost Persuaded"
 
 > Then Agrippa said unto Paul, You almost persuade me to be a Christian.  

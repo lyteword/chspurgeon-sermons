@@ -1,3 +1,10 @@
+---
+title: "Sermon 532 — Thanksgiving And Prayer"
+linkTitle: "Sermon 532"
+description: "You crown the year with Your goodness. And your paths drop fatness. (Psalm 65:11) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 532 | Thanksgiving And Prayer
 
 > You crown the year with Your goodness. And your paths drop fatness.  

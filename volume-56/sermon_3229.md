@@ -1,3 +1,10 @@
+---
+title: "Sermon 3229 — The Royal Savior"
+linkTitle: "Sermon 3229"
+description: "Him has God exalted with His right hand to be a Prince and a Savior, to give repentance to Israel, and forgiveness of sins. (Acts 5:31) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3229 | The Royal Savior
 
 > Him has God exalted with His right hand to be a Prince and a Savior, to give repentance to Israel, and forgiveness of sins.  

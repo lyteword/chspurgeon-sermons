@@ -1,3 +1,10 @@
+---
+title: "Sermon 3166 — \"A Greater Than Solomon\""
+linkTitle: "Sermon 3166"
+description: "The Queen of the South shall rise up in the judgment with this generation, and shall condemn it: for she came from the uttermost parts of the earth... (Matthew 12:42) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 3166 | "A Greater Than Solomon"
 
 > The Queen of the South shall rise up in the judgment with this generation, and shall condemn it: for she came from the uttermost parts of the earth to hear the wisdom of Solomon: and, behold, a greater than Solomon is here.  

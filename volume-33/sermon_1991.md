@@ -1,3 +1,10 @@
+---
+title: "Sermon 1990 — \"Sitting By\""
+linkTitle: "Sermon 1990"
+description: "And it came to pass on a certain day, as He was teaching, that there were Pharisees and doctors of the Law sitting by. (Luke 5:17) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1990 | "Sitting By"
 
 > And it came to pass on a certain day, as He was teaching, that there were Pharisees and doctors of the Law sitting by.  

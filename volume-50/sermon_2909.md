@@ -1,3 +1,10 @@
+---
+title: "Sermon 2909 — Job's Sure Knowledge"
+linkTitle: "Sermon 2909"
+description: "For I know that my Redeemer lives. (Job 19:25) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2909 | Job's Sure Knowledge
 
 > For I know that my Redeemer lives.  

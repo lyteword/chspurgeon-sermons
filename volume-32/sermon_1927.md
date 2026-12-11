@@ -1,3 +1,10 @@
+---
+title: "Sermon 1927 — Our Sympathizing High Priest"
+linkTitle: "Sermon 1927"
+description: "Who in the days of His flesh, when He had offered up prayers and supplication, with strong crying and tears unto Him that was able to save Him from... (Hebrews 5:7-10) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1927 | Our Sympathizing High Priest
 
 > Who in the days of His flesh, when He had offered up prayers and supplication, with strong crying and tears unto Him that was able to save Him from death, and was heard in that He feared; though He were a Son, yet He learned obedience by the things which He suffered and, being made perfect, He became the Author of eternal salvation unto all who obey Him, called by God as High Priest after the order of Melchisedec.  

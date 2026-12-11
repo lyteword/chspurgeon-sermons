@@ -1,3 +1,10 @@
+---
+title: "Sermon 1742 — Spiritual Knowledge and Its Practical Results"
+linkTitle: "Sermon 1742"
+description: "For this cause we, also, since the day we heard it, do not cease to pray for you, and to desire that you might be filled with the knowledge of... (Colossians 1:9,10) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1742 | Spiritual Knowledge and Its Practical Results
 
 > For this cause we, also, since the day we heard it, do not cease to pray for you, and to desire that you might be filled with the knowledge of His will in all wisdom and spiritual understanding; that you might walk worthy of the Lord unto all pleasing, being fruitful in every good work, and increasing in the knowledge of God.  

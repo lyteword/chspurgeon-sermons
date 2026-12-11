@@ -1,3 +1,10 @@
+---
+title: "Sermon 3139 — A Promise for the Blind"
+linkTitle: "Sermon 3139"
+description: "Behold, I will bring them from the north country, and gather them from the coasts of the earth, and with them the blind and the lame, the woman with... (Jeremiah 31:8) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 3139 | A Promise for the Blind
 
 > Behold, I will bring them from the north country, and gather them from the coasts of the earth, and with them the blind and the lame, the woman with child, and she that travails with child together: a great company shall return there.  

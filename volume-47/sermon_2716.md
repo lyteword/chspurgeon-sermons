@@ -1,3 +1,10 @@
+---
+title: "Sermon 2716 — Christ's Poverty, Our Riches"
+linkTitle: "Sermon 2716"
+description: "For you know the Grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor, that you, through His poverty might... (2 Corinthians 8:9) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2716 | Christ's Poverty, Our Riches
 
 > For you know the Grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor, that you, through His poverty might be rich.  

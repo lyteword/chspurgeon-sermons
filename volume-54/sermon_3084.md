@@ -1,3 +1,10 @@
+---
+title: "Sermon 3084 — Paul's Parenthesis"
+linkTitle: "Sermon 3084"
+description: "By the Grace of God I am what I am. (1 Corinthians 15:10) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3084 | Paul's Parenthesis
 
 > By the Grace of God I am what I am.  

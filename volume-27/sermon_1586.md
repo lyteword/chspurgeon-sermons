@@ -1,3 +1,10 @@
+---
+title: "Sermon 1586 — Holy Longings"
+linkTitle: "Sermon 1586"
+description: "My soul breaks with longing for Your Judgments at all times. (Psalm 119:20) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1586 | Holy Longings
 
 > My soul breaks with longing for Your Judgments at all times.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 377 — Public Meeting Of The Various Denominations"
+linkTitle: "Sermon 377"
+description: "For the purpose of hearing addresses on Christian unity."
+weight: 29
+---
+
 # Sermon 377 | Public Meeting Of The Various Denominations
 
 For the purpose of hearing addresses on Christian unity.

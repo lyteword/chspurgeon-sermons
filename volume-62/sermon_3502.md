@@ -1,3 +1,10 @@
+---
+title: "Sermon 3502 — Powerful Persuasives"
+linkTitle: "Sermon 3502"
+description: "All things are delivered unto me of my Father: and no man knoweth the Son, but the Father; neither knoweth any man the Father, save the Son, and... (Matthew 11:27-28) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 3502 | Powerful Persuasives
 
 > All things are delivered unto me of my Father: and no man knoweth the Son, but the Father; neither knoweth any man the Father, save the Son, and he to whomsoever the Son will reveal him. Come unto me, all ye that labour and are heavy laden, and I will give you rest.  

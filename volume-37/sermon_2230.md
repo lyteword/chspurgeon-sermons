@@ -1,3 +1,10 @@
+---
+title: "Sermon 2230 — Loved and Washed"
+linkTitle: "Sermon 2230"
+description: "Unto Him that loved us, and washed us from our sins in His own blood, and has made us kings and priests unto God and His Father; to Him be glory... (Revelation 1:5, 6) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2230 | Loved and Washed
 
 > Unto Him that loved us, and washed us from our sins in His own blood, and has made us kings and priests unto God and His Father; to Him be glory and dominion forever and ever. Amen.  

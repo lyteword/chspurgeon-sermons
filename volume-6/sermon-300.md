@@ -1,3 +1,10 @@
+---
+title: "Sermon 300 — Spiritual Peace"
+linkTitle: "Sermon 300"
+description: "Peace I leave with you, my peace I give unto you. (John 14:27) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 300 | Spiritual Peace
 
 > Peace I leave with you, my peace I give unto you.  

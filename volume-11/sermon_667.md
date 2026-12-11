@@ -1,3 +1,10 @@
+---
+title: "Sermon 667 — Last Things"
+linkTitle: "Sermon 667"
+description: "At the last. (Proverbs 5:11) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 667 | Last Things
 
 > At the last.  

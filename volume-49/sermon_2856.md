@@ -1,3 +1,10 @@
+---
+title: "Sermon 2856 — Our Hiding Place"
+linkTitle: "Sermon 2856"
+description: "And a man shall be as a hiding place from the wind, and a cover from the tempest. (Isaiah 32:2) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2856 | Our Hiding Place
 
 > And a man shall be as a hiding place from the wind, and a cover from the tempest.  

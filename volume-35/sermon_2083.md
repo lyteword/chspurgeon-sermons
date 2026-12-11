@@ -1,3 +1,10 @@
+---
+title: "Sermon 2083 — One Lost Sheep"
+linkTitle: "Sermon 2083"
+description: "How think you? If a man has an hundred sheep and one of them is gone astray, does he not leave the ninety and nine and go into the mountains and... (Matthew 18:12,13) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2083 | One Lost Sheep
 
 > How think you? If a man has an hundred sheep and one of them is gone astray, does he not leave the ninety and nine and go into the mountains and seek that which is gone astray? And if he should find it, verily I say unto you, he rejoices more of that sheep, than of the ninety and nine which went not astray.  

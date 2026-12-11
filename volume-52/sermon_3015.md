@@ -1,3 +1,10 @@
+---
+title: "Sermon 3015 — The Two Debtors"
+linkTitle: "Sermon 3015"
+description: "There was a certain creditor who had two debtors: the one owed one hundred pence, and the other fifty. And when they had nothing to pay, he frankly... (Luke 7:41,42) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3015 | The Two Debtors
 
 > There was a certain creditor who had two debtors: the one owed one hundred pence, and the other fifty. And when they had nothing to pay, he frankly forgave them both. Tell me therefore, which of them will love him more?  

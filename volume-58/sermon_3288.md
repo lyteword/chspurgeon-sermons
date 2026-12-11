@@ -1,3 +1,10 @@
+---
+title: "Sermon 3288 — Why the Gospel Is Hidden"
+linkTitle: "Sermon 3288"
+description: "But if our Gospel is hidden, it is hidden to those who aire lost. (2 Corinthians 4:3) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 3288 | Why the Gospel Is Hidden
 
 > But if our Gospel is hidden, it is hidden to those who aire lost.  

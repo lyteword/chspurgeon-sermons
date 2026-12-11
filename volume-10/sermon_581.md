@@ -1,3 +1,10 @@
+---
+title: "Sermon 581 — Children Brought to Christ, and Not to the Font"
+linkTitle: "Sermon 581"
+description: "And they brought young children to him, that he should touch them: and his disciples rebuked those that brought them. But when Jesus saw it, he was... (Mark 10:13-16) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 581 | Children Brought to Christ, and Not to the Font
 
 > And they brought young children to him, that he should touch them: and his disciples rebuked those that brought them. But when Jesus saw it, he was much displeased, and said unto them, Suffer the little children to come unto me, and forbid them not: for of such is the kingdom of God. Verily I say unto you, whosoever shall not receive the kingdom of God as a little child, he shall not enter therein. And he took them up in his arms, put his hands upon them, and blessed them.  

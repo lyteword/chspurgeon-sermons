@@ -1,3 +1,10 @@
+---
+title: "Sermon 246 — Mr. Fearing Comforted"
+linkTitle: "Sermon 246"
+description: "O thou of little faith, wherefore didst thou doubt? (Matthew 14:31) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 246 | Mr. Fearing Comforted
 
 > O thou of little faith, wherefore didst thou doubt?  

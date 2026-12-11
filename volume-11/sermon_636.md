@@ -1,3 +1,10 @@
+---
+title: "Sermon 636 — The Church's Love To Her Loving Lord"
+linkTitle: "Sermon 636"
+description: "Tell me, O You whom my soul loves, where You feed, where You make Your flock to rest at noon: for why should I be as one that turns aside by... (Song of Solomon 1:7) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 636 | The Church's Love To Her Loving Lord
 
 > Tell me, O You whom my soul loves, where You feed, where You make Your flock to rest at noon: for why should I be as one that turns aside by the flocks of Your companions?  

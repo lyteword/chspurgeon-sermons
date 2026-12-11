@@ -1,3 +1,10 @@
+---
+title: "Sermon 1082 — The Life, Walk and Triumph of Faith"
+linkTitle: "Sermon 1082"
+description: "And when Abram was ninety-nine years old, the Lord appeared to Abram, and said unto him, I am the Almighty God; walk before Me, and be you perfect.... (Genesis 17:1,2) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1082 | The Life, Walk and Triumph of Faith
 
 > And when Abram was ninety-nine years old, the Lord appeared to Abram, and said unto him, I am the Almighty God; walk before Me, and be you perfect. And I will make My covenant between Me and you, and will multiply you exceedingly.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1230 — A Holy and Homely Resolve"
+linkTitle: "Sermon 1230"
+description: "I will behave myself wisely in a perfect way. O when will You come unto me? I will walk within my house with a perfect heart. (Psalm 101:2) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1230 | A Holy and Homely Resolve
 
 > I will behave myself wisely in a perfect way. O when will You come unto me? I will walk within my house with a perfect heart.  

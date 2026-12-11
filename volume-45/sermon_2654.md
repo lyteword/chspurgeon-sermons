@@ -1,3 +1,10 @@
+---
+title: "Sermon 2654 — Wakeful and Watchful Eyes"
+linkTitle: "Sermon 2654"
+description: "Behold, He that keeps Israel shall neither slumber nor sleep. (Psalm 121:4) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2654 | Wakeful and Watchful Eyes
 
 > Behold, He that keeps Israel shall neither slumber nor sleep.  

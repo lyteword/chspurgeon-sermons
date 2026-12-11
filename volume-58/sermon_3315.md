@@ -1,3 +1,10 @@
+---
+title: "Sermon 3315 — Joy in Harvest"
+linkTitle: "Sermon 3315"
+description: "They joy before You according to the joy in harvest. (Isaiah 9:3) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3315 | Joy in Harvest
 
 > They joy before You according to the joy in harvest.  

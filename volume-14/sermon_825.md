@@ -1,3 +1,10 @@
+---
+title: "Sermon 825 — The Sieve"
+linkTitle: "Sermon 825"
+description: "For, lo, I will command, and I will sift the house of Israel among all nations, like as corn is sifted in a sieve, yet shall not the least grain fall... (Amos 9:9) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 825 | The Sieve
 
 > For, lo, I will command, and I will sift the house of Israel among all nations, like as corn is sifted in a sieve, yet shall not the least grain fall upon the earth.  

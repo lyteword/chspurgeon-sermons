@@ -1,3 +1,10 @@
+---
+title: "Sermon 272 — Limiting God"
+linkTitle: "Sermon 272"
+description: "They limited the Holy One of Israel (Psalm 78:41) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 272 | Limiting God
 
 > They limited the Holy One of Israel  

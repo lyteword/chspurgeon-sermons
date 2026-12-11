@@ -1,3 +1,10 @@
+---
+title: "Sermon 2792 — A Psalmist's Question and Answer"
+linkTitle: "Sermon 2792"
+description: "If You, Lord, should mark iniquities, O Lord, who shall stand? But there is forgiveness with You, that You may be feared. (Psalm 130:3, 4) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2792 | A Psalmist's Question and Answer
 
 > If You, Lord, should mark iniquities, O Lord, who shall stand? But there is forgiveness with You, that You may be feared.  

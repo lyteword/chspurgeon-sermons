@@ -1,3 +1,10 @@
+---
+title: "Sermon 756 — Work"
+linkTitle: "Sermon 756"
+description: "I must work the works of Him who sent Me while it is day: the night comes, when no man can work. (John 9:4) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 756 | Work
 
 > I must work the works of Him who sent Me while it is day: the night comes, when no man can work.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2982 — The Memorable Hymn"
+linkTitle: "Sermon 2982"
+description: "And when they had sung a hymn, they went out to the Mount of Olives. (Matthew 26:30) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2982 | The Memorable Hymn
 
 > And when they had sung a hymn, they went out to the Mount of Olives.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3546 — Assurance Sought"
+linkTitle: "Sermon 3546"
+description: "Say unto my soul, I am your salvation. (Psalm 35:3) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3546 | Assurance Sought
 
 > Say unto my soul, I am your salvation.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1884 — Exhortation: \"Set Your Heart\""
+linkTitle: "Sermon 1884"
+description: "Now set your heart and your soul to seek the Lord your God. (1 Chronicles 22:19) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1884 | Exhortation: "Set Your Heart"
 
 > Now set your heart and your soul to seek the Lord your God.  

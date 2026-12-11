@@ -1,3 +1,10 @@
+---
+title: "Sermon 443 — The Two Draughts Of Fishes"
+linkTitle: "Sermon 443"
+description: "Now when He had left speaking, He said unto Simon, Launch out into the deep and let down your nets for a draught. (Luke 5:4) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 443 | The Two Draughts Of Fishes
 
 > Now when He had left speaking, He said unto Simon, Launch out into the deep and let down your nets for a draught.  

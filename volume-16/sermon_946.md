@@ -1,3 +1,10 @@
+---
+title: "Sermon 946 — The Profit Of Godliness In The Life To Come"
+linkTitle: "Sermon 946"
+description: "Godliness is profitable unto all things, having the promise of the life that now is, and of that which is to come. (1 Timothy 4:8) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 946 | The Profit Of Godliness In The Life To Come
 
 > Godliness is profitable unto all things, having the promise of the life that now is, and of that which is to come.  

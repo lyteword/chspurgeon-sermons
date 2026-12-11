@@ -1,3 +1,10 @@
+---
+title: "Sermon 2498 — A Portrait No Artist Can Paint"
+linkTitle: "Sermon 2498"
+description: "He had in His right hand seven stars: and out of His mouth went a sharp two-edged sword: and His countenance was as the sun shines in its strength. (Revelation 1:16) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2498 | A Portrait No Artist Can Paint
 
 > He had in His right hand seven stars: and out of His mouth went a sharp two-edged sword: and His countenance was as the sun shines in its strength.  

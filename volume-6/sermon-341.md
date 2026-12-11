@@ -1,3 +1,10 @@
+---
+title: "Sermon 341 — The High Priest Standing Between the Dead and the Living"
+linkTitle: "Sermon 341"
+description: "And Aaron took as Moses commanded, and ran into the midst of the congregation; and behold, the plague was begun among the people: and he put on... (Numbers 16:47-48) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 341 | The High Priest Standing Between the Dead and the Living
 
 > And Aaron took as Moses commanded, and ran into the midst of the congregation; and behold, the plague was begun among the people: and he put on incense, and made an atonement for the people. And he stood between the dead and the living; and the plague was stayed.  

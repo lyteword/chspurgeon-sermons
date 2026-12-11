@@ -1,3 +1,10 @@
+---
+title: "Sermon 103 — Christ in the Covenant"
+linkTitle: "Sermon 103"
+description: "I will give thee for a covenant of the people. (Isaiah 49:8) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 103 | Christ in the Covenant
 
 > I will give thee for a covenant of the people.  

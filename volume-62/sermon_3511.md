@@ -1,3 +1,10 @@
+---
+title: "Sermon 3511 — The Battle of Life"
+linkTitle: "Sermon 3511"
+description: "Who goeth a warfare any time at his own charges? (1 Corinthians 9:7) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 3511 | The Battle of Life
 
 > Who goeth a warfare any time at his own charges?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2987 — The \"Beau Ideal\" of Life"
+linkTitle: "Sermon 2987"
+description: "O satisfy us early with Your mercy, that we may rejoice and be glad all our days. (Psalm 90:14) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2987 | The "Beau Ideal" of Life
 
 > O satisfy us early with Your mercy, that we may rejoice and be glad all our days.  

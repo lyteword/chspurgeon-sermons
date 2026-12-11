@@ -1,3 +1,10 @@
+---
+title: "Sermon 1014 — \"Nunc Dimittis\""
+linkTitle: "Sermon 1014"
+description: "Lord, now let You Your servant depart in peace, according to Your Word: for my eyes have seen Your salvation. (Luke 2:29-30) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1014 | "Nunc Dimittis"
 
 > Lord, now let You Your servant depart in peace, according to Your Word: for my eyes have seen Your salvation.  

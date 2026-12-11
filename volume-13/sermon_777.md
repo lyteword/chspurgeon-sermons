@@ -1,3 +1,10 @@
+---
+title: "Sermon 777 — Helps"
+linkTitle: "Sermon 777"
+description: "And God has set some in the church, first apostles, secondarily prophets, thirdly teachers, after that miracles, then gifts of healings... (1 Corinthians 12:28) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 777 | Helps
 
 > And God has set some in the church, first apostles, secondarily prophets, thirdly teachers, after that miracles, then gifts of healings, helps, governments, diversities of tongues.  

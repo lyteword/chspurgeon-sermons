@@ -1,3 +1,10 @@
+---
+title: "Sermon 2042 — The Maintenance of Good Works"
+linkTitle: "Sermon 2042"
+description: "For we ourselves also were sometimes foolish, disobedient, deceived, serving many lusts and pleasures, living in malice and envy, hateful, and hating... (Titus 3:3-8) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2042 | The Maintenance of Good Works
 
 > For we ourselves also were sometimes foolish, disobedient, deceived, serving many lusts and pleasures, living in malice and envy, hateful, and hating one another. But after that the kindness and love of God our Savior toward man appeared, not by works of righteousness which we have done but according to His mercy He saved us, by the washing of regeneration and renewing of the Holy Spirit; which He shed on us abundantly through Jesus Christ our Savior. That being justified by His Grace, we should be made heirs according to the hope of eternal life. This is a faithful saying and these things I will that you affirm constantly, that they which have believed in God might be careful to maintain good works. These things are good and profitable unto men.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2513 — How to Please God"
+linkTitle: "Sermon 2513"
+description: "But without faith it is impossible to please Him: for he that comes to God must believe that He is, and that He is a rewarder of them that diligently... (Hebrews 11:6) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2513 | How to Please God
 
 > But without faith it is impossible to please Him: for he that comes to God must believe that He is, and that He is a rewarder of them that diligently seek Him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1358 — All the People at Work for Jesus"
+linkTitle: "Sermon 1358"
+description: "And they returned to Joshua, and said unto him, Let not all the people go up; but let about two or three thousand men go up and smite Ai; and make not... (Joshua 7:3) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1358 | All the People at Work for Jesus
 
 > And they returned to Joshua, and said unto him, Let not all the people go up; but let about two or three thousand men go up and smite Ai; and make not all the people to labour thither; for they are but few.  

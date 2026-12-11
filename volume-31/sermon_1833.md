@@ -1,3 +1,10 @@
+---
+title: "Sermon 1833 — A Proclamation from the King of Kings"
+linkTitle: "Sermon 1833"
+description: "Go and proclaim these words toward the north, and say, Return, you backsliding Israel, says the Lord; and I will not cause My anger to fall upon... (Jeremiah 3:12,13) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1833 | A Proclamation from the King of Kings
 
 > Go and proclaim these words toward the north, and say, Return, you backsliding Israel, says the Lord; and I will not cause My anger to fall upon you: for I am merciful, says the Lord, and I will not remain angry forever. Only acknowledge your iniquity, that you have transgressed against the Lord your God, and have scattered your ways to the strangers under every green tree, and you have not obeyed My voice, says the Lord.  

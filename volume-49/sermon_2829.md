@@ -1,3 +1,10 @@
+---
+title: "Sermon 2829 — Lowly Service"
+linkTitle: "Sermon 2829"
+description: "This is the service of the families, the Gershonites, to serve, and for burdens: and they shall bear the curtains of the tabernacle, and the... (Numbers 4:24-26) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2829 | Lowly Service
 
 > This is the service of the families, the Gershonites, to serve, and for burdens: and they shall bear the curtains of the tabernacle, and the tabernacle of the congregation, its covering, and the covering of the badgers' skin that is above upon it, and the hanging for the door of the tabernacle of the congregation, and the hangings of the door, and the hanging for the door of the gate of the court, which is by the tabernacle and by the altar round about, and their cords, and all the instruments of their service, and all that is made for them: so shall they serve.  

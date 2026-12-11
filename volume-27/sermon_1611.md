@@ -1,3 +1,10 @@
+---
+title: "Sermon 1611 — The Word of the Cross"
+linkTitle: "Sermon 1611"
+description: "For the preaching of the Cross is to them that perish foolishness; but unto us which are saved it is the power of God. (1 Corinthians 1:18) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1611 | The Word of the Cross
 
 > For the preaching of the Cross is to them that perish foolishness; but unto us which are saved it is the power of God.  

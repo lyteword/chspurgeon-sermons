@@ -1,3 +1,10 @@
+---
+title: "Sermon 3132 — A Question for You"
+linkTitle: "Sermon 3132"
+description: "Do you believe on the Son of God? (John 9:35) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3132 | A Question for You
 
 > Do you believe on the Son of God?  

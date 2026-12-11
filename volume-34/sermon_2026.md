@@ -1,3 +1,10 @@
+---
+title: "Sermon 2026 — To the Saddest of the Sad"
+linkTitle: "Sermon 2026"
+description: "And Moses spake so unto the children of Israel: but they hearkened not unto Moses for anguish of spirit, and for cruel bondage. (Exodus 6:9) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2026 | To the Saddest of the Sad
 
 > And Moses spake so unto the children of Israel: but they hearkened not unto Moses for anguish of spirit, and for cruel bondage.  

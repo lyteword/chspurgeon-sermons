@@ -1,3 +1,10 @@
+---
+title: "Sermon 2320 — The Beloved Pastor's Plea for Unity"
+linkTitle: "Sermon 2320"
+description: "To all that are in Rome, beloved of God, called to be saints: Grace to you and peace from God our Father, and the Lord Jesus Christ. (Romans 1:7) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2320 | The Beloved Pastor's Plea for Unity
 
 > To all that are in Rome, beloved of God, called to be saints: Grace to you and peace from God our Father, and the Lord Jesus Christ.  

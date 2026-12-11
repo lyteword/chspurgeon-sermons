@@ -1,3 +1,10 @@
+---
+title: "Sermon 3181 — A Sermon for a Winter's Evening"
+linkTitle: "Sermon 3181"
+description: "And the servants and officers stood there, who had made a fire of coals, for it was cold: and they warmed themselves: and Peter stood with them, and... (John 18:18) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 3181 | A Sermon for a Winter's Evening
 
 > And the servants and officers stood there, who had made a fire of coals, for it was cold: and they warmed themselves: and Peter stood with them, and warmed himself.  

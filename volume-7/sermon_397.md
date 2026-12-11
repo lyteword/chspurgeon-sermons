@@ -1,3 +1,10 @@
+---
+title: "Sermon 397 — Fire! Fire! Fire!"
+linkTitle: "Sermon 397"
+description: "When thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee. (Isaiah 43:2) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 397 | Fire! Fire! Fire!
 
 > When thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3150 — \"Never, No Never, No Never\""
+linkTitle: "Sermon 3150"
+description: "Let your conversation be without covetousness: and be content with such things as you have. For He has said, I will never leave you, nor forsake... (Hebrews 13:5,6) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 3150 | "Never, No Never, No Never"
 
 > Let your conversation be without covetousness: and be content with such things as you have. For He has said, I will never leave you, nor forsake you. So that we may boldly say, "The Lord is my helper, and I will not fear what man shall do unto me."  

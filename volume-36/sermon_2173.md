@@ -1,3 +1,10 @@
+---
+title: "Sermon 2173 — Little Faith and Great Faith"
+linkTitle: "Sermon 2173"
+description: "O you of little faith, why did you doubt? (Matthew 14:31) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2173 | Little Faith and Great Faith
 
 > O you of little faith, why did you doubt?  

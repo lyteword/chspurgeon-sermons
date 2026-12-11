@@ -1,3 +1,10 @@
+---
+title: "Sermon 291 — A Christmas Question"
+linkTitle: "Sermon 291"
+description: "For unto us a child is born, unto us a son is given. (Isaiah 9:6) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 291 | A Christmas Question
 
 > For unto us a child is born, unto us a son is given.  

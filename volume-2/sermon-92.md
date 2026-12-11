@@ -1,3 +1,10 @@
+---
+title: "Sermon 92 — Profit and Loss"
+linkTitle: "Sermon 92"
+description: "What shall it profit a man, if he shall gain the whole world, and lose his own soul? (Mark 8:36) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 92 | Profit and Loss
 
 > What shall it profit a man, if he shall gain the whole world, and lose his own soul?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2319 — The Lord's Chosen Ministers"
+linkTitle: "Sermon 2319"
+description: "In that hour Jesus rejoiced in spirit, and said, I thank You, O Father, Lord of Heaven and earth, that You have hid these things from the wise and... (Luke 10:21) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2319 | The Lord's Chosen Ministers
 
 > In that hour Jesus rejoiced in spirit, and said, I thank You, O Father, Lord of Heaven and earth, that You have hid these things from the wise and prudent, and have revealed them unto babes: even so, Father; for so it seemed good in Your sight.  

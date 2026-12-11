@@ -1,3 +1,10 @@
+---
+title: "Sermon 1216 — To Souls In Agony"
+linkTitle: "Sermon 1216"
+description: "The sorrows of death compassed me, and the pains of hell got hold upon me. I found trouble and sorrow. Then called I upon the name of the Lord; O... (Psalm 116:3,4,8) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1216 | To Souls In Agony
 
 > The sorrows of death compassed me, and the pains of hell got hold upon me. I found trouble and sorrow. Then called I upon the name of the Lord; O Lord, I beseech You, deliver my soul... You have delivered my soul from death, my eyes from tears, and my feet from falling.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1856 — The History of Little-Faith"
+linkTitle: "Sermon 1856"
+description: "And immediately Jesus stretched forth His hand, and caught him, and said unto him, O you of little faith, why did you doubt? (Matthew 14:31) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1856 | The History of Little-Faith
 
 > And immediately Jesus stretched forth His hand, and caught him, and said unto him, O you of little faith, why did you doubt?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 277 — The Blood of the Everlasting Covenant"
+linkTitle: "Sermon 277"
+description: "The blood of the everlasting covenant. (Hebrews 13:20) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 277 | The Blood of the Everlasting Covenant
 
 > The blood of the everlasting covenant.  

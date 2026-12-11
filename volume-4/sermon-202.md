@@ -1,3 +1,10 @@
+---
+title: "Sermon 202 — The Conversion of Saul of Tarsus"
+linkTitle: "Sermon 202"
+description: "And when we were all fallen to the earth, I heard a voice speaking unto me, and saying in the Hebrew tongue, Saul, Saul, why persecutest thou me? it is... (Acts 26:14) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 202 | The Conversion of Saul of Tarsus
 
 > And when we were all fallen to the earth, I heard a voice speaking unto me, and saying in the Hebrew tongue, Saul, Saul, why persecutest thou me? it is hard for thee to kick against the pricks.  

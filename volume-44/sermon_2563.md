@@ -1,3 +1,10 @@
+---
+title: "Sermon 2563 — Grace for the Guilty"
+linkTitle: "Sermon 2563"
+description: "Have blotted out, as a thick cloud, your transgressions and, as a cloud, your sins: return unto Me, for I have redeemed you. (Isaiah 44:22) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2563 | Grace for the Guilty
 
 > Have blotted out, as a thick cloud, your transgressions and, as a cloud, your sins: return unto Me, for I have redeemed you.  

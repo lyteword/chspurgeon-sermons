@@ -1,3 +1,10 @@
+---
+title: "Sermon 779 — God's Foreknowledge of Man's Sin"
+linkTitle: "Sermon 779"
+description: "Yes, you heard not; yes, you knew not; yes, from that time that your ear was not opened: for I knew that you would deal very treacherously, and were... (Isaiah 48:8) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 779 | God's Foreknowledge of Man's Sin
 
 > Yes, you heard not; yes, you knew not; yes, from that time that your ear was not opened: for I knew that you would deal very treacherously, and were called a transgressor from the womb.  

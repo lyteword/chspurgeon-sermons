@@ -1,3 +1,10 @@
+---
+title: "Sermon 2988 — Great Pardon for Great Sin"
+linkTitle: "Sermon 2988"
+description: "For Your name's sake, O Lord, pardon my iniquity, for it is great. (Psalm 25:11) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2988 | Great Pardon for Great Sin
 
 > For Your name's sake, O Lord, pardon my iniquity, for it is great.  

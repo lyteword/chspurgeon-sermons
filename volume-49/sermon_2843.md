@@ -1,3 +1,10 @@
+---
+title: "Sermon 2843 — The Seed by the Wayside"
+linkTitle: "Sermon 2843"
+description: "As he sowed, some fell by the wayside; and it was trodden down, and the fowls of the air devoured it. (Luke 8:5) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2843 | The Seed by the Wayside
 
 > As he sowed, some fell by the wayside; and it was trodden down, and the fowls of the air devoured it.  

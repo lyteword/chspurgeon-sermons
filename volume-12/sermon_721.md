@@ -1,3 +1,10 @@
+---
+title: "Sermon 721 — The Last Enemy Destroyed"
+linkTitle: "Sermon 721"
+description: "The last enemy that shall be destroyed is death. (1 Corinthians 15:26) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 721 | The Last Enemy Destroyed
 
 > The last enemy that shall be destroyed is death.  

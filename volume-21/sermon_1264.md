@@ -1,3 +1,10 @@
+---
+title: "Sermon 1264 — The Man of One Subject"
+linkTitle: "Sermon 1264"
+description: "For I determined not to know anything among you, save Jesus Christ, and Him crucified. (1 Corinthians 2:2) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1264 | The Man of One Subject
 
 > For I determined not to know anything among you, save Jesus Christ, and Him crucified.  

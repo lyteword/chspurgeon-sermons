@@ -1,3 +1,10 @@
+---
+title: "Sermon 2552 — \"Take Heed, Brethren\""
+linkTitle: "Sermon 2552"
+description: "Take heed, brethren, lest there is in any of you an evil heart of unbelief in departing from the living God. (Hebrews 3:12) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2552 | "Take Heed, Brethren"
 
 > Take heed, brethren, lest there is in any of you an evil heart of unbelief in departing from the living God.  

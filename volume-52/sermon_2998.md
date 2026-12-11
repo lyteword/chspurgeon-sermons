@@ -1,3 +1,10 @@
+---
+title: "Sermon 2998 — The Rule of Christ"
+linkTitle: "Sermon 2998"
+description: "And he shall be as the light of the morning, when the sun rises, even a morning without clouds, as the tender grass springing out of the earth by... (2 Samuel 23:4) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2998 | The Rule of Christ
 
 > And he shall be as the light of the morning, when the sun rises, even a morning without clouds, as the tender grass springing out of the earth by clear shining after rain.  

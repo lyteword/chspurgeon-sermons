@@ -1,3 +1,10 @@
+---
+title: "Sermon 2894 — The Sinner's Only Alternative"
+linkTitle: "Sermon 2894"
+description: "Now therefore come, let us surrender to the army of the Syrians: if they keep us alive, we shall live; and if they kill us, we shall but die. (2 Kings 7:4) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2894 | The Sinner's Only Alternative
 
 > Now therefore come, let us surrender to the army of the Syrians: if they keep us alive, we shall live; and if they kill us, we shall but die.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1782 — The First Fruit of the Spirit"
+linkTitle: "Sermon 1782"
+description: "But the fruit of the Spirit is love. (Galatians 5:22) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1782 | The First Fruit of the Spirit
 
 > But the fruit of the Spirit is love.  

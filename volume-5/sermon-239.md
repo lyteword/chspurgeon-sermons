@@ -1,3 +1,10 @@
+---
+title: "Sermon 239 — Jacob and Esau"
+linkTitle: "Sermon 239"
+description: "Jacob have I loved, but Esau have I hated. (Romans 9:15) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 239 | Jacob and Esau
 
 > Jacob have I loved, but Esau have I hated.  

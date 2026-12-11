@@ -1,3 +1,10 @@
+---
+title: "Sermon 88 — The Plea of Faith"
+linkTitle: "Sermon 88"
+description: "Do as thou hast said. (2 Samuel 7:25) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 88 | The Plea of Faith
 
 > Do as thou hast said.  

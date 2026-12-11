@@ -1,3 +1,10 @@
+---
+title: "Sermon 1084 — The Thorn in the Flesh"
+linkTitle: "Sermon 1084"
+description: "And lest I should be exalted above measure through the abundance of the revelations, there was given to me a thorn in the flesh, the... (2 Corinthians 12:7, 8, 9) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1084 | The Thorn in the Flesh
 
 > And lest I should be exalted above measure through the abundance of the revelations, there was given to me a thorn in the flesh, the messenger of Satan to buffet me, lest I should be exalted above measure. For this thing I besought the Lord thrice, that it might depart from me. And He said unto me, My grace is sufficient for you: for my strength is made perfect in weakness. Most gladly, therefore, will I rather glory in my infirmities, that the power of Christ may rest upon me.  

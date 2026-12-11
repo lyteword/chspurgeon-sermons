@@ -1,3 +1,10 @@
+---
+title: "Sermon 2385 — Another Lesson From Manasseh's Life"
+linkTitle: "Sermon 2385"
+description: "And the Lord spoke to Manasseh, and to his people: but they would not listen. Therefore the Lord brought upon them the captains of the host... (2 Chronicles 33:10,11) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2385 | Another Lesson From Manasseh's Life
 
 > And the Lord spoke to Manasseh, and to his people: but they would not listen. Therefore the Lord brought upon them the captains of the host of the king of Assyria; which took Manasseh among the thorns, and bound him with fetters, and carried him to Babylon.  

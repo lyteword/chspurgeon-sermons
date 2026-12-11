@@ -1,3 +1,10 @@
+---
+title: "Sermon 1246 — The Blessings Of Following On"
+linkTitle: "Sermon 1246"
+description: "Then shall we know, if we follow on to know the Lord. His going forth is prepared as the morning, and He shall come unto us as the rain, as the latter... (Hosea 6:3) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1246 | The Blessings Of Following On
 
 > Then shall we know, if we follow on to know the Lord. His going forth is prepared as the morning, and He shall come unto us as the rain, as the latter and former rain unto the earth.  

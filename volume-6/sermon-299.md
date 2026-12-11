@@ -1,3 +1,10 @@
+---
+title: "Sermon 299 — Sin Immeasurable"
+linkTitle: "Sermon 299"
+description: "Who can understand his errors? (Psalm 19:12) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 299 | Sin Immeasurable
 
 > Who can understand his errors?  

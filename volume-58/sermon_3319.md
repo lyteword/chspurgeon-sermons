@@ -1,3 +1,10 @@
+---
+title: "Sermon 3319 — The Well-beloved's Vineyard"
+linkTitle: "Sermon 3319"
+description: "My Well-Beloved has a vineyard on a very fruitful hill. (Isaiah 5:1) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 3319 | The Well-beloved's Vineyard
 
 > My Well-Beloved has a vineyard on a very fruitful hill.  

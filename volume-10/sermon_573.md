@@ -1,3 +1,10 @@
+---
+title: "Sermon 573 — Baptismal Regeneration"
+linkTitle: "Sermon 573"
+description: "And he said unto them, Go ye into all the world, and preach the gospel to every creature. He that believeth and is baptized shall be saved; but he... (Mark 16:15-16) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 573 | Baptismal Regeneration
 
 > And he said unto them, Go ye into all the world, and preach the gospel to every creature. He that believeth and is baptized shall be saved; but he that believeth not shall be damned.  

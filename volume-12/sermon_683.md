@@ -1,3 +1,10 @@
+---
+title: "Sermon 683 — Divine Gentleness Acknowledged"
+linkTitle: "Sermon 683"
+description: "Your gentleness has made me great. (Psalm 18:35) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 683 | Divine Gentleness Acknowledged
 
 > Your gentleness has made me great.  

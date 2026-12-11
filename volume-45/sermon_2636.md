@@ -1,3 +1,10 @@
+---
+title: "Sermon 2636 — The Perpetuity of the Gospel"
+linkTitle: "Sermon 2636"
+description: "Heaven and earth shall pass away, but My Words shall not pass away. (Luke 21:33) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2636 | The Perpetuity of the Gospel
 
 > Heaven and earth shall pass away, but My Words shall not pass away.  

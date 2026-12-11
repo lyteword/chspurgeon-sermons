@@ -1,3 +1,10 @@
+---
+title: "Sermon 2596 — Where Is the God of Elijah?"
+linkTitle: "Sermon 2596"
+description: "And he took the mantle of Elijah that fell from him, and struck the water and said, Where is the Lord God of Elijah? And when he also had struck the... (2 Kings 2:14) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2596 | Where Is the God of Elijah?
 
 > And he took the mantle of Elijah that fell from him, and struck the water and said, Where is the Lord God of Elijah? And when he also had struck the water, it was divided this way and that, and Elisha crossed over.  

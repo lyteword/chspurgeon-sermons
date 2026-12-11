@@ -1,3 +1,10 @@
+---
+title: "Sermon 1666 — The First Recorded Words of Jesus"
+linkTitle: "Sermon 1666"
+description: "And when they saw Him, they were amazed; and His mother said unto Him, Son, why have You thus dealt with us? Look, Your father and I have sought You... (Luke 2:48, 49) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1666 | The First Recorded Words of Jesus
 
 > And when they saw Him, they were amazed; and His mother said unto Him, Son, why have You thus dealt with us? Look, Your father and I have sought You sorrowing. And He said unto them, How is it that you sought Me? Know you not that I must be about My Father's business?  

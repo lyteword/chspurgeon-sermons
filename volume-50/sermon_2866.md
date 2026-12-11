@@ -1,3 +1,10 @@
+---
+title: "Sermon 2866 — Good News"
+linkTitle: "Sermon 2866"
+description: "As cold waters to a thirsty soul, so is good news from a far country. (Proverbs 25:25) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2866 | Good News
 
 > As cold waters to a thirsty soul, so is good news from a far country.  

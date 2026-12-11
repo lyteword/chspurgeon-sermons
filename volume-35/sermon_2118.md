@@ -1,3 +1,10 @@
+---
+title: "Sermon 2118 — The Planter of the Ear Must Hear"
+linkTitle: "Sermon 2118"
+description: "He that planted the ear, shall He not hear? He that formed the eye, shall He not see? (Psalm 94:9) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 2118 | The Planter of the Ear Must Hear
 
 > He that planted the ear, shall He not hear? He that formed the eye, shall He not see?  

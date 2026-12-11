@@ -1,3 +1,10 @@
+---
+title: "Sermon 293 — The King's Highway Opened and Cleared"
+linkTitle: "Sermon 293"
+description: "And they said, Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house. (Acts 16:31) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 293 | The King's Highway Opened and Cleared
 
 > And they said, Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.  

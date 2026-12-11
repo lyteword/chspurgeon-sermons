@@ -1,3 +1,10 @@
+---
+title: "Sermon 2459 — \"Better Than Wine\""
+linkTitle: "Sermon 2459"
+description: "Your love is better than wine. (Song of Solomon 1:2) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2459 | "Better Than Wine"
 
 > Your love is better than wine.  

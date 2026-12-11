@@ -1,3 +1,10 @@
+---
+title: "Sermon 2297 — Sealed and Open Evidences"
+linkTitle: "Sermon 2297"
+description: "Thus says the Lord of Hosts, the God of Israel; Take these deeds, this deed of the purchase, which is sealed, and this deed which is open; and put... (Jeremiah 32:14) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2297 | Sealed and Open Evidences
 
 > Thus says the Lord of Hosts, the God of Israel; Take these deeds, this deed of the purchase, which is sealed, and this deed which is open; and put them in an earthen vessel, that they may last many days.  

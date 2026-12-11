@@ -1,3 +1,10 @@
+---
+title: "Sermon 2653 — The Head and the Body"
+linkTitle: "Sermon 2653"
+description: "The head, even Christ: from whom the whole body fitly joined together and compacted by that which every joint supplies, according to the... (Ephesians 4:15,16) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2653 | The Head and the Body
 
 > The head, even Christ: from whom the whole body fitly joined together and compacted by that which every joint supplies, according to the effectual working in the measure of every part, makes increase of the body unto the edifying of itself in love.  

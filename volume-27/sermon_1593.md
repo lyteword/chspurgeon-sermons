@@ -1,3 +1,10 @@
+---
+title: "Sermon 1593 — Rejecters Of The Gospel Admonished"
+linkTitle: "Sermon 1593"
+description: "To whom He said, This is the rest with which you may cause the weary to rest; and this is the refreshing: yet they would not hear. (Isaiah 28:12) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1593 | Rejecters Of The Gospel Admonished
 
 > To whom He said, This is the rest with which you may cause the weary to rest; and this is the refreshing: yet they would not hear.  

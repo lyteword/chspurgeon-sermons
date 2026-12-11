@@ -1,3 +1,10 @@
+---
+title: "Sermon 2221 — The First, Last, and the Last, First"
+linkTitle: "Sermon 2221"
+description: "But many who are first will be last, and the last, first. (Matthew 19:30) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2221 | The First, Last, and the Last, First
 
 > But many who are first will be last, and the last, first.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1349 — Faith Purifying the Heart"
+linkTitle: "Sermon 1349"
+description: "Purifying their hearts by faith. (Acts 15:9) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1349 | Faith Purifying the Heart
 
 > Purifying their hearts by faith.  

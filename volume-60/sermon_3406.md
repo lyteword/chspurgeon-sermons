@@ -1,3 +1,10 @@
+---
+title: "Sermon 3406 — Fullness of Joy Our Privilege"
+linkTitle: "Sermon 3406"
+description: "And these things we write unto you, that your joy may be full. (1 John 1:4) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 3406 | Fullness of Joy Our Privilege
 
 > And these things we write unto you, that your joy may be full.  

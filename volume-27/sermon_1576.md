@@ -1,3 +1,10 @@
+---
+title: "Sermon 1576 — The Throne of God and of the Lamb"
+linkTitle: "Sermon 1576"
+description: "The Throne of God and of the Lamb shall be in it. (Revelation 22:3) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1576 | The Throne of God and of the Lamb
 
 > The Throne of God and of the Lamb shall be in it.  

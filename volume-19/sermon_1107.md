@@ -1,3 +1,10 @@
+---
+title: "Sermon 1107 — A Call To Worship"
+linkTitle: "Sermon 1107"
+description: "And the inhabitants of one city shall go to another, saying, Let us go speedily to pray before the Lord, and to seek the Lord of Hosts: I will go... (Zechariah 8:21) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1107 | A Call To Worship
 
 > And the inhabitants of one city shall go to another, saying, Let us go speedily to pray before the Lord, and to seek the Lord of Hosts: I will go also.  

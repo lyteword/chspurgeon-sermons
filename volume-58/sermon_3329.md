@@ -1,3 +1,10 @@
+---
+title: "Sermon 3329 — Goodness Going Before"
+linkTitle: "Sermon 3329"
+description: "You prevent Him with the blessings of goodness. (Psalm 21:3) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 3329 | Goodness Going Before
 
 > You prevent Him with the blessings of goodness.  

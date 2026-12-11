@@ -1,3 +1,10 @@
+---
+title: "Sermon 3056 — The Guilt and the Cleansing"
+linkTitle: "Sermon 3056"
+description: "Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow. (Psalm 51:7) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3056 | The Guilt and the Cleansing
 
 > Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow.  

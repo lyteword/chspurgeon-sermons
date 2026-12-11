@@ -1,3 +1,10 @@
+---
+title: "Sermon 1731 — Accepted of the Great Father"
+linkTitle: "Sermon 1731"
+description: "He has made us accepted in the Beloved. (Ephesians 1:6) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1731 | Accepted of the Great Father
 
 > He has made us accepted in the Beloved.  

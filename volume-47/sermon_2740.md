@@ -1,3 +1,10 @@
+---
+title: "Sermon 2740 — What Is Essential in Coming to God?"
+linkTitle: "Sermon 2740"
+description: "Without faith it is impossible to please Him: for he that comes to God must believe that He is, and that He is a rewarder of them that diligently... (Hebrews 11:6) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2740 | What Is Essential in Coming to God?
 
 > Without faith it is impossible to please Him: for he that comes to God must believe that He is, and that He is a rewarder of them that diligently seek Him.  

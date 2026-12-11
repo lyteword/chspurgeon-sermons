@@ -1,3 +1,10 @@
+---
+title: "Sermon 1739 — Bankrupt Debtors Discharged"
+linkTitle: "Sermon 1739"
+description: "And when they had nothing to pay, he frankly forgave them both. (Luke 7:42) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1739 | Bankrupt Debtors Discharged
 
 > And when they had nothing to pay, he frankly forgave them both.  

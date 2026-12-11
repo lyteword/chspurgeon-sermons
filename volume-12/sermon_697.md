@@ -1,3 +1,10 @@
+---
+title: "Sermon 697 — God's Cure For Man's Weakness"
+linkTitle: "Sermon 697"
+description: "Out of weakness were made strong. (Hebrews 11:34) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 697 | God's Cure For Man's Weakness
 
 > Out of weakness were made strong.  

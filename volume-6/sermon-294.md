@@ -1,3 +1,10 @@
+---
+title: "Sermon 294 — A Home Question"
+linkTitle: "Sermon 294"
+description: "But are there not with you, even with you, sins against the Lord your God? (2 Chron 28:10) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 294 | A Home Question
 
 > But are there not with you, even with you, sins against the Lord your God?  

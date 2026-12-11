@@ -1,3 +1,10 @@
+---
+title: "Sermon 279 — Come and Welcome"
+linkTitle: "Sermon 279"
+description: "And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take... (Revelation 22:17) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 279 | Come and Welcome
 
 > And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely.  

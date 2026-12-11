@@ -1,3 +1,10 @@
+---
+title: "Sermon 2378 — Pardon for the Greatest Guilt"
+linkTitle: "Sermon 2378"
+description: "Manasseh did that which was evil in the sight of the Lord, like unto the abominations of the heathen, whom the Lord had cast out before... (2 Chronicles 33:2,12,13) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2378 | Pardon for the Greatest Guilt
 
 > Manasseh did that which was evil in the sight of the Lord, like unto the abominations of the heathen, whom the Lord had cast out before the children of Israel. And when he was in affliction, he asked the Lord, his God, and humbled himself greatly before the God of his fathers, and prayed unto Him: and He was entreated of him, and heard his supplication, and brought him, again, to Jerusalem into his kingdom. Then Manasseh knew that the Lord, He was God.  

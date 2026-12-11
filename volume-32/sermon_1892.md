@@ -1,3 +1,10 @@
+---
+title: "Sermon 1892 — Why They Leave Us"
+linkTitle: "Sermon 1892"
+description: "Father, I will that they also, whom thou hast given me, be with me where I am; that they may behold my glory, which thou hast given me: for thou... (John 17:24) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1892 | Why They Leave Us
 
 > Father, I will that they also, whom thou hast given me, be with me where I am; that they may behold my glory, which thou hast given me: for thou lovedst me before the foundation of the world.  

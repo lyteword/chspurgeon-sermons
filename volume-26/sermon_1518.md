@@ -1,3 +1,10 @@
+---
+title: "Sermon 1518 — Beloved, and yet Afflicted"
+linkTitle: "Sermon 1518"
+description: "Lord, behold, he whom Thou lovest is sick. (John 11:3) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1518 | Beloved, and yet Afflicted
 
 > Lord, behold, he whom Thou lovest is sick.  

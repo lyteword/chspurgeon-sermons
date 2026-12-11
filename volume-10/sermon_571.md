@@ -1,3 +1,10 @@
+---
+title: "Sermon 571 — Unbelievers Stumbling: Believers Rejoicing"
+linkTitle: "Sermon 571"
+description: "As it is written, Behold I lay in Zion a stumbling stone and rock of offense: and whoever believes on Him shall not be ashamed. (Romans 9:33) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 571 | Unbelievers Stumbling: Believers Rejoicing
 
 > As it is written, Behold I lay in Zion a stumbling stone and rock of offense: and whoever believes on Him shall not be ashamed.  

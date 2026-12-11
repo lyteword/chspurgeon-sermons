@@ -1,3 +1,10 @@
+---
+title: "Sermon 2170 — The Blessing of the High Priest"
+linkTitle: "Sermon 2170"
+description: "And the Lord spoke unto Moses, saying, Speak unto Aaron and unto his sons saying, On this wise you shall bless the children of Israel, saying unto... (Numbers 6:22-27) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2170 | The Blessing of the High Priest
 
 > And the Lord spoke unto Moses, saying, Speak unto Aaron and unto his sons saying, On this wise you shall bless the children of Israel, saying unto them, The Lord bless you, and keep you: the Lord make His face shine upon you, and be gracious unto you: the Lord lift up His Countenance upon you, and give you peace. And they shall put My name upon the children of Israel; and I will bless them.  

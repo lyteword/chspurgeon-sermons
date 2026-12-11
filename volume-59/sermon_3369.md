@@ -1,3 +1,10 @@
+---
+title: "Sermon 3369 — Man Humbled, God Exalted"
+linkTitle: "Sermon 3369"
+description: "And the loftiness of man shall be bowed down, and the haughtiness of men shall be made low: and the Lord alone shall be exalted in that day. (Isaiah 2:17) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3369 | Man Humbled, God Exalted
 
 > And the loftiness of man shall be bowed down, and the haughtiness of men shall be made low: and the Lord alone shall be exalted in that day.  

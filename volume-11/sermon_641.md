@@ -1,3 +1,10 @@
+---
+title: "Sermon 641 — Confession Of Sin Illustrated by the Cases of Dr. Pritchard and Constance Kent"
+linkTitle: "Sermon 641"
+description: "I acknowledged my sin unto thee, and mine iniquity have I not hid. I said, I will confess my transgressions unto the Lord; and thou forgavest the... (Psalm 32:5) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 641 | Confession Of Sin Illustrated by the Cases of Dr. Pritchard and Constance Kent
 
 > I acknowledged my sin unto thee, and mine iniquity have I not hid. I said, I will confess my transgressions unto the Lord; and thou forgavest the iniquity of my sin.  

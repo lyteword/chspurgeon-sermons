@@ -1,3 +1,10 @@
+---
+title: "Sermon 3447 — A Present Helper"
+linkTitle: "Sermon 3447"
+description: "I am with you. (Acts 18:10) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3447 | A Present Helper
 
 > I am with you.  

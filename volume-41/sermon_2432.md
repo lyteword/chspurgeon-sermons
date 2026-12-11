@@ -1,3 +1,10 @@
+---
+title: "Sermon 2432 — Kept From Iniquity"
+linkTitle: "Sermon 2432"
+description: "I kept myself from my iniquity. (Psalm 18:23) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2432 | Kept From Iniquity
 
 > I kept myself from my iniquity.  

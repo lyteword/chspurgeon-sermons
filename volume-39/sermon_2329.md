@@ -1,3 +1,10 @@
+---
+title: "Sermon 2329 — The Lamb Of God In Scripture"
+linkTitle: "Sermon 2329"
+description: "Again, the next day, John stood with two of his disciples. And looking at Jesus as He walked, he said, \"Behold the Lamb of God!\" (John 1:35,36) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2329 | The Lamb Of God In Scripture
 
 > Again, the next day, John stood with two of his disciples. And looking at Jesus as He walked, he said, "Behold the Lamb of God!"  

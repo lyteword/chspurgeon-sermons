@@ -1,3 +1,10 @@
+---
+title: "Sermon 3093 — The Church of God and the Truth of God"
+linkTitle: "Sermon 3093"
+description: "The house of God, which is the Church of the living God, the pillar and ground of the Truth. (1 Timothy 3:15) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 3093 | The Church of God and the Truth of God
 
 > The house of God, which is the Church of the living God, the pillar and ground of the Truth.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 356 — Words Of Expostulation"
+linkTitle: "Sermon 356"
+description: "And now what have you to do in the way of Egypt, to drink the waters of Sihor? Or what have you to do in the way of Assyria, to drink the waters of... (Jeremiah 2:18) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 356 | Words Of Expostulation
 
 > And now what have you to do in the way of Egypt, to drink the waters of Sihor? Or what have you to do in the way of Assyria, to drink the waters of the river?  

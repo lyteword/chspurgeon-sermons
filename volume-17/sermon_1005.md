@@ -1,3 +1,10 @@
+---
+title: "Sermon 1005 — Lessons From Nature"
+linkTitle: "Sermon 1005"
+description: "Where the birds make their nests: as for the stork, the fir trees are her house. The high hills are a refuge for the wild goats, and the rooks... (Psalm 104:17, 18) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1005 | Lessons From Nature
 
 > Where the birds make their nests: as for the stork, the fir trees are her house. The high hills are a refuge for the wild goats, and the rooks for the conies.  

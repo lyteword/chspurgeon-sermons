@@ -1,3 +1,10 @@
+---
+title: "Sermon 706 — Fields White For Harvest"
+linkTitle: "Sermon 706"
+description: "Do you not say, 'There are yet four months, and then comes the harvest'? Behold, I say to you, Lift up your eyes and look at the fields for they are... (John 4:35) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 706 | Fields White For Harvest
 
 > Do you not say, 'There are yet four months, and then comes the harvest'? Behold, I say to you, Lift up your eyes and look at the fields for they are already white for harvest.  

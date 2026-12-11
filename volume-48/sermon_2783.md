@@ -1,3 +1,10 @@
+---
+title: "Sermon 2783 — A Worthy Theme for Thought"
+linkTitle: "Sermon 2783"
+description: "We have thought of Your loving kindness, O God, in the midst of Your Temple. (Psalm 48:9) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2783 | A Worthy Theme for Thought
 
 > We have thought of Your loving kindness, O God, in the midst of Your Temple.  

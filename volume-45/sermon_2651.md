@@ -1,3 +1,10 @@
+---
+title: "Sermon 2651 — The Christian's Service and Honor"
+linkTitle: "Sermon 2651"
+description: "If anyone serves Me, him My Father will honor. (John 12:26) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2651 | The Christian's Service and Honor
 
 > If anyone serves Me, him My Father will honor.  

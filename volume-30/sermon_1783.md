@@ -1,3 +1,10 @@
+---
+title: "Sermon 1783 — Pentecost"
+linkTitle: "Sermon 1783"
+description: "The day of Pentecost. (Acts 2:1) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1783 | Pentecost
 
 > The day of Pentecost.  

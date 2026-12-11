@@ -1,3 +1,10 @@
+---
+title: "Sermon 2523 — Abraham's Double Blessing"
+linkTitle: "Sermon 2523"
+description: "I will bless you, and you shall be a blessing. (Genesis 12:2) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2523 | Abraham's Double Blessing
 
 > I will bless you, and you shall be a blessing.  

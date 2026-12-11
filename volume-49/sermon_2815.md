@@ -1,3 +1,10 @@
+---
+title: "Sermon 2815 — Good Cheer for Many That Fear"
+linkTitle: "Sermon 2815"
+description: "Say to them that are of a fearful heart, Be strong, fear not. (Isaiah 35:4) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2815 | Good Cheer for Many That Fear
 
 > Say to them that are of a fearful heart, Be strong, fear not.  

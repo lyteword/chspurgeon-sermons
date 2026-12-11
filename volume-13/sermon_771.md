@@ -1,3 +1,10 @@
+---
+title: "Sermon 771 — Seeing Jesus"
+linkTitle: "Sermon 771"
+description: "We see Jesus. (Hebrews 2:9) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 771 | Seeing Jesus
 
 > We see Jesus.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2694 — Grace Preferred to Gifts"
+linkTitle: "Sermon 2694"
+description: "But covet earnestly the best gifts: and yet I show you a more excellent way. (1 Corinthians 12:31) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2694 | Grace Preferred to Gifts
 
 > But covet earnestly the best gifts: and yet I show you a more excellent way.  

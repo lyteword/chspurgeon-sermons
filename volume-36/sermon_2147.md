@@ -1,3 +1,10 @@
+---
+title: "Sermon 2147 — Noah's Faith, Fear, Obedience, and Salvation"
+linkTitle: "Sermon 2147"
+description: "By faith Noah, being warned of God of things not seen as yet, moved with fear, prepared an ark to the saving of his house; by the which he condemned... (Hebrews 11:7) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2147 | Noah's Faith, Fear, Obedience, and Salvation
 
 > By faith Noah, being warned of God of things not seen as yet, moved with fear, prepared an ark to the saving of his house; by the which he condemned the world, and became heir of the righteousness which is by faith.  

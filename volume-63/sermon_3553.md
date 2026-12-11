@@ -1,3 +1,10 @@
+---
+title: "Sermon 3553 — The Fullness and the Filling"
+linkTitle: "Sermon 3553"
+description: "And of His fullness have we all received, and grace for grace (John 1:16) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3553 | The Fullness and the Filling
 
 > And of His fullness have we all received, and grace for grace  

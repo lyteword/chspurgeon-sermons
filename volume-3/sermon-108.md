@@ -1,3 +1,10 @@
+---
+title: "Sermon 108 — The Question of Fear and the Answer of Faith"
+linkTitle: "Sermon 108"
+description: "Will he plead against me with his great power? No; but he would put strength in me. (Job 23:6) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 108 | The Question of Fear and the Answer of Faith
 
 > Will he plead against me with his great power? No; but he would put strength in me.  

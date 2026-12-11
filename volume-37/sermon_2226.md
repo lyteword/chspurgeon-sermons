@@ -1,3 +1,10 @@
+---
+title: "Sermon 2226 — \"Lay Hold on Eternal Life!\""
+linkTitle: "Sermon 2226"
+description: "Lay hold on eternal life. (1 Timothy 6:12) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2226 | "Lay Hold on Eternal Life!"
 
 > Lay hold on eternal life.  

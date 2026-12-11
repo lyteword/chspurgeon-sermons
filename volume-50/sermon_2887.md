@@ -1,3 +1,10 @@
+---
+title: "Sermon 2887 — A Dire Disease Strangely Cured"
+linkTitle: "Sermon 2887"
+description: "With His stripes we are healed. (Isaiah 53:5) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2887 | A Dire Disease Strangely Cured
 
 > With His stripes we are healed.  

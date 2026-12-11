@@ -1,3 +1,10 @@
+---
+title: "Sermon 1181 — Thinking and Turning"
+linkTitle: "Sermon 1181"
+description: "I thought on my ways, and turned my feet unto Your testimonies (Psalm 119:59) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1181 | Thinking and Turning
 
 > I thought on my ways, and turned my feet unto Your testimonies  

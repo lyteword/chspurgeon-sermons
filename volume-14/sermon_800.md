@@ -1,3 +1,10 @@
+---
+title: "Sermon 800 — The Centurion's Faith and Humility"
+linkTitle: "Sermon 800"
+description: "Then Jesus went with them. And when He was now not far from the house, the centurion sent friends to Him, saying unto Him, Lord, trouble not Yourself... (Luke 7:6-8) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 800 | The Centurion's Faith and Humility
 
 > Then Jesus went with them. And when He was now not far from the house, the centurion sent friends to Him, saying unto Him, Lord, trouble not Yourself: for I am not worthy that You should enter under my roof. Why neither thought I myself worthy to come unto You: but say in a word, and my servant shall be healed. For I also am a man set under authority, having under me soldiers, and I say unto one, Go, and he goes; and to another, Come, and he comes; and to my servant, Do this, and he does it.  

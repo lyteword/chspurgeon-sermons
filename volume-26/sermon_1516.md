@@ -1,3 +1,10 @@
+---
+title: "Sermon 1516 — Salvation by Knowing the Truth"
+linkTitle: "Sermon 1516"
+description: "God our Savior; who will have all men to be saved, and to come unto the knowledge of the truth. (1 Timothy 2:3-4) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1516 | Salvation by Knowing the Truth
 
 > God our Savior; who will have all men to be saved, and to come unto the knowledge of the truth.  

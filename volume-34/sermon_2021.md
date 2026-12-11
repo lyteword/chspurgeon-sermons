@@ -1,3 +1,10 @@
+---
+title: "Sermon 2021 — Nathanael; or, the Ready Believer and His Reward"
+linkTitle: "Sermon 2021"
+description: "Jesus answered and said unto him, Because I said unto you, I saw you under the fig tree, you believe? You shall see greater things than these. (John 1:50) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2021 | Nathanael; or, the Ready Believer and His Reward
 
 > Jesus answered and said unto him, Because I said unto you, I saw you under the fig tree, you believe? You shall see greater things than these.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 179 — The Great Reservoir"
+linkTitle: "Sermon 179"
+description: "Keep thy heart with all diligence; for out of it are the issues of life. (Proverbs 4:23) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 179 | The Great Reservoir
 
 > Keep thy heart with all diligence; for out of it are the issues of life.  

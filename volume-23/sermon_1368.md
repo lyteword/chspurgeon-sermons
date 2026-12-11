@@ -1,3 +1,10 @@
+---
+title: "Sermon 1368 — The God of Peace and Our Sanctification"
+linkTitle: "Sermon 1368"
+description: "Now the God of Peace, that brought again from the dead our Lord Jesus, that Great Shepherd of the sheep, through the blood of the Everlasting... (Hebrews 13:20,21) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1368 | The God of Peace and Our Sanctification
 
 > Now the God of Peace, that brought again from the dead our Lord Jesus, that Great Shepherd of the sheep, through the blood of the Everlasting Covenant, make you perfect in every good work to do His will, working in you that which is well-pleasing in His sight, through Jesus Christ; to whom be glory forever and ever. Amen.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 912 — The Glorious Hereafter and Ourselves"
+linkTitle: "Sermon 912"
+description: "Now He that has worked us for the same thing is God, who also has given unto us the earnest of the Spirit. (2 Corinthians 5:5) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 912 | The Glorious Hereafter and Ourselves
 
 > Now He that has worked us for the same thing is God, who also has given unto us the earnest of the Spirit.  

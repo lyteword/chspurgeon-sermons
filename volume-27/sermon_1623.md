@@ -1,3 +1,10 @@
+---
+title: "Sermon 1623 — Wholehearted Religion"
+linkTitle: "Sermon 1623"
+description: "And I will give them one heart, and one way, that they may fear Me forever, for the good of them, and of their children after them. (Jeremiah 32:39) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1623 | Wholehearted Religion
 
 > And I will give them one heart, and one way, that they may fear Me forever, for the good of them, and of their children after them.  

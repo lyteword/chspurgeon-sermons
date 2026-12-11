@@ -1,3 +1,10 @@
+---
+title: "Sermon 2240 — A Challenge and a Shield"
+linkTitle: "Sermon 2240"
+description: "Who is he that condemns? It is Christ that died. (Romans 8:34) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2240 | A Challenge and a Shield
 
 > Who is he that condemns? It is Christ that died.  

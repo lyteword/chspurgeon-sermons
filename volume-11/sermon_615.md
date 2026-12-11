@@ -1,3 +1,10 @@
+---
+title: "Sermon 615 — Human Depravity And Divine Mercy"
+linkTitle: "Sermon 615"
+description: "And the Lord smelled a sweet savor. And the Lord said in His heart, I will not again curse the ground anymore for man's sake; for the imagination of... (Genesis 8:21) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 615 | Human Depravity And Divine Mercy
 
 > And the Lord smelled a sweet savor. And the Lord said in His heart, I will not again curse the ground anymore for man's sake; for the imagination of man's heart is evil from his youth; neither will I again destroy anymore every thing living as I have done.  

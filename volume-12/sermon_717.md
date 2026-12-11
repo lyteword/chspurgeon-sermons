@@ -1,3 +1,10 @@
+---
+title: "Sermon 717 — Pray For Jesus"
+linkTitle: "Sermon 717"
+description: "Prayer also shall be made for Him continually. (Psalm 72:15) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 717 | Pray For Jesus
 
 > Prayer also shall be made for Him continually.  

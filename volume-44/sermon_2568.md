@@ -1,3 +1,10 @@
+---
+title: "Sermon 2568 — Sabbath-work"
+linkTitle: "Sermon 2568"
+description: "And on the same day was the Sabbath. (John 5:9) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2568 | Sabbath-work
 
 > And on the same day was the Sabbath.  

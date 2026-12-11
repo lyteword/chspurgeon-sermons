@@ -1,3 +1,10 @@
+---
+title: "Sermon 3481 — Visits From the Lord"
+linkTitle: "Sermon 3481"
+description: "Therefore, that disciple whom Jesus loved said unto Peter, It is the Lord. Now when Simon Peter heard that it was the Lord, he put on his outer... (John 21:7, 8) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 3481 | Visits From the Lord
 
 > Therefore, that disciple whom Jesus loved said unto Peter, It is the Lord. Now when Simon Peter heard that it was the Lord, he put on his outer garment (for he was naked), and plunged into the sea. But the other disciples came in the little boat; for they were not far from land (about two hundred cubits), dragging the net with fishes.  

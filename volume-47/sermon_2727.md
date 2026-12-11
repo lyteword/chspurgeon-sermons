@@ -1,3 +1,10 @@
+---
+title: "Sermon 2727 — Bitter Herbs"
+linkTitle: "Sermon 2727"
+description: "With bitter herbs they shall eat it. (Exodus 12:8) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2727 | Bitter Herbs
 
 > With bitter herbs they shall eat it.  

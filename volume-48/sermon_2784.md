@@ -1,3 +1,10 @@
+---
+title: "Sermon 2784 — \"Non Nobis, Domine!\""
+linkTitle: "Sermon 2784"
+description: "Not unto us, O Lord, not unto us, but unto Your name give glory, for Your mercy, and for Your truth's sake. (Psalm 115:1) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2784 | "Non Nobis, Domine!"
 
 > Not unto us, O Lord, not unto us, but unto Your name give glory, for Your mercy, and for Your truth's sake.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1851 — Ruth's Reward; or, Cheer for Converts"
+linkTitle: "Sermon 1851"
+description: "The Lord recompense your work, and a full reward be given you of the Lord God of Israel under whose wings you are come to trust. (Ruth 2:12) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1851 | Ruth's Reward; or, Cheer for Converts
 
 > The Lord recompense your work, and a full reward be given you of the Lord God of Israel under whose wings you are come to trust.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3396 — Experiencing Confirming Testimony"
+linkTitle: "Sermon 3396"
+description: "As we have heard, so have we seen in the city of the Lord of Hosts, in the city of our God. (Psalm 48:8) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 3396 | Experiencing Confirming Testimony
 
 > As we have heard, so have we seen in the city of the Lord of Hosts, in the city of our God.  

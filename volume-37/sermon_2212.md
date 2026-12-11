@@ -1,3 +1,10 @@
+---
+title: "Sermon 2212 — The Private Thoughts and Words of Jesus"
+linkTitle: "Sermon 2212"
+description: "And Jesus, going up to Jerusalem, took the twelve disciples apart in the way, and said unto them, Behold, we go up to Jerusalem; and the Son of... (Matthew 20:17-19) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2212 | The Private Thoughts and Words of Jesus
 
 > And Jesus, going up to Jerusalem, took the twelve disciples apart in the way, and said unto them, Behold, we go up to Jerusalem; and the Son of Man shall be betrayed unto the chief priests and unto the scribes, and they shall condemn Him to death, and shall deliver Him to the Gentiles to mock, and to scourge, and to crucify Him: and the third day He shall rise again.  

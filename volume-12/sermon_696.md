@@ -1,3 +1,10 @@
+---
+title: "Sermon 696 — Turning Back in the Day of Battle"
+linkTitle: "Sermon 696"
+description: "The children of Ephraim, being armed, and carrying bows, turned back in the day of battle. (Psalm 78:9) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 696 | Turning Back in the Day of Battle
 
 > The children of Ephraim, being armed, and carrying bows, turned back in the day of battle.  

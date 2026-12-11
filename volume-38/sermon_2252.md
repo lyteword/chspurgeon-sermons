@@ -1,3 +1,10 @@
+---
+title: "Sermon 2252 — The Unknown Giver and the Misused Gifts"
+linkTitle: "Sermon 2252"
+description: "For she did not know that I gave her corn, and wine, and oil, and multiplied her silver and gold, which they prepared for Baal. Therefore I will... (Hosea 2:8,9) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2252 | The Unknown Giver and the Misused Gifts
 
 > For she did not know that I gave her corn, and wine, and oil, and multiplied her silver and gold, which they prepared for Baal. Therefore I will return, and take away My corn in the time thereof, and My wine in the season thereof, and will recover My wool and flax.  

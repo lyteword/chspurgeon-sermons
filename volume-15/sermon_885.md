@@ -1,3 +1,10 @@
+---
+title: "Sermon 885 — Serving The Lord"
+linkTitle: "Sermon 885"
+description: "Serving the Lord. (Romans 12:11) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 885 | Serving The Lord
 
 > Serving the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2115 — The Drought of Nature, the Rain of Grace and the Lesson Therefrom"
+linkTitle: "Sermon 2115"
+description: "And their nobles have sent their little ones to the waters: they came to the pits and found no water. They returned with their vessels empty.... (Jeremiah 14:3, 4, 22) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 2115 | The Drought of Nature, the Rain of Grace and the Lesson Therefrom
 
 > And their nobles have sent their little ones to the waters: they came to the pits and found no water. They returned with their vessels empty. They were ashamed and confounded and covered their heads. Because the ground is parched, for there was no rain in the earth, the plowmen were ashamed, they covered their heads. Are there any among the vanities of the Gentiles that can cause rain? Or can the heavens give showers? Are not you He, O Lord our God? Therefore we will wait upon You: for You have made all these things.  

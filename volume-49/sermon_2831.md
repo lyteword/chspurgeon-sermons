@@ -1,3 +1,10 @@
+---
+title: "Sermon 2831 — Burden-bearing"
+linkTitle: "Sermon 2831"
+description: "Bear you one another's burdens, and so fulfill the law of Christ...Every man shall bear his own burden. (Galatians 6:2,5) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2831 | Burden-bearing
 
 > Bear you one another's burdens, and so fulfill the law of Christ...Every man shall bear his own burden.  

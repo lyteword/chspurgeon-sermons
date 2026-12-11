@@ -1,3 +1,10 @@
+---
+title: "Sermon 1239 — Messrs. Moody and Sankey Defended; or, a Vindication of the Doctrine of Justification by Faith"
+linkTitle: "Sermon 1239"
+description: "They that are Christ's have crucified the flesh with the affections and lusts. (Galatians 5:24) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1239 | Messrs. Moody and Sankey Defended; or, a Vindication of the Doctrine of Justification by Faith
 
 > They that are Christ's have crucified the flesh with the affections and lusts.  

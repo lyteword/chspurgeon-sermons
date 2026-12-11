@@ -1,3 +1,10 @@
+---
+title: "Sermon 995 — The Sheep and Their Shepherd"
+linkTitle: "Sermon 995"
+description: "My sheep hear my voice, and I know them, and they follow me. (John 10:27) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 995 | The Sheep and Their Shepherd
 
 > My sheep hear my voice, and I know them, and they follow me.  

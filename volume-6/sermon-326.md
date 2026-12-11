@@ -1,3 +1,10 @@
+---
+title: "Sermon 326 — Everywhere And Yet Forgotten"
+linkTitle: "Sermon 326"
+description: "Who knows not in all these that the hand of the Lord has worked this? In whose hand is the soul of every living thing and the breath of all mankind. (Job 12:9,10) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 326 | Everywhere And Yet Forgotten
 
 > Who knows not in all these that the hand of the Lord has worked this? In whose hand is the soul of every living thing and the breath of all mankind.  

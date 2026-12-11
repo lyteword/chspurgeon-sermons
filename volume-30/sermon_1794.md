@@ -1,3 +1,10 @@
+---
+title: "Sermon 1794 — \"Return, Return, O Shulamite; Return, Return!\""
+linkTitle: "Sermon 1794"
+description: "Return, return, O Shulamite: return, return, that we may look upon thee. What will ye see in Shulamite? As it were the company of two armies. (Song of Solomon 6:13) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1794 | "Return, Return, O Shulamite; Return, Return!"
 
 > Return, return, O Shulamite: return, return, that we may look upon thee. What will ye see in Shulamite? As it were the company of two armies.  

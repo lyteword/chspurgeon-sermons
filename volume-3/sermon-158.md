@@ -1,3 +1,10 @@
+---
+title: "Sermon 158 — Instability"
+linkTitle: "Sermon 158"
+description: "Unstable as water, thou shalt not excel. (Genesis 49:4) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 158 | Instability
 
 > Unstable as water, thou shalt not excel.  

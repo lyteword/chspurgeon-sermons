@@ -1,3 +1,10 @@
+---
+title: "Sermon 899 — The Unrivalled Friend"
+linkTitle: "Sermon 899"
+description: "A friend loves at all times and a brother is born for adversity. (Proverbs 17:17) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 899 | The Unrivalled Friend
 
 > A friend loves at all times and a brother is born for adversity.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2033 — Plain Directions To Those Who Would Be Saved From Sin"
+linkTitle: "Sermon 2033"
+description: "Stand in awe and sin not: commune with your own heart upon your bed and be still. Selah. Offer the sacrifices of righteousness, and put your trust in... (Psalm 4:4,5) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2033 | Plain Directions To Those Who Would Be Saved From Sin
 
 > Stand in awe and sin not: commune with your own heart upon your bed and be still. Selah. Offer the sacrifices of righteousness, and put your trust in the Lord.  

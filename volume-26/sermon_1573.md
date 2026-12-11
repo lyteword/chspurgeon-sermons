@@ -1,3 +1,10 @@
+---
+title: "Sermon 1573 — Bad Lodgers and How To Treat Them"
+linkTitle: "Sermon 1573"
+description: "O Jerusalem, wash your heart from wickedness that you may be saved. How long shall your vain thoughts lodge within you? (Jeremiah 4:14) — A sermon by Charles H. Spurgeon."
+weight: 62
+---
+
 # Sermon 1573 | Bad Lodgers and How To Treat Them
 
 > O Jerusalem, wash your heart from wickedness that you may be saved. How long shall your vain thoughts lodge within you?  

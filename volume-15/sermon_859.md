@@ -1,3 +1,10 @@
+---
+title: "Sermon 859 — The Old Way of the Wicked"
+linkTitle: "Sermon 859"
+description: "Have you marked the old way which wicked men have trod? Which were cut down out of time, whose foundation was swept away with a flood: Which said... (Job 22:15-17) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 859 | The Old Way of the Wicked
 
 > Have you marked the old way which wicked men have trod? Which were cut down out of time, whose foundation was swept away with a flood: Which said unto God, Depart from us: and what can the Almighty do for them?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 791 — The Arrows of the Bow Broken in Zion"
+linkTitle: "Sermon 791"
+description: "There broke He the arrows of the bow, the shield, and the sword, and the battle. (Psalm 76:3) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 791 | The Arrows of the Bow Broken in Zion
 
 > There broke He the arrows of the bow, the shield, and the sword, and the battle.  

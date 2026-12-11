@@ -1,3 +1,10 @@
+---
+title: "Sermon 545 — The Holy Child, Jesus"
+linkTitle: "Sermon 545"
+description: "That signs and wonders may be done by the name of Your holy Child, Jesus. (Acts 4:30) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 545 | The Holy Child, Jesus
 
 > That signs and wonders may be done by the name of Your holy Child, Jesus.  

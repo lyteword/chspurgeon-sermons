@@ -1,3 +1,10 @@
+---
+title: "Sermon 146 — The Good Man's Life and Death"
+linkTitle: "Sermon 146"
+description: "For to me to live is Christ, and to die is gain. (Philippians 1:21) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 146 | The Good Man's Life and Death
 
 > For to me to live is Christ, and to die is gain.  

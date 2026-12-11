@@ -1,3 +1,10 @@
+---
+title: "Sermon 3454 — Circumcision and Uncircumcision"
+linkTitle: "Sermon 3454"
+description: "For in Jesus Christ neither circumcision avails anything nor uncircumcision, but faith which works by love. (Galatians 5:6) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 3454 | Circumcision and Uncircumcision
 
 > For in Jesus Christ neither circumcision avails anything nor uncircumcision, but faith which works by love.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2535 — A Singular Plea in Prayer"
+linkTitle: "Sermon 2535"
+description: "I said, Lord, be merciful unto me: heal my soul; for I have sinned against You. (Psalm 41:4) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2535 | A Singular Plea in Prayer
 
 > I said, Lord, be merciful unto me: heal my soul; for I have sinned against You.  

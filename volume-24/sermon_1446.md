@@ -1,3 +1,10 @@
+---
+title: "Sermon 1446 — The Best Beloved"
+linkTitle: "Sermon 1446"
+description: "Yea, he is altogether lovely. (Solomons Song 5:16) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1446 | The Best Beloved
 
 > Yea, he is altogether lovely.  

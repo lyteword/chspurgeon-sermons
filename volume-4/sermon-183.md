@@ -1,3 +1,10 @@
+---
+title: "Sermon 183 — The Solar Eclipse"
+linkTitle: "Sermon 183"
+description: "I form the light, and create darkness. (Isaiah 45:7) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 183 | The Solar Eclipse
 
 > I form the light, and create darkness.  

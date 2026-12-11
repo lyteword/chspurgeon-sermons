@@ -1,3 +1,10 @@
+---
+title: "Sermon 3000 — Come and Welcome"
+linkTitle: "Sermon 3000"
+description: "Him that comes to Me, I will in no wise cast out. (John 6:37) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3000 | Come and Welcome
 
 > Him that comes to Me, I will in no wise cast out.  

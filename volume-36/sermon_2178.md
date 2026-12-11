@@ -1,3 +1,10 @@
+---
+title: "Sermon 2178 — Zedekiah, or, the Man Who Cannot Say, \"No\""
+linkTitle: "Sermon 2178"
+description: "Then Zedekiah the king said, Behold, he is in your hands: for the king is not he that can do anything against you. (Jeremiah 38:5) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 2178 | Zedekiah, or, the Man Who Cannot Say, "No"
 
 > Then Zedekiah the king said, Behold, he is in your hands: for the king is not he that can do anything against you.  

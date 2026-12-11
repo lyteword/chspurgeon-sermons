@@ -1,3 +1,10 @@
+---
+title: "Sermon 359 — The Tabernacle: Outside the Camp"
+linkTitle: "Sermon 359"
+description: "And Moses took the Tabernacle and pitched it outside the camp, afar off from the camp, and called it the Tabernacle of the congregation. And it came... (Exodus 33:7) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 359 | The Tabernacle: Outside the Camp
 
 > And Moses took the Tabernacle and pitched it outside the camp, afar off from the camp, and called it the Tabernacle of the congregation. And it came to pass, that everyone which sought the LORD went out unto the Tabernacle of the congregation, which was outside the camp.  

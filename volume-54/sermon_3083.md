@@ -1,3 +1,10 @@
+---
+title: "Sermon 3083 — Comfort for Those Whose Prayers Are Feeble"
+linkTitle: "Sermon 3083"
+description: "Hide not Your ear at my breathing. (Lamentations 3:56) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 3083 | Comfort for Those Whose Prayers Are Feeble
 
 > Hide not Your ear at my breathing.  

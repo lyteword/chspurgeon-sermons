@@ -1,3 +1,10 @@
+---
+title: "Sermon 1847 — Before Sermon, At Sermon and After Sermon"
+linkTitle: "Sermon 1847"
+description: "Therefore lay aside all filthiness and superfluity of naughtiness, and receive with meekness the engrafted Word, which is able to save your souls.... (James 1:21,22) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1847 | Before Sermon, At Sermon and After Sermon
 
 > Therefore lay aside all filthiness and superfluity of naughtiness, and receive with meekness the engrafted Word, which is able to save your souls. But be you doers of the Word, and not hearers only, deceiving yourselves.  

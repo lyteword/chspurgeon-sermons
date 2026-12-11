@@ -1,3 +1,10 @@
+---
+title: "Sermon 2961 — \"Heirs of God\""
+linkTitle: "Sermon 2961"
+description: "And if children, then heirs; heirs of God and joint-heirs with Christ. (Romans 8:17) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2961 | "Heirs of God"
 
 > And if children, then heirs; heirs of God and joint-heirs with Christ.  

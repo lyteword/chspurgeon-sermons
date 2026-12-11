@@ -1,3 +1,10 @@
+---
+title: "Sermon 2367 — God's Hidden Ones"
+linkTitle: "Sermon 2367"
+description: "Your hidden ones. (Psalm 83:3) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2367 | God's Hidden Ones
 
 > Your hidden ones.  

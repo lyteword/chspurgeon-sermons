@@ -1,3 +1,10 @@
+---
+title: "Sermon 312 — Personal Service"
+linkTitle: "Sermon 312"
+description: "O Lord, truly I am thy servant; I am thy servant and the son of thine handmaid: thou hast loosed my bonds. (Psalm 116:16) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 312 | Personal Service
 
 > O Lord, truly I am thy servant; I am thy servant and the son of thine handmaid: thou hast loosed my bonds.  

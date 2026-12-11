@@ -1,3 +1,10 @@
+---
+title: "Sermon 2756 — Saving the Lost"
+linkTitle: "Sermon 2756"
+description: "The Son of Man has come to seek and to save that which was lost. (Luke 19:10) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2756 | Saving the Lost
 
 > The Son of Man has come to seek and to save that which was lost.  

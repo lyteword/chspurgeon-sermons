@@ -1,3 +1,10 @@
+---
+title: "Sermon 13 — Consolation Proportionate to Spiritual Sufferings"
+linkTitle: "Sermon 13"
+description: "For as the sufferings of Christ abound in us, so our consolation also aboundeth by Christ. (2 Corinthians 1:5) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 13 | Consolation Proportionate to Spiritual Sufferings
 
 > For as the sufferings of Christ abound in us, so our consolation also aboundeth by Christ.  

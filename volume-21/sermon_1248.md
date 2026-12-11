@@ -1,3 +1,10 @@
+---
+title: "Sermon 1248 — The Choice Of a Leader"
+linkTitle: "Sermon 1248"
+description: "And he spoke a parable unto them, Can the blind lead the blind? Shall they not both fall into the ditch? The disciple is not above his master: but... (Luke 6:39, 40) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1248 | The Choice Of a Leader
 
 > And he spoke a parable unto them, Can the blind lead the blind? Shall they not both fall into the ditch? The disciple is not above his master: but everyone that is perfect shall be as his master.  

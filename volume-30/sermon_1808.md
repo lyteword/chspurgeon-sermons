@@ -1,3 +1,10 @@
+---
+title: "Sermon 1808 — The Threshing Floor of Ornan"
+linkTitle: "Sermon 1808"
+description: "At that time, when David saw that the Lord had answered him on the threshing floor of Ornan, the Jebusite, he sacrificed there. (1 Chronicles 21:28) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1808 | The Threshing Floor of Ornan
 
 > At that time, when David saw that the Lord had answered him on the threshing floor of Ornan, the Jebusite, he sacrificed there.  

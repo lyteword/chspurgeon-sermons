@@ -1,3 +1,10 @@
+---
+title: "Sermon 635 — Are You Prepared To Die?"
+linkTitle: "Sermon 635"
+description: "How will you do in the swelling of Jordan? (Jeremiah 12:5) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 635 | Are You Prepared To Die?
 
 > How will you do in the swelling of Jordan?  

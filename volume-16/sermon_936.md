@@ -1,3 +1,10 @@
+---
+title: "Sermon 936 — A Blessed Wonder"
+linkTitle: "Sermon 936"
+description: "When Jesus heard it, He marvelled, and said to them that followed, Verily I say unto you, I have not found so great faith, no, not in Israel. (Matthew 8:10) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 936 | A Blessed Wonder
 
 > When Jesus heard it, He marvelled, and said to them that followed, Verily I say unto you, I have not found so great faith, no, not in Israel.  

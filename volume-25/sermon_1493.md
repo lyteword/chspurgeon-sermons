@@ -1,3 +1,10 @@
+---
+title: "Sermon 1493 — The Glory of God in the Face of Jesus Christ"
+linkTitle: "Sermon 1493"
+description: "For God, who commanded the light to shine out of darkness, has shined in our hearts, to give the light of the knowledge of the Glory of God in... (2 Corinthians 4:6) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1493 | The Glory of God in the Face of Jesus Christ
 
 > For God, who commanded the light to shine out of darkness, has shined in our hearts, to give the light of the knowledge of the Glory of God in the face of Jesus Christ.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2809 — Faith: Life"
+linkTitle: "Sermon 2809"
+description: "The just shall live by his faith. (Habakkuk 2:4) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2809 | Faith: Life
 
 > The just shall live by his faith.  

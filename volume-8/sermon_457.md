@@ -1,3 +1,10 @@
+---
+title: "Sermon 457 — Religion, a Reality"
+linkTitle: "Sermon 457"
+description: "For it is not a vain thing for you, because it is your life. (Deuteronomy 32:47) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 457 | Religion, a Reality
 
 > For it is not a vain thing for you, because it is your life.  

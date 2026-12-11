@@ -1,3 +1,10 @@
+---
+title: "Sermon 3225 — Finding and Following Christ"
+linkTitle: "Sermon 3225"
+description: "We have found Him. (John 1:45) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3225 | Finding and Following Christ
 
 > We have found Him.  

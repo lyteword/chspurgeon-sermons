@@ -1,3 +1,10 @@
+---
+title: "Sermon 1846 — The Purging of the Conscience"
+linkTitle: "Sermon 1846"
+description: "For if the blood of bulls and of goats, and the ashes of an heifer sprinkling the unclean, sanctifies to the purifying of the flesh: how much more... (Hebrews 9:13,14) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1846 | The Purging of the Conscience
 
 > For if the blood of bulls and of goats, and the ashes of an heifer sprinkling the unclean, sanctifies to the purifying of the flesh: how much more shall the blood of Christ, who through the eternal Spirit offered Himself without spot to God, purge your conscience from dead works to serve the living God?  

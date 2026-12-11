@@ -1,3 +1,10 @@
+---
+title: "Sermon 2565 — Ruins"
+linkTitle: "Sermon 2565"
+description: "But they were the ruin of him, and of all Israel. (2 Chronicles 28:23) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2565 | Ruins
 
 > But they were the ruin of him, and of all Israel.  

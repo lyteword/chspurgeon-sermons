@@ -1,3 +1,10 @@
+---
+title: "Sermon 2175 — \"So It Is\""
+linkTitle: "Sermon 2175"
+description: "Lo this, we have searched it, so it is; hear it, and know you it for your good. (Job 5:27) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 2175 | "So It Is"
 
 > Lo this, we have searched it, so it is; hear it, and know you it for your good.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3147 — God's Glory in the Building Up of Zion"
+linkTitle: "Sermon 3147"
+description: "When the Lord shall build up Zion, He shall appear in His Glory. (Psalm 102:16) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 3147 | God's Glory in the Building Up of Zion
 
 > When the Lord shall build up Zion, He shall appear in His Glory.  

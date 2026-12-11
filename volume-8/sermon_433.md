@@ -1,3 +1,10 @@
+---
+title: "Sermon 433 — Life In Earnest"
+linkTitle: "Sermon 433"
+description: "He did it with all his heart and prospered. (2 Chronicles 31:21) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 433 | Life In Earnest
 
 > He did it with all his heart and prospered.  

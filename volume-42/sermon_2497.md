@@ -1,3 +1,10 @@
+---
+title: "Sermon 2497 — A New Leaf for the New Year"
+linkTitle: "Sermon 2497"
+description: "And they said one to another, We are truly guilty concerning our brother. (Genesis 42:21) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2497 | A New Leaf for the New Year
 
 > And they said one to another, We are truly guilty concerning our brother.  

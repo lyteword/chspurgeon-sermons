@@ -1,3 +1,10 @@
+---
+title: "Sermon 369 — The First Sermon in the Tabernacle"
+linkTitle: "Sermon 369"
+description: "And daily in the temple, and in every house, they ceased not to teach and preach Jesus Christ. (Acts 5:42) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 369 | The First Sermon in the Tabernacle
 
 > And daily in the temple, and in every house, they ceased not to teach and preach Jesus Christ.  

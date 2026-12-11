@@ -1,3 +1,10 @@
+---
+title: "Sermon 2527 — David's Five-stringed Harp"
+linkTitle: "Sermon 2527"
+description: "I said unto the Lord, You are my God: hear the voice of my supplications, O Lord. O God, the Lord, the strength of my salvation, You have... (Psalm 140:6,7,12,13) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2527 | David's Five-stringed Harp
 
 > I said unto the Lord, You are my God: hear the voice of my supplications, O Lord. O God, the Lord, the strength of my salvation, You have covered my head in the day of battle. I know that the Lord will maintain the cause of the afflicted and the right of the poor. Surely the righteous shall give thanks unto Your name: the upright shall dwell in Your Presence.  

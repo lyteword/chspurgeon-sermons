@@ -1,3 +1,10 @@
+---
+title: "Sermon 3265 — Faith Tried and Triumphing"
+linkTitle: "Sermon 3265"
+description: "Though He slays me, yet will I trust in Him. (Job 13:15) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3265 | Faith Tried and Triumphing
 
 > Though He slays me, yet will I trust in Him.  

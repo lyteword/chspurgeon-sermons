@@ -1,3 +1,10 @@
+---
+title: "Sermon 723 — The Root That Bears Wormwood"
+linkTitle: "Sermon 723"
+description: "Lest there should be among you a root that bears gall and wormwood. (Deuteronomy 29:18) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 723 | The Root That Bears Wormwood
 
 > Lest there should be among you a root that bears gall and wormwood.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1101 — An Old-Fashioned Conversion"
+linkTitle: "Sermon 1101"
+description: "Lo, all these things works God oftentimes with man, to bring back his soul from the pit, to be enlightened with the light of the living. (Job 33:29,30) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1101 | An Old-Fashioned Conversion
 
 > Lo, all these things works God oftentimes with man, to bring back his soul from the pit, to be enlightened with the light of the living.  

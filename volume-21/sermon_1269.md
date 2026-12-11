@@ -1,3 +1,10 @@
+---
+title: "Sermon 1269 — The New Fashion"
+linkTitle: "Sermon 1269"
+description: "And immediately he arose, took up the bed, and went forth before them all; so that they were all amazed, and glorified God, saying, We never saw it on... (Mark 2:12) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1269 | The New Fashion
 
 > And immediately he arose, took up the bed, and went forth before them all; so that they were all amazed, and glorified God, saying, We never saw it on this fashion.  

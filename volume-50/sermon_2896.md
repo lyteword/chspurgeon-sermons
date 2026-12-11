@@ -1,3 +1,10 @@
+---
+title: "Sermon 2896 — Harvest Time"
+linkTitle: "Sermon 2896"
+description: "Is today not the wheat harvest? (1 Samuel 12:17) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2896 | Harvest Time
 
 > Is today not the wheat harvest?  

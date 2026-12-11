@@ -1,3 +1,10 @@
+---
+title: "Sermon 1134 — Paved With Love"
+linkTitle: "Sermon 1134"
+description: "The midst thereof being paved with love, for the daughters of Jerusalem. (Song of Solomon 3:10) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1134 | Paved With Love
 
 > The midst thereof being paved with love, for the daughters of Jerusalem.  

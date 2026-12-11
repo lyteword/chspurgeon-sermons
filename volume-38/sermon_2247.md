@@ -1,3 +1,10 @@
+---
+title: "Sermon 2247 — Praise for the Gift of Gifts"
+linkTitle: "Sermon 2247"
+description: "Thanks be unto God for His unspeakable gift. (2 Corinthians 9:15) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2247 | Praise for the Gift of Gifts
 
 > Thanks be unto God for His unspeakable gift.  

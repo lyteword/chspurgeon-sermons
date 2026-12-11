@@ -1,3 +1,10 @@
+---
+title: "Sermon 1957 — The Lord's Own View of His Church and People"
+linkTitle: "Sermon 1957"
+description: "A garden enclosed is My sister, My spouse; a spring shut up, a fountain sealed. (Song of Solomon 4:12) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1957 | The Lord's Own View of His Church and People
 
 > A garden enclosed is My sister, My spouse; a spring shut up, a fountain sealed.  

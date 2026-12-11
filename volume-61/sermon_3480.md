@@ -1,3 +1,10 @@
+---
+title: "Sermon 3480 — Fragrant Graces"
+linkTitle: "Sermon 3480"
+description: "While the King sits at His table, my spikenard sends forth its fragrance. (Song of Songs 1:12) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 3480 | Fragrant Graces
 
 > While the King sits at His table, my spikenard sends forth its fragrance.  

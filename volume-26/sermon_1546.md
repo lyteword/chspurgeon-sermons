@@ -1,3 +1,10 @@
+---
+title: "Sermon 1546 — Men Bewitched"
+linkTitle: "Sermon 1546"
+description: "O foolish Galatians, who has bewitched you, that you should not obey the truth, before whose eyes Jesus Christ has been evidently set forth... (Galatians 3:1) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1546 | Men Bewitched
 
 > O foolish Galatians, who has bewitched you, that you should not obey the truth, before whose eyes Jesus Christ has been evidently set forth, crucified among you?  

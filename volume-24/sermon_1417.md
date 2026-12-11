@@ -1,3 +1,10 @@
+---
+title: "Sermon 1417 — \"Your Salvation\""
+linkTitle: "Sermon 1417"
+description: "Then took he Him up in his arms, and blessed God, and said, Lord, now let Your servant depart in peace, according to Your word: for my eyes have seen... (Luke 2:28-30) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1417 | "Your Salvation"
 
 > Then took he Him up in his arms, and blessed God, and said, Lord, now let Your servant depart in peace, according to Your word: for my eyes have seen Your salvation.  

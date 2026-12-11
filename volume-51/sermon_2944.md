@@ -1,3 +1,10 @@
+---
+title: "Sermon 2944 — Urging Lot"
+linkTitle: "Sermon 2944"
+description: "When the morning arose, then the angels urged Lot (Genesis 19:15) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2944 | Urging Lot
 
 > When the morning arose, then the angels urged Lot  

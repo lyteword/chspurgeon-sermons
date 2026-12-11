@@ -1,3 +1,10 @@
+---
+title: "Sermon 1931 — One More Cast of the Great Net"
+linkTitle: "Sermon 1931"
+description: "And it shall come to pass that whoever shall call on the name of the Lord shall be delivered: for in mount Zion and in Jerusalem shall be deliverance... (Joel 2:32) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1931 | One More Cast of the Great Net
 
 > And it shall come to pass that whoever shall call on the name of the Lord shall be delivered: for in mount Zion and in Jerusalem shall be deliverance, as the Lord has said, and in the remnant whom the Lord shall call.  

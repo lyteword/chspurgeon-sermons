@@ -1,3 +1,10 @@
+---
+title: "Sermon 2245 — \"Living, Loving, Lasting Union\""
+linkTitle: "Sermon 2245"
+description: "For we are members of His body, of His flesh, and of His bones. (Ephesians 5:30) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2245 | "Living, Loving, Lasting Union"
 
 > For we are members of His body, of His flesh, and of His bones.  

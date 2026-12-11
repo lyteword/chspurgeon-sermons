@@ -1,3 +1,10 @@
+---
+title: "Sermon 2719 — True Learning"
+linkTitle: "Sermon 2719"
+description: "But you have not so learned Christ, if, indeed, you have heard Him and have been taught by Him, as the truth is in Jesus. (Ephesians 4:20,21) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2719 | True Learning
 
 > But you have not so learned Christ, if, indeed, you have heard Him and have been taught by Him, as the truth is in Jesus.  

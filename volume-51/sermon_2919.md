@@ -1,3 +1,10 @@
+---
+title: "Sermon 2919 — \"Whose Goodness Never Fails\""
+linkTitle: "Sermon 2919"
+description: "I am the Good Shepherd: the Good Shepherd gives His life for the sheep. (John 10:11) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2919 | "Whose Goodness Never Fails"
 
 > I am the Good Shepherd: the Good Shepherd gives His life for the sheep.  

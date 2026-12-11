@@ -1,3 +1,10 @@
+---
+title: "Sermon 2891 — A Sabbath Miracle"
+linkTitle: "Sermon 2891"
+description: "And He was teaching in one of the synagogues on the Sabbath. And, behold, there was a woman which had a spirit of infirmity eighteen years, and was... (Luke 13:10-13) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2891 | A Sabbath Miracle
 
 > And He was teaching in one of the synagogues on the Sabbath. And, behold, there was a woman which had a spirit of infirmity eighteen years, and was bowed together, and could in no wise lift herself up. And when Jesus saw her, He called her to Him and said unto her, Woman, you are loosed from your infirmity. And He laid His hands on her: and immediately she was made straight, and glorified God.  

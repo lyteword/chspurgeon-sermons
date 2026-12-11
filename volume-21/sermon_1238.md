@@ -1,3 +1,10 @@
+---
+title: "Sermon 1238 — Beware of Unbelief"
+linkTitle: "Sermon 1238"
+description: "Then a lord on whose hand the king leaned answered the man of God, and said, Behold, if the LORD would make windows in heaven, might this thing be?... (2 Kings 7:2) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1238 | Beware of Unbelief
 
 > Then a lord on whose hand the king leaned answered the man of God, and said, Behold, if the LORD would make windows in heaven, might this thing be? And he said, Behold, thou shalt see it with thine eyes, but shall not eat thereof.  

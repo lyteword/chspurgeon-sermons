@@ -1,3 +1,10 @@
+---
+title: "Sermon 2267 — Life From the Dead"
+linkTitle: "Sermon 2267"
+description: "And you has He quickened, who were dead in trespasses and sins. (Ephesians 2:1) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2267 | Life From the Dead
 
 > And you has He quickened, who were dead in trespasses and sins.  

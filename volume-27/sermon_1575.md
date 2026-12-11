@@ -1,3 +1,10 @@
+---
+title: "Sermon 1575 — The Sitting of the Refiner"
+linkTitle: "Sermon 1575"
+description: "And He shall sit as a refiner and purifier of silver: and He shall purify the sons of Levi, and purge them as gold and silver, that they may offer... (Malachi 3:3) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1575 | The Sitting of the Refiner
 
 > And He shall sit as a refiner and purifier of silver: and He shall purify the sons of Levi, and purge them as gold and silver, that they may offer unto the Lord an offering in righteousness.  

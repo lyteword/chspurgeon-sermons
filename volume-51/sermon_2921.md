@@ -1,3 +1,10 @@
+---
+title: "Sermon 2921 — An Old-fashioned Remedy"
+linkTitle: "Sermon 2921"
+description: "He sent His Word and healed them. (Psalm 107:20) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2921 | An Old-fashioned Remedy
 
 > He sent His Word and healed them.  

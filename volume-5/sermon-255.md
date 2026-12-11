@@ -1,3 +1,10 @@
+---
+title: "Sermon 255 — Justice Satisfied"
+linkTitle: "Sermon 255"
+description: "Just, and the justifier of him which believeth in Jesus. (Romans 3:26) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 255 | Justice Satisfied
 
 > Just, and the justifier of him which believeth in Jesus.  

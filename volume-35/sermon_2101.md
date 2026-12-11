@@ -1,3 +1,10 @@
+---
+title: "Sermon 2101 — Life and Pardon"
+linkTitle: "Sermon 2101"
+description: "And you, being dead in your sins and the uncircumcision of your flesh, has He quickened together with Him, having forgiven you all trespasses. (Colossians 2:13) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2101 | Life and Pardon
 
 > And you, being dead in your sins and the uncircumcision of your flesh, has He quickened together with Him, having forgiven you all trespasses.  

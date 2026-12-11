@@ -1,3 +1,10 @@
+---
+title: "Sermon 2142 — Our Lord's Triumphant Ascension"
+linkTitle: "Sermon 2142"
+description: "You have ascended on high, You have led captivity captive: You have received gifts for men; yes, for the rebellious, also, that the Lord God might... (Psalm 68:18) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2142 | Our Lord's Triumphant Ascension
 
 > You have ascended on high, You have led captivity captive: You have received gifts for men; yes, for the rebellious, also, that the Lord God might dwell among them.  

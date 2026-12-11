@@ -1,3 +1,10 @@
+---
+title: "Sermon 2453 — A Hard Case"
+linkTitle: "Sermon 2453"
+description: "For God speaks once, yes twice, yet man perceives it not. In a dream, in a vision of the night, when deep sleep falls upon men, while slumbering on... (Job 33:14-18) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2453 | A Hard Case
 
 > For God speaks once, yes twice, yet man perceives it not. In a dream, in a vision of the night, when deep sleep falls upon men, while slumbering on their beds; then He opens the ears of men, and seals their instruction, that He may withdraw man from his purpose, and hide pride from man. He keeps back his soul from the Pit, and his life from perishing by the sword.  

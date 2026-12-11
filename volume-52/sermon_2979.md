@@ -1,3 +1,10 @@
+---
+title: "Sermon 2979 — Our Banner"
+linkTitle: "Sermon 2979"
+description: "You have given a banner to those who fear You, that it may be displayed because of the truth. (Psalm 60:4) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2979 | Our Banner
 
 > You have given a banner to those who fear You, that it may be displayed because of the truth.  

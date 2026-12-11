@@ -1,3 +1,10 @@
+---
+title: "Sermon 3095 — Faith in Christ"
+linkTitle: "Sermon 3095"
+description: "Believe on the Lord Jesus Christ, and you shall be saved. (Acts 16:31) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 3095 | Faith in Christ
 
 > Believe on the Lord Jesus Christ, and you shall be saved.  

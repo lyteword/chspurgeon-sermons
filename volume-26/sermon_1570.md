@@ -1,3 +1,10 @@
+---
+title: "Sermon 1570 — The Lamentations of Jesus"
+linkTitle: "Sermon 1570"
+description: "When He had come near, He beheld the city and wept over it. (Luke 19:41) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1570 | The Lamentations of Jesus
 
 > When He had come near, He beheld the city and wept over it.  

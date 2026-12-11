@@ -1,3 +1,10 @@
+---
+title: "Sermon 1670 — One Lion, Two Lions, No Lion at All!"
+linkTitle: "Sermon 1670"
+description: "The slothful man says, There is a lion outside, I shall be slain in the streets. (Proverbs 22:13) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1670 | One Lion, Two Lions, No Lion at All!
 
 > The slothful man says, There is a lion outside, I shall be slain in the streets.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 22 — A Caution to the Presumptuous"
+linkTitle: "Sermon 22"
+description: "Let him that thinketh he standeth take heed lest he fall. (1 Corinthians 10:12) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 22 | A Caution to the Presumptuous
 
 > Let him that thinketh he standeth take heed lest he fall.  

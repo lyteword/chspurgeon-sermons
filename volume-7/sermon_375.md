@@ -1,3 +1,10 @@
+---
+title: "Sermon 375 — Temple Glories"
+linkTitle: "Sermon 375"
+description: "It came even to pass, as the trumpeters and singers were as one, to make one sound to be heard in praising and thanking the Lord; and when... (2 Chronicles 5:13, 14) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 375 | Temple Glories
 
 > It came even to pass, as the trumpeters and singers were as one, to make one sound to be heard in praising and thanking the Lord; and when they lifted up their voice with the trumpets and cymbals and instruments of music and praised the Lord, saying, For He is good; for His mercy endures forever: that then the house was filled with a cloud, even the house of the Lord; so that the priests could not stand to minister by reason of the cloud, for the glory of the Lord had filled the house of God.  

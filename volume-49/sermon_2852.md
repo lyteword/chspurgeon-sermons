@@ -1,3 +1,10 @@
+---
+title: "Sermon 2852 — Comfort for the Fearful"
+linkTitle: "Sermon 2852"
+description: "He said unto them, Why are you fearful, O you of little faith? (Matthew 8:26) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2852 | Comfort for the Fearful
 
 > He said unto them, Why are you fearful, O you of little faith?  

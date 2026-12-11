@@ -1,3 +1,10 @@
+---
+title: "Sermon 1526 — The Fair Portrait of a Saint"
+linkTitle: "Sermon 1526"
+description: "My foot has held fast to His steps, His way have I kept and not declined. Neither have I gone back from the commandment of His lips; I have esteemed... (Job 23:11,12) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1526 | The Fair Portrait of a Saint
 
 > My foot has held fast to His steps, His way have I kept and not declined. Neither have I gone back from the commandment of His lips; I have esteemed the words of His mouth more than my necessary food.  

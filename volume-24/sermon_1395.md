@@ -1,3 +1,10 @@
+---
+title: "Sermon 1395 — Family Reformation, or, Jacob's Second Visit to Bethel"
+linkTitle: "Sermon 1395"
+description: "And God said unto Jacob, Arise, go up to Bethel and dwell there. (Genesis 35:1) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1395 | Family Reformation, or, Jacob's Second Visit to Bethel
 
 > And God said unto Jacob, Arise, go up to Bethel and dwell there.  

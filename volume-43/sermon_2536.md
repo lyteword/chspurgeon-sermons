@@ -1,3 +1,10 @@
+---
+title: "Sermon 2536 — The Ethiopian"
+linkTitle: "Sermon 2536"
+description: "Can the Ethiopian change his skin, or the leopard his spots? Then may you also do good, that are accustomed to do evil. (Jeremiah 13:23) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2536 | The Ethiopian
 
 > Can the Ethiopian change his skin, or the leopard his spots? Then may you also do good, that are accustomed to do evil.  

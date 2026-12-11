@@ -1,3 +1,10 @@
+---
+title: "Sermon 510 — Peace By Believing"
+linkTitle: "Sermon 510"
+description: "Therefore, being justified by faith, we have peace with God through our Lord Jesus Christ. (Romans 5:1) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 510 | Peace By Believing
 
 > Therefore, being justified by faith, we have peace with God through our Lord Jesus Christ.  

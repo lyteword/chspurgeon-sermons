@@ -1,3 +1,10 @@
+---
+title: "Sermon 80 — God Alone the Salvation of his People"
+linkTitle: "Sermon 80"
+description: "He only is my rock and my salvation. (Psalm 62:2) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 80 | God Alone the Salvation of his People
 
 > He only is my rock and my salvation.  

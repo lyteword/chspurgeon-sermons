@@ -1,3 +1,10 @@
+---
+title: "Sermon 1092 — A Holy Celebration"
+linkTitle: "Sermon 1092"
+description: "It is a night to be much observed unto the Lord. (Exodus 12:42) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1092 | A Holy Celebration
 
 > It is a night to be much observed unto the Lord.  

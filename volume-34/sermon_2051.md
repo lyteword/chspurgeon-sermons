@@ -1,3 +1,10 @@
+---
+title: "Sermon 2051 — Setting Jesus at Nothing. Treating Him with Contempt"
+linkTitle: "Sermon 2051"
+description: "And Herod with his men of war set Him at nothing. (Luke 23:11) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2051 | Setting Jesus at Nothing. Treating Him with Contempt
 
 > And Herod with his men of war set Him at nothing.  

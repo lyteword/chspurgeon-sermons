@@ -1,3 +1,10 @@
+---
+title: "Sermon 2290 — God's Unspeakable Gift"
+linkTitle: "Sermon 2290"
+description: "Thanks be unto God for His unspeakable Gift. (2 Corinthians 9:15) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2290 | God's Unspeakable Gift
 
 > Thanks be unto God for His unspeakable Gift.  

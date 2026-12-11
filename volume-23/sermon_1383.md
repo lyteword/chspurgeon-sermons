@@ -1,3 +1,10 @@
+---
+title: "Sermon 1383 — The Cause And Cure Of Weariness In Sunday School Teachers"
+linkTitle: "Sermon 1383"
+description: "Let us not be weary in doing good: for in due season we shall reap, if we faint not. (Galatians 6:9) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1383 | The Cause And Cure Of Weariness In Sunday School Teachers
 
 > Let us not be weary in doing good: for in due season we shall reap, if we faint not.  

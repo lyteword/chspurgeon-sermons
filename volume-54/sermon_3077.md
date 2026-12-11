@@ -1,3 +1,10 @@
+---
+title: "Sermon 3077 — Death: a Sleep"
+linkTitle: "Sermon 3077"
+description: "But I would not have you to be ignorant, brethren, concerning those who are asleep, that you sorrow not, even as others which have no hope. (1 Thessalonians 4:13) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3077 | Death: a Sleep
 
 > But I would not have you to be ignorant, brethren, concerning those who are asleep, that you sorrow not, even as others which have no hope.  

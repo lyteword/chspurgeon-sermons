@@ -1,3 +1,10 @@
+---
+title: "Sermon 2486 — Overcoming Christ"
+linkTitle: "Sermon 2486"
+description: "Turn away your eyes from Me, for they have overcome Me. (Song of Solomon 6:5) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2486 | Overcoming Christ
 
 > Turn away your eyes from Me, for they have overcome Me.  

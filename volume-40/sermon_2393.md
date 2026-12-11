@@ -1,3 +1,10 @@
+---
+title: "Sermon 2393 — A Comforting Message for the Closing Year"
+linkTitle: "Sermon 2393"
+description: "Rest in the Lord. (Psalm 37:7) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2393 | A Comforting Message for the Closing Year
 
 > Rest in the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2580 — Partnership With Christ"
+linkTitle: "Sermon 2580"
+description: "God is faithful, by whom you were called into the fellowship of His Son Jesus Christ our Lord. (1 Corinthians 1:9) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2580 | Partnership With Christ
 
 > God is faithful, by whom you were called into the fellowship of His Son Jesus Christ our Lord.  

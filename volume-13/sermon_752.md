@@ -1,3 +1,10 @@
+---
+title: "Sermon 752 — The King In His Beauty"
+linkTitle: "Sermon 752"
+description: "Your eyes shall see the King in His beauty: they shall behold the land that is very far off. (Isaiah 33:17) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 752 | The King In His Beauty
 
 > Your eyes shall see the King in His beauty: they shall behold the land that is very far off.  

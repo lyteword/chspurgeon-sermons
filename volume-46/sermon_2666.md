@@ -1,3 +1,10 @@
+---
+title: "Sermon 2666 — The Sorrowful Man's Question"
+linkTitle: "Sermon 2666"
+description: "Why is light given to a man whose way is hidden, and whom God has hedged in? (Job 3:23) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2666 | The Sorrowful Man's Question
 
 > Why is light given to a man whose way is hidden, and whom God has hedged in?  

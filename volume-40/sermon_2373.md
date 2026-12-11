@@ -1,3 +1,10 @@
+---
+title: "Sermon 2373 — The Weary Dove's Return"
+linkTitle: "Sermon 2373"
+description: "But the dove found no rest for the sole of her foot and she returned into the ark to him, for the waters were on the face of the whole earth. So he... (Genesis 8:9) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2373 | The Weary Dove's Return
 
 > But the dove found no rest for the sole of her foot and she returned into the ark to him, for the waters were on the face of the whole earth. So he put out his hand and took her, and drew her into the ark to himself.  

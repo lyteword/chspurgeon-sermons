@@ -1,3 +1,10 @@
+---
+title: "Sermon 278 — Grieving the Holy Spirit"
+linkTitle: "Sermon 278"
+description: "And grieve not the Holy Spirit of God, whereby ye are sealed unto the day of redemption. (Ephesians 4:30) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 278 | Grieving the Holy Spirit
 
 > And grieve not the Holy Spirit of God, whereby ye are sealed unto the day of redemption.  

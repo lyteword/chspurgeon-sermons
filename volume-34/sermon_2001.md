@@ -1,3 +1,10 @@
+---
+title: "Sermon 2001 — A Little Sanctuary"
+linkTitle: "Sermon 2001"
+description: "Therefore say, Thus saith the Lord God; Although I have cast them far off among the heathen, and although I have scattered them among the countries... (Ezekiel 11:16) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2001 | A Little Sanctuary
 
 > Therefore say, Thus saith the Lord God; Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them, as a little sanctuary in the countries where they shall come.  

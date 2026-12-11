@@ -1,3 +1,10 @@
+---
+title: "Sermon 74 — A Willing People and an Immutable Leader"
+linkTitle: "Sermon 74"
+description: "Thy people shall be willing in the day of thy power, in the beauties of holiness from the womb of the morning: thou hast the dew of thy youth. (Psalm 110:3) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 74 | A Willing People and an Immutable Leader
 
 > Thy people shall be willing in the day of thy power, in the beauties of holiness from the womb of the morning: thou hast the dew of thy youth.  

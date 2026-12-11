@@ -1,3 +1,10 @@
+---
+title: "Sermon 1721 — Glory!"
+linkTitle: "Sermon 1721"
+description: "Who has called us unto His eternal glory. (1 Peter 5:10) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1721 | Glory!
 
 > Who has called us unto His eternal glory.  

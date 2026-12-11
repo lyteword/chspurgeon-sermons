@@ -1,3 +1,10 @@
+---
+title: "Sermon 1083 — Living Temples for the Living God"
+linkTitle: "Sermon 1083"
+description: "Thus says the Lord, Heaven is My throne and earth is My footstool. Where is the house that you build unto Me? And where is the place of My rest?... (Isaiah 66:1, 2) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1083 | Living Temples for the Living God
 
 > Thus says the Lord, Heaven is My throne and earth is My footstool. Where is the house that you build unto Me? And where is the place of My rest? For all those things has My hand made, and all those things have been, says the Lord; but to this man will I look, even to him that is poor and of a contrite spirit and trembles at My Word.  

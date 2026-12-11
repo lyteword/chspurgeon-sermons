@@ -1,3 +1,10 @@
+---
+title: "Sermon 1997 — God's Longsuffering: An Appeal to the Conscience"
+linkTitle: "Sermon 1997"
+description: "And account that the longsuffering of our Lord is salvation. (2 Peter 3:15) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1997 | God's Longsuffering: An Appeal to the Conscience
 
 > And account that the longsuffering of our Lord is salvation.  

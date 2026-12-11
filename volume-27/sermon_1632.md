@@ -1,3 +1,10 @@
+---
+title: "Sermon 1632 — The Nazarene and the Sect of the Nazarenes"
+linkTitle: "Sermon 1632"
+description: "And He came and dwelt in a city called Nazareth: that it might be fulfilled which was spoken by the Prophets, He shall be called a Nazarene. (Matthew 2:23) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1632 | The Nazarene and the Sect of the Nazarenes
 
 > And He came and dwelt in a city called Nazareth: that it might be fulfilled which was spoken by the Prophets, He shall be called a Nazarene.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1065 — The Healing of One Born Blind"
+linkTitle: "Sermon 1065"
+description: "Since the world began was it not heard that any man opened the eyes of one that was born blind. (John 9:32) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1065 | The Healing of One Born Blind
 
 > Since the world began was it not heard that any man opened the eyes of one that was born blind.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1277 — Trial by the Word"
+linkTitle: "Sermon 1277"
+description: "Until the time that his word came: the word of the LORD tried him. (Psalm 105:19) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1277 | Trial by the Word
 
 > Until the time that his word came: the word of the LORD tried him.  

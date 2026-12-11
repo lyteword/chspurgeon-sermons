@@ -1,3 +1,10 @@
+---
+title: "Sermon 2880 — New Tokens of Ancient Love"
+linkTitle: "Sermon 2880"
+description: "The Lord hath appeared of old unto me, saying, Yes, I have loved you with an everlasting love: therefore with loving kindness have I drawn you. (Jeremiah 31:3) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2880 | New Tokens of Ancient Love
 
 > The Lord hath appeared of old unto me, saying, Yes, I have loved you with an everlasting love: therefore with loving kindness have I drawn you.  

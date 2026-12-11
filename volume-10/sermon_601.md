@@ -1,3 +1,10 @@
+---
+title: "Sermon 601 — A Solemn Enquiry Concerning Our Families"
+linkTitle: "Sermon 601"
+description: "And the men said unto Lot, have you here any besides? Son-in-law and your sons, and your daughters and whatever you have in the city, bring them out... (Genesis 19:12) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 601 | A Solemn Enquiry Concerning Our Families
 
 > And the men said unto Lot, have you here any besides? Son-in-law and your sons, and your daughters and whatever you have in the city, bring them out of this place.  

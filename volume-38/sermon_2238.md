@@ -1,3 +1,10 @@
+---
+title: "Sermon 2238 — \"You Are Now the Blessed of the Lord\""
+linkTitle: "Sermon 2238"
+description: "You are now the blessed of the Lord. (Genesis 26:29) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2238 | "You Are Now the Blessed of the Lord"
 
 > You are now the blessed of the Lord.  

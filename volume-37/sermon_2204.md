@@ -1,3 +1,10 @@
+---
+title: "Sermon 2204 — Sin: Its Springhead, Stream and Sea"
+linkTitle: "Sermon 2204"
+description: "Our fathers understood not Your wonders in Egypt; they remembered not the multitude of Your mercies; but provoked Him at the sea, even at the Red Sea. (Psalm 106:7) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2204 | Sin: Its Springhead, Stream and Sea
 
 > Our fathers understood not Your wonders in Egypt; they remembered not the multitude of Your mercies; but provoked Him at the sea, even at the Red Sea.  

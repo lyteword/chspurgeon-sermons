@@ -1,3 +1,10 @@
+---
+title: "Sermon 3103 — A Pastoral Visit"
+linkTitle: "Sermon 3103"
+description: "The Church in your house. (Philemon 1:2) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 3103 | A Pastoral Visit
 
 > The Church in your house.  

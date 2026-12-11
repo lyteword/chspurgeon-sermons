@@ -1,3 +1,10 @@
+---
+title: "Sermon 603 — Now"
+linkTitle: "Sermon 603"
+description: "For He says, I have heard You in a time accepted and in the day of salvation have I succored You: behold, now is the accepted time; behold, now... (2 Corinthians 6:2) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 603 | Now
 
 > For He says, I have heard You in a time accepted and in the day of salvation have I succored You: behold, now is the accepted time; behold, now is the day of salvation.  

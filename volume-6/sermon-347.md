@@ -1,3 +1,10 @@
+---
+title: "Sermon 347 — Preaching! Man's Privilege and God's Power"
+linkTitle: "Sermon 347"
+description: "For Herod feared John, knowing that he was a just man and an holy, and observed him; and when he heard him, he did many things, and heard him gladly. (Mark 6:20) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 347 | Preaching! Man's Privilege and God's Power
 
 > For Herod feared John, knowing that he was a just man and an holy, and observed him; and when he heard him, he did many things, and heard him gladly.  

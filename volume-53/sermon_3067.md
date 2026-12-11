@@ -1,3 +1,10 @@
+---
+title: "Sermon 3067 — A Bold Challenge Justified"
+linkTitle: "Sermon 3067"
+description: "Who is he who condemns? It is Christ who died, yes rather, who is risen again, who is even at the right hand of God, who also makes intercession for... (Romans 8:34) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 3067 | A Bold Challenge Justified
 
 > Who is he who condemns? It is Christ who died, yes rather, who is risen again, who is even at the right hand of God, who also makes intercession for us.  

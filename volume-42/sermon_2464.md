@@ -1,3 +1,10 @@
+---
+title: "Sermon 2464 — The Power of a Sigh"
+linkTitle: "Sermon 2464"
+description: "For the oppression of the poor, for the sighing of the needy, now will I arise, says the Lord; I will set him in safety from him that puffs at him. (Psalm 12:5) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2464 | The Power of a Sigh
 
 > For the oppression of the poor, for the sighing of the needy, now will I arise, says the Lord; I will set him in safety from him that puffs at him.  

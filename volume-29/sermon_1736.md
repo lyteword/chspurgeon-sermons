@@ -1,3 +1,10 @@
+---
+title: "Sermon 1736 — The King's Weighings"
+linkTitle: "Sermon 1736"
+description: "Talk no more so exceedingly proud; let not arrogance come out of your mouth, for the Lord is the God of knowledge and by Him actions are weighed. (1 Samuel 2:3) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1736 | The King's Weighings
 
 > Talk no more so exceedingly proud; let not arrogance come out of your mouth, for the Lord is the God of knowledge and by Him actions are weighed.  

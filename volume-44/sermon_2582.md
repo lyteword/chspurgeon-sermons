@@ -1,3 +1,10 @@
+---
+title: "Sermon 2582 — Alto and Bass"
+linkTitle: "Sermon 2582"
+description: "He has filled the hungry with good things; and the rich He has sent away empty. (Luke 1:53) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2582 | Alto and Bass
 
 > He has filled the hungry with good things; and the rich He has sent away empty.  

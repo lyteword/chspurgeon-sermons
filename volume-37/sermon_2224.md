@@ -1,3 +1,10 @@
+---
+title: "Sermon 2224 — \"If You Can\": \"If You Can\""
+linkTitle: "Sermon 2224"
+description: "If You can do anything, have compassion on us, and help us. Jesus said unto him, If you can believe, all things are possible to him that believes. (Mark 9:22,23) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2224 | "If You Can": "If You Can"
 
 > If You can do anything, have compassion on us, and help us. Jesus said unto him, If you can believe, all things are possible to him that believes.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 732 — The Heart: A Den of Evil"
+linkTitle: "Sermon 732"
+description: "For out of the heart proceed evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies. (Matthew 15:19) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 732 | The Heart: A Den of Evil
 
 > For out of the heart proceed evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies.  

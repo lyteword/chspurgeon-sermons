@@ -1,3 +1,10 @@
+---
+title: "Sermon 259 — A Home Mission Sermon"
+linkTitle: "Sermon 259"
+description: "Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou... (Ecclesiastes 9:10) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 259 | A Home Mission Sermon
 
 > Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest.  

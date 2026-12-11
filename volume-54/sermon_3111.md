@@ -1,3 +1,10 @@
+---
+title: "Sermon 3111 — Warning and Encouragement"
+linkTitle: "Sermon 3111"
+description: "And Esau said unto his father, Have you but one blessing, my Father? Bless me, even me, also, O my Father. And Esau lifted up his voice and wept. (Genesis 27:38) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3111 | Warning and Encouragement
 
 > And Esau said unto his father, Have you but one blessing, my Father? Bless me, even me, also, O my Father. And Esau lifted up his voice and wept.  

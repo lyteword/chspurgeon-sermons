@@ -1,3 +1,10 @@
+---
+title: "Sermon 886 — A Safe Prospective"
+linkTitle: "Sermon 886"
+description: "At the time appointed the end shall be. (Daniel 8:19) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 886 | A Safe Prospective
 
 > At the time appointed the end shall be.  

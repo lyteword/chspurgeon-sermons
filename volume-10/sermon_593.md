@@ -1,3 +1,10 @@
+---
+title: "Sermon 593 — Inward Conflicts"
+linkTitle: "Sermon 593"
+description: "Return, return, O Shulamite; return, return, that we may look upon you. What will you see in the Shulamite? As it were the company of two... (Song of Solomon 6:13) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 593 | Inward Conflicts
 
 > Return, return, O Shulamite; return, return, that we may look upon you. What will you see in the Shulamite? As it were the company of two armies.  

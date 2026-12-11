@@ -1,3 +1,10 @@
+---
+title: "Sermon 66 & 67 — The Resurrection of the Dead"
+linkTitle: "Sermon 66 & 67"
+description: "There shall be a resurrection of the dead, both the of the just and unjust. (Acts 24:15) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 66 & 67 | The Resurrection of the Dead
 
 > There shall be a resurrection of the dead, both the of the just and unjust.  

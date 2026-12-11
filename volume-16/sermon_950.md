@@ -1,3 +1,10 @@
+---
+title: "Sermon 950 — Means for Restoring the Banished"
+linkTitle: "Sermon 950"
+description: "Neither does God respect any person: yet does He devise means, that His banished are not expelled from Him. (2 Samuel 14:14) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 950 | Means for Restoring the Banished
 
 > Neither does God respect any person: yet does He devise means, that His banished are not expelled from Him.  

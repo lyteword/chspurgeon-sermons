@@ -1,3 +1,10 @@
+---
+title: "Sermon 1361 — The Final Perseverance of the Saints"
+linkTitle: "Sermon 1361"
+description: "The righteous, also, shall hold on his way. (Job 17:9) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1361 | The Final Perseverance of the Saints
 
 > The righteous, also, shall hold on his way.  

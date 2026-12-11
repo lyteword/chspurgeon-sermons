@@ -1,3 +1,10 @@
+---
+title: "Sermon 3278 — The Wordless Book"
+linkTitle: "Sermon 3278"
+description: "Wash me, and I shall be whiter than snow. (Psalm 51:7) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3278 | The Wordless Book
 
 > Wash me, and I shall be whiter than snow.  

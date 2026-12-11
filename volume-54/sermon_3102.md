@@ -1,3 +1,10 @@
+---
+title: "Sermon 3102 — The Forerunner"
+linkTitle: "Sermon 3102"
+description: "Where the Forerunner is for us entered, even Jesus. (Hebrews 6:20) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 3102 | The Forerunner
 
 > Where the Forerunner is for us entered, even Jesus.  

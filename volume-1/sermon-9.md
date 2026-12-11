@@ -1,3 +1,10 @@
+---
+title: "Sermon 9 — Spiritual Liberty"
+linkTitle: "Sermon 9"
+description: "Where the Spirit of the Lord is, there is liberty. (2 Corinthians 3:17) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 9 | Spiritual Liberty
 
 > Where the Spirit of the Lord is, there is liberty.  

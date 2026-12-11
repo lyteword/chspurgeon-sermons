@@ -1,3 +1,10 @@
+---
+title: "Sermon 3504 — Following Christ"
+linkTitle: "Sermon 3504"
+description: "And Ittai answered the king, and said, as the Lord liveth, and as my lord the king liveth, surely in what place my lord the king shall be, whether... (2 Samuel 15:21) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3504 | Following Christ
 
 > And Ittai answered the king, and said, as the Lord liveth, and as my lord the king liveth, surely in what place my lord the king shall be, whether in death or life, even there also will thy servant be.  

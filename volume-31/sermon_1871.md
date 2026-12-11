@@ -1,3 +1,10 @@
+---
+title: "Sermon 1871 — Love's Transformations: A Communion Meditation"
+linkTitle: "Sermon 1871"
+description: "If you loved Me, you would rejoice because I said, I go unto the Father. (John 14:28) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1871 | Love's Transformations: A Communion Meditation
 
 > If you loved Me, you would rejoice because I said, I go unto the Father.  

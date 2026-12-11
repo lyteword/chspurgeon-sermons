@@ -1,3 +1,10 @@
+---
+title: "Sermon 561 — Expiation"
+linkTitle: "Sermon 561"
+description: "Thou shalt make his soul an offering for sin. (Isaiah 53:10) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 561 | Expiation
 
 > Thou shalt make his soul an offering for sin.  

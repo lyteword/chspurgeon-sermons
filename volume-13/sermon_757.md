@@ -1,3 +1,10 @@
+---
+title: "Sermon 757 — In the Hay Field"
+linkTitle: "Sermon 757"
+description: "He causes the grass to grow for the cattle. (Psalm 104:14) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 757 | In the Hay Field
 
 > He causes the grass to grow for the cattle.  

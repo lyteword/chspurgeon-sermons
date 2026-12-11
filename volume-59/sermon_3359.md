@@ -1,3 +1,10 @@
+---
+title: "Sermon 3359 — Penitence, Pardon and Peace"
+linkTitle: "Sermon 3359"
+description: "And, behold, a woman in the city, who was a sinner, when she knew that Jesus sat at the table in the Pharisee's house, brought an alabaster box of... (Luke 7:37-38) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 3359 | Penitence, Pardon and Peace
 
 > And, behold, a woman in the city, who was a sinner, when she knew that Jesus sat at the table in the Pharisee's house, brought an alabaster box of ointment, and stood at His feet behind Him weeping, and she began to wash His feet with her tears, and wiped them with the hair of her head, and kissed His feet and she anointed them with the ointment.  

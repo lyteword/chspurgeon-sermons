@@ -1,3 +1,10 @@
+---
+title: "Sermon 2629 — God's Work in Man"
+linkTitle: "Sermon 2629"
+description: "And it shall be in that day, says the Lord, that you shall call Me, Ishi; and shall call Me no more, Baali. For I will take away the names of Baalim... (Hosea 2:16) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2629 | God's Work in Man
 
 > And it shall be in that day, says the Lord, that you shall call Me, Ishi; and shall call Me no more, Baali. For I will take away the names of Baalim out of her mouth, and they shall no more be remembered by their name.  

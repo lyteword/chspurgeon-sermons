@@ -1,3 +1,10 @@
+---
+title: "Sermon 652 — Jesus The Shepherd"
+linkTitle: "Sermon 652"
+description: "He shall feed His flock like a shepherd. (Isaiah 40:11) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 652 | Jesus The Shepherd
 
 > He shall feed His flock like a shepherd.  

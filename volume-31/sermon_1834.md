@@ -1,3 +1,10 @@
+---
+title: "Sermon 1834 — To Lovers of Jesus: An Example"
+linkTitle: "Sermon 1834"
+description: "She has worked a good work for Me. (Mark 14:6) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1834 | To Lovers of Jesus: An Example
 
 > She has worked a good work for Me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3300 — Titles of Honor"
+linkTitle: "Sermon 3300"
+description: "Brethren beloved of the Lord. (2 Thessalonians 2:13) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 3300 | Titles of Honor
 
 > Brethren beloved of the Lord.  

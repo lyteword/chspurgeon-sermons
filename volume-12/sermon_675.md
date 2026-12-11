@@ -1,3 +1,10 @@
+---
+title: "Sermon 675 — Spring In The Heart"
+linkTitle: "Sermon 675"
+description: "You water the ridges abundantly: You settle the furrows: You make it soft with showers: You bless its growth. (Psalm 65:10) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 675 | Spring In The Heart
 
 > You water the ridges abundantly: You settle the furrows: You make it soft with showers: You bless its growth.  

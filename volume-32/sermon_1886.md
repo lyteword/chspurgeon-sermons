@@ -1,3 +1,10 @@
+---
+title: "Sermon 1886 — God's Remembrance of His Covenant"
+linkTitle: "Sermon 1886"
+description: "Nevertheless He regarded their affliction, when He heard their cry: And He remembered, for their sake, His Covenant, and repented according to the... (Psalm 106:44,45) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1886 | God's Remembrance of His Covenant
 
 > Nevertheless He regarded their affliction, when He heard their cry: And He remembered, for their sake, His Covenant, and repented according to the multitude of His mercies.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2310 — Howling Changed To Singing"
+linkTitle: "Sermon 2310"
+description: "How long will You forget me, O Lord? Forever? How long will You hide Your face from me? How long shall I take counsel in my soul, having sorrow... (Psalm 13:1, 2, 6) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2310 | Howling Changed To Singing
 
 > How long will You forget me, O Lord? Forever? How long will You hide Your face from me? How long shall I take counsel in my soul, having sorrow in my heart daily? How long shall my enemy be exalted over me?... I will sing unto the Lord, because He has dealt bountifully with me.  

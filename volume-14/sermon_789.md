@@ -1,3 +1,10 @@
+---
+title: "Sermon 789 — Lingerers Hastened"
+linkTitle: "Sermon 789"
+description: "And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two daughters the Lord being... (Genesis 19:16) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 789 | Lingerers Hastened
 
 > And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two daughters the Lord being merciful unto him: and they brought him forth, and set him outside the city.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1812 — A Wonder Explained By Greater Wonders"
+linkTitle: "Sermon 1812"
+description: "You drew near in the day that I called upon You: You said, Fear not. (Lamentations 3:57) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1812 | A Wonder Explained By Greater Wonders
 
 > You drew near in the day that I called upon You: You said, Fear not.  

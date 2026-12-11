@@ -1,3 +1,10 @@
+---
+title: "Sermon 416 — The Shield Of Faith"
+linkTitle: "Sermon 416"
+description: "Above all, taking the shield of faith, wherewith you shall be able to quench all the fiery darts of the wicked. (Ephesians 6:16) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 416 | The Shield Of Faith
 
 > Above all, taking the shield of faith, wherewith you shall be able to quench all the fiery darts of the wicked.  

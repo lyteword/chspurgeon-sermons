@@ -1,3 +1,10 @@
+---
+title: "Sermon 1406 — Remember!"
+linkTitle: "Sermon 1406"
+description: "You shall remember that you were a bondman in the land of Egypt, and the Lord your God redeemed you. (Deuteronomy 15:15) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1406 | Remember!
 
 > You shall remember that you were a bondman in the land of Egypt, and the Lord your God redeemed you.  

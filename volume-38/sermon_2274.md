@@ -1,3 +1,10 @@
+---
+title: "Sermon 2274 — God's People Melted and Tried"
+linkTitle: "Sermon 2274"
+description: "Therefore thus says the Lord of Hosts, Behold, I will melt them, and try them; for how shall I deal with the daughter of My people? (Jeremiah 9:7) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2274 | God's People Melted and Tried
 
 > Therefore thus says the Lord of Hosts, Behold, I will melt them, and try them; for how shall I deal with the daughter of My people?  

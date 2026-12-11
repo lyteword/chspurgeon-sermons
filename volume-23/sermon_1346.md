@@ -1,3 +1,10 @@
+---
+title: "Sermon 1346 — Guile Forsaken When Guilt Is Forgiven"
+linkTitle: "Sermon 1346"
+description: "Blessed is the man unto whom the Lord imputes not iniquity, and in whose spirit there is no guile. (Psalm 32:2) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1346 | Guile Forsaken When Guilt Is Forgiven
 
 > Blessed is the man unto whom the Lord imputes not iniquity, and in whose spirit there is no guile.  

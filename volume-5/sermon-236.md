@@ -1,3 +1,10 @@
+---
+title: "Sermon 236 — The Shameful Sufferer"
+linkTitle: "Sermon 236"
+description: "Who for the joy that was set before him endured the cross, despising the shame, and is now set down at the right hand of the throne of God. (Hebrews 12:2) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 236 | The Shameful Sufferer
 
 > Who for the joy that was set before him endured the cross, despising the shame, and is now set down at the right hand of the throne of God.  

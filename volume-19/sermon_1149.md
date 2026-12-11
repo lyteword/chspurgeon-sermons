@@ -1,3 +1,10 @@
+---
+title: "Sermon 1149 — My Restorer"
+linkTitle: "Sermon 1149"
+description: "He restores my soul. (Psalm 23:3) — A sermon by Charles H. Spurgeon."
+weight: 61
+---
+
 # Sermon 1149 | My Restorer
 
 > He restores my soul.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2603 — Comfort for the Tempted"
+linkTitle: "Sermon 2603"
+description: "There has no temptation taken you but such as is common to man: but God is faithful, who will not allow you to be tempted beyond what you are... (1 Corinthians 10:13) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2603 | Comfort for the Tempted
 
 > There has no temptation taken you but such as is common to man: but God is faithful, who will not allow you to be tempted beyond what you are able, but with the temptation will also make the way of escape, that you may be able to bear it  

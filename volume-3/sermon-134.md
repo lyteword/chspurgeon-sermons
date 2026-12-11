@@ -1,3 +1,10 @@
+---
+title: "Sermon 134 — Elijah's Appeal to the Undecided"
+linkTitle: "Sermon 134"
+description: "How long halt ye between two opinions? If the Lord be God, follow him; if Baal, then follow him. (1 Kings 18:21) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 134 | Elijah's Appeal to the Undecided
 
 > How long halt ye between two opinions? If the Lord be God, follow him; if Baal, then follow him.  

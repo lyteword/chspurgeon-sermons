@@ -1,3 +1,10 @@
+---
+title: "Sermon 802 — Good Earnests of Great Success"
+linkTitle: "Sermon 802"
+description: "And the word of God increased; and the number of the disciples multiplied in Jerusalem greatly; and a great company of the priests were obedient to the... (Acts 6:7) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 802 | Good Earnests of Great Success
 
 > And the word of God increased; and the number of the disciples multiplied in Jerusalem greatly; and a great company of the priests were obedient to the faith.  

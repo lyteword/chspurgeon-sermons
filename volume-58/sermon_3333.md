@@ -1,3 +1,10 @@
+---
+title: "Sermon 3333 — God's King Magnified"
+linkTitle: "Sermon 3333"
+description: "His enemies will I clothe with shame: but upon Himself shall His crown flourish. (Psalm 132:18) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3333 | God's King Magnified
 
 > His enemies will I clothe with shame: but upon Himself shall His crown flourish.  

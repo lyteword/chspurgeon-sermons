@@ -1,3 +1,10 @@
+---
+title: "Sermon 548 — Forward! Forward! Forward!"
+linkTitle: "Sermon 548"
+description: "And the Lord said unto Moses, Why cry you unto Me? Speak unto the children of Israel, that they go forward. (Exodus 14:15) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 548 | Forward! Forward! Forward!
 
 > And the Lord said unto Moses, Why cry you unto Me? Speak unto the children of Israel, that they go forward.  

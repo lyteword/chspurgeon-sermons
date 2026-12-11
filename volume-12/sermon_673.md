@@ -1,3 +1,10 @@
+---
+title: "Sermon 673 — Secret Sins Driven Out By Stinging Hornets"
+linkTitle: "Sermon 673"
+description: "Moreover the Lord your God will send the hornet among them, until those who are left, who hide themselves from you, are destroyed. (Deuteronomy 7:20) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 673 | Secret Sins Driven Out By Stinging Hornets
 
 > Moreover the Lord your God will send the hornet among them, until those who are left, who hide themselves from you, are destroyed.  

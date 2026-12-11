@@ -1,3 +1,10 @@
+---
+title: "Sermon 947 — Seeking For Jesus"
+linkTitle: "Sermon 947"
+description: "Seeking for Jesus. (John 6:24) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 947 | Seeking For Jesus
 
 > Seeking for Jesus.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2182 — Jehovah-Shammah, a Glorious Name for the New Year"
+linkTitle: "Sermon 2182"
+description: "The name of the city from that day shall be, The Lord Is There (Ezekiel 48:35) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2182 | Jehovah-Shammah, a Glorious Name for the New Year
 
 > The name of the city from that day shall be, The Lord Is There  

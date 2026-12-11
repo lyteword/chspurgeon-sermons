@@ -1,3 +1,10 @@
+---
+title: "Sermon 2652 — Seeing Christ's Day"
+linkTitle: "Sermon 2652"
+description: "Your father Abraham rejoiced to see My day: and he saw it, and was glad. (John 8:56) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2652 | Seeing Christ's Day
 
 > Your father Abraham rejoiced to see My day: and he saw it, and was glad.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2999 — Railings"
+linkTitle: "Sermon 2999"
+description: "When you build a new house, then you shall make a railing for your roof that you bring not guilt of bloodshed on your household, if any man fall... (Deuteronomy 22:8) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2999 | Railings
 
 > When you build a new house, then you shall make a railing for your roof that you bring not guilt of bloodshed on your household, if any man fall from it.  

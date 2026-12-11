@@ -1,3 +1,10 @@
+---
+title: "Sermon 3122 — Craving the Best Things"
+linkTitle: "Sermon 3122"
+description: "And David said, There is none like that; give it to me. (1 Samuel 21:9) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3122 | Craving the Best Things
 
 > And David said, There is none like that; give it to me.  

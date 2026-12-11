@@ -1,3 +1,10 @@
+---
+title: "Sermon 487 — A Tempted Savior: Our Best Succor"
+linkTitle: "Sermon 487"
+description: "For in that He Himself has suffered being tempted, He is able to succor them that are tempted. (Hebrews 2:18) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 487 | A Tempted Savior: Our Best Succor
 
 > For in that He Himself has suffered being tempted, He is able to succor them that are tempted.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 471 — Accepted In The Beloved"
+linkTitle: "Sermon 471"
+description: "He has made us accepted in the Beloved. (Ephesians 1:6) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 471 | Accepted In The Beloved
 
 > He has made us accepted in the Beloved.  

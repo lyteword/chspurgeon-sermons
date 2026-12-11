@@ -1,3 +1,10 @@
+---
+title: "Sermon 2764 — The Cloud of Doves"
+linkTitle: "Sermon 2764"
+description: "Who are these who fly as a cloud, and like doves to their roosts? (Isaiah 60:8) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2764 | The Cloud of Doves
 
 > Who are these who fly as a cloud, and like doves to their roosts?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3327 — Our Lord's Heroic Endurance"
+linkTitle: "Sermon 3327"
+description: "For consider Him that endured such contradiction of sinners against Himself lest you be weary and faint in your minds. (Hebrews 12:3) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3327 | Our Lord's Heroic Endurance
 
 > For consider Him that endured such contradiction of sinners against Himself lest you be weary and faint in your minds.  

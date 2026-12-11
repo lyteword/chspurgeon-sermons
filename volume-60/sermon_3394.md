@@ -1,3 +1,10 @@
+---
+title: "Sermon 3394 — \"Who Is This?\""
+linkTitle: "Sermon 3394"
+description: "When He was come into Jerusalem, all the city was moved, saying, 'Who is this?' (Matthew 21:10) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3394 | "Who Is This?"
 
 > When He was come into Jerusalem, all the city was moved, saying, 'Who is this?'  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 345 — Self-Sufficiency Slain"
+linkTitle: "Sermon 345"
+description: "Without Me you can do nothing. (John 15:5) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 345 | Self-Sufficiency Slain
 
 > Without Me you can do nothing.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1529 — A Powerful Reason For Coming To Christ"
+linkTitle: "Sermon 1529"
+description: "A great multitude, when they had heard what great things He did, came unto Him. (Mark 3:8) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1529 | A Powerful Reason For Coming To Christ
 
 > A great multitude, when they had heard what great things He did, came unto Him.  

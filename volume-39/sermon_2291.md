@@ -1,3 +1,10 @@
+---
+title: "Sermon 2291 — \"Dare To Be a Daniel\""
+linkTitle: "Sermon 2291"
+description: "But Daniel purposed in his heart that he would not defile himself with the portion of the king's meat, nor with the wine which he drank. (Daniel 1:8) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2291 | "Dare To Be a Daniel"
 
 > But Daniel purposed in his heart that he would not defile himself with the portion of the king's meat, nor with the wine which he drank.  

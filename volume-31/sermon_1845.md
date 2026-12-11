@@ -1,3 +1,10 @@
+---
+title: "Sermon 1845 — The Pity of the Lord: The Comfort of the Afflicted"
+linkTitle: "Sermon 1845"
+description: "Behold, we count them happy which endure. You have heard of the patience of Job, and have seen the end of the Lord; that the Lord is full of pity, and... (James 5:11) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1845 | The Pity of the Lord: The Comfort of the Afflicted
 
 > Behold, we count them happy which endure. You have heard of the patience of Job, and have seen the end of the Lord; that the Lord is full of pity, and of tender mercy.  

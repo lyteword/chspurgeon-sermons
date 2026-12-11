@@ -1,3 +1,10 @@
+---
+title: "Sermon 2936 — Christ's \"New Commandment\""
+linkTitle: "Sermon 2936"
+description: "A new commandment I give unto you, that you love one another: as I have loved you, that you also love one another. By this all will know that you... (John 13:34,35) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2936 | Christ's "New Commandment"
 
 > A new commandment I give unto you, that you love one another: as I have loved you, that you also love one another. By this all will know that you are My disciples, if you have love for one another.  

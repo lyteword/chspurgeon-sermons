@@ -1,3 +1,10 @@
+---
+title: "Sermon 197 — The Spies"
+linkTitle: "Sermon 197"
+description: "And they brought up an evil report of the land which they had searched unto the children of Israel, saying, The land, through which we have gone to... (Numbers 13:32) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 197 | The Spies
 
 > And they brought up an evil report of the land which they had searched unto the children of Israel, saying, The land, through which we have gone to search it, is a land that eateth up the inhabitants thereof; and all the people that we saw in it are men of a great stature.  

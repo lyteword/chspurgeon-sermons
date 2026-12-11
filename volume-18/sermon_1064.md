@@ -1,3 +1,10 @@
+---
+title: "Sermon 1064 — Salvation All of Grace"
+linkTitle: "Sermon 1064"
+description: "By grace are you saved. (Ephesians 2:8) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1064 | Salvation All of Grace
 
 > By grace are you saved.  

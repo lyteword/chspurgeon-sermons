@@ -1,3 +1,10 @@
+---
+title: "Sermon 195 — Looking Unto Jesus"
+linkTitle: "Sermon 195"
+description: "They looked unto him, and were lightened: and their faces were not ashamed. (Psalm 34:5) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 195 | Looking Unto Jesus
 
 > They looked unto him, and were lightened: and their faces were not ashamed.  

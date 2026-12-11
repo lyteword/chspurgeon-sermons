@@ -1,3 +1,10 @@
+---
+title: "Sermon 2488 — Christ's Love to His Spouse"
+linkTitle: "Sermon 2488"
+description: "Christ also loved the Church, and gave Himself for it. (Ephesians 5:25) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2488 | Christ's Love to His Spouse
 
 > Christ also loved the Church, and gave Himself for it.  

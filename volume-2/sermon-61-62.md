@@ -1,3 +1,10 @@
+---
+title: "Sermon 61 & 62 — The Beatific Vision"
+linkTitle: "Sermon 61 & 62"
+description: "We shall see him as he is. (1 John 3:2) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 61 & 62 | The Beatific Vision
 
 > We shall see him as he is.  

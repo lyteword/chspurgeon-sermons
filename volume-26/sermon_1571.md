@@ -1,3 +1,10 @@
+---
+title: "Sermon 1571 — The Joy Of Jesus"
+linkTitle: "Sermon 1571"
+description: "In that hour Jesus rejoiced in spirit and said, I thank You, O Father, Lord of Heaven and earth, that You have hid these things from the wise and... (Luke 10:21,22) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1571 | The Joy Of Jesus
 
 > In that hour Jesus rejoiced in spirit and said, I thank You, O Father, Lord of Heaven and earth, that You have hid these things from the wise and prudent and have revealed them unto babes. Even so, Father, for so it seemed good in Your sight. All things are delivered to Me of My Father: and no man knows who the Son is, but the Father; and who the Father is, but the Son and He to whom the Son will reveal Him.  

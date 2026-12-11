@@ -1,3 +1,10 @@
+---
+title: "Sermon 1070 — Wrecked, But Not Reckless"
+linkTitle: "Sermon 1070"
+description: "All hope that we should be saved was then taken away. (Acts 27:20) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1070 | Wrecked, But Not Reckless
 
 > All hope that we should be saved was then taken away.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2570 — Jesus Sitting on the Well"
+linkTitle: "Sermon 2570"
+description: "Jesus therefore, being wearied with His journey, sat thus on the well: and it was about the sixth hour. (John 4:6) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2570 | Jesus Sitting on the Well
 
 > Jesus therefore, being wearied with His journey, sat thus on the well: and it was about the sixth hour.  

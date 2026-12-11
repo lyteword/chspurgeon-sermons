@@ -1,3 +1,10 @@
+---
+title: "Sermon 1554 — Redemption By Price"
+linkTitle: "Sermon 1554"
+description: "You are not your own: for you are bought with a price. (1 Corinthians 6:19,20) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1554 | Redemption By Price
 
 > You are not your own: for you are bought with a price.  

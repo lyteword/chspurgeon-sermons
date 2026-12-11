@@ -1,3 +1,10 @@
+---
+title: "Sermon 2177 — Camp Law and Camp Life"
+linkTitle: "Sermon 2177"
+description: "For the Lord your God walks in the midst of your camp, to deliver you, and to give up your enemies before you, therefore shall your camp be holy... (Deuteronomy 23:14) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 2177 | Camp Law and Camp Life
 
 > For the Lord your God walks in the midst of your camp, to deliver you, and to give up your enemies before you, therefore shall your camp be holy that He sees no unclean thing in you, and turn away from you.  

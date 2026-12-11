@@ -1,3 +1,10 @@
+---
+title: "Sermon 3345 — Sunlight for Cloudy Days"
+linkTitle: "Sermon 3345"
+description: "But I am poor and needy, yet the Lord thinks upon me. (Psalm 40:17) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 3345 | Sunlight for Cloudy Days
 
 > But I am poor and needy, yet the Lord thinks upon me.  

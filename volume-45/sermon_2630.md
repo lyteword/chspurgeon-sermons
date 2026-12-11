@@ -1,3 +1,10 @@
+---
+title: "Sermon 2630 — What Jesus Would Do"
+linkTitle: "Sermon 2630"
+description: "How often would I have gathered your children together, even as a hen gathers her chickens under her wings, and you would not! (Matthew 23:37) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2630 | What Jesus Would Do
 
 > How often would I have gathered your children together, even as a hen gathers her chickens under her wings, and you would not!  

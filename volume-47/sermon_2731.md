@@ -1,3 +1,10 @@
+---
+title: "Sermon 2731 — Bringing Sinners to the Savior"
+linkTitle: "Sermon 2731"
+description: "And one of the multitude answered and said, Master, I have brought unto You my son, who has a dumb spirit; and wherever he takes him, he tears him... (Mark 9:17-20) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2731 | Bringing Sinners to the Savior
 
 > And one of the multitude answered and said, Master, I have brought unto You my son, who has a dumb spirit; and wherever he takes him, he tears him: and he foams, and gnashes with his teeth, and pines away: and I spoke to Your disciples that they should cast him out; and they could not. He answered him, and said, O faithless generation, how long shall I be with you? How long shall I bear with you? Bring him to Me. And they brought him to Him: and when he saw Him, straightway the spirit convulsed him; and he fell on the ground, and wallowed foaming at the mouth.  

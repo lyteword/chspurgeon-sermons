@@ -1,3 +1,10 @@
+---
+title: "Sermon 3380 — Our Lord's Voluntary Poverty"
+linkTitle: "Sermon 3380"
+description: "For you know the Grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor; that you, through His poverty... (2 Corinthians 8:9) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 3380 | Our Lord's Voluntary Poverty
 
 > For you know the Grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor; that you, through His poverty, might be rich.  

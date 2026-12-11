@@ -1,3 +1,10 @@
+---
+title: "Sermon 1705 — The Hearing of Faith"
+linkTitle: "Sermon 1705"
+description: "This only would I learn of you, did you receive the Spirit by the works of the Law, or by the hearing of faith? (Galatians 3:2) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1705 | The Hearing of Faith
 
 > This only would I learn of you, did you receive the Spirit by the works of the Law, or by the hearing of faith?  

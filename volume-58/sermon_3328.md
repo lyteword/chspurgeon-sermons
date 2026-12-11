@@ -1,3 +1,10 @@
+---
+title: "Sermon 3328 — Guests for the Royal Feast"
+linkTitle: "Sermon 3328"
+description: "Then said He to His servants, The wedding is ready, but they which were invited were not worthy Go you therefore into the highways, and as many as... (Matthew 22:8-10) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 3328 | Guests for the Royal Feast
 
 > Then said He to His servants, The wedding is ready, but they which were invited were not worthy Go you therefore into the highways, and as many as you shall find, invite to the marriage. So those servants went out into the highways, and gathered together all as many as they found, both bad and good: and the wedding was furnished with guests.  

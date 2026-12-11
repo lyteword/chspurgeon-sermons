@@ -1,3 +1,10 @@
+---
+title: "Sermon 1803 — Jehovah-Jireh"
+linkTitle: "Sermon 1803"
+description: "And Abraham called the name of that place Jehovah-jireh: as it is said to this day, In the mount of the Lord it shall be seen. (Genesis 22:14) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1803 | Jehovah-Jireh
 
 > And Abraham called the name of that place Jehovah-jireh: as it is said to this day, In the mount of the Lord it shall be seen.  

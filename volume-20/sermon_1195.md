@@ -1,3 +1,10 @@
+---
+title: "Sermon 1195 — Abundant Pardon"
+linkTitle: "Sermon 1195"
+description: "He will abundantly pardon. (Isaiah 55:7) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1195 | Abundant Pardon
 
 > He will abundantly pardon.  

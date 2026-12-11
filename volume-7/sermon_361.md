@@ -1,3 +1,10 @@
+---
+title: "Sermon 361 — None But Jesus"
+linkTitle: "Sermon 361"
+description: "He that believeth on him is not condemned (John 3:18) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 361 | None But Jesus
 
 > He that believeth on him is not condemned  

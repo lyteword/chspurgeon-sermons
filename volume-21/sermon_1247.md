@@ -1,3 +1,10 @@
+---
+title: "Sermon 1247 — The Special Prayer Meeting"
+linkTitle: "Sermon 1247"
+description: "When he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying. (Acts 12:12) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1247 | The Special Prayer Meeting
 
 > When he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying.  

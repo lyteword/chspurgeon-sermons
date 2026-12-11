@@ -1,3 +1,10 @@
+---
+title: "Sermon 1811 — The Road to Honor"
+linkTitle: "Sermon 1811"
+description: "Those who honor Me I will honor, and those who despise Me shall be lightly esteemed. (1 Samuel 2:30) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1811 | The Road to Honor
 
 > Those who honor Me I will honor, and those who despise Me shall be lightly esteemed.  

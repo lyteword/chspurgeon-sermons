@@ -1,3 +1,10 @@
+---
+title: "Sermon 812 — The Deep-Seated Character of Sin"
+linkTitle: "Sermon 812"
+description: "The sin of Judah is written with a pen of iron, and with the point of a diamond: it is engraved upon the tablet of their heart, and upon the horns... (Jeremiah 17:1) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 812 | The Deep-Seated Character of Sin
 
 > The sin of Judah is written with a pen of iron, and with the point of a diamond: it is engraved upon the tablet of their heart, and upon the horns of your altars.  

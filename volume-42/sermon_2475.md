@@ -1,3 +1,10 @@
+---
+title: "Sermon 2475 — \"My Garden\": \"His Garden\""
+linkTitle: "Sermon 2475"
+description: "Awake, O north wind, and come, you south; blow upon my garden, that the spices thereof may flow out. Let my Beloved come into His garden and... (Song of Solomon 4:16) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2475 | "My Garden": "His Garden"
 
 > Awake, O north wind, and come, you south; blow upon my garden, that the spices thereof may flow out. Let my Beloved come into His garden and eat His pleasant fruits.  

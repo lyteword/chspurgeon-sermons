@@ -1,3 +1,10 @@
+---
+title: "Sermon 366 — The Silver Trumpet"
+linkTitle: "Sermon 366"
+description: "Come now, and let us reason together, says the Lord, though your sins are like scarlet, they shall be as white as snow; though they are red like... (Isaiah 1:18) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 366 | The Silver Trumpet
 
 > Come now, and let us reason together, says the Lord, though your sins are like scarlet, they shall be as white as snow; though they are red like crimson, they shall be as wool  

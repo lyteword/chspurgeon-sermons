@@ -1,3 +1,10 @@
+---
+title: "Sermon 1923 — The Annual Atonement"
+linkTitle: "Sermon 1923"
+description: "For on that day shall the priest make an atonement for you, to cleanse you, that you may be clean from all your sins before the Lord. (Leviticus 16:30) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1923 | The Annual Atonement
 
 > For on that day shall the priest make an atonement for you, to cleanse you, that you may be clean from all your sins before the Lord.  

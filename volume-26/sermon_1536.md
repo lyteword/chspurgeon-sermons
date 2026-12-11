@@ -1,3 +1,10 @@
+---
+title: "Sermon 1536 — Sentence Of Death, The Death Of Self-trust"
+linkTitle: "Sermon 1536"
+description: "But we had the sentence of death in ourselves, that we should not trust in ourselves, but in God which raises the dead. (2 Corinthians 1:9) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1536 | Sentence Of Death, The Death Of Self-trust
 
 > But we had the sentence of death in ourselves, that we should not trust in ourselves, but in God which raises the dead.  

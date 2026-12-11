@@ -1,3 +1,10 @@
+---
+title: "Sermon 2422 — \"There Is Forgiveness\""
+linkTitle: "Sermon 2422"
+description: "But there is forgiveness with You, that You may be feared. (Psalm 130:4) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2422 | "There Is Forgiveness"
 
 > But there is forgiveness with You, that You may be feared.  

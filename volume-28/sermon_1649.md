@@ -1,3 +1,10 @@
+---
+title: "Sermon 1649 — Freshness"
+linkTitle: "Sermon 1649"
+description: "My glory was fresh in me, and my bow was renewed in my hand. (Job 29:20) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1649 | Freshness
 
 > My glory was fresh in me, and my bow was renewed in my hand.  

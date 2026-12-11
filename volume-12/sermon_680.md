@@ -1,3 +1,10 @@
+---
+title: "Sermon 680 — Have You Forgotten Him?"
+linkTitle: "Sermon 680"
+description: "I do remember my faults this day. (Genesis 41:9) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 680 | Have You Forgotten Him?
 
 > I do remember my faults this day.  

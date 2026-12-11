@@ -1,3 +1,10 @@
+---
+title: "Sermon 1104 — Spring"
+linkTitle: "Sermon 1104"
+description: "As the earth brings forth her bud, and as the garden causes the things that are sown in it to spring forth; so the Lord God will cause righteousness... (Isaiah 61:11) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1104 | Spring
 
 > As the earth brings forth her bud, and as the garden causes the things that are sown in it to spring forth; so the Lord God will cause righteousness and praise to spring forth before all the nations.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2817 — Jacob's Fear and Faith"
+linkTitle: "Sermon 2817"
+description: "Deliver me, I pray, from the hand of my brother, from the hand of Esau: for I fear him, lest he will come and smite me, and the mother with the... (Genesis 32:11,12) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2817 | Jacob's Fear and Faith
 
 > Deliver me, I pray, from the hand of my brother, from the hand of Esau: for I fear him, lest he will come and smite me, and the mother with the children. And You said, I will surely do you good, and make your seed as the sand of the sea, which cannot be numbered for multitude.  

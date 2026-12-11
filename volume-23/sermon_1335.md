@@ -1,3 +1,10 @@
+---
+title: "Sermon 1335 — A Cheery Word in Troublous Times"
+linkTitle: "Sermon 1335"
+description: "Therefore, Sirs, be of good cheer: for I believe God, that it shall be even as it was told me. (Acts 27:25) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1335 | A Cheery Word in Troublous Times
 
 > Therefore, Sirs, be of good cheer: for I believe God, that it shall be even as it was told me.  

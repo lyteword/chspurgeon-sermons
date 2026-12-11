@@ -1,3 +1,10 @@
+---
+title: "Sermon 1418 — The Holdfast"
+linkTitle: "Sermon 1418"
+description: "Take fast hold of instruction; let her not go: keep her; for she is your life. (Proverbs 4:13) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1418 | The Holdfast
 
 > Take fast hold of instruction; let her not go: keep her; for she is your life.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2458 — Reasons for a Singular Question"
+linkTitle: "Sermon 2458"
+description: "What do you want Me to do for you? (Mark 10:51) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2458 | Reasons for a Singular Question
 
 > What do you want Me to do for you?  

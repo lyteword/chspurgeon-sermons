@@ -1,3 +1,10 @@
+---
+title: "Sermon 109 — Going Home, a Christmas Sermon"
+linkTitle: "Sermon 109"
+description: "Go home to thy friends, and tell them how great things the Lord hath done for thee, and hath had compassion on thee. (Mark 5:19) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 109 | Going Home, a Christmas Sermon
 
 > Go home to thy friends, and tell them how great things the Lord hath done for thee, and hath had compassion on thee.  

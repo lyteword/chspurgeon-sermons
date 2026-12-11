@@ -1,3 +1,10 @@
+---
+title: "Sermon 2940 — \"He Must Reign\""
+linkTitle: "Sermon 2940"
+description: "For He must reign till He has put all enemies under His feet (1 Corinthians 15:25) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2940 | "He Must Reign"
 
 > For He must reign till He has put all enemies under His feet  

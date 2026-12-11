@@ -1,3 +1,10 @@
+---
+title: "Sermon 1382 — The Touch"
+linkTitle: "Sermon 1382"
+description: "She said, If I may touch but His clothes, I shall be whole. (Mark 5:28) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1382 | The Touch
 
 > She said, If I may touch but His clothes, I shall be whole.  

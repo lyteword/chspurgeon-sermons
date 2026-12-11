@@ -1,3 +1,10 @@
+---
+title: "Sermon 3162 — The Unfailing Help"
+linkTitle: "Sermon 3162"
+description: "And the King said, If the Lord does not help you, where can I find help for you? From the threshing floor, or from the winepress? (2 Kings 6:27) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 3162 | The Unfailing Help
 
 > And the King said, If the Lord does not help you, where can I find help for you? From the threshing floor, or from the winepress?  

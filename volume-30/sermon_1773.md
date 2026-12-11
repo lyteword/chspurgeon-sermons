@@ -1,3 +1,10 @@
+---
+title: "Sermon 1773 — What Is Your Life?"
+linkTitle: "Sermon 1773"
+description: "For what is your life? It is even a vapor, that appears for a little time, and then vanishes away. (James 4:14) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1773 | What Is Your Life?
 
 > For what is your life? It is even a vapor, that appears for a little time, and then vanishes away.  

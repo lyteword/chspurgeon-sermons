@@ -1,3 +1,10 @@
+---
+title: "Sermon 528 — Chastisement: Now And Afterward"
+linkTitle: "Sermon 528"
+description: "Now no chastening for the present seems to be joyous, but grievous: nevertheless afterward it yields the peaceable fruit of righteousness unto them... (Hebrews 12:11) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 528 | Chastisement: Now And Afterward
 
 > Now no chastening for the present seems to be joyous, but grievous: nevertheless afterward it yields the peaceable fruit of righteousness unto them which are exercised thereby.  

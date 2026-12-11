@@ -1,3 +1,10 @@
+---
+title: "Sermon 3063 — Jotham's Peculiar Honor"
+linkTitle: "Sermon 3063"
+description: "So Jotham became mighty, because he prepared his ways before the Lord his God. (2 Chronicles 27:6) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 3063 | Jotham's Peculiar Honor
 
 > So Jotham became mighty, because he prepared his ways before the Lord his God.  

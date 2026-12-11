@@ -1,3 +1,10 @@
+---
+title: "Sermon 992 — A New Order of Priests and Levites"
+linkTitle: "Sermon 992"
+description: "And I will also take of them for priests and for Levites, says the Lord. (Isaiah 66:21) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 992 | A New Order of Priests and Levites
 
 > And I will also take of them for priests and for Levites, says the Lord.  

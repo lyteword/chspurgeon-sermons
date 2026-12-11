@@ -1,3 +1,10 @@
+---
+title: "Sermon 3137 — Soul Satisfaction"
+linkTitle: "Sermon 3137"
+description: "Say unto my soul, I am your salvation. (Psalm 35:3) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 3137 | Soul Satisfaction
 
 > Say unto my soul, I am your salvation.  

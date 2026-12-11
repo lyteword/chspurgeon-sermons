@@ -1,3 +1,10 @@
+---
+title: "Sermon 2506 — God's Law in Man's Heart"
+linkTitle: "Sermon 2506"
+description: "For this is the covenant that I will make with the house of Israel after those days, says the Lord; I will put My laws into their mind, and write... (Hebrews 8:10) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2506 | God's Law in Man's Heart
 
 > For this is the covenant that I will make with the house of Israel after those days, says the Lord; I will put My laws into their mind, and write them in their hearts.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3208 — The Faithful Olive Tree"
+linkTitle: "Sermon 3208"
+description: "The trees once went forth on a time to anoint a king over them; and they said unto the olive tree, Reign over us. But the olive tree said to them... (Judges 9:8,9) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 3208 | The Faithful Olive Tree
 
 > The trees once went forth on a time to anoint a king over them; and they said unto the olive tree, Reign over us. But the olive tree said to them, Should I cease giving my oil, wherewith by me they honor God and man, and go to be promoted over the trees?  

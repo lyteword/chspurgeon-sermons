@@ -1,3 +1,10 @@
+---
+title: "Sermon 2977 — Plowing Rock"
+linkTitle: "Sermon 2977"
+description: "Shall horses run upon the rocks? Will one plow there with oxen? (Amos 6:12) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2977 | Plowing Rock
 
 > Shall horses run upon the rocks? Will one plow there with oxen?  

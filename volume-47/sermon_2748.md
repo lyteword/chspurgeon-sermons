@@ -1,3 +1,10 @@
+---
+title: "Sermon 2748 — Rest As a Test"
+linkTitle: "Sermon 2748"
+description: "Ask for the old path, where the good way is, and walk in it, and you shall find rest for your souls. (Jeremiah 6:16) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2748 | Rest As a Test
 
 > Ask for the old path, where the good way is, and walk in it, and you shall find rest for your souls.  

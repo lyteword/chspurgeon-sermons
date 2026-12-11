@@ -1,3 +1,10 @@
+---
+title: "Sermon 612 — Jesus Washing His Disciples' Feet"
+linkTitle: "Sermon 612"
+description: "Then He came to Simon Peter: and Peter said unto Him, Lord, do You wash my feet? (John 13:6) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 612 | Jesus Washing His Disciples' Feet
 
 > Then He came to Simon Peter: and Peter said unto Him, Lord, do You wash my feet?  

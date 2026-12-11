@@ -1,3 +1,10 @@
+---
+title: "Sermon 748 — Self-Humbling"
+linkTitle: "Sermon 748"
+description: "Because your heart was tender, and you humbled yourself before God when you heard His words against this place, and against the inhabitants... (2 Chronicles 34:27) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 748 | Self-Humbling
 
 > Because your heart was tender, and you humbled yourself before God when you heard His words against this place, and against the inhabitants, and you humbled yourself before Me, and you tore your clothes, and wept before Me; I also have heard you, says the Lord.  

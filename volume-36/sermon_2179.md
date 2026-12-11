@@ -1,3 +1,10 @@
+---
+title: "Sermon 2179 — God Fighting Sin"
+linkTitle: "Sermon 2179"
+description: "But they rebelled, and vexed His Holy Spirit; therefore He was turned to be their enemy, and He fought against them. (Isaiah 63:10) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 2179 | God Fighting Sin
 
 > But they rebelled, and vexed His Holy Spirit; therefore He was turned to be their enemy, and He fought against them.  

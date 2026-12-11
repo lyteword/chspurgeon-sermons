@@ -1,3 +1,10 @@
+---
+title: "Sermon 245 — The Way to God"
+linkTitle: "Sermon 245"
+description: "No man cometh unto the Father, but by me. (John 14:6) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 245 | The Way to God
 
 > No man cometh unto the Father, but by me.  

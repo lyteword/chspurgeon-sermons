@@ -1,3 +1,10 @@
+---
+title: "Sermon 2436 — \"How Good to Those Who Seek!\""
+linkTitle: "Sermon 2436"
+description: "The Lord is good to the soul that seeks Him. (Lamentations 3:25) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2436 | "How Good to Those Who Seek!"
 
 > The Lord is good to the soul that seeks Him.  

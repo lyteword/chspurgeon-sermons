@@ -1,3 +1,10 @@
+---
+title: "Sermon 621 — The Precious Blood Of Christ"
+linkTitle: "Sermon 621"
+description: "The precious blood of Christ. (1 Peter 1:19) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 621 | The Precious Blood Of Christ
 
 > The precious blood of Christ.  

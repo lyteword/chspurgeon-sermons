@@ -1,3 +1,10 @@
+---
+title: "Sermon 2461 — Rejoicing and Remembering"
+linkTitle: "Sermon 2461"
+description: "We will be glad and rejoice in You, we will remember Your love more than wine. (Song of Solomon 1:4) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2461 | Rejoicing and Remembering
 
 > We will be glad and rejoice in You, we will remember Your love more than wine.  

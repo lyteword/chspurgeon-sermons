@@ -1,3 +1,10 @@
+---
+title: "Sermon 24 — Forgiveness"
+linkTitle: "Sermon 24"
+description: "I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins. (Isaiah 43:25) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 24 | Forgiveness
 
 > I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins.  

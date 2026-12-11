@@ -1,3 +1,10 @@
+---
+title: "Sermon 934 — Bands of Love"
+linkTitle: "Sermon 934"
+description: "I drew them with cords of a man, with bands of love: and I was to them as they that take off the yoke on their jaws, and I laid meat unto them. (Hosea 11:4) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 934 | Bands of Love
 
 > I drew them with cords of a man, with bands of love: and I was to them as they that take off the yoke on their jaws, and I laid meat unto them.  

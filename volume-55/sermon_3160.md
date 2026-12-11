@@ -1,3 +1,10 @@
+---
+title: "Sermon 3160 — The Call of \"Today\""
+linkTitle: "Sermon 3160"
+description: "Therefore (as the Holy Spirit says) \"today if you will hear His voice, harden not your hearts.\" (Hebrews 3:7) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3160 | The Call of "Today"
 
 > Therefore (as the Holy Spirit says) "today if you will hear His voice, harden not your hearts."  

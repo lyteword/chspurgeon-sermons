@@ -1,3 +1,10 @@
+---
+title: "Sermon 2670 — Pride Catechized"
+linkTitle: "Sermon 2670"
+description: "Should it be according to your mind? He will recompense it whether you refuse, or whether you choose; and not I: therefore speak what you know. (Job 34:33) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2670 | Pride Catechized
 
 > Should it be according to your mind? He will recompense it whether you refuse, or whether you choose; and not I: therefore speak what you know.  

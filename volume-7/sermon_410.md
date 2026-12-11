@@ -1,3 +1,10 @@
+---
+title: "Sermon 410 — Not Now, But Hereafter!"
+linkTitle: "Sermon 410"
+description: "Have ye not asked them that go by the way? and do ye not know their tokens, that the wicked is reserved to the day of destruction? they shall be... (Job 21:29-31) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 410 | Not Now, But Hereafter!
 
 > Have ye not asked them that go by the way? and do ye not know their tokens, that the wicked is reserved to the day of destruction? they shall be brought forth to the day of wrath. Who shall declare his way to his face? and who shall repay him what he hath done?  

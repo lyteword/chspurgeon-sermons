@@ -1,3 +1,10 @@
+---
+title: "Sermon 2197 — Christ's Resurrection and Our Newness Of Life"
+linkTitle: "Sermon 2197"
+description: "Therefore we are buried with Him through baptism into death: that just as Christ was raised up from the dead by the Glory of the Father, even so we... (Romans 6:4) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2197 | Christ's Resurrection and Our Newness Of Life
 
 > Therefore we are buried with Him through baptism into death: that just as Christ was raised up from the dead by the Glory of the Father, even so we also should walk in newness of life.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3478 — Go Back? Never!"
+linkTitle: "Sermon 3478"
+description: "And truly, if they had been mindful of that country from whence they came out, they might have had opportunity to have returned. But now they... (Hebrews 11:15,16) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3478 | Go Back? Never!
 
 > And truly, if they had been mindful of that country from whence they came out, they might have had opportunity to have returned. But now they desire a better country, that is an heavenly country.  

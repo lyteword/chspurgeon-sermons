@@ -1,3 +1,10 @@
+---
+title: "Sermon 1896 — The Three Hours of Darkness"
+linkTitle: "Sermon 1896"
+description: "Now from the sixth hour there was darkness over all the land unto the ninth hour. (Matthew 27:45) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1896 | The Three Hours of Darkness
 
 > Now from the sixth hour there was darkness over all the land unto the ninth hour.  

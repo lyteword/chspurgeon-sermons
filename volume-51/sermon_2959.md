@@ -1,3 +1,10 @@
+---
+title: "Sermon 2959 — God's Love to the Saints"
+linkTitle: "Sermon 2959"
+description: "Hereby perceive we the love of God, because He laid down His life for us. (1 John 3:16) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2959 | God's Love to the Saints
 
 > Hereby perceive we the love of God, because He laid down His life for us.  

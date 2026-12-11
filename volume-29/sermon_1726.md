@@ -1,3 +1,10 @@
+---
+title: "Sermon 1726 — Buying Without Money"
+linkTitle: "Sermon 1726"
+description: "He that has no money; come, buy, and eat. (Isaiah 55:1) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1726 | Buying Without Money
 
 > He that has no money; come, buy, and eat.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2747 — Saying Versus Doing"
+linkTitle: "Sermon 2747"
+description: "A certain man had two sons; and he came to the first and said, Son, go work today in my vineyard. He answered and said, I will not: but afterward... (Matthew 21:28-30) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2747 | Saying Versus Doing
 
 > A certain man had two sons; and he came to the first and said, Son, go work today in my vineyard. He answered and said, I will not: but afterward he repented and went. And he came to the second, and said likewise. And he answered and said, I go, Sir: and went not.  

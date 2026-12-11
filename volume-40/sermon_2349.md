@@ -1,3 +1,10 @@
+---
+title: "Sermon 2349 — All Comers To Christ Welcomed"
+linkTitle: "Sermon 2349"
+description: "Him that comes to Me I will in no wise cast out. (John 6:37) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2349 | All Comers To Christ Welcomed
 
 > Him that comes to Me I will in no wise cast out.  

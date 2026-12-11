@@ -1,3 +1,10 @@
+---
+title: "Sermon 2597 — A Prayer for Everybody"
+linkTitle: "Sermon 2597"
+description: "Then came she and worshipped Him, saying, Lord, help me! (Matthew 15:25) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2597 | A Prayer for Everybody
 
 > Then came she and worshipped Him, saying, Lord, help me!  

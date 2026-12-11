@@ -1,3 +1,10 @@
+---
+title: "Sermon 2351 — Prayer, The Cure for Care"
+linkTitle: "Sermon 2351"
+description: "Be careful for nothing; but in everything, by prayer and supplication, with thanksgiving, let your requests be made known unto God. And the... (Philippians 4:6, 7) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2351 | Prayer, The Cure for Care
 
 > Be careful for nothing; but in everything, by prayer and supplication, with thanksgiving, let your requests be made known unto God. And the peace of God, which passes all understanding, shall keep your hearts and minds through Christ Jesus.  

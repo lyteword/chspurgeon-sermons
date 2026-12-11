@@ -1,3 +1,10 @@
+---
+title: "Sermon 3529 — More Room for More People"
+linkTitle: "Sermon 3529"
+description: "It is done as you have commanded, and still there is room. (Luke 14:22) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 3529 | More Room for More People
 
 > It is done as you have commanded, and still there is room.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2767 — Jesus in Gethsemane"
+linkTitle: "Sermon 2767"
+description: "When Jesus had spoken these words, He went forth with His disciples over the Brook Kidron, where there was a garden, which He and His disciples... (John 18:1,2) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2767 | Jesus in Gethsemane
 
 > When Jesus had spoken these words, He went forth with His disciples over the Brook Kidron, where there was a garden, which He and His disciples entered. And Judas, who betrayed Him, also knew the place; for Jesus often met there with His disciples.  

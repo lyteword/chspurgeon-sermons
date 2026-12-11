@@ -1,3 +1,10 @@
+---
+title: "Sermon 3049 — \"Going and Weeping\""
+linkTitle: "Sermon 3049"
+description: "Going and weeping. (Jeremiah 50:4) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 3049 | "Going and Weeping"
 
 > Going and weeping.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1392 — A Catechism for the Proud"
+linkTitle: "Sermon 1392"
+description: "For who makes you to differ from another? And what have you that you did not receive? Now if you did receive it, why do you glory, as if you had... (1 Corinthians 4:7) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1392 | A Catechism for the Proud
 
 > For who makes you to differ from another? And what have you that you did not receive? Now if you did receive it, why do you glory, as if you had not received it?  

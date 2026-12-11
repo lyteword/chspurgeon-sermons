@@ -1,3 +1,10 @@
+---
+title: "Sermon 1093 — Questions of the Day and the Question of the Day"
+linkTitle: "Sermon 1093"
+description: "What do you think of the Christ? (Matthew 22:42) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1093 | Questions of the Day and the Question of the Day
 
 > What do you think of the Christ?  

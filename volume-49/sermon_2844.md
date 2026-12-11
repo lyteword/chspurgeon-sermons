@@ -1,3 +1,10 @@
+---
+title: "Sermon 2844 — The Seed Upon a Rock"
+linkTitle: "Sermon 2844"
+description: "Some fell upon stony places, where they had not much earth: and forthwith they sprung up, because they had no deepness of earth: and when the sun... (Matthew 13:5, 6) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2844 | The Seed Upon a Rock
 
 > Some fell upon stony places, where they had not much earth: and forthwith they sprung up, because they had no deepness of earth: and when the sun was up, they were scorched; and because they had no root, they withered away.  

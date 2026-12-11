@@ -1,3 +1,10 @@
+---
+title: "Sermon 1636 — Chastened Happiness"
+linkTitle: "Sermon 1636"
+description: "They shall fear and tremble for all the goodness and for all the prosperity that I procure unto it. (Jeremiah 33:9) — A sermon by Charles H. Spurgeon."
+weight: 63
+---
+
 # Sermon 1636 | Chastened Happiness
 
 > They shall fear and tremble for all the goodness and for all the prosperity that I procure unto it.  

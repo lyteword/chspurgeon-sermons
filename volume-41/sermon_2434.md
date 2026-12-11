@@ -1,3 +1,10 @@
+---
+title: "Sermon 2434 — \"A Man Under Authority\""
+linkTitle: "Sermon 2434"
+description: "The centurion answered and said, Lord, I am not worthy that You should come under my roof: but speak the word, only, and my servant shall be healed.... (Matthew 8:8,9) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2434 | "A Man Under Authority"
 
 > The centurion answered and said, Lord, I am not worthy that You should come under my roof: but speak the word, only, and my servant shall be healed. For I am a man under authority, having soldiers under me: and I say to this man, Go, and he goes; and to another, Come, and he comes; and to my servant, Do this, and he does it.  

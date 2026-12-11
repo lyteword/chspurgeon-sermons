@@ -1,3 +1,10 @@
+---
+title: "Sermon 1462 — The Yoke Removed and the Lord Revealed"
+linkTitle: "Sermon 1462"
+description: "They shall know that I am the Lord when I have broken the bars of their yoke. (Ezekiel 34:27) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1462 | The Yoke Removed and the Lord Revealed
 
 > They shall know that I am the Lord when I have broken the bars of their yoke.  

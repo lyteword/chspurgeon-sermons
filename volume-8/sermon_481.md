@@ -1,3 +1,10 @@
+---
+title: "Sermon 481 — A Drama in Five Acts"
+linkTitle: "Sermon 481"
+description: "But this I say, brethren, the time is short: it remaineth, that both they that have wives be as though they had none; And they that weep, as... (1 Corinthians 7:29-31) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 481 | A Drama in Five Acts
 
 > But this I say, brethren, the time is short: it remaineth, that both they that have wives be as though they had none; And they that weep, as though they wept not; and they that rejoice, as though they rejoiced not; and they that buy, as though they possessed not; And they that use this world, as not abusing it: for the fashion of this world passeth away.  

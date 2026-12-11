@@ -1,3 +1,10 @@
+---
+title: "Sermon 962 — A Personal Application"
+linkTitle: "Sermon 962"
+description: "But now once in the end of the world has He appeared to put away sin by the sacrifice of Himself. (Hebrews 9:26) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 962 | A Personal Application
 
 > But now once in the end of the world has He appeared to put away sin by the sacrifice of Himself.  

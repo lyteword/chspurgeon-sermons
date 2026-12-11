@@ -1,3 +1,10 @@
+---
+title: "Sermon 3550 — An Earnest Entreaty"
+linkTitle: "Sermon 3550"
+description: "Kiss the Son lest He be angry, and you perish from the way, when His wrath is kindled but a little. Blessed are all they that put their trust in Him. (Psalm 2:12) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 3550 | An Earnest Entreaty
 
 > Kiss the Son lest He be angry, and you perish from the way, when His wrath is kindled but a little. Blessed are all they that put their trust in Him.  

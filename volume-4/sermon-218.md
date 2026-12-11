@@ -1,3 +1,10 @@
+---
+title: "Sermon 218 — Self-Examination"
+linkTitle: "Sermon 218"
+description: "Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye... (2 Corinthians 13:5) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 218 | Self-Examination
 
 > Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates.  

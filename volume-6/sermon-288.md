@@ -1,3 +1,10 @@
+---
+title: "Sermon 288 — \"Let Us Pray\""
+linkTitle: "Sermon 288"
+description: "But it is good for me to draw near to God. (Psalm 73:28) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 288 | "Let Us Pray"
 
 > But it is good for me to draw near to God.  

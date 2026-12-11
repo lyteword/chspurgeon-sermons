@@ -1,3 +1,10 @@
+---
+title: "Sermon 2355 — Christ's Negative and Positive Prayer"
+linkTitle: "Sermon 2355"
+description: "I pray not that You should take them out of the world, but that You should keep them from evil. (John 17:15) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2355 | Christ's Negative and Positive Prayer
 
 > I pray not that You should take them out of the world, but that You should keep them from evil.  

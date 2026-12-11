@@ -1,3 +1,10 @@
+---
+title: "Sermon 2685 — The Oft-Repeated Invitation"
+linkTitle: "Sermon 2685"
+description: "And let him who thirsts come. And whoever will, let him take the water of life freely. (Revelation 22:17) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2685 | The Oft-Repeated Invitation
 
 > And let him who thirsts come. And whoever will, let him take the water of life freely.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1156 — Rubbish"
+linkTitle: "Sermon 1156"
+description: "There is much rubbish; so that we are not able to build the wall (Nehemiah 4:10) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1156 | Rubbish
 
 > There is much rubbish; so that we are not able to build the wall  

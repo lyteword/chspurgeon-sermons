@@ -1,3 +1,10 @@
+---
+title: "Sermon 2172 — Patient Job and the Baffled Enemy"
+linkTitle: "Sermon 2172"
+description: "In all this Job sinned not, nor charged God foolishly. (Job 1:22) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2172 | Patient Job and the Baffled Enemy
 
 > In all this Job sinned not, nor charged God foolishly.  

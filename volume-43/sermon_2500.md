@@ -1,3 +1,10 @@
+---
+title: "Sermon 2500 — Number 2500: or, \"Entrance and Exclusion\""
+linkTitle: "Sermon 2500"
+description: "And they that were ready went in with him to the marriage: and the door was shut. (Matthew 25:10) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2500 | Number 2500: or, "Entrance and Exclusion"
 
 > And they that were ready went in with him to the marriage: and the door was shut.  

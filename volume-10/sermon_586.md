@@ -1,3 +1,10 @@
+---
+title: "Sermon 586 — The Child Samuel's Prayer"
+linkTitle: "Sermon 586"
+description: "Speak, Lord; for Your servant hears. (1 Samuel 3:9) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 586 | The Child Samuel's Prayer
 
 > Speak, Lord; for Your servant hears.  

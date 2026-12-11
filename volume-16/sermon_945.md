@@ -1,3 +1,10 @@
+---
+title: "Sermon 945 — Ripe Fruit"
+linkTitle: "Sermon 945"
+description: "My soul desired the first ripe fruit. (Micah 7:1) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 945 | Ripe Fruit
 
 > My soul desired the first ripe fruit.  

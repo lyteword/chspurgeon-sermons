@@ -1,3 +1,10 @@
+---
+title: "Sermon 96 — The Christian, a Debtor"
+linkTitle: "Sermon 96"
+description: "Therefore, brethren, we are debtors. (Romans 8:12) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 96 | The Christian, a Debtor
 
 > Therefore, brethren, we are debtors.  

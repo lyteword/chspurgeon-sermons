@@ -1,3 +1,10 @@
+---
+title: "Sermon 799 — Jesus, the Example of Holy Praise"
+linkTitle: "Sermon 799"
+description: "I will declare Your name unto My brethren: in the midst of the congregation will I praise You. You that fear the Lord, praise Him; all you the seed... (Psalm 22:22,23) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 799 | Jesus, the Example of Holy Praise
 
 > I will declare Your name unto My brethren: in the midst of the congregation will I praise You. You that fear the Lord, praise Him; all you the seed of Jacob, glorify Him; and fear Him, all you the seed of Israel.  

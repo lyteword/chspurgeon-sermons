@@ -1,3 +1,10 @@
+---
+title: "Sermon 3483 — The Family Likeness"
+linkTitle: "Sermon 3483"
+description: "For as many as are led by the Spirit of God, they are the sons of God. (Romans 8:14) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 3483 | The Family Likeness
 
 > For as many as are led by the Spirit of God, they are the sons of God.  

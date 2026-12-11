@@ -1,3 +1,10 @@
+---
+title: "Sermon 2718 — The Tenses"
+linkTitle: "Sermon 2718"
+description: "Who delivered us from so great a death, and does deliver us; in whom we trust that He will still deliver us. (2 Corinthians 1:10) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2718 | The Tenses
 
 > Who delivered us from so great a death, and does deliver us; in whom we trust that He will still deliver us.  

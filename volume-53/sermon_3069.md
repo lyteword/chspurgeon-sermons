@@ -1,3 +1,10 @@
+---
+title: "Sermon 3069 — Cleansing, Wrong or Right?"
+linkTitle: "Sermon 3069"
+description: "If I wash myself with snow water, and make my hands ever so clean; yet shall You plunge me in the ditch, and my own clothes shall abhor me. (Job 9:30,31) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 3069 | Cleansing, Wrong or Right?
 
 > If I wash myself with snow water, and make my hands ever so clean; yet shall You plunge me in the ditch, and my own clothes shall abhor me.  

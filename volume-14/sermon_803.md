@@ -1,3 +1,10 @@
+---
+title: "Sermon 803 — Israel's God and God's Israel"
+linkTitle: "Sermon 803"
+description: "There is none like unto the God of Jeshurun, who rides upon the Heaven in your help, and in His excellency on the sky. The eternal God is... (Deuteronomy 33:26-28) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 803 | Israel's God and God's Israel
 
 > There is none like unto the God of Jeshurun, who rides upon the Heaven in your help, and in His excellency on the sky. The eternal God is your refuge, and underneath are the everlasting arms: and He shall thrust out the enemy from before you; and shall say, Destroy them. Israel then shall dwell in safety alone: the fountain of Jacob shall be upon a land of corn and wine; also His heavens shall drop down dew.  

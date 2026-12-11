@@ -1,3 +1,10 @@
+---
+title: "Sermon 2586 — A Far-reaching Promise"
+linkTitle: "Sermon 2586"
+description: "For the promise is unto you, and to your children, and to all that are afar off, even as many as the Lord our God shall call. (Acts 2:39) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2586 | A Far-reaching Promise
 
 > For the promise is unto you, and to your children, and to all that are afar off, even as many as the Lord our God shall call.  

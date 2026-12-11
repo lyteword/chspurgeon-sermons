@@ -1,3 +1,10 @@
+---
+title: "Sermon 953 — Done in a Day, but Wondered At Forever"
+linkTitle: "Sermon 953"
+description: "I will remove the iniquity of that land in one day. In that day, says the Lord of hosts. They shall call every man his neighbor under the vine... (Zechariah 3:9,10) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 953 | Done in a Day, but Wondered At Forever
 
 > I will remove the iniquity of that land in one day. In that day, says the Lord of hosts. They shall call every man his neighbor under the vine, and under the fig tree.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2150 — \"All the Day Long\""
+linkTitle: "Sermon 2150"
+description: "Let not your heart envy sinners: but be you in the fear of the Lord all the day long. For surely there is an end, and your expectation shall not... (Proverbs 23:17,18) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2150 | "All the Day Long"
 
 > Let not your heart envy sinners: but be you in the fear of the Lord all the day long. For surely there is an end, and your expectation shall not be cut off.  

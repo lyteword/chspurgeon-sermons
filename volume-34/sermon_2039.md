@@ -1,3 +1,10 @@
+---
+title: "Sermon 2039 — Crossing the Jordan"
+linkTitle: "Sermon 2039"
+description: "Then Joshua commanded the officers of the people, saying, Pass through the host and command the people, saying, Prepare you victuals. For within... (Joshua 1:10,11) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2039 | Crossing the Jordan
 
 > Then Joshua commanded the officers of the people, saying, Pass through the host and command the people, saying, Prepare you victuals. For within three days you shall pass over this Jordan, to go in to possess the land, which the Lord your God gives you to possess it.  

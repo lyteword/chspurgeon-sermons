@@ -1,3 +1,10 @@
+---
+title: "Sermon 289 — The Minister's Farewell"
+linkTitle: "Sermon 289"
+description: "Wherefore I take you to record this day, that I am pure from the blood of all men. For I have not shunned to declare unto you all the counsel of God. (Acts 20:26-27) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 289 | The Minister's Farewell
 
 > Wherefore I take you to record this day, that I am pure from the blood of all men. For I have not shunned to declare unto you all the counsel of God.  

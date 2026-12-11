@@ -1,3 +1,10 @@
+---
+title: "Sermon 3525 — God's Overtaking Mercy"
+linkTitle: "Sermon 3525"
+description: "And He said, Hagar, Sarah's maid, where have you come from? And where will you go? And she said, I flee from the face of my mistress Sarah. (Genesis 16:8) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3525 | God's Overtaking Mercy
 
 > And He said, Hagar, Sarah's maid, where have you come from? And where will you go? And she said, I flee from the face of my mistress Sarah.  

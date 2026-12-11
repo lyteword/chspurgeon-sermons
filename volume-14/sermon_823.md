@@ -1,3 +1,10 @@
+---
+title: "Sermon 823 — Noah's Flood"
+linkTitle: "Sermon 823"
+description: "The flood came and took them all away. (Matthew 24:39) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 823 | Noah's Flood
 
 > The flood came and took them all away.  

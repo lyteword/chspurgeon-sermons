@@ -1,3 +1,10 @@
+---
+title: "Sermon 484 — The Lord, the Liberator"
+linkTitle: "Sermon 484"
+description: "The Lord looseth the prisoners. (Psalm 146:7) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 484 | The Lord, the Liberator
 
 > The Lord looseth the prisoners.  

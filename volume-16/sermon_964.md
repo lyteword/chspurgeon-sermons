@@ -1,3 +1,10 @@
+---
+title: "Sermon 964 — The Essence Of The Gospel"
+linkTitle: "Sermon 964"
+description: "He that believes on Him is not condemned. But he that believes not is condemned already, because he has not believed in the name of the only begotten... (John 3:18) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 964 | The Essence Of The Gospel
 
 > He that believes on Him is not condemned. But he that believes not is condemned already, because he has not believed in the name of the only begotten Son of God.  

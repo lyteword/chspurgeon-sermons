@@ -1,3 +1,10 @@
+---
+title: "Sermon 2873 — Who Loves Christ More?"
+linkTitle: "Sermon 2873"
+description: "There was a certain creditor who had two debtors: the one owed five hundred pence, and the other fifty. And when they had nothing to pay, he frankly... (Luke 7:41-43) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2873 | Who Loves Christ More?
 
 > There was a certain creditor who had two debtors: the one owed five hundred pence, and the other fifty. And when they had nothing to pay, he frankly forgave them both. Tell me, therefore, which of them will love him more? Simon answered and said, I suppose that he to whom he forgave more. And He said unto him, You have rightly judged.  

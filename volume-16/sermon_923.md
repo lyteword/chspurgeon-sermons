@@ -1,3 +1,10 @@
+---
+title: "Sermon 923 — Prepare To Meet Your God"
+linkTitle: "Sermon 923"
+description: "Prepare to meet your God, O Israel. (Amos 4:12) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 923 | Prepare To Meet Your God
 
 > Prepare to meet your God, O Israel.  

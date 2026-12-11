@@ -1,3 +1,10 @@
+---
+title: "Sermon 597 — Preparation for Revival"
+linkTitle: "Sermon 597"
+description: "Can two walk together, except they be agreed? (Amos 3:3) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 597 | Preparation for Revival
 
 > Can two walk together, except they be agreed?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 39 & 40 — Heaven and Hell"
+linkTitle: "Sermon 39 & 40"
+description: "And I say unto you, That many shall come from the east and west, and shall sit down with Abraham, and Isaac, and Jacob, in the kingdom of heaven.... (Matthew 8:11-12) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 39 & 40 | Heaven and Hell
 
 > And I say unto you, That many shall come from the east and west, and shall sit down with Abraham, and Isaac, and Jacob, in the kingdom of heaven. But the children of the kingdom shall be cast out into outer darkness; there shall be weeping and gnashing of teeth.  

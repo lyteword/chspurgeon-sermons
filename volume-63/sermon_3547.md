@@ -1,3 +1,10 @@
+---
+title: "Sermon 3547 — Simple Fact and Simple Faith"
+linkTitle: "Sermon 3547"
+description: "Be it known unto you, therefore, men and brethren, that through this Man is preached unto you the forgiveness of sins and by Him all that believe... (Acts 13:38,39) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3547 | Simple Fact and Simple Faith
 
 > Be it known unto you, therefore, men and brethren, that through this Man is preached unto you the forgiveness of sins and by Him all that believe are justified from all things from which they could not be justified by the law of Moses.  

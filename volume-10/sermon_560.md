@@ -1,3 +1,10 @@
+---
+title: "Sermon 560 — Christ is Glorious: Let Us Make Him Known"
+linkTitle: "Sermon 560"
+description: "And he shall stand and feed in the strength of the Lord, in the majesty of the name of the Lord his God; and they shall abide: for now shall he be great... (Micah 5:4) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 560 | Christ is Glorious: Let Us Make Him Known
 
 > And he shall stand and feed in the strength of the Lord, in the majesty of the name of the Lord his God; and they shall abide: for now shall he be great unto the ends of the earth.  

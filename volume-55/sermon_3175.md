@@ -1,3 +1,10 @@
+---
+title: "Sermon 3175 — \"Peace! Perfect Peace!\""
+linkTitle: "Sermon 3175"
+description: "You will keep him in perfect peace (Margin: peace, peace), whose mind is stayed on You: because he trusts in You. (Isaiah 26:3) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3175 | "Peace! Perfect Peace!"
 
 > You will keep him in perfect peace (Margin: peace, peace), whose mind is stayed on You: because he trusts in You.  

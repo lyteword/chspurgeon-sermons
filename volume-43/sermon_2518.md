@@ -1,3 +1,10 @@
+---
+title: "Sermon 2518 — A Sad Interior and a Cheery Messenger"
+linkTitle: "Sermon 2518"
+description: "And she went and told them that had been with Him, as they mourned and wept. (Mark 16:10) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2518 | A Sad Interior and a Cheery Messenger
 
 > And she went and told them that had been with Him, as they mourned and wept.  

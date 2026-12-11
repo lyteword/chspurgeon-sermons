@@ -1,3 +1,10 @@
+---
+title: "Sermon 1189 — The Turning Point"
+linkTitle: "Sermon 1189"
+description: "And he arose, and came to his father. (Luke 15:20) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1189 | The Turning Point
 
 > And he arose, and came to his father.  

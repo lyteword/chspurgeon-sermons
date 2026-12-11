@@ -1,3 +1,10 @@
+---
+title: "Sermon 1483 — The Present Crisis"
+linkTitle: "Sermon 1483"
+description: "I will go and return to My place, till they acknowledge their offense, and seek My face: in their affliction they will seek Me early. (Hosea 5:15) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1483 | The Present Crisis
 
 > I will go and return to My place, till they acknowledge their offense, and seek My face: in their affliction they will seek Me early.  

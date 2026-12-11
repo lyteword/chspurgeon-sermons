@@ -1,3 +1,10 @@
+---
+title: "Sermon 3209 — The Priceless Prize"
+linkTitle: "Sermon 3209"
+description: "That I may win Christ. (Philippians 3:8) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 3209 | The Priceless Prize
 
 > That I may win Christ.  

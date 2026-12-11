@@ -1,3 +1,10 @@
+---
+title: "Sermon 826 — Christ, the Glory of His People"
+linkTitle: "Sermon 826"
+description: "A light to lighten the Gentiles, and the Glory of Your people Israel. (Luke 2:32) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 826 | Christ, the Glory of His People
 
 > A light to lighten the Gentiles, and the Glory of Your people Israel.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 133 — Heavenly Rest"
+linkTitle: "Sermon 133"
+description: "There remaineth therefore a rest to the people of God. (Hebrews 4:9) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 133 | Heavenly Rest
 
 > There remaineth therefore a rest to the people of God.  

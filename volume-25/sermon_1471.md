@@ -1,3 +1,10 @@
+---
+title: "Sermon 1471 — Concealing the Words of God"
+linkTitle: "Sermon 1471"
+description: "I have not concealed the Words of the Holy One. (Job 6:10) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1471 | Concealing the Words of God
 
 > I have not concealed the Words of the Holy One.  

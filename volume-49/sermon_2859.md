@@ -1,3 +1,10 @@
+---
+title: "Sermon 2859 — The Lions' Den"
+linkTitle: "Sermon 2859"
+description: "O Daniel, servant of the living God, is your God, whom you serve continually, able to deliver you from the lions? (Daniel 6:20) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2859 | The Lions' Den
 
 > O Daniel, servant of the living God, is your God, whom you serve continually, able to deliver you from the lions?  

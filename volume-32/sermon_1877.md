@@ -1,3 +1,10 @@
+---
+title: "Sermon 1877 — Our Own Dear Shepherd"
+linkTitle: "Sermon 1877"
+description: "I am the good Shepherd, and know My sheep, and am known of Mine. As the Father knows Me, even so know I the Father: and I lay down My life for the... (John 10:14,15) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1877 | Our Own Dear Shepherd
 
 > I am the good Shepherd, and know My sheep, and am known of Mine. As the Father knows Me, even so know I the Father: and I lay down My life for the sheep.  

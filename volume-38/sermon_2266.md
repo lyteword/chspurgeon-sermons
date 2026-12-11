@@ -1,3 +1,10 @@
+---
+title: "Sermon 2266 — Blessing for Blessing"
+linkTitle: "Sermon 2266"
+description: "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with all spiritual blessings in heavenly places in Christ: according... (Ephesians 1:3, 4) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2266 | Blessing for Blessing
 
 > Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with all spiritual blessings in heavenly places in Christ: according as He has chosen us in Him before the foundation of the world, that we should be holy and without blame before Him in love.  

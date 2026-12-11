@@ -1,3 +1,10 @@
+---
+title: "Sermon 2294 — The Memory Of Christ's Love"
+linkTitle: "Sermon 2294"
+description: "We will remember Your love more than wine: the upright love You. (Song of Solomon 1:4) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2294 | The Memory Of Christ's Love
 
 > We will remember Your love more than wine: the upright love You.  

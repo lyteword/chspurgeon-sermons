@@ -1,3 +1,10 @@
+---
+title: "Sermon 1338 — Work For Jesus"
+linkTitle: "Sermon 1338"
+description: "Son, go work today in My vineyard. (Matthew 21:28) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1338 | Work For Jesus
 
 > Son, go work today in My vineyard.  

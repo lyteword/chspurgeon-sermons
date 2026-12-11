@@ -1,3 +1,10 @@
+---
+title: "Sermon 2525 — Joy in Place of Sorrow"
+linkTitle: "Sermon 2525"
+description: "And you now, therefore, have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man takes from you. (John 16:22) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2525 | Joy in Place of Sorrow
 
 > And you now, therefore, have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man takes from you.  

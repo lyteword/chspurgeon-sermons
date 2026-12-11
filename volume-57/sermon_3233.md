@@ -1,3 +1,10 @@
+---
+title: "Sermon 3233 — God's Firebrands"
+linkTitle: "Sermon 3233"
+description: "Is not this a brand plucked out of the fire? (Zechariah 3:2) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3233 | God's Firebrands
 
 > Is not this a brand plucked out of the fire?  

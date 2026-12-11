@@ -1,3 +1,10 @@
+---
+title: "Sermon 2530 — \"A Peculiar People\""
+linkTitle: "Sermon 2530"
+description: "But know that the Lord has set apart him that is godly for Himself: the Lord will hear when I call to Him. (Psalm 4:3) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2530 | "A Peculiar People"
 
 > But know that the Lord has set apart him that is godly for Himself: the Lord will hear when I call to Him.  

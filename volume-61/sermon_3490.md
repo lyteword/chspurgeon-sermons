@@ -1,3 +1,10 @@
+---
+title: "Sermon 3490 — Sincere Seekers: assured Finders"
+linkTitle: "Sermon 3490"
+description: "If you seek Him, He will be found of you. (1 Chronicles 28:9) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3490 | Sincere Seekers: assured Finders
 
 > If you seek Him, He will be found of you.  

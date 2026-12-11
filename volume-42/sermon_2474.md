@@ -1,3 +1,10 @@
+---
+title: "Sermon 2474 — The Great Change"
+linkTitle: "Sermon 2474"
+description: "Ephraim shall say, What have I to do anymore with idols? I have heard him, and observed him: I am like a green fir tree. From Me is your fruit found. (Hosea 14:8) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2474 | The Great Change
 
 > Ephraim shall say, What have I to do anymore with idols? I have heard him, and observed him: I am like a green fir tree. From Me is your fruit found.  

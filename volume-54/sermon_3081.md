@@ -1,3 +1,10 @@
+---
+title: "Sermon 3081 — The Gracious Lips of Jesus"
+linkTitle: "Sermon 3081"
+description: "Grace is poured into Your lips. (Psalm 45:2) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3081 | The Gracious Lips of Jesus
 
 > Grace is poured into Your lips.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 928 — A New Song For New Hearts"
+linkTitle: "Sermon 928"
+description: "And in that day you shall say, O Lord, I will praise You: though You were angry with me, Your anger is turned away, and You comfort me. (Isaiah 12:1) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 928 | A New Song For New Hearts
 
 > And in that day you shall say, O Lord, I will praise You: though You were angry with me, Your anger is turned away, and You comfort me.  

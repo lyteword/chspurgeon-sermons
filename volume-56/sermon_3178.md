@@ -1,3 +1,10 @@
+---
+title: "Sermon 3178 — The Preparatory Prayers of Christ"
+linkTitle: "Sermon 3178"
+description: "Now when all the people were baptized, it came to pass that Jesus, also being baptized, and praying, the Heaven was opened, and the Holy Spirit... (Luke 3:21-22) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3178 | The Preparatory Prayers of Christ
 
 > Now when all the people were baptized, it came to pass that Jesus, also being baptized, and praying, the Heaven was opened, and the Holy Spirit descended in a bodily shape like a dove upon Him, and a voice came from Heaven, which said, You are My Beloved Son, in You I am well pleased.  

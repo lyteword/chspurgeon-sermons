@@ -1,3 +1,10 @@
+---
+title: "Sermon 1067 — The Resurrection Credible"
+linkTitle: "Sermon 1067"
+description: "Why should it be thought a thing incredible with you, that God should raise the dead? (Acts 26:8) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1067 | The Resurrection Credible
 
 > Why should it be thought a thing incredible with you, that God should raise the dead?  

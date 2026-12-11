@@ -1,3 +1,10 @@
+---
+title: "Sermon 3467 — A New Creation"
+linkTitle: "Sermon 3467"
+description: "He who sat upon the throne said, Behold I make all things new. (Revelation 21:5) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 3467 | A New Creation
 
 > He who sat upon the throne said, Behold I make all things new.  

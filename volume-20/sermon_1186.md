@@ -1,3 +1,10 @@
+---
+title: "Sermon 1186 — The Blood of the Covenant"
+linkTitle: "Sermon 1186"
+description: "Now the God of peace, that brought again from the dead our Lord Jesus, that great Shepherd of the sheep, through the blood of the everlasting... (Hebrews 13:20-21) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1186 | The Blood of the Covenant
 
 > Now the God of peace, that brought again from the dead our Lord Jesus, that great Shepherd of the sheep, through the blood of the everlasting covenant, make you perfect in every good work to do his will, working in you that which is well-pleasing in his sight, through Jesus Christ; to whom be glory for ever and ever. Amen.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 63 — Marvellous Increase of the Church"
+linkTitle: "Sermon 63"
+description: "Who are these that fly as a cloud, and as the doves to their windows? (Isaiah 60:8) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 63 | Marvellous Increase of the Church
 
 > Who are these that fly as a cloud, and as the doves to their windows?  

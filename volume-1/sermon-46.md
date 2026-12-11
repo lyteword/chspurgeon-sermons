@@ -1,3 +1,10 @@
+---
+title: "Sermon 46 — The Glorious Habitation"
+linkTitle: "Sermon 46"
+description: "Lord thou hast been our dwelling-place in all generations. (Psalm 90:1) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 46 | The Glorious Habitation
 
 > Lord thou hast been our dwelling-place in all generations.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 627 — Justification And Glory"
+linkTitle: "Sermon 627"
+description: "Whom He justified, them He also glorified. (Romans 8:30) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 627 | Justification And Glory
 
 > Whom He justified, them He also glorified.  

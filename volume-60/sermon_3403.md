@@ -1,3 +1,10 @@
+---
+title: "Sermon 3403 — The Multitude Before the Throne"
+linkTitle: "Sermon 3403"
+description: "After this I beheld, and lo, a great multitude, which no man could number, of all nations, tribes, people and tongues stood before the Throne... (Revelation 7:9,10) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3403 | The Multitude Before the Throne
 
 > After this I beheld, and lo, a great multitude, which no man could number, of all nations, tribes, people and tongues stood before the Throne, and before the Lamb, clothed with white robes, and palms in their hands, and cried with a loud voice, saying, Salvation to our God which sits upon the Throne, and unto the Lamb.  

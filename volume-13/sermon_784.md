@@ -1,3 +1,10 @@
+---
+title: "Sermon 784 — The Rose and the Lily"
+linkTitle: "Sermon 784"
+description: "I am the rose of Sharon, and the lily of the valleys.. (Song of Solomon 2:1) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 784 | The Rose and the Lily
 
 > I am the rose of Sharon, and the lily of the valleys..  

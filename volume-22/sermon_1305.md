@@ -1,3 +1,10 @@
+---
+title: "Sermon 1305 — The Secret of a Happy Life"
+linkTitle: "Sermon 1305"
+description: "I have set the Lord always before Me: because He is at My right hand, I shall not be moved. (Psalm 16:8) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1305 | The Secret of a Happy Life
 
 > I have set the Lord always before Me: because He is at My right hand, I shall not be moved.  

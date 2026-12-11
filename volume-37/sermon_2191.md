@@ -1,3 +1,10 @@
+---
+title: "Sermon 2191 — Believing On Jesus, and Its Counterfeits"
+linkTitle: "Sermon 2191"
+description: "As He spoke these words, many believed on Him. Then said Jesus to those Jews which had believed Him, If you continue in My Word, then are you My... (John 8:30-32) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2191 | Believing On Jesus, and Its Counterfeits
 
 > As He spoke these words, many believed on Him. Then said Jesus to those Jews which had believed Him, If you continue in My Word, then are you My disciples, indeed; and you shall know the truth, and the truth shall make you free.  

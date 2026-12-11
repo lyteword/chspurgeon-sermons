@@ -1,3 +1,10 @@
+---
+title: "Sermon 3171 — A Voice With Four Messages"
+linkTitle: "Sermon 3171"
+description: "And He said, Go forth, and stand upon the mount before the Lord. And, behold, the Lord passed by, and a great and strong wind tore the mountains... (1 Kings 19:11-13) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 3171 | A Voice With Four Messages
 
 > And He said, Go forth, and stand upon the mount before the Lord. And, behold, the Lord passed by, and a great and strong wind tore the mountains and broke in pieces the rocks before the Lord; but the Lord was not in the wind: and after the wind, an earthquake; but the Lord was not in the earthquake: and after the earthquake, a fire, but the Lord was not in the fire: and after the fire, a still small voice. And it was so, when Elijah heard it, that he wrapped his face in his mantle, and went out, and stood in the entrance of the cave. And, behold, there came a voice unto him, and said, What are you doing here, Elijah?  

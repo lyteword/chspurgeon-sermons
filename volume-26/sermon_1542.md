@@ -1,3 +1,10 @@
+---
+title: "Sermon 1542 — Free Grace a Motive for Free Giving"
+linkTitle: "Sermon 1542"
+description: "Now our Lord Jesus Christ Himself and God, even our Father, which has loved us and has given us everlasting consolation and good hope... (2 Thessalonians 2:16,17) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1542 | Free Grace a Motive for Free Giving
 
 > Now our Lord Jesus Christ Himself and God, even our Father, which has loved us and has given us everlasting consolation and good hope through grace, comfort your hearts and establish you in every good word and work.  

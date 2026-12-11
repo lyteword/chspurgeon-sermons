@@ -1,3 +1,10 @@
+---
+title: "Sermon 174 — A Call to the Unconverted"
+linkTitle: "Sermon 174"
+description: "For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are... (Galatians 3:10) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 174 | A Call to the Unconverted
 
 > For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are written in the book of the law to do them.  

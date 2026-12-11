@@ -1,3 +1,10 @@
+---
+title: "Sermon 1635 — Only Trust Him! Only Trust Him!"
+linkTitle: "Sermon 1635"
+description: "And as He entered into a certain village, there met Him ten men that were lepers, which stood afar off: and they lifted up their voices and said... (Luke 17:12-14) — A sermon by Charles H. Spurgeon."
+weight: 62
+---
+
 # Sermon 1635 | Only Trust Him! Only Trust Him!
 
 > And as He entered into a certain village, there met Him ten men that were lepers, which stood afar off: and they lifted up their voices and said, Jesus, Master, have mercy on us. And when He saw them, He said unto them, Go show yourselves unto the priests. And it came to pass, that, as they went, they were cleansed.  

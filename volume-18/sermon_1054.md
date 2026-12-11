@@ -1,3 +1,10 @@
+---
+title: "Sermon 1054 — \"Waters to Swim In\""
+linkTitle: "Sermon 1054"
+description: "Waters to swim in. (Ezekiel 47:5) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1054 | "Waters to Swim In"
 
 > Waters to swim in.  

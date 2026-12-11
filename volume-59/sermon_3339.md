@@ -1,3 +1,10 @@
+---
+title: "Sermon 3339 — The Heart Perfumed"
+linkTitle: "Sermon 3339"
+description: "The love of God is shed abroad in our hearts by the Holy Spirit who was given unto us. (Romans 5:5) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3339 | The Heart Perfumed
 
 > The love of God is shed abroad in our hearts by the Holy Spirit who was given unto us.  

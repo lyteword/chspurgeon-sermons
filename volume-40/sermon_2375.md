@@ -1,3 +1,10 @@
+---
+title: "Sermon 2375 — Found By Jesus, And Finding Jesus"
+linkTitle: "Sermon 2375"
+description: "The day following, Jesus would go forth into Galilee, and He found Philip, and said to him, Follow Me. Now Philip was of Bethsaida, the city of... (John 1:43-45) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2375 | Found By Jesus, And Finding Jesus
 
 > The day following, Jesus would go forth into Galilee, and He found Philip, and said to him, Follow Me. Now Philip was of Bethsaida, the city of Andrew and Peter. Philip found Nathanael, and said to him, We have found Him, of whom Moses in the Law, and the Prophets, did write, Jesus of Nazareth, the son of Joseph.  

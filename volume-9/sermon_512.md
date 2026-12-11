@@ -1,3 +1,10 @@
+---
+title: "Sermon 512 — A Precious Drop Of Honey"
+linkTitle: "Sermon 512"
+description: "Behold, I have inscribed you upon the palms of My hands. (Isaiah 49:16) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 512 | A Precious Drop Of Honey
 
 > Behold, I have inscribed you upon the palms of My hands.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3400 — The Day of Atonement"
+linkTitle: "Sermon 3400"
+description: "And this shall be an everlasting statute unto you, to make an atonement for the children of Israel, for all their sins, once a year. (Leviticus 16:34) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 3400 | The Day of Atonement
 
 > And this shall be an everlasting statute unto you, to make an atonement for the children of Israel, for all their sins, once a year.  

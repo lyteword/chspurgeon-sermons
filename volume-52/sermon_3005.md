@@ -1,3 +1,10 @@
+---
+title: "Sermon 3005 — Silken Cords"
+linkTitle: "Sermon 3005"
+description: "I drew them with cords of a man, with bands of love. (Hosea 11:4) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 3005 | Silken Cords
 
 > I drew them with cords of a man, with bands of love.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1354 — All Things Are Ready, Come"
+linkTitle: "Sermon 1354"
+description: "Come, for all things are now ready. (Luke 14:17) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1354 | All Things Are Ready, Come
 
 > Come, for all things are now ready.  

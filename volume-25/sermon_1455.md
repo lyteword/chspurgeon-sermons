@@ -1,3 +1,10 @@
+---
+title: "Sermon 1455 — Every Man's Necessity"
+linkTitle: "Sermon 1455"
+description: "You must be born again. (John 3:7) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1455 | Every Man's Necessity
 
 > You must be born again.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2781 — Jesus Calling"
+linkTitle: "Sermon 2781"
+description: "Come unto Me, all you that labor and are heavy laden, and I will give you rest. (Matthew 11:28) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2781 | Jesus Calling
 
 > Come unto Me, all you that labor and are heavy laden, and I will give you rest.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1465B — The Royal Prerogative"
+linkTitle: "Sermon 1465B"
+description: "See now that I, even I, am He, and there is no god with Me: I kill, and I make alive; I wound, and I heal. (Deuteronomy 32:39) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1465B | The Royal Prerogative
 
 > See now that I, even I, am He, and there is no god with Me: I kill, and I make alive; I wound, and I heal.  

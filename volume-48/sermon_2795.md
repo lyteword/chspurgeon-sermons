@@ -1,3 +1,10 @@
+---
+title: "Sermon 2795 — The Double Drawing Near"
+linkTitle: "Sermon 2795"
+description: "Draw near to God, and He will draw near to you. (James 4:8) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2795 | The Double Drawing Near
 
 > Draw near to God, and He will draw near to you.  

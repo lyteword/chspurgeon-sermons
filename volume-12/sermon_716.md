@@ -1,3 +1,10 @@
+---
+title: "Sermon 716 — The Church Awakened"
+linkTitle: "Sermon 716"
+description: "Therefore He says: Awake, you who sleep, Arise from the dead, And Christ will give you light. (Ephesians 5:14) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 716 | The Church Awakened
 
 > Therefore He says: Awake, you who sleep, Arise from the dead, And Christ will give you light.  

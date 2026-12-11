@@ -1,3 +1,10 @@
+---
+title: "Sermon 772 — Delay Is Dangerous"
+linkTitle: "Sermon 772"
+description: "And her brother and her mother said, Let the damsel abide with us a few days, at least ten; after that she shall go. (Genesis 24:55) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 772 | Delay Is Dangerous
 
 > And her brother and her mother said, Let the damsel abide with us a few days, at least ten; after that she shall go.  

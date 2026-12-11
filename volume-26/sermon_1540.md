@@ -1,3 +1,10 @@
+---
+title: "Sermon 1540 — The Mediator, Judge and Savior"
+linkTitle: "Sermon 1540"
+description: "And He commanded us to preach unto the people and to testify that it is He which was ordained of God to be the Judge of the quick and the dead. To... (Acts 10:42,43) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1540 | The Mediator, Judge and Savior
 
 > And He commanded us to preach unto the people and to testify that it is He which was ordained of God to be the Judge of the quick and the dead. To Him all the prophets witness that, through His name, whoever believes in Him shall receive remission of sins.  

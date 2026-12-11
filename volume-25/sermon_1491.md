@@ -1,3 +1,10 @@
+---
+title: "Sermon 1491 — Remember Lot's Wife"
+linkTitle: "Sermon 1491"
+description: "Remember Lot's wife. (Luke 17:32) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1491 | Remember Lot's Wife
 
 > Remember Lot's wife.  

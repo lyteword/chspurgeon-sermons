@@ -1,3 +1,10 @@
+---
+title: "Sermon 3494 — Divine Destruction and Protection"
+linkTitle: "Sermon 3494"
+description: "And all the trees of the field shall know that I, Jehovah, have brought down the high tree, have exalted the low tree, have dried up the green tree... (Ezekiel 17:24) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3494 | Divine Destruction and Protection
 
 > And all the trees of the field shall know that I, Jehovah, have brought down the high tree, have exalted the low tree, have dried up the green tree, and have made the dry tree to flourish. I, Jehovah, have spoken and have done it.  

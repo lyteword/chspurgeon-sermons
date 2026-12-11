@@ -1,3 +1,10 @@
+---
+title: "Sermon 1919 — The Very Bold Prophecy"
+linkTitle: "Sermon 1919"
+description: "I was sought by those who did not ask for Me; I was found by those who did not seek Me: I said, Behold Me, behold Me, to a nation that was not called... (Isaiah 65:1) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1919 | The Very Bold Prophecy
 
 > I was sought by those who did not ask for Me; I was found by those who did not seek Me: I said, Behold Me, behold Me, to a nation that was not called by My name  

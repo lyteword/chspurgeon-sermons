@@ -1,3 +1,10 @@
+---
+title: "Sermon 1350 — Enlivening and Invigorating"
+linkTitle: "Sermon 1350"
+description: "Quicken me according to Your Word. (Psalm 119:25) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1350 | Enlivening and Invigorating
 
 > Quicken me according to Your Word.  

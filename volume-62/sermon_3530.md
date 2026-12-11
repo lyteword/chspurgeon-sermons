@@ -1,3 +1,10 @@
+---
+title: "Sermon 3530 — A Sad Confession"
+linkTitle: "Sermon 3530"
+description: "We hid, as it were, our faces from Him. (Isaiah 53:3) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 3530 | A Sad Confession
 
 > We hid, as it were, our faces from Him.  

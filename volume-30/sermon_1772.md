@@ -1,3 +1,10 @@
+---
+title: "Sermon 1772 — Slaying the Sacrifice"
+linkTitle: "Sermon 1772"
+description: "And he shall kill the bullock before the Lord. (Leviticus 1:5) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1772 | Slaying the Sacrifice
 
 > And he shall kill the bullock before the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1468 — The Philosophy and Propriety of Abundant Praise"
+linkTitle: "Sermon 1468"
+description: "They shall abundantly utter the memory of Your great goodness, and shall sing of Your righteousness. (Psalm 145:7) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1468 | The Philosophy and Propriety of Abundant Praise
 
 > They shall abundantly utter the memory of Your great goodness, and shall sing of Your righteousness.  

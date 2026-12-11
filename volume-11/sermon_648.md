@@ -1,3 +1,10 @@
+---
+title: "Sermon 648 — Degrees Of Power Attending The Gospel"
+linkTitle: "Sermon 648"
+description: "For our Gospel came not unto you in word only, but also in power, and in the Holy Spirit and in much assurance; as you know what manner of men... (1 Thessalonians 1:5) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 648 | Degrees Of Power Attending The Gospel
 
 > For our Gospel came not unto you in word only, but also in power, and in the Holy Spirit and in much assurance; as you know what manner of men we were among you for your sake.  

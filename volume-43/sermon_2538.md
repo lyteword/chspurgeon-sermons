@@ -1,3 +1,10 @@
+---
+title: "Sermon 2538 — An Epistle Illustrated by a Psalm"
+linkTitle: "Sermon 2538"
+description: "You have pushed me violently that I might fall: but the Lord helped me. The Lord is my strength and song, and He has become my salvation. (Psalm 118:13,14) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2538 | An Epistle Illustrated by a Psalm
 
 > You have pushed me violently that I might fall: but the Lord helped me. The Lord is my strength and song, and He has become my salvation.  

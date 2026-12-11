@@ -1,3 +1,10 @@
+---
+title: "Sermon 920 — Backsliding Healed"
+linkTitle: "Sermon 920"
+description: "I will heal their backsliding. (Hosea 14:4) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 920 | Backsliding Healed
 
 > I will heal their backsliding.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 914 — Work in Us and Work by Us"
+linkTitle: "Sermon 914"
+description: "Whereunto I also labor, striving according to His working, which works in me mightily. (Colossians 1:29) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 914 | Work in Us and Work by Us
 
 > Whereunto I also labor, striving according to His working, which works in me mightily.  

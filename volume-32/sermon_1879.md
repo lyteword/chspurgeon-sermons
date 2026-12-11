@@ -1,3 +1,10 @@
+---
+title: "Sermon 1879 — A Plain Man's Sermon"
+linkTitle: "Sermon 1879"
+description: "It must be perfect to be accepted; there shall be no defect in it. (Leviticus 22:21) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1879 | A Plain Man's Sermon
 
 > It must be perfect to be accepted; there shall be no defect in it.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1072 — My Prayer"
+linkTitle: "Sermon 1072"
+description: "Quicken me in Your way. (Psalm 119:37) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1072 | My Prayer
 
 > Quicken me in Your way.  

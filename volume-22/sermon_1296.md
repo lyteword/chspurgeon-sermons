@@ -1,3 +1,10 @@
+---
+title: "Sermon 1296 — Gone, Gone Forever"
+linkTitle: "Sermon 1296"
+description: "And as your servant was busy here and there, he was gone. (1 Kings 20:40) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1296 | Gone, Gone Forever
 
 > And as your servant was busy here and there, he was gone.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1587 — Jesus At a Standstill"
+linkTitle: "Sermon 1587"
+description: "And Jesus stood still. (Mark 10:49) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1587 | Jesus At a Standstill
 
 > And Jesus stood still.  

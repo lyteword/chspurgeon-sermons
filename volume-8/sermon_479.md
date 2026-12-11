@@ -1,3 +1,10 @@
+---
+title: "Sermon 479 — Christian Sympathy"
+linkTitle: "Sermon 479"
+description: "Did not I weep for him that was in trouble? was not my soul grieved for the poor? (Job 30:25) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 479 | Christian Sympathy
 
 > Did not I weep for him that was in trouble? was not my soul grieved for the poor?  

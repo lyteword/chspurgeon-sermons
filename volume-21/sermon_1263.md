@@ -1,3 +1,10 @@
+---
+title: "Sermon 1263 — Hold Fast Your Shield"
+linkTitle: "Sermon 1263"
+description: "Cast not away, therefore, your confidence, which has great recompense of reward. (Hebrews 10:35) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1263 | Hold Fast Your Shield
 
 > Cast not away, therefore, your confidence, which has great recompense of reward.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 296 — A Revival Sermon"
+linkTitle: "Sermon 296"
+description: "Behold, the days come, saith the Lord, that the plowman shall overtake the reaper, and the treader of grapes him that soweth seed; and the mountains... (Amos 9:13) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 296 | A Revival Sermon
 
 > Behold, the days come, saith the Lord, that the plowman shall overtake the reaper, and the treader of grapes him that soweth seed; and the mountains shall drop sweet wine, and all the hills shall melt.  

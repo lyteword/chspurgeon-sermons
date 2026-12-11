@@ -1,3 +1,10 @@
+---
+title: "Sermon 1341 — Retreat Impossible"
+linkTitle: "Sermon 1341"
+description: "I have given my word to the Lord, and I cannot go back. (Judges 11:35) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1341 | Retreat Impossible
 
 > I have given my word to the Lord, and I cannot go back.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 543 — Once a Curse But Now a Blessing"
+linkTitle: "Sermon 543"
+description: "And it shall come to pass, that as you were a curse among the heathen, O house of Judah and house of Israel, so will I save you and you shall be a... (Zechariah 8:13) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 543 | Once a Curse But Now a Blessing
 
 > And it shall come to pass, that as you were a curse among the heathen, O house of Judah and house of Israel, so will I save you and you shall be a blessing: fear not, but let your hands be strong.  

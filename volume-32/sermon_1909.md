@@ -1,3 +1,10 @@
+---
+title: "Sermon 1909 — A Seasonable Exhortation"
+linkTitle: "Sermon 1909"
+description: "Therefore gird up the loins of your mind, be sober and hope to the end for the Grace that is to be brought unto you at the revelation of Jesus Christ. (1 Peter 1:13) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1909 | A Seasonable Exhortation
 
 > Therefore gird up the loins of your mind, be sober and hope to the end for the Grace that is to be brought unto you at the revelation of Jesus Christ.  

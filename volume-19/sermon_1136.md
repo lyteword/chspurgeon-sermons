@@ -1,3 +1,10 @@
+---
+title: "Sermon 1136 — \"Forever With The Lord\""
+linkTitle: "Sermon 1136"
+description: "To be with Christ, which is far better. (Philippians 1:23) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1136 | "Forever With The Lord"
 
 > To be with Christ, which is far better.  

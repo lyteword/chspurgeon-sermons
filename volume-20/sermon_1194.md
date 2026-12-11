@@ -1,3 +1,10 @@
+---
+title: "Sermon 1194 — \"I and the Children\""
+linkTitle: "Sermon 1194"
+description: "Behold, I and the children whom the Lord has given me are for signs and for wonders in Israel from the Lord of Hosts, which dwells in Mount Zion. (Isaiah 8:18) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1194 | "I and the Children"
 
 > Behold, I and the children whom the Lord has given me are for signs and for wonders in Israel from the Lord of Hosts, which dwells in Mount Zion.  

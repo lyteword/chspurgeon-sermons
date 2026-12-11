@@ -1,3 +1,10 @@
+---
+title: "Sermon 3022 — God's Innumerable Mercies"
+linkTitle: "Sermon 3022"
+description: "I know not the numbers thereof. (Psalm 71:15) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3022 | God's Innumerable Mercies
 
 > I know not the numbers thereof.  

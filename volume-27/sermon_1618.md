@@ -1,3 +1,10 @@
+---
+title: "Sermon 1618 — Holiness, The Law of God's House"
+linkTitle: "Sermon 1618"
+description: "This is the law of the house; Upon the top of the mountain the whole limit thereof round about shall be most holy. Behold, this is the law of the... (Ezekiel 43:12) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1618 | Holiness, The Law of God's House
 
 > This is the law of the house; Upon the top of the mountain the whole limit thereof round about shall be most holy. Behold, this is the law of the house.  

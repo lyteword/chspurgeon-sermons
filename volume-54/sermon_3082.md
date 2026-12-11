@@ -1,3 +1,10 @@
+---
+title: "Sermon 3082 — \"Here I Am!\""
+linkTitle: "Sermon 3082"
+description: "The Lord called Samuel, and he answered, Here I am! (1 Samuel 3:4) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 3082 | "Here I Am!"
 
 > The Lord called Samuel, and he answered, Here I am!  

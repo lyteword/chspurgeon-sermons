@@ -1,3 +1,10 @@
+---
+title: "Sermon 2420 — \"The King Can Do No Wrong\""
+linkTitle: "Sermon 2420"
+description: "And all the people took notice of it, and it pleased them: as whatever the king did pleased all the people. (2 Samuel 3:36) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2420 | "The King Can Do No Wrong"
 
 > And all the people took notice of it, and it pleased them: as whatever the king did pleased all the people.  

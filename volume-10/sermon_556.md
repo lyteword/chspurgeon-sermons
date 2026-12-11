@@ -1,3 +1,10 @@
+---
+title: "Sermon 556 — The Sinner's Friend"
+linkTitle: "Sermon 556"
+description: "A friend of publicans and sinners. (Matthew 11:19) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 556 | The Sinner's Friend
 
 > A friend of publicans and sinners.  

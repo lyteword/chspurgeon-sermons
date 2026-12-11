@@ -1,3 +1,10 @@
+---
+title: "Sermon 417 — Scourge For Slumbering Souls"
+linkTitle: "Sermon 417"
+description: "Woe to them that are at ease in Zion. (Amos 6:1) — A sermon by Charles H. Spurgeon."
+weight: 61
+---
+
 # Sermon 417 | Scourge For Slumbering Souls
 
 > Woe to them that are at ease in Zion.  

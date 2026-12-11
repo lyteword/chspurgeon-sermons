@@ -1,3 +1,10 @@
+---
+title: "Sermon 1807 — A Call to the Lord's Own Flock"
+linkTitle: "Sermon 1807"
+description: "Thus shall they know that I, the Lord their God, am with them, and that they, the house of Israel, are My people, says the Lord God. And you are... (Ezekiel 34:30,31) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1807 | A Call to the Lord's Own Flock
 
 > Thus shall they know that I, the Lord their God, am with them, and that they, the house of Israel, are My people, says the Lord God. And you are My flock, the flock of My pasture, you are men, and I am your God, says the Lord God.  

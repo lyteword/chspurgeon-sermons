@@ -1,3 +1,10 @@
+---
+title: "Sermon 2775 — David Warned and Rewarded"
+linkTitle: "Sermon 2775"
+description: "Moreover by them Your servant is warned: and in keeping them there is great reward. (Psalm 19:11) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2775 | David Warned and Rewarded
 
 > Moreover by them Your servant is warned: and in keeping them there is great reward.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 770 — The Water of Life"
+linkTitle: "Sermon 770"
+description: "The woman said unto Him, Sir, give me this water. (John 4:15) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 770 | The Water of Life
 
 > The woman said unto Him, Sir, give me this water.  

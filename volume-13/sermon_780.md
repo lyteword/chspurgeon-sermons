@@ -1,3 +1,10 @@
+---
+title: "Sermon 780 — The Secret Spot"
+linkTitle: "Sermon 780"
+description: "Their spot is not the spot of His children.. (Deuteronomy 32:5) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 780 | The Secret Spot
 
 > Their spot is not the spot of His children..  

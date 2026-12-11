@@ -1,3 +1,10 @@
+---
+title: "Sermon 154 & 55 — Fast-Day Service"
+linkTitle: "Sermon 154 & 55"
+description: "O God, the God of heaven and of earth, we do this day pay Thee reverence, and meekly bow our heads in adoration before Thine awful throne. We are the creatures of Thine hand; Thou..."
+weight: 47
+---
+
 # Sermon 154 & 55 | Fast-Day Service
 
 ## Brief Invocation

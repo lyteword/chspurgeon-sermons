@@ -1,3 +1,10 @@
+---
+title: "Sermon 3442 — \"The Desire Of All Nations\""
+linkTitle: "Sermon 3442"
+description: "And I will shake all nations, and the desire of all nations shall come: and I will fill this house with glory, says the Lord of Hosts. (Haggai 2:7) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3442 | "The Desire Of All Nations"
 
 > And I will shake all nations, and the desire of all nations shall come: and I will fill this house with glory, says the Lord of Hosts.  

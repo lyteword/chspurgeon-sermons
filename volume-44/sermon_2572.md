@@ -1,3 +1,10 @@
+---
+title: "Sermon 2572 — Fellowship With Christ"
+linkTitle: "Sermon 2572"
+description: "The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the... (1 Corinthians 10:16) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2572 | Fellowship With Christ
 
 > The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?  

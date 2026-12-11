@@ -1,3 +1,10 @@
+---
+title: "Sermon 304 — Memento Mori"
+linkTitle: "Sermon 304"
+description: "Oh that they were wise, that they understood this, that they would consider their latter end. (Deuteronomy 32:29) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 304 | Memento Mori
 
 > Oh that they were wise, that they understood this, that they would consider their latter end.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3013 — Warning and Encouragement"
+linkTitle: "Sermon 3013"
+description: "I sleep, but my heart wakes: it is the voice of my beloved that knocks, saying, Open to me, my sister, my love, my dove, my undefiled: for my... (Song of Solomon 5:2) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 3013 | Warning and Encouragement
 
 > I sleep, but my heart wakes: it is the voice of my beloved that knocks, saying, Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, and my locks with the drops of the night.  

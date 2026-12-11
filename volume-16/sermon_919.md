@@ -1,3 +1,10 @@
+---
+title: "Sermon 919 — The King Feasting in his Garden"
+linkTitle: "Sermon 919"
+description: "I am come into My garden, My Sister, My Spouse: I have gathered My myrrh with My spice. I have eaten My honeycomb with My honey. I have drunk... (Song of Solomon 5:1) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 919 | The King Feasting in his Garden
 
 > I am come into My garden, My Sister, My Spouse: I have gathered My myrrh with My spice. I have eaten My honeycomb with My honey. I have drunk My wine with My milk: eat, O Friends; drink, yes, drink abundantly, O Beloved.  

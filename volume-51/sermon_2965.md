@@ -1,3 +1,10 @@
+---
+title: "Sermon 2965 — Prepared to Meet God"
+linkTitle: "Sermon 2965"
+description: "Therefore thus will I do unto you, O Israel: and because I will do this unto you, prepare to meet your God, O Israel. (Amos 4:12) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2965 | Prepared to Meet God
 
 > Therefore thus will I do unto you, O Israel: and because I will do this unto you, prepare to meet your God, O Israel.  

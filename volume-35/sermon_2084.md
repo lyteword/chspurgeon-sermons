@@ -1,3 +1,10 @@
+---
+title: "Sermon 2084 — The Bible Tried and Proved"
+linkTitle: "Sermon 2084"
+description: "The Words of the Lord are pure words: as silver tried in a furnace of earth, purified seven times. (Psalm 12:6) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2084 | The Bible Tried and Proved
 
 > The Words of the Lord are pure words: as silver tried in a furnace of earth, purified seven times.  

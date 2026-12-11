@@ -1,3 +1,10 @@
+---
+title: "Sermon 3432 — \"The Zeal of the Lord\""
+linkTitle: "Sermon 3432"
+description: "The zeal of the Lord of Hosts will perform this. (Isaiah 9:7) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 3432 | "The Zeal of the Lord"
 
 > The zeal of the Lord of Hosts will perform this.  

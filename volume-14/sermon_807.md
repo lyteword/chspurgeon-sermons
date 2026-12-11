@@ -1,3 +1,10 @@
+---
+title: "Sermon 807 — Good News for Loyal Subjects"
+linkTitle: "Sermon 807"
+description: "He must reign. (1 Corinthians 15:25) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 807 | Good News for Loyal Subjects
 
 > He must reign.  

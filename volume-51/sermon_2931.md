@@ -1,3 +1,10 @@
+---
+title: "Sermon 2931 — Return! Return!"
+linkTitle: "Sermon 2931"
+description: "Return, you backsliding Israel. Turn, O backsliding children. Return, you backsliding children. (Jeremiah 3:12,14,22) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2931 | Return! Return!
 
 > Return, you backsliding Israel. Turn, O backsliding children. Return, you backsliding children.  

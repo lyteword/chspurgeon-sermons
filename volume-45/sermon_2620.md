@@ -1,3 +1,10 @@
+---
+title: "Sermon 2620 — Christ's Prayer for Peter"
+linkTitle: "Sermon 2620"
+description: "But I have prayed for you, that your faith fail not. (Luke 22:32) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2620 | Christ's Prayer for Peter
 
 > But I have prayed for you, that your faith fail not.  

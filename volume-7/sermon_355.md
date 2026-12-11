@@ -1,3 +1,10 @@
+---
+title: "Sermon 355 — Portraits Of Christ"
+linkTitle: "Sermon 355"
+description: "For whom He did foreknow, He also did predestinate to be conformed to the image of His Son. (Romans 8:29) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 355 | Portraits Of Christ
 
 > For whom He did foreknow, He also did predestinate to be conformed to the image of His Son.  

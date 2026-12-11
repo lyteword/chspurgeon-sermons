@@ -1,3 +1,10 @@
+---
+title: "Sermon 1873 — The Dream of the Barley Cake"
+linkTitle: "Sermon 1873"
+description: "And when Gideon had come, behold, there was a man that told a dream unto his companion and said, Behold, I dreamed a dream, and, lo, a cake of... (Judges 7:13,14) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1873 | The Dream of the Barley Cake
 
 > And when Gideon had come, behold, there was a man that told a dream unto his companion and said, Behold, I dreamed a dream, and, lo, a cake of barley bread tumbled into the host of Midian, and came unto a tent, and smote it that it fell, and overturned it, that the tent lay along. And his fellow answered and said, This is nothing else save the sword of Gideon the son of Joash, a man of Israel: for into his hand has God delivered Midian, and all the host.  

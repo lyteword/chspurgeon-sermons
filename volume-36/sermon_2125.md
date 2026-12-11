@@ -1,3 +1,10 @@
+---
+title: "Sermon 2125 — Hope for Your Future"
+linkTitle: "Sermon 2125"
+description: "I will settle you after your old estates, and will do better unto you than at your beginnings. (Ezekiel 36:11) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2125 | Hope for Your Future
 
 > I will settle you after your old estates, and will do better unto you than at your beginnings.  

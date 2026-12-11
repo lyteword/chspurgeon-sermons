@@ -1,3 +1,10 @@
+---
+title: "Sermon 2519 — When Should We Pray?"
+linkTitle: "Sermon 2519"
+description: "Men ought always to pray, and not to faint. (Luke 18:1) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2519 | When Should We Pray?
 
 > Men ought always to pray, and not to faint.  

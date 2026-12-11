@@ -1,3 +1,10 @@
+---
+title: "Sermon 1465A — The Son Glorified by the Father and the Father Glorified by the Son"
+linkTitle: "Sermon 1465A"
+description: "These words spoke Jesus, and lifted up His eyes to Heaven, and said, Father, the hour is come; glorify Your Son, that Your Son also may glorify You. (John 17:1) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1465A | The Son Glorified by the Father and the Father Glorified by the Son
 
 > These words spoke Jesus, and lifted up His eyes to Heaven, and said, Father, the hour is come; glorify Your Son, that Your Son also may glorify You.  

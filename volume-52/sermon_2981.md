@@ -1,3 +1,10 @@
+---
+title: "Sermon 2981 — The Safeguards of Forgiveness"
+linkTitle: "Sermon 2981"
+description: "And David said unto Nathan, I have sinned against the Lord. And Nathan said unto David, The Lord also has put away your sin; you shall not die.... (2 Samuel 12:13,14) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2981 | The Safeguards of Forgiveness
 
 > And David said unto Nathan, I have sinned against the Lord. And Nathan said unto David, The Lord also has put away your sin; you shall not die. However...  

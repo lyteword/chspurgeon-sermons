@@ -1,3 +1,10 @@
+---
+title: "Sermon 344 — Tender Words Of Terrible Apprehension!"
+linkTitle: "Sermon 344"
+description: "The wicked shall be turned into Hell, and all the nations that forget God. (Psalm 9:17) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 344 | Tender Words Of Terrible Apprehension!
 
 > The wicked shall be turned into Hell, and all the nations that forget God.  

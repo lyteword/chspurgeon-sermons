@@ -1,3 +1,10 @@
+---
+title: "Sermon 2328 — Micah's Message for Today"
+linkTitle: "Sermon 2328"
+description: "Walk humbly with your God. (Micah 6:8) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2328 | Micah's Message for Today
 
 > Walk humbly with your God.  

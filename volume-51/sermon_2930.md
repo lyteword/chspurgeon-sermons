@@ -1,3 +1,10 @@
+---
+title: "Sermon 2930 — \"Hiding in You!\""
+linkTitle: "Sermon 2930"
+description: "I flee unto You to hide me. (Psalm 143:9) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2930 | "Hiding in You!"
 
 > I flee unto You to hide me.  

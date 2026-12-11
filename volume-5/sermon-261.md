@@ -1,3 +1,10 @@
+---
+title: "Sermon 261 — The Call of Abraham"
+linkTitle: "Sermon 261"
+description: "By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance obeyed; and he went out, not knowing... (Hebrews 11:8) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 261 | The Call of Abraham
 
 > By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance obeyed; and he went out, not knowing whither he went.  

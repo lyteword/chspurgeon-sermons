@@ -1,3 +1,10 @@
+---
+title: "Sermon 1796 — Concerning Saints"
+linkTitle: "Sermon 1796"
+description: "All Your works shall praise You, O Lord; and Your saints shall bless You. (Psalm 145:10) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1796 | Concerning Saints
 
 > All Your works shall praise You, O Lord; and Your saints shall bless You.  

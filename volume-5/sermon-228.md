@@ -1,3 +1,10 @@
+---
+title: "Sermon 228 — The Blood"
+linkTitle: "Sermon 228"
+description: "When I see the blood, I will pass over you. (Exodus 12:13) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 228 | The Blood
 
 > When I see the blood, I will pass over you.  

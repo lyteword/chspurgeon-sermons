@@ -1,3 +1,10 @@
+---
+title: "Sermon 979 — Faith and Regeneration"
+linkTitle: "Sermon 979"
+description: "Whosoever believeth that Jesus is the Christ is born of God: and everyone that loveth him that begat loveth him also that is begotten of him. (1 John 5:1) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 979 | Faith and Regeneration
 
 > Whosoever believeth that Jesus is the Christ is born of God: and everyone that loveth him that begat loveth him also that is begotten of him.  

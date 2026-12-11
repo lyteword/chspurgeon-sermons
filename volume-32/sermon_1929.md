@@ -1,3 +1,10 @@
+---
+title: "Sermon 1929 — To Those Who Are Angry With Their Godly Friends"
+linkTitle: "Sermon 1929"
+description: "And the Lord said unto Cain, Why are you angry? And why is your countenance fallen? If you do well, will you not be accepted? And if you do not do... (Genesis 4:6, 7) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1929 | To Those Who Are Angry With Their Godly Friends
 
 > And the Lord said unto Cain, Why are you angry? And why is your countenance fallen? If you do well, will you not be accepted? And if you do not do well, sin lies at the door. And unto you shall be his desire and you shall rule over him.  

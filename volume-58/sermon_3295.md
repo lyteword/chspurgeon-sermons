@@ -1,3 +1,10 @@
+---
+title: "Sermon 3295 — Communion With Christ and His People"
+linkTitle: "Sermon 3295"
+description: "The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of... (1 Corinthians 10:16,17) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 3295 | Communion With Christ and His People
 
 > The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ? For we being many are one bread, and one body: for we are all partakers of that one bread.  

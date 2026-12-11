@@ -1,3 +1,10 @@
+---
+title: "Sermon 3033 — Why Christ Is Not Esteemed"
+linkTitle: "Sermon 3033"
+description: "We esteemed Him not. (Isaiah 53:3) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 3033 | Why Christ Is Not Esteemed
 
 > We esteemed Him not.  

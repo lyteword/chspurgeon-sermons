@@ -1,3 +1,10 @@
+---
+title: "Sermon 933 — Angelic Studies"
+linkTitle: "Sermon 933"
+description: "To the intent that now unto the principalities and powers in heavenly places might be known by the Church the manifold wisdom of God. (Ephesians 3:10) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 933 | Angelic Studies
 
 > To the intent that now unto the principalities and powers in heavenly places might be known by the Church the manifold wisdom of God.  

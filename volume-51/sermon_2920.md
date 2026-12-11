@@ -1,3 +1,10 @@
+---
+title: "Sermon 2920 — Election, its Defenses and Evidences"
+linkTitle: "Sermon 2920"
+description: "Knowing, brethren beloved, your election of God. For our Gospel came not unto you in word only, but also in power, and in the Holy Spirit... (1 Thessalonians 1:4-6) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2920 | Election, its Defenses and Evidences
 
 > Knowing, brethren beloved, your election of God. For our Gospel came not unto you in word only, but also in power, and in the Holy Spirit, and in much assurance... And you became followers of us, and of the Lord having received the word in much affliction, with joy of the Holy Spirit.  

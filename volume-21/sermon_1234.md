@@ -1,3 +1,10 @@
+---
+title: "Sermon 1234 — The Final Separation"
+linkTitle: "Sermon 1234"
+description: "And before Him shall be gathered all nations: and He shall separate them, one from another, as a shepherd divides his sheep from the goats. (Matthew 25:32) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1234 | The Final Separation
 
 > And before Him shall be gathered all nations: and He shall separate them, one from another, as a shepherd divides his sheep from the goats.  

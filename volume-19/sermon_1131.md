@@ -1,3 +1,10 @@
+---
+title: "Sermon 1131 — Clearing the Road to Heaven"
+linkTitle: "Sermon 1131"
+description: "Gather out the stones. (Isaiah 62:10) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1131 | Clearing the Road to Heaven
 
 > Gather out the stones.  

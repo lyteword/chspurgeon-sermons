@@ -1,3 +1,10 @@
+---
+title: "Sermon 2243 — His Own Funeral Sermon"
+linkTitle: "Sermon 2243"
+description: "For David, after he had served his own generation by the will of God, fell on sleep. (Acts 13:36) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2243 | His Own Funeral Sermon
 
 > For David, after he had served his own generation by the will of God, fell on sleep.  

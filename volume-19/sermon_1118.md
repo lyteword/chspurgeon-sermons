@@ -1,3 +1,10 @@
+---
+title: "Sermon 1118 — The Way To Honor"
+linkTitle: "Sermon 1118"
+description: "Whoever keeps the fig tree shall eat the fruit thereof: so he who waits on his master shall be honored. (Proverbs 27:18) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1118 | The Way To Honor
 
 > Whoever keeps the fig tree shall eat the fruit thereof: so he who waits on his master shall be honored.  

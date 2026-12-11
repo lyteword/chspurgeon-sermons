@@ -1,3 +1,10 @@
+---
+title: "Sermon 1323 — And Why Not?"
+linkTitle: "Sermon 1323"
+description: "And He said unto the disciples, The days will come when you shall desire to see one of the days of the Son of Man, and you shall not see it (Luke 17:22) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1323 | And Why Not?
 
 > And He said unto the disciples, The days will come when you shall desire to see one of the days of the Son of Man, and you shall not see it  

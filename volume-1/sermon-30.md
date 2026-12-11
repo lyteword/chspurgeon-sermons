@@ -1,3 +1,10 @@
+---
+title: "Sermon 30 — The Power of the Holy Ghost"
+linkTitle: "Sermon 30"
+description: "The power of the Holy Ghost. (Romans 15:13) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 30 | The Power of the Holy Ghost
 
 > The power of the Holy Ghost.  

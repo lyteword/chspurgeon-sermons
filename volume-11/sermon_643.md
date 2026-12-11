@@ -1,3 +1,10 @@
+---
+title: "Sermon 643 — No Tears In Heaven"
+linkTitle: "Sermon 643"
+description: "And God shall wipe away all tears from their eyes. (Revelation 7:17) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 643 | No Tears In Heaven
 
 > And God shall wipe away all tears from their eyes.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2532 — God's Love Shamefully Questioned"
+linkTitle: "Sermon 2532"
+description: "I have loved you, says the Lord. Yet you say, In what way have You loved us? (Malachi 1:2) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2532 | God's Love Shamefully Questioned
 
 > I have loved you, says the Lord. Yet you say, In what way have You loved us?  

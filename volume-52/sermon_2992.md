@@ -1,3 +1,10 @@
+---
+title: "Sermon 2992 — God's Writing Upon Man's Heart"
+linkTitle: "Sermon 2992"
+description: "I will put My law in their minds, and write it on their hearts. (Jeremiah 31:33) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2992 | God's Writing Upon Man's Heart
 
 > I will put My law in their minds, and write it on their hearts.  

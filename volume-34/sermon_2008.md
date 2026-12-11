@@ -1,3 +1,10 @@
+---
+title: "Sermon 2008 — The Lord And The Leper"
+linkTitle: "Sermon 2008"
+description: "And there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, If thou wilt, thou canst make me clean. And Jesus... (Mark 1:40-42) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2008 | The Lord And The Leper
 
 > And there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, If thou wilt, thou canst make me clean. And Jesus, moved with compassion, put forth his hand, and touched him, and saith unto him, I will; be thou clean. And as soon as he had spoken, immediately the leprosy departed from him, and he was cleansed.  

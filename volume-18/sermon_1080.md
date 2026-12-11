@@ -1,3 +1,10 @@
+---
+title: "Sermon 1080 — Our Gifts and How To Use Them"
+linkTitle: "Sermon 1080"
+description: "Therefore I remind you to stir up the gift of God which is in you by the laying on of my hands. (2 Timothy 1:6) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1080 | Our Gifts and How To Use Them
 
 > Therefore I remind you to stir up the gift of God which is in you by the laying on of my hands.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2738 — The Redeemer's Face Set Like a Flint"
+linkTitle: "Sermon 2738"
+description: "For the Lord God will help Me; therefore I will not be disgraced: therefore have I set My face like a flint, and I know that I shall not be ashamed. (Isaiah 50:7) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2738 | The Redeemer's Face Set Like a Flint
 
 > For the Lord God will help Me; therefore I will not be disgraced: therefore have I set My face like a flint, and I know that I shall not be ashamed.  

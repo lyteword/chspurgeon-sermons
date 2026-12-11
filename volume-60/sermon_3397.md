@@ -1,3 +1,10 @@
+---
+title: "Sermon 3397 — A Timely Expostulation"
+linkTitle: "Sermon 3397"
+description: "Why seek you the living among the dead (Luke 24:5) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 3397 | A Timely Expostulation
 
 > Why seek you the living among the dead  

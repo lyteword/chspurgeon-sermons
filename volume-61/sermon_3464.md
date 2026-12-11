@@ -1,3 +1,10 @@
+---
+title: "Sermon 3464 — True Worship"
+linkTitle: "Sermon 3464"
+description: "Offer unto God thanksgiving; and pay your vows unto the Most High: and call upon Me in the day of trouble. I will deliver you, and you shall... (Psalm 50:14,15) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 3464 | True Worship
 
 > Offer unto God thanksgiving; and pay your vows unto the Most High: and call upon Me in the day of trouble. I will deliver you, and you shall glorify Me.  

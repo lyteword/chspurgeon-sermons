@@ -1,3 +1,10 @@
+---
+title: "Sermon 2080 — The Power of His Resurrection"
+linkTitle: "Sermon 2080"
+description: "That I may know Him and the power of His resurrection. (Philippians 3:10) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2080 | The Power of His Resurrection
 
 > That I may know Him and the power of His resurrection.  

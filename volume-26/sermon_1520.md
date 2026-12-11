@@ -1,3 +1,10 @@
+---
+title: "Sermon 1520 — Pressing Questions of an Awakened Mind"
+linkTitle: "Sermon 1520"
+description: "Who are You, Lord?...What will You have me to do? (Acts 9:5, 6) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1520 | Pressing Questions of an Awakened Mind
 
 > Who are You, Lord?...What will You have me to do?  

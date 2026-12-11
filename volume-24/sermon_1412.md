@@ -1,3 +1,10 @@
+---
+title: "Sermon 1412 — Where True Prayer is Found"
+linkTitle: "Sermon 1412"
+description: "Therefore has Your servant found in his heart to pray this prayer to You. (2 Samuel 7:27) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1412 | Where True Prayer is Found
 
 > Therefore has Your servant found in his heart to pray this prayer to You.  

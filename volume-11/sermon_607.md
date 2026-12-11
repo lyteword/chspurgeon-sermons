@@ -1,3 +1,10 @@
+---
+title: "Sermon 607 — True Unity Promoted"
+linkTitle: "Sermon 607"
+description: "Endeavoring to keep the unity of the Spirit in the bond of peace. (Ephesians 4:3) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 607 | True Unity Promoted
 
 > Endeavoring to keep the unity of the Spirit in the bond of peace.  

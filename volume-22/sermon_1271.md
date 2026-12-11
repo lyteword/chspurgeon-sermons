@@ -1,3 +1,10 @@
+---
+title: "Sermon 1271 — Pride Catechized and Condemned"
+linkTitle: "Sermon 1271"
+description: "For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory... (1 Corinthians 4:7) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1271 | Pride Catechized and Condemned
 
 > For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?  

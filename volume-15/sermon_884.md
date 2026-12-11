@@ -1,3 +1,10 @@
+---
+title: "Sermon 884 — Help for Seekers of the Light"
+linkTitle: "Sermon 884"
+description: "We look for light, but behold obscurity; for brightness, but we walk in darkness. (Isaiah 59:9) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 884 | Help for Seekers of the Light
 
 > We look for light, but behold obscurity; for brightness, but we walk in darkness.  

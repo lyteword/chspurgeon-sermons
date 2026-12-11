@@ -1,3 +1,10 @@
+---
+title: "Sermon 2152 — Three Important Precepts"
+linkTitle: "Sermon 2152"
+description: "Hear you, my son, and be wise, and guide your heart in the way. (Proverbs 23:19) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2152 | Three Important Precepts
 
 > Hear you, my son, and be wise, and guide your heart in the way.  

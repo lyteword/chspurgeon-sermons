@@ -1,3 +1,10 @@
+---
+title: "Sermon 33 — A Wise Desire"
+linkTitle: "Sermon 33"
+description: "He shall choose our inheritance for us. (Psalm 47:4) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 33 | A Wise Desire
 
 > He shall choose our inheritance for us.  

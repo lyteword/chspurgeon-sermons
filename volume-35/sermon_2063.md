@@ -1,3 +1,10 @@
+---
+title: "Sermon 2063 — The Filling of Empty Vessels"
+linkTitle: "Sermon 2063"
+description: "Even empty vessels; borrow not a few. (2 Kings 4:3) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2063 | The Filling of Empty Vessels
 
 > Even empty vessels; borrow not a few.  

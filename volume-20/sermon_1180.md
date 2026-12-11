@@ -1,3 +1,10 @@
+---
+title: "Sermon 1180 — Jesus Near but Unrecognized"
+linkTitle: "Sermon 1180"
+description: "But their eyes were restrained that they should not know Him. (Luke 24:16) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1180 | Jesus Near but Unrecognized
 
 > But their eyes were restrained that they should not know Him.  

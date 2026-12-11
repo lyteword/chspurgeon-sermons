@@ -1,3 +1,10 @@
+---
+title: "Sermon 2440 — Faithful Stewardship"
+linkTitle: "Sermon 2440"
+description: "Moreover it is required in stewards, that a man be found faithful. (1 Corinthians 4:2) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2440 | Faithful Stewardship
 
 > Moreover it is required in stewards, that a man be found faithful.  

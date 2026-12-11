@@ -1,3 +1,10 @@
+---
+title: "Sermon 948 — A String of Pearls"
+linkTitle: "Sermon 948"
+description: "Blessed be the God and Father of our Lord Jesus Christ, which according to His abundant mercy has begotten us again unto a lively hope by the... (1 Peter 1:3-5) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 948 | A String of Pearls
 
 > Blessed be the God and Father of our Lord Jesus Christ, which according to His abundant mercy has begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead, to an inheritance incorruptible, and undefiled, and that fades not away, reserved in Heaven for you, who are kept by the power of God through faith unto salvation ready to be revealed in the last time.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2810 — \"Nevertheless at Your Word\""
+linkTitle: "Sermon 2810"
+description: "Nevertheless at Your word. (Luke 5:5) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2810 | "Nevertheless at Your Word"
 
 > Nevertheless at Your word.  

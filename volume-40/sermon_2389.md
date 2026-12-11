@@ -1,3 +1,10 @@
+---
+title: "Sermon 2389 — Guidance To Grace and Glory"
+linkTitle: "Sermon 2389"
+description: "You shall guide me with Your counsel, and afterward receive me to Glory. (Psalm 73:24) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2389 | Guidance To Grace and Glory
 
 > You shall guide me with Your counsel, and afterward receive me to Glory.  

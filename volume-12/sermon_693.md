@@ -1,3 +1,10 @@
+---
+title: "Sermon 693 — The Garden Of The Soul"
+linkTitle: "Sermon 693"
+description: "A place called Gethsemane. (Matthew 26:36) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 693 | The Garden Of The Soul
 
 > A place called Gethsemane.  

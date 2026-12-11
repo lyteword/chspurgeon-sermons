@@ -1,3 +1,10 @@
+---
+title: "Sermon 2768 — Debtors and Debtors"
+linkTitle: "Sermon 2768"
+description: "There was a certain creditor which had two debtors: the one owed five hundred pence, and the other fifty. (Luke 7:41) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2768 | Debtors and Debtors
 
 > There was a certain creditor which had two debtors: the one owed five hundred pence, and the other fifty.  

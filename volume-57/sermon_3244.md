@@ -1,3 +1,10 @@
+---
+title: "Sermon 3244 — \"Our Light Affliction\""
+linkTitle: "Sermon 3244"
+description: "Our light affliction. (2 Corinthians 4:17) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 3244 | "Our Light Affliction"
 
 > Our light affliction.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1902 — The Happy Duty of Daily Praise"
+linkTitle: "Sermon 1902"
+description: "I will extol You, my God, O King; and I will bless Your name forever and ever. Every day will I bless You; and I will praise Your name forever and... (Psalm 145:1-2) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1902 | The Happy Duty of Daily Praise
 
 > I will extol You, my God, O King; and I will bless Your name forever and ever. Every day will I bless You; and I will praise Your name forever and ever.  

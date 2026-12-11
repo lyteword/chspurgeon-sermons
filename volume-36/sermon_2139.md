@@ -1,3 +1,10 @@
+---
+title: "Sermon 2139 — The Prince of Life"
+linkTitle: "Sermon 2139"
+description: "And killed the Prince of Life, whom God has raised from the dead, of which we are witnesses. (Acts 3:15) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2139 | The Prince of Life
 
 > And killed the Prince of Life, whom God has raised from the dead, of which we are witnesses.  

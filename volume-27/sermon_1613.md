@@ -1,3 +1,10 @@
+---
+title: "Sermon 1613 — Shut In Or Shut Out"
+linkTitle: "Sermon 1613"
+description: "The Lord shut him in. (Genesis 7:16) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1613 | Shut In Or Shut Out
 
 > The Lord shut him in.  

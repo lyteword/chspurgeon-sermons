@@ -1,3 +1,10 @@
+---
+title: "Sermon 1479 — The Work of Grace the Warrant for Obedience"
+linkTitle: "Sermon 1479"
+description: "He that made me whole, the same said unto me, Take up your bed and walk. (John 5:11) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1479 | The Work of Grace the Warrant for Obedience
 
 > He that made me whole, the same said unto me, Take up your bed and walk.  

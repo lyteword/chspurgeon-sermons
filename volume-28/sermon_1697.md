@@ -1,3 +1,10 @@
+---
+title: "Sermon 1697 — The Word of a King"
+linkTitle: "Sermon 1697"
+description: "Where the word of a king is, there is power. (Ecclesiastes 8:4) — A sermon by Charles H. Spurgeon."
+weight: 61
+---
+
 # Sermon 1697 | The Word of a King
 
 > Where the word of a king is, there is power.  

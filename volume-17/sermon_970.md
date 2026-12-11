@@ -1,3 +1,10 @@
+---
+title: "Sermon 970 — The Lost Silver Piece"
+linkTitle: "Sermon 970"
+description: "Either what woman having ten pieces of silver, if she lose one piece, does not light a candle, and sweep the house, and seek diligently till she... (Luke 15:8-10) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 970 | The Lost Silver Piece
 
 > Either what woman having ten pieces of silver, if she lose one piece, does not light a candle, and sweep the house, and seek diligently till she finds it? And when she has found it, she calls her friends and her neighbors together, saying, Rejoice with me, for I have found the piece which I had lost. Likewise, I say unto you, there is joy in the presence of the angels of God over one sinner that repents.  

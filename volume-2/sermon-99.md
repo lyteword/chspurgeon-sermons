@@ -1,3 +1,10 @@
+---
+title: "Sermon 99 — The Duty of Remembering the Poor"
+linkTitle: "Sermon 99"
+description: "Only they would that we should remember the poor; the same which I also was forward to do. (Galatians 2:10) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 99 | The Duty of Remembering the Poor
 
 > Only they would that we should remember the poor; the same which I also was forward to do.  

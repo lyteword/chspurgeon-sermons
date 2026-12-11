@@ -1,3 +1,10 @@
+---
+title: "Sermon 1992 — Song for the Free, Hope for the Bound"
+linkTitle: "Sermon 1992"
+description: "He brought them out of darkness and the shadow of death, and broke their chains in pieces. Oh that men would praise the Lord for His goodness, and... (Psalm 107:14-16) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1992 | Song for the Free, Hope for the Bound
 
 > He brought them out of darkness and the shadow of death, and broke their chains in pieces. Oh that men would praise the Lord for His goodness, and for His wonderful works to the children of men! For He has broken the gates of brass and cut the bars of iron in two.  

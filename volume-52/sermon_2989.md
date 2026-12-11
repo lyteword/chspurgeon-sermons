@@ -1,3 +1,10 @@
+---
+title: "Sermon 2989 — Near the Kingdom, or in It?"
+linkTitle: "Sermon 2989"
+description: "You are not far from the Kingdom of God. (Mark 12:34) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2989 | Near the Kingdom, or in It?
 
 > You are not far from the Kingdom of God.  

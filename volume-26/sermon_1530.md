@@ -1,3 +1,10 @@
+---
+title: "Sermon 1530 — Following the Risen Christ"
+linkTitle: "Sermon 1530"
+description: "If you then are risen with Christ, seek those things which are above, where Christ sits at the right hand of God. Set your affection on things... (Colossians 3:1,2) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1530 | Following the Risen Christ
 
 > If you then are risen with Christ, seek those things which are above, where Christ sits at the right hand of God. Set your affection on things above, not on things on the earth.  

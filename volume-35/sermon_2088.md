@@ -1,3 +1,10 @@
+---
+title: "Sermon 2088 — The Form of Godliness Without the Power"
+linkTitle: "Sermon 2088"
+description: "Having a form of godliness but denying the power thereof: from such turn away. (2 Timothy 3:5) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2088 | The Form of Godliness Without the Power
 
 > Having a form of godliness but denying the power thereof: from such turn away.  

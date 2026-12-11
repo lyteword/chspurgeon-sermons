@@ -1,3 +1,10 @@
+---
+title: "Sermon 1214 — Strengthening Medicine For God's Servants"
+linkTitle: "Sermon 1214"
+description: "I will not fail you, nor forsake you. (Joshua 1:5) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1214 | Strengthening Medicine For God's Servants
 
 > I will not fail you, nor forsake you.  

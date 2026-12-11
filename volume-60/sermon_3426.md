@@ -1,3 +1,10 @@
+---
+title: "Sermon 3426 — A Sore Grievance"
+linkTitle: "Sermon 3426"
+description: "They have forgotten their resting place. (Jeremiah 50:6) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3426 | A Sore Grievance
 
 > They have forgotten their resting place.  

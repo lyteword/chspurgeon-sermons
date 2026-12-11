@@ -1,3 +1,10 @@
+---
+title: "Sermon 3241 — A Painful and Puzzling Question"
+linkTitle: "Sermon 3241"
+description: "How is it that you have no faith? (Mark 4:40) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 3241 | A Painful and Puzzling Question
 
 > How is it that you have no faith?  

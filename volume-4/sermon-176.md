@@ -1,3 +1,10 @@
+---
+title: "Sermon 176 — The Prodigal's Return"
+linkTitle: "Sermon 176"
+description: "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him. (Luke 15:20) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 176 | The Prodigal's Return
 
 > But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.  

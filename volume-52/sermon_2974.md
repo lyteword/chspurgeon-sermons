@@ -1,3 +1,10 @@
+---
+title: "Sermon 2974 — A Wafer of Honey"
+linkTitle: "Sermon 2974"
+description: "My Grace is sufficient for you. (2 Corinthians 12:9) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2974 | A Wafer of Honey
 
 > My Grace is sufficient for you.  

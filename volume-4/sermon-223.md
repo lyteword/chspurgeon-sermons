@@ -1,3 +1,10 @@
+---
+title: "Sermon 223 — The Evil and Its Remedy"
+linkTitle: "Sermon 223"
+description: "The iniquity of the house of Israel and Judah is exceeding great. (Ezekiel 9:9) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 223 | The Evil and Its Remedy
 
 > The iniquity of the house of Israel and Judah is exceeding great.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 14 — The Victory of Faith"
+linkTitle: "Sermon 14"
+description: "For whatsoever is born of God overcometh the world; and this is the victory that overcometh the world, even our faith. (1 John 5:4) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 14 | The Victory of Faith
 
 > For whatsoever is born of God overcometh the world; and this is the victory that overcometh the world, even our faith.  

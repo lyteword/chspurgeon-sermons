@@ -1,3 +1,10 @@
+---
+title: "Sermon 2514 — Servus Servorum"
+linkTitle: "Sermon 2514"
+description: "I am among you as He that serves. (Luke 22:27) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2514 | Servus Servorum
 
 > I am among you as He that serves.  

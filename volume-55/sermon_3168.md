@@ -1,3 +1,10 @@
+---
+title: "Sermon 3168 — The Scarlet Line in the Window"
+linkTitle: "Sermon 3168"
+description: "She bound the scarlet line in the window. (Joshua 2:21) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 3168 | The Scarlet Line in the Window
 
 > She bound the scarlet line in the window.  

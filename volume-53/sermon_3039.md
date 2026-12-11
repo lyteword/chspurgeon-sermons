@@ -1,3 +1,10 @@
+---
+title: "Sermon 3039 — The King's Sharp Arrows"
+linkTitle: "Sermon 3039"
+description: "Your arrows are sharp in the heart of the King's enemies; whereby the people fall under You. (Psalm 45:5) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 3039 | The King's Sharp Arrows
 
 > Your arrows are sharp in the heart of the King's enemies; whereby the people fall under You.  

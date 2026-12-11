@@ -1,3 +1,10 @@
+---
+title: "Sermon 2253 — The Perseverance of Faith"
+linkTitle: "Sermon 2253"
+description: "Then Jesus answered and said unto her, O woman, great is your faith: be it unto you even as you will. And her daughter was made whole from that very... (Matthew 15:28) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2253 | The Perseverance of Faith
 
 > Then Jesus answered and said unto her, O woman, great is your faith: be it unto you even as you will. And her daughter was made whole from that very hour.  

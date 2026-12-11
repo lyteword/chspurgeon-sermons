@@ -1,3 +1,10 @@
+---
+title: "Sermon 2126 — Something Done for Jesus"
+linkTitle: "Sermon 2126"
+description: "She has worked a good work upon Me. (Matthew 26:10) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2126 | Something Done for Jesus
 
 > She has worked a good work upon Me.  

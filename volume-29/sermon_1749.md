@@ -1,3 +1,10 @@
+---
+title: "Sermon 1749 — A Luther Sermon at the Tabernacle"
+linkTitle: "Sermon 1749"
+description: "But the just shall live by his faith. (Habakkuk 2:4) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1749 | A Luther Sermon at the Tabernacle
 
 > But the just shall live by his faith.  

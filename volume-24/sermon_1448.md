@@ -1,3 +1,10 @@
+---
+title: "Sermon 1448 — Forgiveness Made Easy"
+linkTitle: "Sermon 1448"
+description: "Forgiving one another, even as God for Christ's sake hath forgiven you. (Ephesians 4:32) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1448 | Forgiveness Made Easy
 
 > Forgiving one another, even as God for Christ's sake hath forgiven you.  

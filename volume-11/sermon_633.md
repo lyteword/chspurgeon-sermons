@@ -1,3 +1,10 @@
+---
+title: "Sermon 633 — Two Loving Invitations"
+linkTitle: "Sermon 633"
+description: "Come and see; Come and dine (John 1:39 and John 21:12) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 633 | Two Loving Invitations
 
 > Come and see; Come and dine  

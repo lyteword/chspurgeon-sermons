@@ -1,3 +1,10 @@
+---
+title: "Sermon 1681 — Shutting, Sealing and Covering, or, Messiah's Glorious Work"
+linkTitle: "Sermon 1681"
+description: "Seventy weeks are determined upon your people and upon your holy city, to finish the transgression, and to make an end of sins, and to make... (Daniel 9:24) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1681 | Shutting, Sealing and Covering, or, Messiah's Glorious Work
 
 > Seventy weeks are determined upon your people and upon your holy city, to finish the transgression, and to make an end of sins, and to make reconciliation for iniquity, and to bring in everlasting righteousness, and to seal up the vision and prophecy, and to anoint the Most Holy.  

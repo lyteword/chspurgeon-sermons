@@ -1,3 +1,10 @@
+---
+title: "Sermon 1297 — My God"
+linkTitle: "Sermon 1297"
+description: "My God. (Psalm 91:2) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1297 | My God
 
 > My God.  

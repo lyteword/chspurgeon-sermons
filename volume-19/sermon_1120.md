@@ -1,3 +1,10 @@
+---
+title: "Sermon 1120 — The Apple Tree in the Woods"
+linkTitle: "Sermon 1120"
+description: "As the apple tree among the trees of the woods, so is my Beloved among the sons. (Song of Solomon 2:3) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1120 | The Apple Tree in the Woods
 
 > As the apple tree among the trees of the woods, so is my Beloved among the sons.  

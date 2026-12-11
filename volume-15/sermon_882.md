@@ -1,3 +1,10 @@
+---
+title: "Sermon 882 — The Old Man Crucified"
+linkTitle: "Sermon 882"
+description: "Knowing this, that our old man is crucified with Him. (Romans 6:6) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 882 | The Old Man Crucified
 
 > Knowing this, that our old man is crucified with Him.  

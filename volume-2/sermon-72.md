@@ -1,3 +1,10 @@
+---
+title: "Sermon 72 — Israel at the Red Sea"
+linkTitle: "Sermon 72"
+description: "He rebuked the Red Sea also, and it was dried up: so he led them through the depths, as through the wilderness. (Psalm 106:9) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 72 | Israel at the Red Sea
 
 > He rebuked the Red Sea also, and it was dried up: so he led them through the depths, as through the wilderness.  

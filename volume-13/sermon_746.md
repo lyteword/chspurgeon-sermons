@@ -1,3 +1,10 @@
+---
+title: "Sermon 746 — The End of the Righteous Desired"
+linkTitle: "Sermon 746"
+description: "Let me die the death of the righteous, and let my last end be like his. (Numbers 23:10) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 746 | The End of the Righteous Desired
 
 > Let me die the death of the righteous, and let my last end be like his.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2339 — Baptism Essential To Obedience"
+linkTitle: "Sermon 2339"
+description: "He who believes and is baptized shall be saved. (Mark 16:16) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2339 | Baptism Essential To Obedience
 
 > He who believes and is baptized shall be saved.  

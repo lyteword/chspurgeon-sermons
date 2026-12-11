@@ -1,3 +1,10 @@
+---
+title: "Sermon 566 — General And Yet Particular"
+linkTitle: "Sermon 566"
+description: "You have given Him power over all flesh, that He should give eternal life to as many as You have given Him. (John 17:2) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 566 | General And Yet Particular
 
 > You have given Him power over all flesh, that He should give eternal life to as many as You have given Him.  

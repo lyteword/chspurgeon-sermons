@@ -1,3 +1,10 @@
+---
+title: "Sermon 3292 — The Almighty Warrior"
+linkTitle: "Sermon 3292"
+description: "Gird Your sword upon Your thigh, O Most Mighty One, with Your Glory and Your Majesty. And in Your Majesty ride prosperously because of truth and... (Psalm 45:3-5) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 3292 | The Almighty Warrior
 
 > Gird Your sword upon Your thigh, O Most Mighty One, with Your Glory and Your Majesty. And in Your Majesty ride prosperously because of truth and meekness and righteousness: and Your right hand shall teach You terrible things. Your arrows are sharp in the heart of the king's enemies; whereby the people fall under You.  

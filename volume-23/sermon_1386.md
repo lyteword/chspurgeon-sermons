@@ -1,3 +1,10 @@
+---
+title: "Sermon 1386 — Sins Of Ignorance"
+linkTitle: "Sermon 1386"
+description: "And if a soul sins and commits any of these things which are forbidden to be done by the commandments of the Lord; though he knew it not, yet is... (Leviticus 5:17,18) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1386 | Sins Of Ignorance
 
 > And if a soul sins and commits any of these things which are forbidden to be done by the commandments of the Lord; though he knew it not, yet is he guilty, and shall bear his iniquity. And he shall bring a ram without blemish out of the flock, with your estimation, for a trespass offering, unto the priest: and the priest shall make an atonement for him concerning his ignorance wherein he erred and knew it not, and it shall be forgiven him.  

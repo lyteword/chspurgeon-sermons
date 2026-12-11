@@ -1,3 +1,10 @@
+---
+title: "Sermon 3503 — Joy in Salvation"
+linkTitle: "Sermon 3503"
+description: "I will rejoice in thy salvation. (Psalm 9:14) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 3503 | Joy in Salvation
 
 > I will rejoice in thy salvation.  

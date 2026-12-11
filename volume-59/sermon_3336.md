@@ -1,3 +1,10 @@
+---
+title: "Sermon 3336 — Beauty for Ashes"
+linkTitle: "Sermon 3336"
+description: "To give unto them beauty for ashes. (Isaiah 61:3) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3336 | Beauty for Ashes
 
 > To give unto them beauty for ashes.  

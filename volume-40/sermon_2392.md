@@ -1,3 +1,10 @@
+---
+title: "Sermon 2392 — The Birth Of Christ"
+linkTitle: "Sermon 2392"
+description: "Behold, a virgin shall conceive and bear a Son, and shall call His name Immanuel. Butter and honey shall He eat, that He may know to refuse the... (Isaiah 7:14,15) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2392 | The Birth Of Christ
 
 > Behold, a virgin shall conceive and bear a Son, and shall call His name Immanuel. Butter and honey shall He eat, that He may know to refuse the evil, and choose the Good.  

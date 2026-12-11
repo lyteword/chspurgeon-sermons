@@ -1,3 +1,10 @@
+---
+title: "Sermon 2897 — The Source"
+linkTitle: "Sermon 2897"
+description: "The woman said unto him, Sir, You have nothing to draw with, and the well is deep. Where then do You get that living water? (John 4:11) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2897 | The Source
 
 > The woman said unto him, Sir, You have nothing to draw with, and the well is deep. Where then do You get that living water?  

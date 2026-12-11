@@ -1,3 +1,10 @@
+---
+title: "Sermon 3471 — The Three Hours' Darkness"
+linkTitle: "Sermon 3471"
+description: "Now from the sixth hour there was darkness over all the land until the ninth hour. (Matthew 27:45) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 3471 | The Three Hours' Darkness
 
 > Now from the sixth hour there was darkness over all the land until the ninth hour.  

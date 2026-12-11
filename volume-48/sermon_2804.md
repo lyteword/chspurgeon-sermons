@@ -1,3 +1,10 @@
+---
+title: "Sermon 2804 — Disobedience to the Gospel"
+linkTitle: "Sermon 2804"
+description: "But they have not all obeyed the Gospel. (Romans 10:16) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2804 | Disobedience to the Gospel
 
 > But they have not all obeyed the Gospel.  

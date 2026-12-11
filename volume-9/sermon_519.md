@@ -1,3 +1,10 @@
+---
+title: "Sermon 519 — Believing With The Heart"
+linkTitle: "Sermon 519"
+description: "For with the heart man believes unto righteousness. And with the mouth confession is made unto salvation. (Romans 10:10) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 519 | Believing With The Heart
 
 > For with the heart man believes unto righteousness. And with the mouth confession is made unto salvation.  

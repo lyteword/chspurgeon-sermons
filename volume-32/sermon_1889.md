@@ -1,3 +1,10 @@
+---
+title: "Sermon 1889 — The Blood of Sprinkling (Second Sermon.)"
+linkTitle: "Sermon 1889"
+description: "Ye are come ... to Jesus the mediator of the new covenant, and to the blood of sprinkling, that speaketh better things than that of Abel. See... (Hebrews 12:24, 25) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1889 | The Blood of Sprinkling (Second Sermon.)
 
 > Ye are come ... to Jesus the mediator of the new covenant, and to the blood of sprinkling, that speaketh better things than that of Abel. See that ye refuse not him that speaketh.  

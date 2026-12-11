@@ -1,3 +1,10 @@
+---
+title: "Sermon 955 — A Singular But Needful Question"
+linkTitle: "Sermon 955"
+description: "Will you be made whole? (John 5:6) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 955 | A Singular But Needful Question
 
 > Will you be made whole?  

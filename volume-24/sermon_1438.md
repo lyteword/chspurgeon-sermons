@@ -1,3 +1,10 @@
+---
+title: "Sermon 1438 — The Hope Laid Up In Heaven"
+linkTitle: "Sermon 1438"
+description: "For the hope which is laid up for you in Heaven, of which you heard before in the Word of the Truth of the Gospel. (Colossians 1:5) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1438 | The Hope Laid Up In Heaven
 
 > For the hope which is laid up for you in Heaven, of which you heard before in the Word of the Truth of the Gospel.  

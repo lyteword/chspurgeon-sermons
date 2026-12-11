@@ -1,3 +1,10 @@
+---
+title: "Sermon 2900 — How God Comes to Man"
+linkTitle: "Sermon 2900"
+description: "And they heard the voice of the Lord God walking in the garden in the cool of the day: and Adam and his wife hid themselves from the Presence of the... (Genesis 3:8,9) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2900 | How God Comes to Man
 
 > And they heard the voice of the Lord God walking in the garden in the cool of the day: and Adam and his wife hid themselves from the Presence of the Lord God among the trees of the garden. And the Lord God called unto Adam, and said unto him, Where are you?  

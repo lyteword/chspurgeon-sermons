@@ -1,3 +1,10 @@
+---
+title: "Sermon 540 — The Lambs And Their Shepherd"
+linkTitle: "Sermon 540"
+description: "He shall gather the lambs with His arm and carry them in His bosom. (Isaiah 40:11) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 540 | The Lambs And Their Shepherd
 
 > He shall gather the lambs with His arm and carry them in His bosom.  

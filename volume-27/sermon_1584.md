@@ -1,3 +1,10 @@
+---
+title: "Sermon 1584 — The Heroic In Christianity"
+linkTitle: "Sermon 1584"
+description: "For if you love them which love you, what credit is that to you? For sinners also love those that love them. And if you do good to them which do good... (Luke 6:32-34) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1584 | The Heroic In Christianity
 
 > For if you love them which love you, what credit is that to you? For sinners also love those that love them. And if you do good to them which do good to you, what credit is that to you? For sinners also do even the same. And if you lend to them of whom you hope to receive, what credit is that to you? For sinners also lend to sinners, to receive as much again.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3542 — A Precious Promise for a Pure People"
+linkTitle: "Sermon 3542"
+description: "Your eyes will see the King in His beauty. (Isaiah 33:17) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3542 | A Precious Promise for a Pure People
 
 > Your eyes will see the King in His beauty.  

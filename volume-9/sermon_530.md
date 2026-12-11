@@ -1,3 +1,10 @@
+---
+title: "Sermon 530 — The Chief Of Sinners"
+linkTitle: "Sermon 530"
+description: "Sinners; of whom I am chief. (1 Timothy 1:15) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 530 | The Chief Of Sinners
 
 > Sinners; of whom I am chief.  

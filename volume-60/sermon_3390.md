@@ -1,3 +1,10 @@
+---
+title: "Sermon 3390 — Hoping in God's Mercy"
+linkTitle: "Sermon 3390"
+description: "Behold, the eye of the Lord is on those who fear Him, on those who hope in His mercy. (Psalm 33:18) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 3390 | Hoping in God's Mercy
 
 > Behold, the eye of the Lord is on those who fear Him, on those who hope in His mercy.  

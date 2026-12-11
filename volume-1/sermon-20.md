@@ -1,3 +1,10 @@
+---
+title: "Sermon 20 — The Carnal Mind Enmity Against God"
+linkTitle: "Sermon 20"
+description: "The carnal mind is enmity against God (Romans 8:7) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 20 | The Carnal Mind Enmity Against God
 
 > The carnal mind is enmity against God  

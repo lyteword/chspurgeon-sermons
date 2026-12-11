@@ -1,3 +1,10 @@
+---
+title: "Sermon 2911 — \"Cases of Conscience\""
+linkTitle: "Sermon 2911"
+description: "For my iniquities are gone over my head: as a heavy burden they are too heavy for me. (Psalm 38:4) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2911 | "Cases of Conscience"
 
 > For my iniquities are gone over my head: as a heavy burden they are too heavy for me.  

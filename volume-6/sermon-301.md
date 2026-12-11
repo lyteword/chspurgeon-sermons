@@ -1,3 +1,10 @@
+---
+title: "Sermon 301 — A Blast of the Trumpet Against False Peace"
+linkTitle: "Sermon 301"
+description: "Peace, peace, when there is no peace. (Jeremiah 6:14) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 301 | A Blast of the Trumpet Against False Peace
 
 > Peace, peace, when there is no peace.  

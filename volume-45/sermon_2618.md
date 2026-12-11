@@ -1,3 +1,10 @@
+---
+title: "Sermon 2618 — \"Straightway\""
+linkTitle: "Sermon 2618"
+description: "They straightway left their nets, and followed Him. (Matthew 4:20) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2618 | "Straightway"
 
 > They straightway left their nets, and followed Him.  

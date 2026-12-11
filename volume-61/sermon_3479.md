@@ -1,3 +1,10 @@
+---
+title: "Sermon 3479 — All of Grace"
+linkTitle: "Sermon 3479"
+description: "For by Grace are you saved through faith; and that not of yourselves: it is the gift of God. (Ephesians 2:8) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3479 | All of Grace
 
 > For by Grace are you saved through faith; and that not of yourselves: it is the gift of God.  

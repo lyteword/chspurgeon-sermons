@@ -1,3 +1,10 @@
+---
+title: "Sermon 2874 — Precepts and Promises"
+linkTitle: "Sermon 2874"
+description: "If anyone serves Me, let him follow Me; and where I am, there shall also My servant be: if anyone serves Me, him My Father will honor. (John 12:26) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2874 | Precepts and Promises
 
 > If anyone serves Me, let him follow Me; and where I am, there shall also My servant be: if anyone serves Me, him My Father will honor.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 758 — The Glorious Gospel of the Blessed God"
+linkTitle: "Sermon 758"
+description: "According to the glorious Gospel of the blessed God, which was committed to my trust. (1 Timothy 1:11) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 758 | The Glorious Gospel of the Blessed God
 
 > According to the glorious Gospel of the blessed God, which was committed to my trust.  

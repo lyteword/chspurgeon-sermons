@@ -1,3 +1,10 @@
+---
+title: "Sermon 3370 — Our Leader Through the Darkness"
+linkTitle: "Sermon 3370"
+description: "Who among you fears the Lord? Who obeys the voice of His Servant? Who walks in darkness and has no light? Let him trust in the name of the Lord and... (Isaiah 50:10) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3370 | Our Leader Through the Darkness
 
 > Who among you fears the Lord? Who obeys the voice of His Servant? Who walks in darkness and has no light? Let him trust in the name of the Lord and rely upon his God.  

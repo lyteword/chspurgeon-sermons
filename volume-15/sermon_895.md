@@ -1,3 +1,10 @@
+---
+title: "Sermon 895 — A Summons To Battle"
+linkTitle: "Sermon 895"
+description: "The time when kings go forth to battle. (2 Samuel 11:1) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 895 | A Summons To Battle
 
 > The time when kings go forth to battle.  

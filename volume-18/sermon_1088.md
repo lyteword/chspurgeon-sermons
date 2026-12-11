@@ -1,3 +1,10 @@
+---
+title: "Sermon 1088 — The Essence of Simplicity"
+linkTitle: "Sermon 1088"
+description: "Jesus heard that they had cast him out; and when He had found him, He said unto him, Do you believe on the Son of God? He answered and said, Who is... (John 9:35,36) — A sermon by Charles H. Spurgeon."
+weight: 61
+---
+
 # Sermon 1088 | The Essence of Simplicity
 
 > Jesus heard that they had cast him out; and when He had found him, He said unto him, Do you believe on the Son of God? He answered and said, Who is He, Lord, that I might believe on Him?  

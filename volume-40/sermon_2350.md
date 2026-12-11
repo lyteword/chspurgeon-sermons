@@ -1,3 +1,10 @@
+---
+title: "Sermon 2350 — \"Take, Eat\""
+linkTitle: "Sermon 2350"
+description: "And as they were eating, Jesus took bread, and blessed it, and broke it, and gave it to the disciples, and said, Take, eat; this is My body. (Matthew 26:26) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2350 | "Take, Eat"
 
 > And as they were eating, Jesus took bread, and blessed it, and broke it, and gave it to the disciples, and said, Take, eat; this is My body.  

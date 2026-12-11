@@ -1,3 +1,10 @@
+---
+title: "Sermon 741 — A Troubled Prayer"
+linkTitle: "Sermon 741"
+description: "Look upon my affliction and my pain; and forgive all my sins. (Psalm 25:18) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 741 | A Troubled Prayer
 
 > Look upon my affliction and my pain; and forgive all my sins.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2640 — Comforted and Comforting"
+linkTitle: "Sermon 2640"
+description: "Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort; who comforts us in all our... (2 Corinthians 1:3, 4) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2640 | Comforted and Comforting
 
 > Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort; who comforts us in all our tribulation, that we may be able to comfort them which are in any trouble, by the comfort wherewith we ourselves are comforted of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2285 — Paul, the Ready"
+linkTitle: "Sermon 2285"
+description: "I am ready. (Romans 1:15) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2285 | Paul, the Ready
 
 > I am ready.  

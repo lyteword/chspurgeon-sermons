@@ -1,3 +1,10 @@
+---
+title: "Sermon 3509 — Coming to Christ"
+linkTitle: "Sermon 3509"
+description: "To whom coming. (1 Peter 2:4) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3509 | Coming to Christ
 
 > To whom coming.  

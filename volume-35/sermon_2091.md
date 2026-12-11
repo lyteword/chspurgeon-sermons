@@ -1,3 +1,10 @@
+---
+title: "Sermon 2091 — Jesus Wept"
+linkTitle: "Sermon 2091"
+description: "Jesus wept. (John 11:35) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2091 | Jesus Wept
 
 > Jesus wept.  

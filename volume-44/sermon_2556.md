@@ -1,3 +1,10 @@
+---
+title: "Sermon 2556 — Life Proved by Love"
+linkTitle: "Sermon 2556"
+description: "We know that we have passed from death unto life, because we love the brethren. (1 John 3:14) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2556 | Life Proved by Love
 
 > We know that we have passed from death unto life, because we love the brethren.  

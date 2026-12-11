@@ -1,3 +1,10 @@
+---
+title: "Sermon 2546 — A Message to the Glad and the Sad"
+linkTitle: "Sermon 2546"
+description: "When men are cast down, then you shall say, there is lifting up; and He shall save the humble person. (Job 22:29) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2546 | A Message to the Glad and the Sad
 
 > When men are cast down, then you shall say, there is lifting up; and He shall save the humble person.  

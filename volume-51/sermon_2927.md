@@ -1,3 +1,10 @@
+---
+title: "Sermon 2927 — Love at Leisure"
+linkTitle: "Sermon 2927"
+description: "Mary, who also sat at Jesus' feet, and heard His Word. (Luke 10:39) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2927 | Love at Leisure
 
 > Mary, who also sat at Jesus' feet, and heard His Word.  

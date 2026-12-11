@@ -1,3 +1,10 @@
+---
+title: "Sermon 1078 — The Saints Blessing The Lord"
+linkTitle: "Sermon 1078"
+description: "Bless the Lord, O my Soul: and all that is within me, bless His holy name. (Psalm 103:1) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1078 | The Saints Blessing The Lord
 
 > Bless the Lord, O my Soul: and all that is within me, bless His holy name.  

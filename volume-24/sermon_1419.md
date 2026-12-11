@@ -1,3 +1,10 @@
+---
+title: "Sermon 1419 — Encouragement to Trust and Pray"
+linkTitle: "Sermon 1419"
+description: "He will be very gracious unto you at the voice of your cry; when He shall hear it, He will answer you. (Isaiah 30:19) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1419 | Encouragement to Trust and Pray
 
 > He will be very gracious unto you at the voice of your cry; when He shall hear it, He will answer you.  

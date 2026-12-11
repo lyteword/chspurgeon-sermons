@@ -1,3 +1,10 @@
+---
+title: "Sermon 651 — A Sermon From a Rush"
+linkTitle: "Sermon 651"
+description: "Can the rush grow up without a marsh? Can the reeds grow without water? While it is yet green and not cut down, it withers before any other plant. So... (Job 8:11-13) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 651 | A Sermon From a Rush
 
 > Can the rush grow up without a marsh? Can the reeds grow without water? While it is yet green and not cut down, it withers before any other plant. So are the paths of all that forget God. And the hypocrite's hope shall perish.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2724 — The Dew of Christ's Youth"
+linkTitle: "Sermon 2724"
+description: "You have the dew of Your youth. (Psalm 110:3) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2724 | The Dew of Christ's Youth
 
 > You have the dew of Your youth.  

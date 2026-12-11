@@ -1,3 +1,10 @@
+---
+title: "Sermon 2186 — Our Expectation"
+linkTitle: "Sermon 2186"
+description: "He shall see His seed. (Isaiah 53:10) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2186 | Our Expectation
 
 > He shall see His seed.  

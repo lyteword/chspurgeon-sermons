@@ -1,3 +1,10 @@
+---
+title: "Sermon 1684 — \"Feed My Lambs\", a Sunday School Sermon"
+linkTitle: "Sermon 1684"
+description: "So when they had dined, Jesus said to Simon Peter, Simon, son of Jonas, do you love Me more than these? He said unto Him, Yes, Lord; You know that I... (John 21:15) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1684 | "Feed My Lambs", a Sunday School Sermon
 
 > So when they had dined, Jesus said to Simon Peter, Simon, son of Jonas, do you love Me more than these? He said unto Him, Yes, Lord; You know that I love You. He said unto him, Feed My lambs.  

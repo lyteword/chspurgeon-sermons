@@ -1,3 +1,10 @@
+---
+title: "Sermon 1663 — The True Gospel Is No Hidden Gospel"
+linkTitle: "Sermon 1663"
+description: "But if our gospel is hid, it is hid to them that are lost: in whom the god of this world has blinded the minds of them which believe not, lest... (2 Corinthians 4:3,4) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1663 | The True Gospel Is No Hidden Gospel
 
 > But if our gospel is hid, it is hid to them that are lost: in whom the god of this world has blinded the minds of them which believe not, lest the light of the glorious Gospel of Christ, who is the image of God, should shine on them.  

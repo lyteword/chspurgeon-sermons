@@ -1,3 +1,10 @@
+---
+title: "Sermon 1719 — The Tent Dissolved and the Mansion Entered"
+linkTitle: "Sermon 1719"
+description: "For we know that if our earthly house of this tabernacle were dissolved, we have a building of God, a house not made with hands, eternal in the... (2 Corinthians 5:1) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1719 | The Tent Dissolved and the Mansion Entered
 
 > For we know that if our earthly house of this tabernacle were dissolved, we have a building of God, a house not made with hands, eternal in the heavens.  

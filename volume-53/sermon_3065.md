@@ -1,3 +1,10 @@
+---
+title: "Sermon 3065 — The Third Beatitude"
+linkTitle: "Sermon 3065"
+description: "Blessed are the meek: for they shall inherit the earth. (Matthew 5:5) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3065 | The Third Beatitude
 
 > Blessed are the meek: for they shall inherit the earth.  

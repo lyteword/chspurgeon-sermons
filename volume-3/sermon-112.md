@@ -1,3 +1,10 @@
+---
+title: "Sermon 112 — The War of Truth"
+linkTitle: "Sermon 112"
+description: "And Moses said unto Joshua, Choose us out men and go out, fight with Amalek; to-morrow I will stand on the top of the hill with the rod of God in mine... (Exodus 17:9) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 112 | The War of Truth
 
 > And Moses said unto Joshua, Choose us out men and go out, fight with Amalek; to-morrow I will stand on the top of the hill with the rod of God in mine hand.  

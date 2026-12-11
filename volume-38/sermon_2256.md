@@ -1,3 +1,10 @@
+---
+title: "Sermon 2256 — Daniel's Band"
+linkTitle: "Sermon 2256"
+description: "O Daniel, a man greatly beloved. (Daniel 10:11) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2256 | Daniel's Band
 
 > O Daniel, a man greatly beloved.  

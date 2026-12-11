@@ -1,3 +1,10 @@
+---
+title: "Sermon 1842 — The Private Tutor"
+linkTitle: "Sermon 1842"
+description: "He that loves Me not keeps not My sayings: and the Word which you hear is not Mine, but the Father's which sent Me. These things have I spoken unto... (John 14:24-26) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1842 | The Private Tutor
 
 > He that loves Me not keeps not My sayings: and the Word which you hear is not Mine, but the Father's which sent Me. These things have I spoken unto you, being yet present with you. But the Comforter, which is the Holy Spirit, whom the Father will send in My name, He shall teach you all things, and bring all things to your remembrance, whatever I have said unto you.  

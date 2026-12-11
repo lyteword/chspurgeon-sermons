@@ -1,3 +1,10 @@
+---
+title: "Sermon 1282 — Conversions Desired"
+linkTitle: "Sermon 1282"
+description: "And the hand of the Lord was with them: and a great number believed, and turned unto the Lord. (Acts 11:21) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1282 | Conversions Desired
 
 > And the hand of the Lord was with them: and a great number believed, and turned unto the Lord.  

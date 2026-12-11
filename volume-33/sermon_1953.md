@@ -1,3 +1,10 @@
+---
+title: "Sermon 1953 — A Testimony To Free and Sovereign Grace"
+linkTitle: "Sermon 1953"
+description: "But the salvation of the righteous is of the Lord. (Psalm 37:39) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1953 | A Testimony To Free and Sovereign Grace
 
 > But the salvation of the righteous is of the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3374 — Sin's True Character"
+linkTitle: "Sermon 3374"
+description: "Exceedingly sinful. (Romans 7:13) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3374 | Sin's True Character
 
 > Exceedingly sinful.  

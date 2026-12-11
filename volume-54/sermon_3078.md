@@ -1,3 +1,10 @@
+---
+title: "Sermon 3078 — God-Guided Men"
+linkTitle: "Sermon 3078"
+description: "I conferred not with flesh and blood. (Galatians 1:16) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 3078 | God-Guided Men
 
 > I conferred not with flesh and blood.  

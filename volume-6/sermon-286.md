@@ -1,3 +1,10 @@
+---
+title: "Sermon 286 — A Woman's Memorial"
+linkTitle: "Sermon 286"
+description: "Verily I say unto you, Wheresoever this gospel shall be preached in the whole world, there shall also this, that this woman hath done, be told for a... (Matthew 26:13) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 286 | A Woman's Memorial
 
 > Verily I say unto you, Wheresoever this gospel shall be preached in the whole world, there shall also this, that this woman hath done, be told for a memorial of her.  

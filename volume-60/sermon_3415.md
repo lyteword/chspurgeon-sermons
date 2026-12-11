@@ -1,3 +1,10 @@
+---
+title: "Sermon 3415 — Right-hand Sins"
+linkTitle: "Sermon 3415"
+description: "And if your hand offends you, cut it off. (Mark 9:43) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 3415 | Right-hand Sins
 
 > And if your hand offends you, cut it off.  

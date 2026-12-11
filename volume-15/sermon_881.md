@@ -1,3 +1,10 @@
+---
+title: "Sermon 881 — The Believer a New Creature"
+linkTitle: "Sermon 881"
+description: "Therefore if any man be in Christ, he is a new creature. (2 Corinthians 5:17) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 881 | The Believer a New Creature
 
 > Therefore if any man be in Christ, he is a new creature.  

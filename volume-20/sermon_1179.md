@@ -1,3 +1,10 @@
+---
+title: "Sermon 1179 — Forty Years"
+linkTitle: "Sermon 1179"
+description: "For the Lord your God has blessed you in all the works of your hands: He knows your walking through this great wilderness: these forty years the... (Deuteronomy 2:7) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1179 | Forty Years
 
 > For the Lord your God has blessed you in all the works of your hands: He knows your walking through this great wilderness: these forty years the Lord your God has been with you; you have lacked nothing.  

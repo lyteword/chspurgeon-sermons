@@ -1,3 +1,10 @@
+---
+title: "Sermon 241 — Predestination and Calling"
+linkTitle: "Sermon 241"
+description: "Moreover whom he did predestinate, them he also called. (Romans 8:30) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 241 | Predestination and Calling
 
 > Moreover whom he did predestinate, them he also called.  

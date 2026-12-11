@@ -1,3 +1,10 @@
+---
+title: "Sermon 2707 — An Antidote to Satan's Devices"
+linkTitle: "Sermon 2707"
+description: "Now the serpent was more subtle than any beast of the field which the Lord God had made. (Genesis 3:1) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2707 | An Antidote to Satan's Devices
 
 > Now the serpent was more subtle than any beast of the field which the Lord God had made.  

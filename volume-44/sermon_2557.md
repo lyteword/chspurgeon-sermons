@@ -1,3 +1,10 @@
+---
+title: "Sermon 2557 — A Vexed Soul Comforted"
+linkTitle: "Sermon 2557"
+description: "The Almighty has vexed my soul. (Job 27:2) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2557 | A Vexed Soul Comforted
 
 > The Almighty has vexed my soul.  

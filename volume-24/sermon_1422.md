@@ -1,3 +1,10 @@
+---
+title: "Sermon 1422 — The Chief Physician and the Centurion's Servant"
+linkTitle: "Sermon 1422"
+description: "Jesus said unto him I will come and heal him. (Matthew 8:7) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1422 | The Chief Physician and the Centurion's Servant
 
 > Jesus said unto him I will come and heal him.  

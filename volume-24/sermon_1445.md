@@ -1,3 +1,10 @@
+---
+title: "Sermon 1445 — Wake Up! Wake Up!"
+linkTitle: "Sermon 1445"
+description: "That, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed. (Romans 13:11) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1445 | Wake Up! Wake Up!
 
 > That, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.  

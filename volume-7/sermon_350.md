@@ -1,3 +1,10 @@
+---
+title: "Sermon 350 — A Blow at Self-Righteousness"
+linkTitle: "Sermon 350"
+description: "If I justify myself, mine own mouth shall condemn me: if I say, I am perfect, it shall also prove me perverse. (Job 9:20) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 350 | A Blow at Self-Righteousness
 
 > If I justify myself, mine own mouth shall condemn me: if I say, I am perfect, it shall also prove me perverse.  

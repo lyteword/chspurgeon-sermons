@@ -1,3 +1,10 @@
+---
+title: "Sermon 2316 — Twelve Covenant Mercies"
+linkTitle: "Sermon 2316"
+description: "Incline your ear, and come unto Me: hear, and your soul shall live: and I will make an everlasting Covenant with you, even the sure mercies of David. (Isaiah 55:3) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2316 | Twelve Covenant Mercies
 
 > Incline your ear, and come unto Me: hear, and your soul shall live: and I will make an everlasting Covenant with you, even the sure mercies of David.  

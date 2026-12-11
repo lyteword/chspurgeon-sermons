@@ -1,3 +1,10 @@
+---
+title: "Sermon 2752 — The Door"
+linkTitle: "Sermon 2752"
+description: "I am the door. If anyone enters by Me, he will be saved, and will go in and out, and find pasture. (John 10:9) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2752 | The Door
 
 > I am the door. If anyone enters by Me, he will be saved, and will go in and out, and find pasture.  

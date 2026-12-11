@@ -1,3 +1,10 @@
+---
+title: "Sermon 168 — The First Christmas Carol"
+linkTitle: "Sermon 168"
+description: "Glory to God in the highest, and on earth peace, good will toward men. (Luke 2:14) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 168 | The First Christmas Carol
 
 > Glory to God in the highest, and on earth peace, good will toward men.  

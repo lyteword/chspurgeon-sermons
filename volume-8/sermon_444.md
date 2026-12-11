@@ -1,3 +1,10 @@
+---
+title: "Sermon 444 — The Portion Of The Ungodly"
+linkTitle: "Sermon 444"
+description: "Behold, they shall be as stubble. The fire shall burn them. They shall not deliver themselves from the power of the flame: it shall not be a coal to... (Isaiah 47:14) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 444 | The Portion Of The Ungodly
 
 > Behold, they shall be as stubble. The fire shall burn them. They shall not deliver themselves from the power of the flame: it shall not be a coal to be warmed by, nor a fire to sit before.  

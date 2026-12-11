@@ -1,3 +1,10 @@
+---
+title: "Sermon 1408 — The Reason Why Many Cannot Find Peace"
+linkTitle: "Sermon 1408"
+description: "Submit yourselves therefore to God. Resist the devil, and he will flee from you. Draw near to God, and He will draw near to you. Cleanse your hands... (James 4:7-10) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1408 | The Reason Why Many Cannot Find Peace
 
 > Submit yourselves therefore to God. Resist the devil, and he will flee from you. Draw near to God, and He will draw near to you. Cleanse your hands, you sinners; and purify your hearts, you double-minded. Be afflicted, and mourn, and weep! Let your laughter be turned to mourning, and your joy to heaviness. Humble yourselves in the sight of the Lord, and He shall lift you up.  

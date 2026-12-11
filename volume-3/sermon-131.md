@@ -1,3 +1,10 @@
+---
+title: "Sermon 131 — Salvation of the Lord"
+linkTitle: "Sermon 131"
+description: "Salvation is of the Lord. (Jonah 2:9) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 131 | Salvation of the Lord
 
 > Salvation is of the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 817 — The Widow of Sarepta"
+linkTitle: "Sermon 817"
+description: "And the word of the Lord came unto him, saying, Arise, get you to Zarephath, which belongs to Sidon, and dwell there: behold, I have commanded a... (1 Kings 17:8,9) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 817 | The Widow of Sarepta
 
 > And the word of the Lord came unto him, saying, Arise, get you to Zarephath, which belongs to Sidon, and dwell there: behold, I have commanded a widow woman there to sustain you.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2830 — A Good Man in An Evil Case"
+linkTitle: "Sermon 2830"
+description: "Cast your burden upon the Lord, and He shall sustain you: He shall never allow the righteous to be moved. (Psalm 55:22) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2830 | A Good Man in An Evil Case
 
 > Cast your burden upon the Lord, and He shall sustain you: He shall never allow the righteous to be moved.  

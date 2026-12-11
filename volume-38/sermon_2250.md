@@ -1,3 +1,10 @@
+---
+title: "Sermon 2250 — Words To Rest On"
+linkTitle: "Sermon 2250"
+description: "And the people rested themselves upon the words of Hezekiah, king of Judah. (2 Chronicles 32:8) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2250 | Words To Rest On
 
 > And the people rested themselves upon the words of Hezekiah, king of Judah.  

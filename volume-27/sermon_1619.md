@@ -1,3 +1,10 @@
+---
+title: "Sermon 1619 — The Pentecostal Wind and Fire"
+linkTitle: "Sermon 1619"
+description: "And suddenly there came a sound from Heaven, as of a rushing mighty wind, and it filled all the house where they were sitting. And there appeared unto... (Acts 2:2-4) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1619 | The Pentecostal Wind and Fire
 
 > And suddenly there came a sound from Heaven, as of a rushing mighty wind, and it filled all the house where they were sitting. And there appeared unto them cloven tongues like as of fire, and it sat upon each of them. And they were all filled with the Holy Spirit, and began to speak with other tongues, as the Spirit gave them utterance.  

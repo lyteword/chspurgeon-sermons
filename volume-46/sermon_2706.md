@@ -1,3 +1,10 @@
+---
+title: "Sermon 2706 — Feeding on the Bread of Life"
+linkTitle: "Sermon 2706"
+description: "Verily, verily, I say unto you, He that believes on Me has everlasting life. I am that bread of life. (John 6:47, 48) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2706 | Feeding on the Bread of Life
 
 > Verily, verily, I say unto you, He that believes on Me has everlasting life. I am that bread of life.  

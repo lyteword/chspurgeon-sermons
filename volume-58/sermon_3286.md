@@ -1,3 +1,10 @@
+---
+title: "Sermon 3286 — The Fear of Death"
+linkTitle: "Sermon 3286"
+description: "Forasmuch then as the children are partakers of flesh and blood, He Himself likewise shared in the same, that through death He might destroy him... (Hebrews 2:14,15) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 3286 | The Fear of Death
 
 > Forasmuch then as the children are partakers of flesh and blood, He Himself likewise shared in the same, that through death He might destroy him who had the power of death, that is, the devil, and deliver those who through fear of death were all their lifetime subject to bondage.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2318 — God's Pupil, God's Preacher, an Autobiography"
+linkTitle: "Sermon 2318"
+description: "O God, You have taught me from my youth: and until this time have I declared Your wondrous works. (Psalm 71:17) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2318 | God's Pupil, God's Preacher, an Autobiography
 
 > O God, You have taught me from my youth: and until this time have I declared Your wondrous works.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1287 — Strengthening Words from the Savior's Lips"
+linkTitle: "Sermon 1287"
+description: "And He said unto me, My Grace is sufficient for you: for My strength is made perfect in weakness. Most gladly, therefore, will I rather glory... (2 Corinthians 12:9) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1287 | Strengthening Words from the Savior's Lips
 
 > And He said unto me, My Grace is sufficient for you: for My strength is made perfect in weakness. Most gladly, therefore, will I rather glory in my infirmities, that the power of Christ may rest upon me.  

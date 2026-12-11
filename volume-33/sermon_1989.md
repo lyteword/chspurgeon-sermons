@@ -1,3 +1,10 @@
+---
+title: "Sermon 1989 — \"He Comes With Clouds\""
+linkTitle: "Sermon 1989"
+description: "Behold, He comes with clouds; and every eye shall see Him, and they also which pierced Him: and all kindreds of the earth shall wail because of... (Revelation 1:7) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1989 | "He Comes With Clouds"
 
 > Behold, He comes with clouds; and every eye shall see Him, and they also which pierced Him: and all kindreds of the earth shall wail because of Him. Even so, Amen.  

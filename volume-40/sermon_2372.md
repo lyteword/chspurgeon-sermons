@@ -1,3 +1,10 @@
+---
+title: "Sermon 2372 — A Page From a Royal Diary"
+linkTitle: "Sermon 2372"
+description: "Look You upon me and be merciful to me, as You used to do to those who love Your name. (Psalm 119:132) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2372 | A Page From a Royal Diary
 
 > Look You upon me and be merciful to me, as You used to do to those who love Your name.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2471 — The Best of All: God Is With Us"
+linkTitle: "Sermon 2471"
+description: "Is not the Lord your God with you? (1 Chronicles 22:18) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2471 | The Best of All: God Is With Us
 
 > Is not the Lord your God with you?  

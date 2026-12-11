@@ -1,3 +1,10 @@
+---
+title: "Sermon 2384 — \"Forget You, I Will Not\""
+linkTitle: "Sermon 2384"
+description: "You are My servant: O Israel, you shall not be forgotten of Me. (Isaiah 44:21) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2384 | "Forget You, I Will Not"
 
 > You are My servant: O Israel, you shall not be forgotten of Me.  

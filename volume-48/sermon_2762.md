@@ -1,3 +1,10 @@
+---
+title: "Sermon 2762 — Taking Hold of God's Covenant"
+linkTitle: "Sermon 2762"
+description: "And takes hold of My Covenant. (Isaiah 56:6) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2762 | Taking Hold of God's Covenant
 
 > And takes hold of My Covenant.  

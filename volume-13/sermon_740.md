@@ -1,3 +1,10 @@
+---
+title: "Sermon 740 — Stephen's Martyrdom"
+linkTitle: "Sermon 740"
+description: "But he, being full of the Holy Spirit, looked up steadfastly into Heaven, and saw the glory of God, and Jesus standing at the right hand of God, and... (Acts 7:55,56) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 740 | Stephen's Martyrdom
 
 > But he, being full of the Holy Spirit, looked up steadfastly into Heaven, and saw the glory of God, and Jesus standing at the right hand of God, and said, Behold, I see the heavens opened, and the Son of Man standing at the right hand of God.  

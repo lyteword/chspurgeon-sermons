@@ -1,3 +1,10 @@
+---
+title: "Sermon 1878 — A Traitor Suspected and Convicted"
+linkTitle: "Sermon 1878"
+description: "The carnal mind is enmity against God. (Romans 8:7) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1878 | A Traitor Suspected and Convicted
 
 > The carnal mind is enmity against God.  

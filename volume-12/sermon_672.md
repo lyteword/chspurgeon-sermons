@@ -1,3 +1,10 @@
+---
+title: "Sermon 672 — The Ravens' Cry"
+linkTitle: "Sermon 672"
+description: "He gives to the beast his food, and to the young ravens which cry. (Psalm 147:9) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 672 | The Ravens' Cry
 
 > He gives to the beast his food, and to the young ravens which cry.  

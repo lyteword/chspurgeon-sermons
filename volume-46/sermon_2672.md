@@ -1,3 +1,10 @@
+---
+title: "Sermon 2672 — Neither Forsaken Nor Forgotten"
+linkTitle: "Sermon 2672"
+description: "Behold, I have engraved you upon the palms of My hands. (Isaiah 49:16) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2672 | Neither Forsaken Nor Forgotten
 
 > Behold, I have engraved you upon the palms of My hands.  

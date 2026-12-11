@@ -1,3 +1,10 @@
+---
+title: "Sermon 2963 — Unmitigated Prosperity"
+linkTitle: "Sermon 2963"
+description: "The pleasure of the Lord shall prosper in His hands. (Isaiah 53:10) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2963 | Unmitigated Prosperity
 
 > The pleasure of the Lord shall prosper in His hands.  

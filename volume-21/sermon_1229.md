@@ -1,3 +1,10 @@
+---
+title: "Sermon 1229 — Decision: Illustrated by the Case of Joshua"
+linkTitle: "Sermon 1229"
+description: "As for me and my house, we will serve the Lord. (Joshua 24:15) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1229 | Decision: Illustrated by the Case of Joshua
 
 > As for me and my house, we will serve the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1882 — Retrospect: \"The Lord Has Blessed\""
+linkTitle: "Sermon 1882"
+description: "Inasmuch as the Lord has blessed me until now. (Joshua 17:14) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1882 | Retrospect: "The Lord Has Blessed"
 
 > Inasmuch as the Lord has blessed me until now.  

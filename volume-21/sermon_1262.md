@@ -1,3 +1,10 @@
+---
+title: "Sermon 1262 — The Turning Of Job's Captivity"
+linkTitle: "Sermon 1262"
+description: "The Lord turned the captivity of Job, when he prayed for his friends: also the Lord gave Job twice as much as he had before. (Job 42:10) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1262 | The Turning Of Job's Captivity
 
 > The Lord turned the captivity of Job, when he prayed for his friends: also the Lord gave Job twice as much as he had before.  

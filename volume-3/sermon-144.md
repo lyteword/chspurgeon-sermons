@@ -1,3 +1,10 @@
+---
+title: "Sermon 144 — Waiting Only Upon God"
+linkTitle: "Sermon 144"
+description: "My soul, wait thou only upon God. (Psalm 62:6) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 144 | Waiting Only Upon God
 
 > My soul, wait thou only upon God.  

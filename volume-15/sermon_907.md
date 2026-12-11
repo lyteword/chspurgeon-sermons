@@ -1,3 +1,10 @@
+---
+title: "Sermon 907 — Christ: The Fall and Rise of Many"
+linkTitle: "Sermon 907"
+description: "And Simeon blessed them and said unto Mary His mother, Behold, this Child is set for the fall and rising again of many in Israel; and for a sign which... (Luke 2:34) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 907 | Christ: The Fall and Rise of Many
 
 > And Simeon blessed them and said unto Mary His mother, Behold, this Child is set for the fall and rising again of many in Israel; and for a sign which shall be spoken against.  

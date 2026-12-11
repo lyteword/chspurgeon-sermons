@@ -1,3 +1,10 @@
+---
+title: "Sermon 3386 — Christ Our Peace"
+linkTitle: "Sermon 3386"
+description: "He is our peace. (Ephesians 2:14) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3386 | Christ Our Peace
 
 > He is our peace.  

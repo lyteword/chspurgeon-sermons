@@ -1,3 +1,10 @@
+---
+title: "Sermon 3416 — Shall and Will"
+linkTitle: "Sermon 3416"
+description: "He shall call upon Me, and I will answer him. (Psalm 91:15) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 3416 | Shall and Will
 
 > He shall call upon Me, and I will answer him.  

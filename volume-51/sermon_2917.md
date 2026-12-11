@@ -1,3 +1,10 @@
+---
+title: "Sermon 2917 — The Doors of the Shadow of Death"
+linkTitle: "Sermon 2917"
+description: "Have you seen the doors of the shadow of death? (Job 38:17) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2917 | The Doors of the Shadow of Death
 
 > Have you seen the doors of the shadow of death?  

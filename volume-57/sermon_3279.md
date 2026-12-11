@@ -1,3 +1,10 @@
+---
+title: "Sermon 3279 — \"Ever This Our War Cry, Victory, Victory!\""
+linkTitle: "Sermon 3279"
+description: "Therefore will I divide Him a portion with the great, and He shall divide the spoil with the strong; because He has poured out His soul onto death... (Isaiah 53:12) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 3279 | "Ever This Our War Cry, Victory, Victory!"
 
 > Therefore will I divide Him a portion with the great, and He shall divide the spoil with the strong; because He has poured out His soul onto death: and He was numbered with the transgressors: and He bore the sin of many, and made intercession for the transgressors  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3216 — The Two Gatherings"
+linkTitle: "Sermon 3216"
+description: "Gather My saints together unto Me, those that have made a covenant with Me by sacrifice. (Psalm 50:5) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3216 | The Two Gatherings
 
 > Gather My saints together unto Me, those that have made a covenant with Me by sacrifice.  

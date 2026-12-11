@@ -1,3 +1,10 @@
+---
+title: "Sermon 415 — The Fullness of Christ, Received!"
+linkTitle: "Sermon 415"
+description: "And of His fullness have all we received. (John 1:16) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 415 | The Fullness of Christ, Received!
 
 > And of His fullness have all we received.  

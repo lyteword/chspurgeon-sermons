@@ -1,3 +1,10 @@
+---
+title: "Sermon 3466 — A Warning to Believers"
+linkTitle: "Sermon 3466"
+description: "Let no man beguile you of your reward. (Colossians 2:18) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 3466 | A Warning to Believers
 
 > Let no man beguile you of your reward.  

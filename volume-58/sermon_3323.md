@@ -1,3 +1,10 @@
+---
+title: "Sermon 3323 — The Believer's Glad Prospects"
+linkTitle: "Sermon 3323"
+description: "Until the day breaks and the shadows flee away, turn, my Beloved, and be You like a roe or a young hart upon the mountains of Bether. Solomon's Song 2:17"
+weight: 41
+---
+
 # Sermon 3323 | The Believer's Glad Prospects
 
 > Until the day breaks and the shadows flee away, turn, my Beloved, and be You like a roe or a young hart upon the mountains of Bether.  

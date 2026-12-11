@@ -1,3 +1,10 @@
+---
+title: "Sermon 858 — The Fullness of Jesus the Treasury of Saints"
+linkTitle: "Sermon 858"
+description: "Of His fullness have we all received and Grace for Grace. (John 1:16) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 858 | The Fullness of Jesus the Treasury of Saints
 
 > Of His fullness have we all received and Grace for Grace.  

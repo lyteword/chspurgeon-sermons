@@ -1,3 +1,10 @@
+---
+title: "Sermon 522 — Mealtime In The Corn Fields"
+linkTitle: "Sermon 522"
+description: "And Boaz said unto her, At mealtime come you here and eat of the bread and dip your morsel in the vinegar. And she sat beside the reapers: and he... (Ruth 2:14) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 522 | Mealtime In The Corn Fields
 
 > And Boaz said unto her, At mealtime come you here and eat of the bread and dip your morsel in the vinegar. And she sat beside the reapers: and he reached her parched corn and she did eat and was sufficed and left.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 4 — The Personality of the Holy Ghost"
+linkTitle: "Sermon 4"
+description: "And I will pray the Father, and he shall give you another Comforter, that he may abide with you for ever; even the Spirit of truth; whom the world... (John 14:16-17) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 4 | The Personality of the Holy Ghost
 
 > And I will pray the Father, and he shall give you another Comforter, that he may abide with you for ever; even the Spirit of truth; whom the world cannot receive, because it seeth him not, neither knoweth him: but ye know him; for he dwelleth with you, and shall be in you.  

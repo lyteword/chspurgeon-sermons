@@ -1,3 +1,10 @@
+---
+title: "Sermon 2935 — Christ's Joy and Ours"
+linkTitle: "Sermon 2935"
+description: "These things have I spoken unto you, that My joy might remain in you, and that your joy might be full. (John 15:11) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2935 | Christ's Joy and Ours
 
 > These things have I spoken unto you, that My joy might remain in you, and that your joy might be full.  

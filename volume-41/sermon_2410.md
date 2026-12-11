@@ -1,3 +1,10 @@
+---
+title: "Sermon 2410 — Springtime in Nature and Grace"
+linkTitle: "Sermon 2410"
+description: "For as the rain comes down and the snow from Heaven, and returns not there, but waters the earth, and makes it bring forth and bud, that it may... (Isaiah 55:10-13) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2410 | Springtime in Nature and Grace
 
 > For as the rain comes down and the snow from Heaven, and returns not there, but waters the earth, and makes it bring forth and bud, that it may give seed to the sower, and bread to the eater: so shall My Word be that goes forth out of My mouth: it shall not return unto Me void, but it shall accomplish that which I please, and it shall prosper in the thing for which I sent it. For you shall go out with joy, and be led forth with peace: the mountains and the hills shall break forth before you into singing, and all the trees of the field shall clap their hands. Instead of the thorn shall come up the fir tree, and instead of the brier shall come up the myrtle tree: and it shall be to the Lord for a name, for an everlasting sign that shall not be cut off.  

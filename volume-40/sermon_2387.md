@@ -1,3 +1,10 @@
+---
+title: "Sermon 2387 — Good Advice For Troublous Times"
+linkTitle: "Sermon 2387"
+description: "Come, My people, enter your chambers, and shut your doors behind you: hide yourself, as it were, for a little moment, until the indignation is past. (Isaiah 26:20) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2387 | Good Advice For Troublous Times
 
 > Come, My people, enter your chambers, and shut your doors behind you: hide yourself, as it were, for a little moment, until the indignation is past.  

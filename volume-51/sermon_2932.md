@@ -1,3 +1,10 @@
+---
+title: "Sermon 2932 — False Justification and True"
+linkTitle: "Sermon 2932"
+description: "If I justify myself, my own mouth shall condemn me. (Job 9:20) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2932 | False Justification and True
 
 > If I justify myself, my own mouth shall condemn me.  

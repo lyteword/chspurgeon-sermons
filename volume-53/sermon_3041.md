@@ -1,3 +1,10 @@
+---
+title: "Sermon 3041 — The Sparrow and the Swallow"
+linkTitle: "Sermon 3041"
+description: "Yes, the sparrow has found a house, and the swallow a nest for herself, where she may lay her young, even Your altars, O Lord of Hosts, my King, and my... (Psalm 84:3) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 3041 | The Sparrow and the Swallow
 
 > Yes, the sparrow has found a house, and the swallow a nest for herself, where she may lay her young, even Your altars, O Lord of Hosts, my King, and my God.  

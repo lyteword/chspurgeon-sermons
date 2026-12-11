@@ -1,3 +1,10 @@
+---
+title: "Sermon 2543 — Good Reasons for a Good Resolution"
+linkTitle: "Sermon 2543"
+description: "I will greatly rejoice in the Lord, my soul shall be joyful in my God; for He has clothed me with the garments of salvation, He has covered me with... (Isaiah 61:10) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2543 | Good Reasons for a Good Resolution
 
 > I will greatly rejoice in the Lord, my soul shall be joyful in my God; for He has clothed me with the garments of salvation, He has covered me with the robe of righteousness, as a bridegroom decks himself with ornaments, and as a bride adorns herself with her jewels.  

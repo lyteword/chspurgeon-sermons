@@ -1,3 +1,10 @@
+---
+title: "Sermon 1894 — The Two Appearings and the Discipline of Grace"
+linkTitle: "Sermon 1894"
+description: "For the Grace of God that brings salvation has appeared to all men, teaching us that denying ungodliness and worldly lusts, we should live soberly... (Titus 2:11-14) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1894 | The Two Appearings and the Discipline of Grace
 
 > For the Grace of God that brings salvation has appeared to all men, teaching us that denying ungodliness and worldly lusts, we should live soberly, righteously and godly in this present world; looking for that blessed hope, and the glorious appearing of the great God and our Savior Jesus Christ, who gave Himself for us, that He might redeem us from all iniquity, and purify unto Himself a peculiar people, zealous of good works.  

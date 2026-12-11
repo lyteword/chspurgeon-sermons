@@ -1,3 +1,10 @@
+---
+title: "Sermon 2097 — The Mediator: The Interpreter"
+linkTitle: "Sermon 2097"
+description: "And all the people saw the thunderings, and the lightnings, and the noise of the trumpet, and the mountain smoking: and when the people saw it... (Exodus 20:18-20) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2097 | The Mediator: The Interpreter
 
 > And all the people saw the thunderings, and the lightnings, and the noise of the trumpet, and the mountain smoking: and when the people saw it, they removed, and stood afar off. And they said unto Moses, Speak thou with us, and we will hear: but let not God speak with us, lest we die. And Moses said unto the people, Fear not: for God is come to prove you, and that His fear may be before your faces, that ye sin not.  

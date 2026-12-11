@@ -1,3 +1,10 @@
+---
+title: "Sermon 2167 — Jehovah's Valuation of His People"
+linkTitle: "Sermon 2167"
+description: "I am the Lord your God, the Holy One of Israel, your Savior: I gave Egypt for your ransom, Ethiopia and Seba for you. (Isaiah 43:3) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2167 | Jehovah's Valuation of His People
 
 > I am the Lord your God, the Holy One of Israel, your Savior: I gave Egypt for your ransom, Ethiopia and Seba for you.  

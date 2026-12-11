@@ -1,3 +1,10 @@
+---
+title: "Sermon 427 — A Psalm For The New Year"
+linkTitle: "Sermon 427"
+description: "But grow in grace and in the knowledge of our Lord and Savior Jesus Christ. To Him be glory both now and forever. Amen. (2 Peter 3:18) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 427 | A Psalm For The New Year
 
 > But grow in grace and in the knowledge of our Lord and Savior Jesus Christ. To Him be glory both now and forever. Amen.  

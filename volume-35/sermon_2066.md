@@ -1,3 +1,10 @@
+---
+title: "Sermon 2066 — Our Place: at Jesus' Feet"
+linkTitle: "Sermon 2066"
+description: "At His feet. (Luke 7:38) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2066 | Our Place: at Jesus' Feet
 
 > At His feet.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2236 — Prodigal Love for the Prodigal Son"
+linkTitle: "Sermon 2236"
+description: "And kissed him. (Luke 15:20) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 2236 | Prodigal Love for the Prodigal Son
 
 > And kissed him.  

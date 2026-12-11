@@ -1,3 +1,10 @@
+---
+title: "Sermon 1461B — Eyes Opened"
+linkTitle: "Sermon 1461B"
+description: "And God opened her eyes. (Genesis 21:19) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1461B | Eyes Opened
 
 > And God opened her eyes.  

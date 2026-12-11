@@ -1,3 +1,10 @@
+---
+title: "Sermon 116 — Secret Sins"
+linkTitle: "Sermon 116"
+description: "Cleanse thou me from secret faults. (Psalm 19:12) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 116 | Secret Sins
 
 > Cleanse thou me from secret faults.  

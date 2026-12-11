@@ -1,3 +1,10 @@
+---
+title: "Sermon 3458 — Redeeming the Unclean"
+linkTitle: "Sermon 3458"
+description: "And every first-born of a donkey you shall redeem with a lamb; and if you will not redeem it, then you shall break its neck. (Exodus 13:13) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 3458 | Redeeming the Unclean
 
 > And every first-born of a donkey you shall redeem with a lamb; and if you will not redeem it, then you shall break its neck.  

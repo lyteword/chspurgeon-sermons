@@ -1,3 +1,10 @@
+---
+title: "Sermon 1830 — All or None; or, Compromises Refused: A Sermon With Five Texts"
+linkTitle: "Sermon 1830"
+description: "There shall not an hoof be left behind. (Exodus 10:26) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1830 | All or None; or, Compromises Refused: A Sermon With Five Texts
 
 > There shall not an hoof be left behind.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 830 — Gray Hairs"
+linkTitle: "Sermon 830"
+description: "Gray hairs are here and there upon him, yet he knows not. (Hosea 7:9) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 830 | Gray Hairs
 
 > Gray hairs are here and there upon him, yet he knows not.  

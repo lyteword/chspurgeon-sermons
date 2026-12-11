@@ -1,3 +1,10 @@
+---
+title: "Sermon 3404 — A Gross Indignity"
+linkTitle: "Sermon 3404"
+description: "And they spit upon Him. (Matthew 27:30) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 3404 | A Gross Indignity
 
 > And they spit upon Him.  

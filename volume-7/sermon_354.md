@@ -1,3 +1,10 @@
+---
+title: "Sermon 354 — A Sermon For The Week Of Prayer"
+linkTitle: "Sermon 354"
+description: "Continue in prayer, and watch in the same with thanksgiving. (Colossians 4:2) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 354 | A Sermon For The Week Of Prayer
 
 > Continue in prayer, and watch in the same with thanksgiving.  

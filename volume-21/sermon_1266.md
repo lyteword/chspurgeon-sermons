@@ -1,3 +1,10 @@
+---
+title: "Sermon 1266 — Paul's Doxology"
+linkTitle: "Sermon 1266"
+description: "Now unto Him that is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us, unto Him be... (Ephesians 3:20,21) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1266 | Paul's Doxology
 
 > Now unto Him that is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us, unto Him be glory in the church by Christ Jesus throughout all ages, world without end. Amen.  

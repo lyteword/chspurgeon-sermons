@@ -1,3 +1,10 @@
+---
+title: "Sermon 1160 — The Entreaty of the Holy Spirit"
+linkTitle: "Sermon 1160"
+description: "Therefore, as the Holy Spirit says, Today if you will hear His voice, harden not your hearts. (Hebrews 3:7) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1160 | The Entreaty of the Holy Spirit
 
 > Therefore, as the Holy Spirit says, Today if you will hear His voice, harden not your hearts.  

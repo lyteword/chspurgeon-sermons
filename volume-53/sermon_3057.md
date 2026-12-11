@@ -1,3 +1,10 @@
+---
+title: "Sermon 3057 — Following Christ"
+linkTitle: "Sermon 3057"
+description: "What is that to you? You follow Me. (John 21:22) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 3057 | Following Christ
 
 > What is that to you? You follow Me.  

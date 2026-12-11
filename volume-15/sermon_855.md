@@ -1,3 +1,10 @@
+---
+title: "Sermon 855 — Everyday Usefulness"
+linkTitle: "Sermon 855"
+description: "And he brought him to Jesus. (John 1:42) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 855 | Everyday Usefulness
 
 > And he brought him to Jesus.  

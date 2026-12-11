@@ -1,3 +1,10 @@
+---
+title: "Sermon 473 — Good News For You"
+linkTitle: "Sermon 473"
+description: "But a certain Samaritan, as he journeyed, came where he was. (Luke 10:33) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 473 | Good News For You
 
 > But a certain Samaritan, as he journeyed, came where he was.  

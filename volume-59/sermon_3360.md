@@ -1,3 +1,10 @@
+---
+title: "Sermon 3360 — Pleading With the Indifferent"
+linkTitle: "Sermon 3360"
+description: "Is it nothing to you, all you that pass by? Behold, and see if there is any sorrow like unto my sorrow, which is done unto me, wherewith the... (Lamentations 1:12) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 3360 | Pleading With the Indifferent
 
 > Is it nothing to you, all you that pass by? Behold, and see if there is any sorrow like unto my sorrow, which is done unto me, wherewith the Lord has afflicted me in the day of His fierce anger.  

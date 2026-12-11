@@ -1,3 +1,10 @@
+---
+title: "Sermon 1059 — To The Thoughtless"
+linkTitle: "Sermon 1059"
+description: "The ox knows his owner, and the donkey his master's crib: but Israel does not know, My people do not consider. (Isaiah 1:3) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1059 | To The Thoughtless
 
 > The ox knows his owner, and the donkey his master's crib: but Israel does not know, My people do not consider.  

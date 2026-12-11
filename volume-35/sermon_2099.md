@@ -1,3 +1,10 @@
+---
+title: "Sermon 2099 — Concerning the Consolations Of God"
+linkTitle: "Sermon 2099"
+description: "Are the consolations of God too small for you? Is there any secret thing with you? (Job 15:11) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2099 | Concerning the Consolations Of God
 
 > Are the consolations of God too small for you? Is there any secret thing with you?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2362 — The King and His Court"
+linkTitle: "Sermon 2362"
+description: "My eyes shall be upon the faithful of the land, that they may dwell with me: he that walks in a perfect way, he shall serve me. (Psalm 101:6) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2362 | The King and His Court
 
 > My eyes shall be upon the faithful of the land, that they may dwell with me: he that walks in a perfect way, he shall serve me.  

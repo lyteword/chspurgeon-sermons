@@ -1,3 +1,10 @@
+---
+title: "Sermon 2592 — The Power of Christ's Name"
+linkTitle: "Sermon 2592"
+description: "And His name, through faith in His name, has made this man strong, whom you see and know. Yes, the faith which is by Him has given him this perfect... (Acts 3:16) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2592 | The Power of Christ's Name
 
 > And His name, through faith in His name, has made this man strong, whom you see and know. Yes, the faith which is by Him has given him this perfect soundness in the presence of you all.  

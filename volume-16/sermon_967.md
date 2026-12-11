@@ -1,3 +1,10 @@
+---
+title: "Sermon 967 — The Sages, The Star, and The Savior"
+linkTitle: "Sermon 967"
+description: "Where is He that is born King of the Jews? For we have seen His star in the East, and are come to worship Him. (Matthew 2:2) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 967 | The Sages, The Star, and The Savior
 
 > Where is He that is born King of the Jews? For we have seen His star in the East, and are come to worship Him.  

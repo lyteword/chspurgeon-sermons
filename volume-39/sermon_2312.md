@@ -1,3 +1,10 @@
+---
+title: "Sermon 2312 — Achsah's Asking, a Pattern of Prayer"
+linkTitle: "Sermon 2312"
+description: "And Caleb said, He that smites Kirjathsepher, and takes it, to him will I give Achsah, my daughter, to wife. And Othniel the son of Kenaz, Caleb's... (Judges 1:12-15) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2312 | Achsah's Asking, a Pattern of Prayer
 
 > And Caleb said, He that smites Kirjathsepher, and takes it, to him will I give Achsah, my daughter, to wife. And Othniel the son of Kenaz, Caleb's younger brother, took it: and he gave him Achsah, his daughter, to wife. And it came to pass, when she came to him, that she moved him to ask of her father a field: and she lighted from off her ass; and Caleb said unto her, What will you? And she said unto him, Give me a blessing: for you have given me a south land; give me also springs of water. And Caleb gave her the upper springs and the lower springs.  

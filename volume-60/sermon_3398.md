@@ -1,3 +1,10 @@
+---
+title: "Sermon 3398 — Love's Great Reason"
+linkTitle: "Sermon 3398"
+description: "We love Him because He first loved us. (1 John 4:19) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3398 | Love's Great Reason
 
 > We love Him because He first loved us.  

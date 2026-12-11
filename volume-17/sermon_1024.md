@@ -1,3 +1,10 @@
+---
+title: "Sermon 1024 — The Throne of Grace"
+linkTitle: "Sermon 1024"
+description: "The throne of grace. (Hebrews 4:16) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1024 | The Throne of Grace
 
 > The throne of grace.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2765 — Marvelous Light"
+linkTitle: "Sermon 2765"
+description: "His marvelous Light. (1 Peter 2:9) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2765 | Marvelous Light
 
 > His marvelous Light.  

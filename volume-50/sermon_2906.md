@@ -1,3 +1,10 @@
+---
+title: "Sermon 2906 — Honor for Honor"
+linkTitle: "Sermon 2906"
+description: "Those who honor Me I will honor, and those who despise Me shall be lightly esteemed. (1 Samuel 2:30) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2906 | Honor for Honor
 
 > Those who honor Me I will honor, and those who despise Me shall be lightly esteemed.  

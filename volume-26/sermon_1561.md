@@ -1,3 +1,10 @@
+---
+title: "Sermon 1561 — Asleep and Yet Awake: a Riddle"
+linkTitle: "Sermon 1561"
+description: "I sleep, but my heart is awake: it is the voice of my Beloved that knocks. (Song of Solomon 5:2) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1561 | Asleep and Yet Awake: a Riddle
 
 > I sleep, but my heart is awake: it is the voice of my Beloved that knocks.  

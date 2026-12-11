@@ -1,3 +1,10 @@
+---
+title: "Sermon 1969 — Pleading Prayer"
+linkTitle: "Sermon 1969"
+description: "Remember the Word unto Your servant upon which You have caused me to hope. (Psalm 119:49) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1969 | Pleading Prayer
 
 > Remember the Word unto Your servant upon which You have caused me to hope.  

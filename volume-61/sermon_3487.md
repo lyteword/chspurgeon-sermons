@@ -1,3 +1,10 @@
+---
+title: "Sermon 3487 — The Honored Guest"
+linkTitle: "Sermon 3487"
+description: "And he made haste and came down, and received Him joyfully. (Luke 19:6) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3487 | The Honored Guest
 
 > And he made haste and came down, and received Him joyfully.  

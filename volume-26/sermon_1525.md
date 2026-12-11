@@ -1,3 +1,10 @@
+---
+title: "Sermon 1525 — The Lily Among Thorns"
+linkTitle: "Sermon 1525"
+description: "As the lily among thorns, so is My love among the daughters. (Song of Solomon 2:2) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1525 | The Lily Among Thorns
 
 > As the lily among thorns, so is My love among the daughters.  

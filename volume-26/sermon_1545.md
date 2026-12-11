@@ -1,3 +1,10 @@
+---
+title: "Sermon 1545 — God Glorified By Children's Mouths"
+linkTitle: "Sermon 1545"
+description: "Out of the mouth of babes and sucklings have You ordained strength because of Your enemies, that You might still the enemy and the Avenger. (Psalm 8:2) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1545 | God Glorified By Children's Mouths
 
 > Out of the mouth of babes and sucklings have You ordained strength because of Your enemies, that You might still the enemy and the Avenger.  

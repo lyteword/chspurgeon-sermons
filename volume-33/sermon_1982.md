@@ -1,3 +1,10 @@
+---
+title: "Sermon 1982 — Love at Its Utmost"
+linkTitle: "Sermon 1982"
+description: "As the Father hath loved me, so have I loved you: continue ye in my love. (John 15:9) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1982 | Love at Its Utmost
 
 > As the Father hath loved me, so have I loved you: continue ye in my love.  

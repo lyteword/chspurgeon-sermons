@@ -1,3 +1,10 @@
+---
+title: "Sermon 2885 — Christ's Sympathy With His People"
+linkTitle: "Sermon 2885"
+description: "For in that He Himself has suffered, being tempted, He is able to aid those who are tempted. (Hebrews 2:18) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2885 | Christ's Sympathy With His People
 
 > For in that He Himself has suffered, being tempted, He is able to aid those who are tempted.  

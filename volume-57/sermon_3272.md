@@ -1,3 +1,10 @@
+---
+title: "Sermon 3272 — How to Become Full of Joy"
+linkTitle: "Sermon 3272"
+description: "And these things write we unto you that your joy may be full. (1 John 1:4) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 3272 | How to Become Full of Joy
 
 > And these things write we unto you that your joy may be full.  

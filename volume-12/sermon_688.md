@@ -1,3 +1,10 @@
+---
+title: "Sermon 688 — Sweet Savor"
+linkTitle: "Sermon 688"
+description: "I will accept you with your sweet savor. (Ezekiel 20:41) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 688 | Sweet Savor
 
 > I will accept you with your sweet savor.  

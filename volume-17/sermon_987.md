@@ -1,3 +1,10 @@
+---
+title: "Sermon 987 — Marah; or, The Bitter Waters Sweetened"
+linkTitle: "Sermon 987"
+description: "And when they came to Marah, they could not drink of the waters of Marah for they were bitter: therefore the name of it was called Marah. And... (Exodus 15:23, 24, 25) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 987 | Marah; or, The Bitter Waters Sweetened
 
 > And when they came to Marah, they could not drink of the waters of Marah for they were bitter: therefore the name of it was called Marah. And the people murmured against Moses, saying, What shall we drink? And he cried unto the Lord, and the Lord showed him a tree, which when he had cast into the waters, the waters were made sweet.  

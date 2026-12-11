@@ -1,3 +1,10 @@
+---
+title: "Sermon 1717 — The Marvelous Magnet"
+linkTitle: "Sermon 1717"
+description: "I, if I am lifted up from the earth, will draw all men unto Me. This He said, signifying what death He should die. (John 12:32,33) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1717 | The Marvelous Magnet
 
 > I, if I am lifted up from the earth, will draw all men unto Me. This He said, signifying what death He should die.  

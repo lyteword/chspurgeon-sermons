@@ -1,3 +1,10 @@
+---
+title: "Sermon 3520 — Jerusalem the Guilty"
+linkTitle: "Sermon 3520"
+description: "It cannot be that a Prophet should perish out of Jerusalem. (Luke 13:33) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 3520 | Jerusalem the Guilty
 
 > It cannot be that a Prophet should perish out of Jerusalem.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3296 — Praise for Jesus"
+linkTitle: "Sermon 3296"
+description: "Judah, you are he whom your brothers shall praise. (Genesis 49:8) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 3296 | Praise for Jesus
 
 > Judah, you are he whom your brothers shall praise.  

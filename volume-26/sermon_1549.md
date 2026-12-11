@@ -1,3 +1,10 @@
+---
+title: "Sermon 1549 — Good News For Thirsty Souls"
+linkTitle: "Sermon 1549"
+description: "I will give unto him that is thirsty of the fountain of the water of life freely. (Revelation 21:6) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1549 | Good News For Thirsty Souls
 
 > I will give unto him that is thirsty of the fountain of the water of life freely.  

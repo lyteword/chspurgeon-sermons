@@ -1,3 +1,10 @@
+---
+title: "Sermon 2390 — A Royal Funeral"
+linkTitle: "Sermon 2390"
+description: "And after this, Joseph of Arimathea, being a disciple of Jesus, but secretly, for fear of the Jews, asked Pilate that he might take away the body of... (John 19:38-42) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2390 | A Royal Funeral
 
 > And after this, Joseph of Arimathea, being a disciple of Jesus, but secretly, for fear of the Jews, asked Pilate that he might take away the body of Jesus: and Pilate gave him leave. He came, therefore, and took the body of Jesus. And there came, also, Nicodemus, which at the first came to Jesus by night, and brought a mixture of myrrh and aloes, about an hundred pounds weight. Then took they the body of Jesus and wound it in linen strips with the spices, as the manner of the Jews is to bury. Now in the place where He was crucified there was a garden; and in the garden a new sepulcher, wherein was never man yet laid. There laid they Jesus, therefore, because of the Jews' preparation day; for the sepulcher was near at hand.  

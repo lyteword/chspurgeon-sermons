@@ -1,3 +1,10 @@
+---
+title: "Sermon 28 — The Church of Christ"
+linkTitle: "Sermon 28"
+description: "And I will make them and the places round about my hill a blessing; and I will cause the shower to come down in his season; there shall be showers... (Ezekiel 34:26) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 28 | The Church of Christ
 
 > And I will make them and the places round about my hill a blessing; and I will cause the shower to come down in his season; there shall be showers of blessing.  

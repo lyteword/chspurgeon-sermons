@@ -1,3 +1,10 @@
+---
+title: "Sermon 1533 — Fear Not"
+linkTitle: "Sermon 1533"
+description: "Fear not. (Revelation 1:17) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1533 | Fear Not
 
 > Fear not.  

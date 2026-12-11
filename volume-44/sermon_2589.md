@@ -1,3 +1,10 @@
+---
+title: "Sermon 2589 — The Christian's Glorious Inventory"
+linkTitle: "Sermon 2589"
+description: "Therefore let no man glory in men. For all things are yours; whether Paul, or Apollos, or Cephas, or the world, or life, or death, or things... (1 Corinthians 3:21-23) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2589 | The Christian's Glorious Inventory
 
 > Therefore let no man glory in men. For all things are yours; whether Paul, or Apollos, or Cephas, or the world, or life, or death, or things present, or things to come, all are yours. And you are Christ's, and Christ is God's.  

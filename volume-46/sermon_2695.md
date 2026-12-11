@@ -1,3 +1,10 @@
+---
+title: "Sermon 2695 — Christian Conversation"
+linkTitle: "Sermon 2695"
+description: "They shall speak of the Glory of Your Kingdom, and talk of Your power. (Psalm 145:11) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2695 | Christian Conversation
 
 > They shall speak of the Glory of Your Kingdom, and talk of Your power.  

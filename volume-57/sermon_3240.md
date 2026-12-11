@@ -1,3 +1,10 @@
+---
+title: "Sermon 3240 — The Blood of Christ's Covenant"
+linkTitle: "Sermon 3240"
+description: "As for you, also, by the blood of your Covenant I have sent forth your prisoners out of the pit wherein is no water. (Zechariah 9:11) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 3240 | The Blood of Christ's Covenant
 
 > As for you, also, by the blood of your Covenant I have sent forth your prisoners out of the pit wherein is no water.  

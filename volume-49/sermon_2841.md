@@ -1,3 +1,10 @@
+---
+title: "Sermon 2841 — Prayer: Its Discouragements and Encouragements"
+linkTitle: "Sermon 2841"
+description: "But He answered her not a word. (Matthew 15:23) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2841 | Prayer: Its Discouragements and Encouragements
 
 > But He answered her not a word.  

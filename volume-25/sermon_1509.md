@@ -1,3 +1,10 @@
+---
+title: "Sermon 1509 — The Best of All Sights"
+linkTitle: "Sermon 1509"
+description: "But we see Jesus. (Hebrews 2:9) — A sermon by Charles H. Spurgeon."
+weight: 68
+---
+
 # Sermon 1509 | The Best of All Sights
 
 > But we see Jesus.  

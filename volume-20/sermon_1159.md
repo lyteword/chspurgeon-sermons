@@ -1,3 +1,10 @@
+---
+title: "Sermon 1159 — Counting the Cost"
+linkTitle: "Sermon 1159"
+description: "For which of you, intending to build a tower, sits not down first, and counts the cost, whether he has sufficient to finish it? Lest haply, after he... (Luke 14:28-30) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1159 | Counting the Cost
 
 > For which of you, intending to build a tower, sits not down first, and counts the cost, whether he has sufficient to finish it? Lest haply, after he has laid the foundation, and is not able to finish it, all that behold it begin to mock him, saying, This man began to build, and was not able to finish.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2972 — Forgiveness"
+linkTitle: "Sermon 2972"
+description: "But there is forgiveness with You, that You may be feared. (Psalm 130:4) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2972 | Forgiveness
 
 > But there is forgiveness with You, that You may be feared.  

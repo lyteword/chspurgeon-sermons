@@ -1,3 +1,10 @@
+---
+title: "Sermon 1002 — Now, and Then"
+linkTitle: "Sermon 1002"
+description: "For now we see through a glass, darkly. But then face to face. (1 Corinthians 13:12) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1002 | Now, and Then
 
 > For now we see through a glass, darkly. But then face to face.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3191 — The True Aim of Preaching"
+linkTitle: "Sermon 3191"
+description: "Be it known unto you, therefore, brethren, that through this Man is preached unto you the forgiveness of sins. (Acts 13:38) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 3191 | The True Aim of Preaching
 
 > Be it known unto you, therefore, brethren, that through this Man is preached unto you the forgiveness of sins.  

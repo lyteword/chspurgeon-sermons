@@ -1,3 +1,10 @@
+---
+title: "Sermon 2376 — \"I Will,\" Yet, \"Not As I Will\""
+linkTitle: "Sermon 2376"
+description: "Father, I will. (John 17:24) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2376 | "I Will," Yet, "Not As I Will"
 
 > Father, I will.  

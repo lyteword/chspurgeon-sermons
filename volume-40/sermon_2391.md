@@ -1,3 +1,10 @@
+---
+title: "Sermon 2391 — The Keeper of the Vineyard"
+linkTitle: "Sermon 2391"
+description: "I the Lord keep it. I will water it every moment: lest any hurt it, I will keep it night and day. (Isaiah 27:3) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2391 | The Keeper of the Vineyard
 
 > I the Lord keep it. I will water it every moment: lest any hurt it, I will keep it night and day.  

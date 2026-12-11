@@ -1,3 +1,10 @@
+---
+title: "Sermon 3384 — Growth in Faith"
+linkTitle: "Sermon 3384"
+description: "The Apostles said unto the Lord, Increase our faith. (Luke 17:5) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3384 | Growth in Faith
 
 > The Apostles said unto the Lord, Increase our faith.  

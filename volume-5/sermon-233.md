@@ -1,3 +1,10 @@
+---
+title: "Sermon 233 — Free Grace"
+linkTitle: "Sermon 233"
+description: "Not for your sakes do I this, saith the Lord God, be it known unto you: be ashamed and confounded for your own ways, O house of Israel. (Ezekiel 36:32) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 233 | Free Grace
 
 > Not for your sakes do I this, saith the Lord God, be it known unto you: be ashamed and confounded for your own ways, O house of Israel.  

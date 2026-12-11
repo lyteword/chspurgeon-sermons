@@ -1,3 +1,10 @@
+---
+title: "Sermon 620 — A Warning Against Hardness Of Heart"
+linkTitle: "Sermon 620"
+description: "But exhort one another daily, while it is called 'Today,' lest any of you be hardened through the deceitfulness of sin. (Hebrews 3:13) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 620 | A Warning Against Hardness Of Heart
 
 > But exhort one another daily, while it is called 'Today,' lest any of you be hardened through the deceitfulness of sin.  

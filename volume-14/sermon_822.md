@@ -1,3 +1,10 @@
+---
+title: "Sermon 822 — The Panting Deer"
+linkTitle: "Sermon 822"
+description: "As the deerpants after the water brooks, so pants my soul after You, O God. (Psalm 42:1) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 822 | The Panting Deer
 
 > As the deerpants after the water brooks, so pants my soul after You, O God.  

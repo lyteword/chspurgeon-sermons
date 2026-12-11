@@ -1,3 +1,10 @@
+---
+title: "Sermon 1864 — First Things First"
+linkTitle: "Sermon 1864"
+description: "Seek you first the Kingdom of God, and His righteousness; and all these things shall be added unto you. (Matthew 6:33) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1864 | First Things First
 
 > Seek you first the Kingdom of God, and His righteousness; and all these things shall be added unto you.  

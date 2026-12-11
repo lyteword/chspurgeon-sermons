@@ -1,3 +1,10 @@
+---
+title: "Sermon 1208 — Infallibility, Where To Find It and How To Use It"
+linkTitle: "Sermon 1208"
+description: "It is written. (Matthew 4:4) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1208 | Infallibility, Where To Find It and How To Use It
 
 > It is written.  

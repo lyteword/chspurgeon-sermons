@@ -1,3 +1,10 @@
+---
+title: "Sermon 1283 — Conversions Encouraged"
+linkTitle: "Sermon 1283"
+description: "But if from there you shall seek the Lord your God, you shall find Him, if you seek Him with all your heart and with all your soul. When you... (Deuteronomy 4:29-31) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1283 | Conversions Encouraged
 
 > But if from there you shall seek the Lord your God, you shall find Him, if you seek Him with all your heart and with all your soul. When you are in tribulation, and all these things are come upon you, even in the latter days, if you turn to the Lord your God, and shall be obedient unto His voice; (for the Lord your God is a merciful God); He will not forsake you, neither destroy you, nor forget the Covenant of your fathers which He swore unto them.  

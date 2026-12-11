@@ -1,3 +1,10 @@
+---
+title: "Sermon 1141 — Good News for the Destitute"
+linkTitle: "Sermon 1141"
+description: "He will regard the prayer of the destitute, and not despise their prayer. (Psalm 102:17) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1141 | Good News for the Destitute
 
 > He will regard the prayer of the destitute, and not despise their prayer.  

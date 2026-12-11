@@ -1,3 +1,10 @@
+---
+title: "Sermon 3001 — The Vision of the Field"
+linkTitle: "Sermon 3001"
+description: "For behold, I am for you, and I will turn to you, and you shall be tilled and sown. (Ezekiel 36:9) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 3001 | The Vision of the Field
 
 > For behold, I am for you, and I will turn to you, and you shall be tilled and sown.  

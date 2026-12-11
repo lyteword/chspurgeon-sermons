@@ -1,3 +1,10 @@
+---
+title: "Sermon 1391 — A Golden Prayer"
+linkTitle: "Sermon 1391"
+description: "Father, glorify Your name. (John 12:28) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1391 | A Golden Prayer
 
 > Father, glorify Your name.  

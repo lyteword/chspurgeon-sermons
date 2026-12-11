@@ -1,3 +1,10 @@
+---
+title: "Sermon 2647 — Preparation Necessary for the Communion"
+linkTitle: "Sermon 2647"
+description: "Let a man examine himself, and so let him eat of the bread, and drink of the cup. (1 Corinthians 11:28) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2647 | Preparation Necessary for the Communion
 
 > Let a man examine himself, and so let him eat of the bread, and drink of the cup.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1614 — Dressing In The Morning"
+linkTitle: "Sermon 1614"
+description: "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we first believed. The night... (Romans 13:11-14) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1614 | Dressing In The Morning
 
 > And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we first believed. The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armor of light. Let us walk honestly, as in the day; not in rioting and drunkenness, not in chambering and wantonness, not in strife and envying. But put you on the Lord Jesus Christ, and make not provision for the flesh, to fulfill the lusts thereof.  

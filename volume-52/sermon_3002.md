@@ -1,3 +1,10 @@
+---
+title: "Sermon 3002 — The Best Thing in the Best Place"
+linkTitle: "Sermon 3002"
+description: "The Law of his God is in his heart; none of his steps shall slide. (Psalm 37:31) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3002 | The Best Thing in the Best Place
 
 > The Law of his God is in his heart; none of his steps shall slide.  

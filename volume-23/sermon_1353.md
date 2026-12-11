@@ -1,3 +1,10 @@
+---
+title: "Sermon 1353 — Ecce Rex"
+linkTitle: "Sermon 1353"
+description: "He said unto the Jews, Behold your King. (John 19:14) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1353 | Ecce Rex
 
 > He said unto the Jews, Behold your King.  

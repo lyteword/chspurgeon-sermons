@@ -1,3 +1,10 @@
+---
+title: "Sermon 1519 — At School"
+linkTitle: "Sermon 1519"
+description: "Teach me to do Your will; for You are my God. (Psalm 143:10) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1519 | At School
 
 > Teach me to do Your will; for You are my God.  

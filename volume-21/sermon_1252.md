@@ -1,3 +1,10 @@
+---
+title: "Sermon 1252 — The First Day Of Creation"
+linkTitle: "Sermon 1252"
+description: "And God saw the light that it was good. (Genesis 1:4) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1252 | The First Day Of Creation
 
 > And God saw the light that it was good.  

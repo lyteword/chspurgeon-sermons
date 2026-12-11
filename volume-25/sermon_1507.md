@@ -1,3 +1,10 @@
+---
+title: "Sermon 1507 — Soul Saving Our One Business"
+linkTitle: "Sermon 1507"
+description: "I am made all things to all men, that I might by all means save some. (1 Corinthians 9:22) — A sermon by Charles H. Spurgeon."
+weight: 66
+---
+
 # Sermon 1507 | Soul Saving Our One Business
 
 > I am made all things to all men, that I might by all means save some.  

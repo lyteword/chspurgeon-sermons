@@ -1,3 +1,10 @@
+---
+title: "Sermon 450 — An Exhortation"
+linkTitle: "Sermon 450"
+description: "And it came to pass, after the year was expired, at the time when kings go forth to battle, that David sent Joab and his servants with him and all... (2 Samuel 11:1) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 450 | An Exhortation
 
 > And it came to pass, after the year was expired, at the time when kings go forth to battle, that David sent Joab and his servants with him and all Israel. And they destroyed the children of Ammon and besieged Rabbah. But David tarried still at Jerusalem.  

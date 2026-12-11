@@ -1,3 +1,10 @@
+---
+title: "Sermon 2317 — Obeying Christ's Orders"
+linkTitle: "Sermon 2317"
+description: "His mother said unto the servants, Whatever He says unto you, do it. (John 2:5) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2317 | Obeying Christ's Orders
 
 > His mother said unto the servants, Whatever He says unto you, do it.  

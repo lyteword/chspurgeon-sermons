@@ -1,3 +1,10 @@
+---
+title: "Sermon 1457B — The Numbered People"
+linkTitle: "Sermon 1457B"
+description: "According to the commandment of the Lord they were numbered by the hand of Moses, everyone according to his service and according to his burden: thus... (Numbers 4:49) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1457B | The Numbered People
 
 > According to the commandment of the Lord they were numbered by the hand of Moses, everyone according to his service and according to his burden: thus were they numbered by him, as the Lord commanded Moses.  

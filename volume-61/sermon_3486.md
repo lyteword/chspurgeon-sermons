@@ -1,3 +1,10 @@
+---
+title: "Sermon 3486 — God's Desire for Us, and His Work in Us"
+linkTitle: "Sermon 3486"
+description: "Behold You desire truth in the inward parts: and in the hidden part You shall make me to know wisdom. (Psalm 51:6) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 3486 | God's Desire for Us, and His Work in Us
 
 > Behold You desire truth in the inward parts: and in the hidden part You shall make me to know wisdom.  

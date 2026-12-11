@@ -1,3 +1,10 @@
+---
+title: "Sermon 3424 — Meat Indeed, and Drink Indeed"
+linkTitle: "Sermon 3424"
+description: "For My flesh is meat indeed, and My blood is drink indeed. (John 6:55) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 3424 | Meat Indeed, and Drink Indeed
 
 > For My flesh is meat indeed, and My blood is drink indeed.  

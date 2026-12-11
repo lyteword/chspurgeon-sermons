@@ -1,3 +1,10 @@
+---
+title: "Sermon 3242 — Unparalleled Loving Kindnesses"
+linkTitle: "Sermon 3242"
+description: "Lord, where are Your former loving kindnesses, which You swore unto David in Your truth? (Psalm 89:49) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3242 | Unparalleled Loving Kindnesses
 
 > Lord, where are Your former loving kindnesses, which You swore unto David in Your truth?  

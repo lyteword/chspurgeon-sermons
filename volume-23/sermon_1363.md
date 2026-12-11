@@ -1,3 +1,10 @@
+---
+title: "Sermon 1363 — Sudden Sorrow"
+linkTitle: "Sermon 1363"
+description: "Suddenly are my tents spoiled, and my curtains in a moment. (Jeremiah 4:20) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1363 | Sudden Sorrow
 
 > Suddenly are my tents spoiled, and my curtains in a moment.  

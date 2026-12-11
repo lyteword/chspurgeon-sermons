@@ -1,3 +1,10 @@
+---
+title: "Sermon 2913 — David's First Victory"
+linkTitle: "Sermon 2913"
+description: "So David prevailed over the Philistine with a sling and with a stone, and smote the Philistine and slew him, but there was no sword in the hand of... (1 Samuel 17:50) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2913 | David's First Victory
 
 > So David prevailed over the Philistine with a sling and with a stone, and smote the Philistine and slew him, but there was no sword in the hand of David.  

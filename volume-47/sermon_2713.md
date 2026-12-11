@@ -1,3 +1,10 @@
+---
+title: "Sermon 2713 — Walking in the Light of the Lord"
+linkTitle: "Sermon 2713"
+description: "O house of Jacob, come and let us walk in the light of the Lord. (Isaiah 2:5) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2713 | Walking in the Light of the Lord
 
 > O house of Jacob, come and let us walk in the light of the Lord.  

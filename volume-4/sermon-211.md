@@ -1,3 +1,10 @@
+---
+title: "Sermon 211 — The Voice of the Blood of Christ"
+linkTitle: "Sermon 211"
+description: "The blood of sprinkling, that speaketh better things than that of Abel. (Hebrews 12:24) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 211 | The Voice of the Blood of Christ
 
 > The blood of sprinkling, that speaketh better things than that of Abel.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1624 — Welcome! Welcome!"
+linkTitle: "Sermon 1624"
+description: "And the people, when they knew it, followed Him: and He received them, and spoke unto them of the kingdom of God, and healed them that had need of... (Luke 9:11) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1624 | Welcome! Welcome!
 
 > And the people, when they knew it, followed Him: and He received them, and spoke unto them of the kingdom of God, and healed them that had need of healing.  

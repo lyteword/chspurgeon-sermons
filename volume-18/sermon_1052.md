@@ -1,3 +1,10 @@
+---
+title: "Sermon 1052 — The Sphere Of Instrumentality"
+linkTitle: "Sermon 1052"
+description: "Jesus said, Take away the stone. (John 11:39) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1052 | The Sphere Of Instrumentality
 
 > Jesus said, Take away the stone.  

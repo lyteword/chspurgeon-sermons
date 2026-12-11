@@ -1,3 +1,10 @@
+---
+title: "Sermon 866 — Rest"
+linkTitle: "Sermon 866"
+description: "For we who have believed do enter into rest. (Hebrews 4:3) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 866 | Rest
 
 > For we who have believed do enter into rest.  

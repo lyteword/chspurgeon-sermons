@@ -1,3 +1,10 @@
+---
+title: "Sermon 2668 — Communion With Christ; a Baptizing Sermon"
+linkTitle: "Sermon 2668"
+description: "Can two walk together, unless they are agreed? (Amos 3:3) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2668 | Communion With Christ; a Baptizing Sermon
 
 > Can two walk together, unless they are agreed?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2395 — The Blessings of Public Worship"
+linkTitle: "Sermon 2395"
+description: "Two men went up into the Temple to pray; the one a Pharisee, and the other a publican. (Luke 18:10) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2395 | The Blessings of Public Worship
 
 > Two men went up into the Temple to pray; the one a Pharisee, and the other a publican.  

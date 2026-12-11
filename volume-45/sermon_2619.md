@@ -1,3 +1,10 @@
+---
+title: "Sermon 2619 — The Captain of Our Salvation"
+linkTitle: "Sermon 2619"
+description: "For it became Him, for whom are all things, and by whom are all things, in bringing many sons to Glory, to make the Captain of their salvation... (Hebrews 2:10) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2619 | The Captain of Our Salvation
 
 > For it became Him, for whom are all things, and by whom are all things, in bringing many sons to Glory, to make the Captain of their salvation perfect through sufferings.  

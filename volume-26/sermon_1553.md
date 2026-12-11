@@ -1,3 +1,10 @@
+---
+title: "Sermon 1553 — Faith Working By Love"
+linkTitle: "Sermon 1553"
+description: "Faith which works by love. (Galatians 5:6) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1553 | Faith Working By Love
 
 > Faith which works by love.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 335 — A Single Eye And Simple Faith"
+linkTitle: "Sermon 335"
+description: "The light of the body is the eye: if therefore your eye is good, your whole body will be full of light. But if your eye is evil, your whole body... (Matthew 6:22,23) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 335 | A Single Eye And Simple Faith
 
 > The light of the body is the eye: if therefore your eye is good, your whole body will be full of light. But if your eye is evil, your whole body shall be full of darkness.  

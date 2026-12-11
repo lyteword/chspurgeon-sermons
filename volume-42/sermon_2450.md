@@ -1,3 +1,10 @@
+---
+title: "Sermon 2450 — The Joy of Redemption"
+linkTitle: "Sermon 2450"
+description: "Sing, O you Heavens, for the Lord has done it: shout, you lower parts of the earth: break forth into singing, you mountains, O forest, and every tree... (Isaiah 44:23) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2450 | The Joy of Redemption
 
 > Sing, O you Heavens, for the Lord has done it: shout, you lower parts of the earth: break forth into singing, you mountains, O forest, and every tree in it! For the Lord has redeemed Jacob, and glorified Himself in Israel.  

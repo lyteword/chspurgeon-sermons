@@ -1,3 +1,10 @@
+---
+title: "Sermon 1369 — Proclamation of Acceptance and Vengeance"
+linkTitle: "Sermon 1369"
+description: "To proclaim the acceptable year of the Lord, and the day of vengeance of our God; to comfort all that mourn. (Isaiah 61:2) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1369 | Proclamation of Acceptance and Vengeance
 
 > To proclaim the acceptable year of the Lord, and the day of vengeance of our God; to comfort all that mourn.  

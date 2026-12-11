@@ -1,3 +1,10 @@
+---
+title: "Sermon 702 — Peter's Three Calls"
+linkTitle: "Sermon 702"
+description: "The two disciples heard him speak, and they followed Jesus. (John 1:37) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 702 | Peter's Three Calls
 
 > The two disciples heard him speak, and they followed Jesus.  

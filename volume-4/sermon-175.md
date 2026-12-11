@@ -1,3 +1,10 @@
+---
+title: "Sermon 175 — The Two Talents"
+linkTitle: "Sermon 175"
+description: "He also that had received two talents came and said, Lord, thou deliveredst unto me two talents: behold, I have gained two other talents beside... (Matthew 25:22-23) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 175 | The Two Talents
 
 > He also that had received two talents came and said, Lord, thou deliveredst unto me two talents: behold, I have gained two other talents beside them. His lord said unto him, Well done, good and faithful servant; thou hast been faithful over a few things, I will make thee ruler over many things: enter thou into the joy of thy Lord.  

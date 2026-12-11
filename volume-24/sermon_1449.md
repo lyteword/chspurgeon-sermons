@@ -1,3 +1,10 @@
+---
+title: "Sermon 1449 — A Vile Weed and a Fair Flower"
+linkTitle: "Sermon 1449"
+description: "Let your conversation be without covetousness; and be content with such things as you have: for He has said, I will never leave you, nor forsake... (Hebrews 13:5, 6) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1449 | A Vile Weed and a Fair Flower
 
 > Let your conversation be without covetousness; and be content with such things as you have: for He has said, I will never leave you, nor forsake you. So that we may boldly say, The Lord is my helper, and I will not fear what man shall do to me.  

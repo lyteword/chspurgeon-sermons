@@ -1,3 +1,10 @@
+---
+title: "Sermon 3338 — The Witness of the Lord's Supper"
+linkTitle: "Sermon 3338"
+description: "For as often as you eat this bread, and drink this cup, you do show the Lord's death till He comes. (1 Corinthians 11:26) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 3338 | The Witness of the Lord's Supper
 
 > For as often as you eat this bread, and drink this cup, you do show the Lord's death till He comes.  

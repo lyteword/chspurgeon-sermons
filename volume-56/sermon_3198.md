@@ -1,3 +1,10 @@
+---
+title: "Sermon 3198 — What Christians Were and Are"
+linkTitle: "Sermon 3198"
+description: "And were by nature the children of wrath, even as others. (Ephesians 2:3) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 3198 | What Christians Were and Are
 
 > And were by nature the children of wrath, even as others.  

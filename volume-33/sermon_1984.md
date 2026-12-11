@@ -1,3 +1,10 @@
+---
+title: "Sermon 1984 — Man, Whose Breath Is In His Nostrils"
+linkTitle: "Sermon 1984"
+description: "Cease you from man, whose breath is in his nostrils: for of what account is he? (Isaiah 2:22) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1984 | Man, Whose Breath Is In His Nostrils
 
 > Cease you from man, whose breath is in his nostrils: for of what account is he?  

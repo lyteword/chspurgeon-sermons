@@ -1,3 +1,10 @@
+---
+title: "Sermon 1825 — An Inscription for the Mausoleum of the Saints"
+linkTitle: "Sermon 1825"
+description: "These all died in faith, not having received the promises, but having seen them afar off, were persuaded of them, embraced them and confessed... (Hebrews 11:13,14) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1825 | An Inscription for the Mausoleum of the Saints
 
 > These all died in faith, not having received the promises, but having seen them afar off, were persuaded of them, embraced them and confessed that they were strangers and pilgrims on the earth. For those who say such things declare plainly that they seek a country.  

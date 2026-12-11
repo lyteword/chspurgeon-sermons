@@ -1,3 +1,10 @@
+---
+title: "Sermon 280 — The Chaff Driven Away"
+linkTitle: "Sermon 280"
+description: "The ungodly are not so: but are like the chaff which the wind driveth away. (Psalm 1:4) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 280 | The Chaff Driven Away
 
 > The ungodly are not so: but are like the chaff which the wind driveth away.  

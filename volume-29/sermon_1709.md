@@ -1,3 +1,10 @@
+---
+title: "Sermon 1709 — The Best War Cry"
+linkTitle: "Sermon 1709"
+description: "The Lord his God is with him, and the shout of a king is among them. (Numbers 23:21) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1709 | The Best War Cry
 
 > The Lord his God is with him, and the shout of a king is among them.  

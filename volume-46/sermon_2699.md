@@ -1,3 +1,10 @@
+---
+title: "Sermon 2699 — Examination Before Communion"
+linkTitle: "Sermon 2699"
+description: "But let a man examine himself, and so let him eat of that bread, and drink of that cup. (1 Corinthians 11:28) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2699 | Examination Before Communion
 
 > But let a man examine himself, and so let him eat of that bread, and drink of that cup.  

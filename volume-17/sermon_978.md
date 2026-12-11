@@ -1,3 +1,10 @@
+---
+title: "Sermon 978 — All Fullness in Christ"
+linkTitle: "Sermon 978"
+description: "For it pleased the Father that in Him should all fullness dwell. (Colossians 1:19) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 978 | All Fullness in Christ
 
 > For it pleased the Father that in Him should all fullness dwell.  

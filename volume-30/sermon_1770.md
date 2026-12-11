@@ -1,3 +1,10 @@
+---
+title: "Sermon 1770 — Recruits for King Jesus"
+linkTitle: "Sermon 1770"
+description: "And there came of the children of Benjamin and Judah to the hold unto David. And David went out to meet them, and answered and said unto... (1 Chronicles 12:16-18) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1770 | Recruits for King Jesus
 
 > And there came of the children of Benjamin and Judah to the hold unto David. And David went out to meet them, and answered and said unto them, If you have come peaceably unto me to help me, my heart shall be knit unto you: but if you have come to betray me to my enemies, seeing there is no wrong in my hands, the God of our fathers look thereon, and rebuke it. Then the Spirit came upon Amasai, who was chief of the captains, and he said, Yours are we, David, and on your side, you son of Jesse: peace, peace be unto you, and peace be to your helpers; for your God helps you. Then David received them, and made them captains of the band.  

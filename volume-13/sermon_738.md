@@ -1,3 +1,10 @@
+---
+title: "Sermon 738 — Grieve Not the Holy Spirit"
+linkTitle: "Sermon 738"
+description: "And grieve not the Holy Spirit of God, whereby you are sealed unto the day of redemption.. (Ephesians 4:30) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 738 | Grieve Not the Holy Spirit
 
 > And grieve not the Holy Spirit of God, whereby you are sealed unto the day of redemption..  

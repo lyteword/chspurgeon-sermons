@@ -1,3 +1,10 @@
+---
+title: "Sermon 523 — From Death To Life"
+linkTitle: "Sermon 523"
+description: "The Lord kills and makes alive: He brings down to the grave, and brings up. (1 Samuel 2:6) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 523 | From Death To Life
 
 > The Lord kills and makes alive: He brings down to the grave, and brings up.  

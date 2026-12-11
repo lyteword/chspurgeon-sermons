@@ -1,3 +1,10 @@
+---
+title: "Sermon 3501 — The Feast of the Lord"
+linkTitle: "Sermon 3501"
+description: "For as often as ye eat this bread and drink this cup, ye do show the Lord's death till he come. (1 Corinthians 11:26) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3501 | The Feast of the Lord
 
 > For as often as ye eat this bread and drink this cup, ye do show the Lord's death till he come.  

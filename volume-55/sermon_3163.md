@@ -1,3 +1,10 @@
+---
+title: "Sermon 3163 — Cumbered With Much Serving"
+linkTitle: "Sermon 3163"
+description: "Martha was cumbered about much serving. (Luke 10:40) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3163 | Cumbered With Much Serving
 
 > Martha was cumbered about much serving.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1538 — Divine Surprises"
+linkTitle: "Sermon 1538"
+description: "When You did terrible things which we looked not for, You came down, the mountains flowed down at Your Presence. (Isaiah 64:3) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1538 | Divine Surprises
 
 > When You did terrible things which we looked not for, You came down, the mountains flowed down at Your Presence.  

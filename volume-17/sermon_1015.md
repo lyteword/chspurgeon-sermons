@@ -1,3 +1,10 @@
+---
+title: "Sermon 1015 — The One Thing Needful"
+linkTitle: "Sermon 1015"
+description: "But one thing is needful. (Luke 10:42) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1015 | The One Thing Needful
 
 > But one thing is needful.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3110 — Faintness and Refreshing"
+linkTitle: "Sermon 3110"
+description: "And he arose, and did eat and drink, and went in the strength of that meat forty days and forty nights unto Horeb the mount of God. (1 Kings 19:8) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 3110 | Faintness and Refreshing
 
 > And he arose, and did eat and drink, and went in the strength of that meat forty days and forty nights unto Horeb the mount of God.  

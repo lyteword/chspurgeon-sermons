@@ -1,3 +1,10 @@
+---
+title: "Sermon 429 — Grace Exalted, Boasting Excluded"
+linkTitle: "Sermon 429"
+description: "Where is boasting then? It is excluded. By what law? Of works? No, but by the law of faith. (Romans 3:27) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 429 | Grace Exalted, Boasting Excluded
 
 > Where is boasting then? It is excluded. By what law? Of works? No, but by the law of faith.  

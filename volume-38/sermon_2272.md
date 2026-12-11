@@ -1,3 +1,10 @@
+---
+title: "Sermon 2272 — Longing To Find God"
+linkTitle: "Sermon 2272"
+description: "Oh, that I knew where I might find Him! (Job 23:3) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2272 | Longing To Find God
 
 > Oh, that I knew where I might find Him!  

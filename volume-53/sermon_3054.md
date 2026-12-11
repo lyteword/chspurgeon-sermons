@@ -1,3 +1,10 @@
+---
+title: "Sermon 3054 — Pardon and Justification"
+linkTitle: "Sermon 3054"
+description: "Blessed is he whose transgression is forgiven, whose sin is covered. (Psalm 32:1) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 3054 | Pardon and Justification
 
 > Blessed is he whose transgression is forgiven, whose sin is covered.  

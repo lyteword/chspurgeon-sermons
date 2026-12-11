@@ -1,3 +1,10 @@
+---
+title: "Sermon 1557 — Walking Humbly With God"
+linkTitle: "Sermon 1557"
+description: "He has shown you, O man, what is good; and what does the Lord require of you, but to do justly and to love mercy and to walk humbly with your God? (Micah 6:8) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1557 | Walking Humbly With God
 
 > He has shown you, O man, what is good; and what does the Lord require of you, but to do justly and to love mercy and to walk humbly with your God?  

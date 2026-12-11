@@ -1,3 +1,10 @@
+---
+title: "Sermon 795 — Joshua's Vision"
+linkTitle: "Sermon 795"
+description: "And it came to pass, when Joshua was by Jericho, that he lifted up his eyes and looked, and behold, there stood a Man over against him with His... (Joshua 5:13-15) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 795 | Joshua's Vision
 
 > And it came to pass, when Joshua was by Jericho, that he lifted up his eyes and looked, and behold, there stood a Man over against him with His sword drawn in His hand. And Joshua went unto Him, and said unto Him, Are You for us, or for our adversaries? And He said, No, but as Captain of the host of the Lord am I now come. And Joshua fell on his face to the earth, and did worship, and said unto Him, What says my Lord unto His servant? And the Captain of the Lord's host said unto Joshua, Loose your shoe from off your foot; for the place whereon you stand is holy. And Joshua did so.  

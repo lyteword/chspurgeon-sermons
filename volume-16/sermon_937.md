@@ -1,3 +1,10 @@
+---
+title: "Sermon 937 — The Profit of Godliness in This Life"
+linkTitle: "Sermon 937"
+description: "Bodily exercise profits little: but godliness is profitable unto all things, having promise of the life that now is, and of that which is to come.... (1 Timothy 4:8,9) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 937 | The Profit of Godliness in This Life
 
 > Bodily exercise profits little: but godliness is profitable unto all things, having promise of the life that now is, and of that which is to come. This is a faithful saying and worthy of all acceptation.  

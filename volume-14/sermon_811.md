@@ -1,3 +1,10 @@
+---
+title: "Sermon 811 — Unto You, Young Men"
+linkTitle: "Sermon 811"
+description: "I have written unto you, young men, because you are strong, and the Word of God abides in you, and you have overcome the Wicked One. (1 John 2:14) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 811 | Unto You, Young Men
 
 > I have written unto you, young men, because you are strong, and the Word of God abides in you, and you have overcome the Wicked One.  

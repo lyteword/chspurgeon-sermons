@@ -1,3 +1,10 @@
+---
+title: "Sermon 2675 — Jehovah's Challenge"
+linkTitle: "Sermon 2675"
+description: "Is there anything too hard for Me? (Jeremiah 32:27) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2675 | Jehovah's Challenge
 
 > Is there anything too hard for Me?  

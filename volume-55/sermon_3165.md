@@ -1,3 +1,10 @@
+---
+title: "Sermon 3165 — Witnesses for God"
+linkTitle: "Sermon 3165"
+description: "You are My witnesses, says the Lord. (Isaiah 43:10) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 3165 | Witnesses for God
 
 > You are My witnesses, says the Lord.  

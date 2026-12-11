@@ -1,3 +1,10 @@
+---
+title: "Sermon 2728 — The High Rock"
+linkTitle: "Sermon 2728"
+description: "From the end of the earth will I cry unto You, when my heart is overwhelmed: lead me to the Rock that is higher than I. (Psalm 61:2) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2728 | The High Rock
 
 > From the end of the earth will I cry unto You, when my heart is overwhelmed: lead me to the Rock that is higher than I.  

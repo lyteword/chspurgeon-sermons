@@ -1,3 +1,10 @@
+---
+title: "Sermon 190 — The Desolations of the Lord, the Consolation of His Saints"
+linkTitle: "Sermon 190"
+description: "Come, behold the works of the Lord, what desolations he hath made in the earth. He maketh wars to cease unto the end of the earth; he breaketh the... (Psalm 46:8-9) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 190 | The Desolations of the Lord, the Consolation of His Saints
 
 > Come, behold the works of the Lord, what desolations he hath made in the earth. He maketh wars to cease unto the end of the earth; he breaketh the bow, and cutteth the spear in sunder, he burneth the chariot in the fire.  

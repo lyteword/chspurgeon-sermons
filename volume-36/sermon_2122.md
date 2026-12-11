@@ -1,3 +1,10 @@
+---
+title: "Sermon 2122 — A Straight Talk"
+linkTitle: "Sermon 2122"
+description: "I cannot come. (Luke 14:20) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2122 | A Straight Talk
 
 > I cannot come.  

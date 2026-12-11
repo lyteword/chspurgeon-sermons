@@ -1,3 +1,10 @@
+---
+title: "Sermon 1459B — The Dual Nature and the Duel Within"
+linkTitle: "Sermon 1459B"
+description: "But I see another law in my members, warring against the law of my mind, and bringing me into captivity to the law of sin, which is in my members. (Romans 7:23) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1459B | The Dual Nature and the Duel Within
 
 > But I see another law in my members, warring against the law of my mind, and bringing me into captivity to the law of sin, which is in my members.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3378 — God's Prison, Warden and Prisoner"
+linkTitle: "Sermon 3378"
+description: "Keep yourselves in the love of God. (Jude 1:21) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 3378 | God's Prison, Warden and Prisoner
 
 > Keep yourselves in the love of God.  

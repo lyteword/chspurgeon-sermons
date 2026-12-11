@@ -1,3 +1,10 @@
+---
+title: "Sermon 3214 — Two Wilderness Incidents"
+linkTitle: "Sermon 3214"
+description: "And when king Arad the Canaanite, which dwelt in the south, heard tell that Israel came by the way of the spies; then he fought against Israel, and... (Numbers 21:1-6) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 3214 | Two Wilderness Incidents
 
 > And when king Arad the Canaanite, which dwelt in the south, heard tell that Israel came by the way of the spies; then he fought against Israel, and took some of them prisoners. And Israel vowed a vow unto the Lord, and said, If You will indeed deliver this people into my hand, then I will utterly destroy their cities. And the Lord hearkened to the voice of Israel, and delivered up the Canaanites; and they utterly destroyed them and their cities: and He called the name of the place Hormah. And they journeyed from Mount Hor by the way of the Red Sea, to compass the land of Edom; and the soul of the people was much discouraged because of the way. And the people spoke against God, and against Moses, Why have you brought us up out of Egypt to die in the wilderness? For there is no bread, neither is there any water and our soul loathes this light bread. And the Lord sent fiery serpents among the people, and they bit the people; and many people of Israel died.  

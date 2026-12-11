@@ -1,3 +1,10 @@
+---
+title: "Sermon 1085 — Dwell Deep, O Dedan!"
+linkTitle: "Sermon 1085"
+description: "Dwell deep, O inhabitants of Dedan. (Jeremiah 49:8) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1085 | Dwell Deep, O Dedan!
 
 > Dwell deep, O inhabitants of Dedan.  

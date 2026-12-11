@@ -1,3 +1,10 @@
+---
+title: "Sermon 2138 — The Shank-bone Sermon, or, True Believers and Their Helpers"
+linkTitle: "Sermon 2138"
+description: "Who, when he was come, helped them much which had believed through Grace. (Acts 18:27) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2138 | The Shank-bone Sermon, or, True Believers and Their Helpers
 
 > Who, when he was come, helped them much which had believed through Grace.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2632 — \"What Shall the Harvest Be?\""
+linkTitle: "Sermon 2632"
+description: "For they have sown the wind, and they shall reap the whirlwind: it has no stalk: the bud shall yield no meal: if it should produce, strangers shall... (Hosea 8:7) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2632 | "What Shall the Harvest Be?"
 
 > For they have sown the wind, and they shall reap the whirlwind: it has no stalk: the bud shall yield no meal: if it should produce, strangers shall swallow it up.  

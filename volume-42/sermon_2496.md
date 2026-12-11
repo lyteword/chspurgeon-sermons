@@ -1,3 +1,10 @@
+---
+title: "Sermon 2496 — Joyful Anticipation of the Second Advent"
+linkTitle: "Sermon 2496"
+description: "And when these things begin to come to pass, then look up, and lift up your heads, for your redemption draws near. And He spoke to them a parable... (Luke 21:28-31) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2496 | Joyful Anticipation of the Second Advent
 
 > And when these things begin to come to pass, then look up, and lift up your heads, for your redemption draws near. And He spoke to them a parable, Behold this fig tree and all the trees. When they are budding, you see and know, yourselves, that summer is now near. So likewise, when you see these things happening, you know that the Kingdom of God is near.  

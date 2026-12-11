@@ -1,3 +1,10 @@
+---
+title: "Sermon 797 — Spots in Our Feats of Charity"
+linkTitle: "Sermon 797"
+description: "These are spots in your feasts of charity, when they feast with you, feeding themselves without fear. (Jude 1:12) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 797 | Spots in Our Feats of Charity
 
 > These are spots in your feasts of charity, when they feast with you, feeding themselves without fear.  

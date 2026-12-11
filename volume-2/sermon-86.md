@@ -1,3 +1,10 @@
+---
+title: "Sermon 86 — Unimpeachable Justice"
+linkTitle: "Sermon 86"
+description: "Against thee, thee only, have I sinned, and done this evil in thy sight: that thou mightest be justified when thou speakest, and be clear when thou... (Psalm 51:4) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 86 | Unimpeachable Justice
 
 > Against thee, thee only, have I sinned, and done this evil in thy sight: that thou mightest be justified when thou speakest, and be clear when thou judgest.  

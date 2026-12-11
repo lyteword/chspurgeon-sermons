@@ -1,3 +1,10 @@
+---
+title: "Sermon 1255 — How To Converse With God"
+linkTitle: "Sermon 1255"
+description: "Then call, and I will answer: or let me speak, and You answer me. (Job 13:22) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1255 | How To Converse With God
 
 > Then call, and I will answer: or let me speak, and You answer me.  

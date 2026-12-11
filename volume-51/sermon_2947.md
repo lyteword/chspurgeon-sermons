@@ -1,3 +1,10 @@
+---
+title: "Sermon 2947 — Royal Emblems for Loyal Subjects"
+linkTitle: "Sermon 2947"
+description: "And He shall be like the light of the morning when the sun rises, even a morning without clouds; like the tender grass springing out of the earth... (2 Samuel 23:4) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2947 | Royal Emblems for Loyal Subjects
 
 > And He shall be like the light of the morning when the sun rises, even a morning without clouds; like the tender grass springing out of the earth, by clear shining after rain.  

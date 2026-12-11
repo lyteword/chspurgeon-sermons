@@ -1,3 +1,10 @@
+---
+title: "Sermon 2708 — The Old Gospel for the New Century"
+linkTitle: "Sermon 2708"
+description: "Come unto Me, all you that labor and are heavy laden, and I will give you rest. (Matthew 11:28) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2708 | The Old Gospel for the New Century
 
 > Come unto Me, all you that labor and are heavy laden, and I will give you rest.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2703 — The Preservation of Christians in the World"
+linkTitle: "Sermon 2703"
+description: "I pray not that You should take them out of the world, but that You should keep them from the evil. (John 17:15) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2703 | The Preservation of Christians in the World
 
 > I pray not that You should take them out of the world, but that You should keep them from the evil.  

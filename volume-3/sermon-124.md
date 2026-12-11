@@ -1,3 +1,10 @@
+---
+title: "Sermon 124 — The Snare of the Fowler"
+linkTitle: "Sermon 124"
+description: "Surely he shall deliver thee from the snare of the fowler. (Psalm 91:3) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 124 | The Snare of the Fowler
 
 > Surely he shall deliver thee from the snare of the fowler.  

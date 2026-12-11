@@ -1,3 +1,10 @@
+---
+title: "Sermon 2745 — Intercession and Supplication"
+linkTitle: "Sermon 2745"
+description: "Are You not He, O Lord our God? Therefore we will wait for You (Jeremiah 14:22) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2745 | Intercession and Supplication
 
 > Are You not He, O Lord our God? Therefore we will wait for You  

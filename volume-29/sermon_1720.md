@@ -1,3 +1,10 @@
+---
+title: "Sermon 1720 — Christ in You"
+linkTitle: "Sermon 1720"
+description: "Christ in you, the hope of glory. (Colossians 1:27) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1720 | Christ in You
 
 > Christ in you, the hope of glory.  

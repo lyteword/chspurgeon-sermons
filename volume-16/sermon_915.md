@@ -1,3 +1,10 @@
+---
+title: "Sermon 915 — Sinners Bound with the Cords of Sin"
+linkTitle: "Sermon 915"
+description: "His own iniquities shall take the wicked himself, and he shall be holden with the cords of his sins. (Proverbs 5:22) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 915 | Sinners Bound with the Cords of Sin
 
 > His own iniquities shall take the wicked himself, and he shall be holden with the cords of his sins.  

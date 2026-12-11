@@ -1,3 +1,10 @@
+---
+title: "Sermon 2584 — Place for the Word"
+linkTitle: "Sermon 2584"
+description: "My Word has no place in you. (John 8:37) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2584 | Place for the Word
 
 > My Word has no place in you.  

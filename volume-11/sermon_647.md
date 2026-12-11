@@ -1,3 +1,10 @@
+---
+title: "Sermon 647 — Heart's Ease"
+linkTitle: "Sermon 647"
+description: "He shall not be afraid of evil tidings: his heart is fixed, trusting in the Lord. (Psalm 112:7) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 647 | Heart's Ease
 
 > He shall not be afraid of evil tidings: his heart is fixed, trusting in the Lord.  

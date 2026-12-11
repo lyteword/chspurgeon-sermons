@@ -1,3 +1,10 @@
+---
+title: "Sermon 1127 — Harvest Men Needed"
+linkTitle: "Sermon 1127"
+description: "Then said He unto His disciples, The harvest truly is plenteous, but the laborers are few, pray you therefore the Lord of the harvest, that... (Matthew 9:37,38; 10:1) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1127 | Harvest Men Needed
 
 > Then said He unto His disciples, The harvest truly is plenteous, but the laborers are few, pray you therefore the Lord of the harvest, that He will send forth laborers into His harvest. And when He had called unto Him His twelve disciples, He gave them power against unclean spirits, to cast them out, and to heal all manner of sickness and all manner of disease.  

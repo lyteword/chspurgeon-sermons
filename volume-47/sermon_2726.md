@@ -1,3 +1,10 @@
+---
+title: "Sermon 2726 — Fourfold Satisfaction"
+linkTitle: "Sermon 2726"
+description: "And I will satiate the soul of the priests with fatness. And My people shall be satisfied with My goodness, says the Lord... For I have satiated... (Jeremiah 31:14,25) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2726 | Fourfold Satisfaction
 
 > And I will satiate the soul of the priests with fatness. And My people shall be satisfied with My goodness, says the Lord... For I have satiated the weary soul, and I have replenished every sorrowful soul.  

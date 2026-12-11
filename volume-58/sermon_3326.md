@@ -1,3 +1,10 @@
+---
+title: "Sermon 3326 — The Wondrous Covenant"
+linkTitle: "Sermon 3326"
+description: "For this is the Covenant that I will make with the house of Israel after those days, says the Lord; I will put My Laws into their mind, and write... (Hebrews 8:10) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 3326 | The Wondrous Covenant
 
 > For this is the Covenant that I will make with the house of Israel after those days, says the Lord; I will put My Laws into their mind, and write them in their hearts; and I will be to them a God, and they shall be to Me a people.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1097 — Good Cause for Great Zeal"
+linkTitle: "Sermon 1097"
+description: "Now because we have maintenance from the king's palace, and it was not meet for us to see the King dishonored, therefore have we sent and informed the... (Ezra 4:14) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1097 | Good Cause for Great Zeal
 
 > Now because we have maintenance from the king's palace, and it was not meet for us to see the King dishonored, therefore have we sent and informed the king.  

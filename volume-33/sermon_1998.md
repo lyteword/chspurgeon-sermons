@@ -1,3 +1,10 @@
+---
+title: "Sermon 1998 — Not Bound Yet"
+linkTitle: "Sermon 1998"
+description: "Wherein I suffer trouble, as an evil doer, even unto bonds; but the Word of God is not bound. (2 Timothy 2:9) — A sermon by Charles H. Spurgeon."
+weight: 61
+---
+
 # Sermon 1998 | Not Bound Yet
 
 > Wherein I suffer trouble, as an evil doer, even unto bonds; but the Word of God is not bound.  

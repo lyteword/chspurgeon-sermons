@@ -1,3 +1,10 @@
+---
+title: "Sermon 2691 — Sorrow and Sorrow"
+linkTitle: "Sermon 2691"
+description: "For godly sorrow works repentance to salvation not to be repented of: but the sorrow of the world works death. (2 Corinthians 7:10) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2691 | Sorrow and Sorrow
 
 > For godly sorrow works repentance to salvation not to be repented of: but the sorrow of the world works death.  

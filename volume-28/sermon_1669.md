@@ -1,3 +1,10 @@
+---
+title: "Sermon 1669 — Teaching for the Outer and Inner Circles"
+linkTitle: "Sermon 1669"
+description: "And with many such parables spoke He the Word unto them, as they were able to hear it. But without a parable He did not speak to them: and when they... (Mark 4:33,34) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1669 | Teaching for the Outer and Inner Circles
 
 > And with many such parables spoke He the Word unto them, as they were able to hear it. But without a parable He did not speak to them: and when they were alone, He explained all things to His disciples.  

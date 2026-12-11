@@ -1,3 +1,10 @@
+---
+title: "Sermon 524 — The Saint's Horror At The Sinner's Hell"
+linkTitle: "Sermon 524"
+description: "Gather not my soul with sinners. (Psalm 26:9) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 524 | The Saint's Horror At The Sinner's Hell
 
 > Gather not my soul with sinners.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1938 — The Master Key: Opening the Gate of Heaven"
+linkTitle: "Sermon 1938"
+description: "And You said, I will surely do you good. (Genesis 32:12) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1938 | The Master Key: Opening the Gate of Heaven
 
 > And You said, I will surely do you good.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2736 — The Great Miracle Worker"
+linkTitle: "Sermon 2736"
+description: "Then gathered the chief priests and the Pharisees a council, and said, What shall we do? For this Man does many miracles. (John 11:47) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2736 | The Great Miracle Worker
 
 > Then gathered the chief priests and the Pharisees a council, and said, What shall we do? For this Man does many miracles.  

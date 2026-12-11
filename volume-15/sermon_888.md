@@ -1,3 +1,10 @@
+---
+title: "Sermon 888 — The Silken Fetter"
+linkTitle: "Sermon 888"
+description: "Fear the Lord and His goodness. (Hosea 3:5) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 888 | The Silken Fetter
 
 > Fear the Lord and His goodness.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3101 — A Plain Talk Upon An Encouraging Topic"
+linkTitle: "Sermon 3101"
+description: "When my soul fainted within me I remembered the Lord: and my prayer came in unto You, into Your holy Temple. (Jonah 2:7) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 3101 | A Plain Talk Upon An Encouraging Topic
 
 > When my soul fainted within me I remembered the Lord: and my prayer came in unto You, into Your holy Temple.  

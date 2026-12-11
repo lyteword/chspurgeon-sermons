@@ -1,3 +1,10 @@
+---
+title: "Sermon 909 — Voices from the Excellent Glory"
+linkTitle: "Sermon 909"
+description: "And Jesus, when He was baptized, went up straightway out of the water: and, lo, the heavens were opened unto Him, and He saw the Spirit of God... (Matthew 3:16,17) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 909 | Voices from the Excellent Glory
 
 > And Jesus, when He was baptized, went up straightway out of the water: and, lo, the heavens were opened unto Him, and He saw the Spirit of God descending like a dove, and lighting upon Him: and lo a voice from Heaven, saying, This is My Beloved Son, in Whom I am well-pleased.  

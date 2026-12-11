@@ -1,3 +1,10 @@
+---
+title: "Sermon 3006 — \"The Lord Is My Shepherd\""
+linkTitle: "Sermon 3006"
+description: "The Lord is my shepherd. (Psalm 23:1) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3006 | "The Lord Is My Shepherd"
 
 > The Lord is my shepherd.  

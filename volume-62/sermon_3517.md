@@ -1,3 +1,10 @@
+---
+title: "Sermon 3517 — Sympathy and Song"
+linkTitle: "Sermon 3517"
+description: "Rejoice with them who rejoice. (Romans 12:15) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 3517 | Sympathy and Song
 
 > Rejoice with them who rejoice.  

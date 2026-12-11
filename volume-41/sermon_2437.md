@@ -1,3 +1,10 @@
+---
+title: "Sermon 2437 — Prayer, the Proof of Godliness"
+linkTitle: "Sermon 2437"
+description: "For this cause shall everyone that is godly pray unto You in a time when You may be found. (Psalm 32:6) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2437 | Prayer, the Proof of Godliness
 
 > For this cause shall everyone that is godly pray unto You in a time when You may be found.  

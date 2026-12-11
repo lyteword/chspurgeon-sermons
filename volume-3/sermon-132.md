@@ -1,3 +1,10 @@
+---
+title: "Sermon 132 — Christ: The Power and Wisdom of God"
+linkTitle: "Sermon 132"
+description: "Christ the power of God, and the wisdom of God. (1 Corinthians 1:24) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 132 | Christ: The Power and Wisdom of God
 
 > Christ the power of God, and the wisdom of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1671 — The Value and Rank of the Believer"
+linkTitle: "Sermon 1671"
+description: "Since you were precious in My sight, you have been honorable, and I have loved you: therefore will I give men for you, and people for your life. (Isaiah 43:4) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1671 | The Value and Rank of the Believer
 
 > Since you were precious in My sight, you have been honorable, and I have loved you: therefore will I give men for you, and people for your life.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 477 — Never! Never! Never! Never! Never!"
+linkTitle: "Sermon 477"
+description: "He hath said, I will never leave thee, nor forsake thee. (Hebrews 13:5) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 477 | Never! Never! Never! Never! Never!
 
 > He hath said, I will never leave thee, nor forsake thee.  

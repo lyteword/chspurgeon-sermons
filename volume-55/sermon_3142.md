@@ -1,3 +1,10 @@
+---
+title: "Sermon 3142 — Established Work"
+linkTitle: "Sermon 3142"
+description: "Establish the work of our hands for us; yes, establish the work of our hands. (Psalm 90:17) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 3142 | Established Work
 
 > Establish the work of our hands for us; yes, establish the work of our hands.  

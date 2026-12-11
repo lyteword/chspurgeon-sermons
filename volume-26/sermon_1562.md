@@ -1,3 +1,10 @@
+---
+title: "Sermon 1562 — Harvest Past, Summer Ended and Men Unsaved"
+linkTitle: "Sermon 1562"
+description: "The harvest is past, the summer is ended and we are not saved. (Jeremiah 8:20) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1562 | Harvest Past, Summer Ended and Men Unsaved
 
 > The harvest is past, the summer is ended and we are not saved.  

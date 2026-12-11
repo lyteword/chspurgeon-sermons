@@ -1,3 +1,10 @@
+---
+title: "Sermon 1869 — Hagar at the Fountain"
+linkTitle: "Sermon 1869"
+description: "And she called the name of the Lord that spoke unto her, You-Are-the-God-Who-Sees: for she said, Have I, also, here looked after Him who sees me?... (Genesis 16:13,14) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1869 | Hagar at the Fountain
 
 > And she called the name of the Lord that spoke unto her, You-Are-the-God-Who-Sees: for she said, Have I, also, here looked after Him who sees me? Therefore the well was called Beer-Lahai-Roi.  

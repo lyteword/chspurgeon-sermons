@@ -1,3 +1,10 @@
+---
+title: "Sermon 2729 — Christ's Transfigured Face"
+linkTitle: "Sermon 2729"
+description: "His face did shine as the sun. (Matthew 17:2) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2729 | Christ's Transfigured Face
 
 > His face did shine as the sun.  

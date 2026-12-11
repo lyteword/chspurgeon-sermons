@@ -1,3 +1,10 @@
+---
+title: "Sermon 2314 — Three Blessings of the Heavenly Charter"
+linkTitle: "Sermon 2314"
+description: "You have granted me life and favor, and Your visitation has preserved my spirit. (Job 10:12) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2314 | Three Blessings of the Heavenly Charter
 
 > You have granted me life and favor, and Your visitation has preserved my spirit.  

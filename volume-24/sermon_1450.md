@@ -1,3 +1,10 @@
+---
+title: "Sermon 1450 — The Immovability of the Believer"
+linkTitle: "Sermon 1450"
+description: "They that trust in the Lord shall be as Mount Zion, which cannot be removed, but abides forever. (Psalm 125:1) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1450 | The Immovability of the Believer
 
 > They that trust in the Lord shall be as Mount Zion, which cannot be removed, but abides forever.  

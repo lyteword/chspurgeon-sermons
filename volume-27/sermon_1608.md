@@ -1,3 +1,10 @@
+---
+title: "Sermon 1608 — The Double \"Come\""
+linkTitle: "Sermon 1608"
+description: "And the Spirit and the bride say, Come. And let him that hears say, Come. (Revelation 22:17) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1608 | The Double "Come"
 
 > And the Spirit and the bride say, Come. And let him that hears say, Come.  

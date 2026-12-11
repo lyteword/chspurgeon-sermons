@@ -1,3 +1,10 @@
+---
+title: "Sermon 3405 — Confession of Christ"
+linkTitle: "Sermon 3405"
+description: "Whoever, therefore, shall confess Me before men, him will I confess before My Father who is in Heaven. But whoever shall deny Me before men, him... (Matthew 10:32,33) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 3405 | Confession of Christ
 
 > Whoever, therefore, shall confess Me before men, him will I confess before My Father who is in Heaven. But whoever shall deny Me before men, him will I also deny before My Father who is in Heaven.  

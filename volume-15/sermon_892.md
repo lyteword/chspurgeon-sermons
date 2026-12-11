@@ -1,3 +1,10 @@
+---
+title: "Sermon 892 — A Serious Reprimand"
+linkTitle: "Sermon 892"
+description: "My father, if the Prophet had bid you do some great thing, would you not have done it? How much rather, then, when he says to you, Wash and be clean? (2 Kings 5:13) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 892 | A Serious Reprimand
 
 > My father, if the Prophet had bid you do some great thing, would you not have done it? How much rather, then, when he says to you, Wash and be clean?  

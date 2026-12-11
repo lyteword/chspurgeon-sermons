@@ -1,3 +1,10 @@
+---
+title: "Sermon 2038 — The Lord's Supper: A Remembrance Of Jesus"
+linkTitle: "Sermon 2038"
+description: "This do in remembrance of Me. (Luke 22:19) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2038 | The Lord's Supper: A Remembrance Of Jesus
 
 > This do in remembrance of Me.  

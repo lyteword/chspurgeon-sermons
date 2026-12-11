@@ -1,3 +1,10 @@
+---
+title: "Sermon 827 — The Faculty Baffled, The Great Physician Successful"
+linkTitle: "Sermon 827"
+description: "And a certain woman, which had an issue of blood twelve years, and had suffered many things of many physicians, and had spent all that she had, and... (Mark 5:25-28) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 827 | The Faculty Baffled, The Great Physician Successful
 
 > And a certain woman, which had an issue of blood twelve years, and had suffered many things of many physicians, and had spent all that she had, and was nothing bettered, but rather grew worse, when she had heard of Jesus, came in the press behind, and touched His garment. For she said, If I may touch but His clothes, I shall be whole.  

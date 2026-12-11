@@ -1,3 +1,10 @@
+---
+title: "Sermon 1347 — How Is Salvation Received?"
+linkTitle: "Sermon 1347"
+description: "Therefore it is of faith, that it might be by Grace; to the end the promise might be sure to all the seed; not to that only which is of the Law, but... (Romans 4:16) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1347 | How Is Salvation Received?
 
 > Therefore it is of faith, that it might be by Grace; to the end the promise might be sure to all the seed; not to that only which is of the Law, but to that, also, which is of the faith of Abraham; who is the father of us all.  

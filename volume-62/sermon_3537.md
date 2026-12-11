@@ -1,3 +1,10 @@
+---
+title: "Sermon 3537 — A Definite Challenge for Definite Prayer"
+linkTitle: "Sermon 3537"
+description: "And Jesus answered and said unto him, What do you want Me to do for you? (Mark 10:51) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3537 | A Definite Challenge for Definite Prayer
 
 > And Jesus answered and said unto him, What do you want Me to do for you?  

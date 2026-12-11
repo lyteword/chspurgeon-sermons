@@ -1,3 +1,10 @@
+---
+title: "Sermon 3172 — Bright Prospects for Young Believers"
+linkTitle: "Sermon 3172"
+description: "But unto you that fear My name shall the Sun of Righteousness arise with healing in His wings; and you shall go forth and grow up as calves of the... (Malachi 4:2) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3172 | Bright Prospects for Young Believers
 
 > But unto you that fear My name shall the Sun of Righteousness arise with healing in His wings; and you shall go forth and grow up as calves of the stall.  

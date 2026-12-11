@@ -1,3 +1,10 @@
+---
+title: "Sermon 208 — Righteous Hatred"
+linkTitle: "Sermon 208"
+description: "Ye that love the Lord, hate evil. (Psalm 97:10) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 208 | Righteous Hatred
 
 > Ye that love the Lord, hate evil.  

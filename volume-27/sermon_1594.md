@@ -1,3 +1,10 @@
+---
+title: "Sermon 1594 — The Candle"
+linkTitle: "Sermon 1594"
+description: "Neither do men light a candle and put it under a bushel, but on a candlestick; and it gives light unto all that are in the house. Let your light... (Matthew 5:15,16) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1594 | The Candle
 
 > Neither do men light a candle and put it under a bushel, but on a candlestick; and it gives light unto all that are in the house. Let your light so shine before men, that they may see your good works, and glorify your Father which is in Heaven.  

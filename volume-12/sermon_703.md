@@ -1,3 +1,10 @@
+---
+title: "Sermon 703 — Salvation Altogether By Grace"
+linkTitle: "Sermon 703"
+description: "Who has saved us, and called us with a holy calling, not according to our works, but according to His own purpose and grace which was given to us in... (2 Timothy 1:9) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 703 | Salvation Altogether By Grace
 
 > Who has saved us, and called us with a holy calling, not according to our works, but according to His own purpose and grace which was given to us in Christ Jesus before the world began.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1868 — Death and Life: The Wage and the Gift"
+linkTitle: "Sermon 1868"
+description: "For the wages of sin is death, but the gift of God is eternal life through Jesus Christ our Lord. (Romans 6:23) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1868 | Death and Life: The Wage and the Gift
 
 > For the wages of sin is death, but the gift of God is eternal life through Jesus Christ our Lord.  

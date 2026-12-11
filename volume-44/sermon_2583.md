@@ -1,3 +1,10 @@
+---
+title: "Sermon 2583 — Rain and Grace, a Parallel"
+linkTitle: "Sermon 2583"
+description: "Who has divided a channel for the overflowing water, or a path for the thunderbolt, to cause it to rain on the earth, where there is no one; on the... (Job 38:25-27) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2583 | Rain and Grace, a Parallel
 
 > Who has divided a channel for the overflowing water, or a path for the thunderbolt, to cause it to rain on the earth, where there is no one; on the wilderness, wherein there is no man; to satisfy the desolate and waste ground; and to cause the bud of the tender herb to spring forth?  

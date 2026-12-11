@@ -1,3 +1,10 @@
+---
+title: "Sermon 1313 — A Second Word to Seekers"
+linkTitle: "Sermon 1313"
+description: "And you shall seek Me, and find Me, when you shall search for Me with all your heart. (Jeremiah 29:13) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1313 | A Second Word to Seekers
 
 > And you shall seek Me, and find Me, when you shall search for Me with all your heart.  

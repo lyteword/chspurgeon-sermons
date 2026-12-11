@@ -1,3 +1,10 @@
+---
+title: "Sermon 806 — A Young Man's Vision"
+linkTitle: "Sermon 806"
+description: "Your young men shall see visions. (Acts 2:17) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 806 | A Young Man's Vision
 
 > Your young men shall see visions.  

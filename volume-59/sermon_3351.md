@@ -1,3 +1,10 @@
+---
+title: "Sermon 3351 — The Queen of Sheba"
+linkTitle: "Sermon 3351"
+description: "The Queen of the South shall rise up in the judgment with this generation, and condemn it: for she came from the ends of the earth to hear the... (Matthew 12:42) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3351 | The Queen of Sheba
 
 > The Queen of the South shall rise up in the judgment with this generation, and condemn it: for she came from the ends of the earth to hear the wisdom of Solomon and, behold, a greater than Solomon is here.  

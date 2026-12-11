@@ -1,3 +1,10 @@
+---
+title: "Sermon 34 — Preach the Gospel"
+linkTitle: "Sermon 34"
+description: "For though I preach the gospel, I have nothing to glory of; for necessity is laid upon me; yea woe is unto me, if I preach not the gospel. (1 Corinthians 9:16) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 34 | Preach the Gospel
 
 > For though I preach the gospel, I have nothing to glory of; for necessity is laid upon me; yea woe is unto me, if I preach not the gospel.  

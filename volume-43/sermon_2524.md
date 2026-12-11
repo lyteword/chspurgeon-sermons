@@ -1,3 +1,10 @@
+---
+title: "Sermon 2524 — Fearing and Hoping"
+linkTitle: "Sermon 2524"
+description: "The Lord takes pleasure in them that fear Him, in those that hope in His mercy. (Psalm 147:11) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2524 | Fearing and Hoping
 
 > The Lord takes pleasure in them that fear Him, in those that hope in His mercy.  

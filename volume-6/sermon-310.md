@@ -1,3 +1,10 @@
+---
+title: "Sermon 310 — Christ, Our Substitute"
+linkTitle: "Sermon 310"
+description: "For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him. (2 Corinthians 5:21) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 310 | Christ, Our Substitute
 
 > For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him.  

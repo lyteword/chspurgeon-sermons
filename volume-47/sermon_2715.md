@@ -1,3 +1,10 @@
+---
+title: "Sermon 2715 — Christian Resignation"
+linkTitle: "Sermon 2715"
+description: "Not as I will, but as You will. (Matthew 26:39) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2715 | Christian Resignation
 
 > Not as I will, but as You will.  

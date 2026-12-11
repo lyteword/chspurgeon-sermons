@@ -1,3 +1,10 @@
+---
+title: "Sermon 2400 — Number 2400; or, \"Escape for Your Life!\""
+linkTitle: "Sermon 2400"
+description: "Escape for your life. (Genesis 19:17) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2400 | Number 2400; or, "Escape for Your Life!"
 
 > Escape for your life.  

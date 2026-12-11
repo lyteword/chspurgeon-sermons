@@ -1,3 +1,10 @@
+---
+title: "Sermon 1820 — Fallen Angels a Lesson To Fallen Men"
+linkTitle: "Sermon 1820"
+description: "God spared not the angels that sinned, but cast them down to hell, and delivered them into chains of darkness, to be reserved for judgment. (2 Peter 2:4) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1820 | Fallen Angels a Lesson To Fallen Men
 
 > God spared not the angels that sinned, but cast them down to hell, and delivered them into chains of darkness, to be reserved for judgment.  

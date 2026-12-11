@@ -1,3 +1,10 @@
+---
+title: "Sermon 2793 — Five Divine Declarations"
+linkTitle: "Sermon 2793"
+description: "Surely, shall one say, in the Lord I have righteousness and strength: even to Him shall men come; and all that are incensed against Him shall be... (Isaiah 45:24-25) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2793 | Five Divine Declarations
 
 > Surely, shall one say, in the Lord I have righteousness and strength: even to Him shall men come; and all that are incensed against Him shall be ashamed. In the Lord all the seed of Israel shall be justified, and shall glory.  

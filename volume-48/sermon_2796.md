@@ -1,3 +1,10 @@
+---
+title: "Sermon 2796 — A Man of God Alone With God"
+linkTitle: "Sermon 2796"
+description: "I have declared my ways, and You heard me: teach me Your statutes. (Psalm 119:26) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2796 | A Man of God Alone With God
 
 > I have declared my ways, and You heard me: teach me Your statutes.  

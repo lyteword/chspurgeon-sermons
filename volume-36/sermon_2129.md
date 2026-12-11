@@ -1,3 +1,10 @@
+---
+title: "Sermon 2129 — Pleading, Not Contradicting"
+linkTitle: "Sermon 2129"
+description: "She said, Truth, Lord: yet. (Matthew 15:27) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2129 | Pleading, Not Contradicting
 
 > She said, Truth, Lord: yet.  

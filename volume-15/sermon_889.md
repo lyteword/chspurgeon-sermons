@@ -1,3 +1,10 @@
+---
+title: "Sermon 889 — Real Grace for Real Need"
+linkTitle: "Sermon 889"
+description: "He healed them that had need of healing. (Luke 9:11) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 889 | Real Grace for Real Need
 
 > He healed them that had need of healing.  

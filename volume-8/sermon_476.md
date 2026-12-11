@@ -1,3 +1,10 @@
+---
+title: "Sermon 476 — Citizenship In Heaven"
+linkTitle: "Sermon 476"
+description: "For our conversation is in Heaven; from where also we look for the Savior, the Lord Jesus Christ. (Philippians 3:20) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 476 | Citizenship In Heaven
 
 > For our conversation is in Heaven; from where also we look for the Savior, the Lord Jesus Christ.  

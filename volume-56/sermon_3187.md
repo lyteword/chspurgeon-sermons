@@ -1,3 +1,10 @@
+---
+title: "Sermon 3187 — The Great Pot and the Twenty Loaves"
+linkTitle: "Sermon 3187"
+description: "Set on the great pot. (2 Kings 4:38) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 3187 | The Great Pot and the Twenty Loaves
 
 > Set on the great pot.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3048 — The Holy Spirit in the Covenant"
+linkTitle: "Sermon 3048"
+description: "And I will put My Spirit within you. (Ezekiel 36:27) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 3048 | The Holy Spirit in the Covenant
 
 > And I will put My Spirit within you.  

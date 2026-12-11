@@ -1,3 +1,10 @@
+---
+title: "Sermon 1150 — Life More Abundant"
+linkTitle: "Sermon 1150"
+description: "I am come that they might have life, and that they might have it more abundantly. (John 10:10) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1150 | Life More Abundant
 
 > I am come that they might have life, and that they might have it more abundantly.  

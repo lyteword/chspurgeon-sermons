@@ -1,3 +1,10 @@
+---
+title: "Sermon 878 — A Well-ordered Life"
+linkTitle: "Sermon 878"
+description: "Order my steps in Your Word and let not any iniquity have dominion over me. (Psalm 119:133) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 878 | A Well-ordered Life
 
 > Order my steps in Your Word and let not any iniquity have dominion over me.  

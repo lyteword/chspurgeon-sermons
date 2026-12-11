@@ -1,3 +1,10 @@
+---
+title: "Sermon 1329 — Christ the Destroyer of Death"
+linkTitle: "Sermon 1329"
+description: "The last enemy that shall be destroyed is death. (1 Corinthians 15:26) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1329 | Christ the Destroyer of Death
 
 > The last enemy that shall be destroyed is death.  

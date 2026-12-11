@@ -1,3 +1,10 @@
+---
+title: "Sermon 349 — The Wailing of Risca"
+linkTitle: "Sermon 349"
+description: "Suddenly are my tents spoiled, and my curtains in a moment. (Jeremiah 4:20) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 349 | The Wailing of Risca
 
 > Suddenly are my tents spoiled, and my curtains in a moment.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2363 — Comfort and Constancy"
+linkTitle: "Sermon 2363"
+description: "Now our Lord Jesus Christ, Himself, and God, even our Father, which has loved us, and has given us everlasting consolation and good hope... (2 Thessalonians 2:16,17) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2363 | Comfort and Constancy
 
 > Now our Lord Jesus Christ, Himself, and God, even our Father, which has loved us, and has given us everlasting consolation and good hope through Grace, comfort your hearts and establish you in every good Word and work.  

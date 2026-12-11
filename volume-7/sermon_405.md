@@ -1,3 +1,10 @@
+---
+title: "Sermon 405 — The Triumphal Entry Into Jerusalem"
+linkTitle: "Sermon 405"
+description: "Tell ye the daughter of Sion, Behold, thy King cometh unto thee, meek, and sitting upon an ass, and a colt the foal of an ass. (Matthew 21:5) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 405 | The Triumphal Entry Into Jerusalem
 
 > Tell ye the daughter of Sion, Behold, thy King cometh unto thee, meek, and sitting upon an ass, and a colt the foal of an ass.  

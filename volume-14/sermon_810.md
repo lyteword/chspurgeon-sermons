@@ -1,3 +1,10 @@
+---
+title: "Sermon 810 — The Faithfulness of Jesus"
+linkTitle: "Sermon 810"
+description: "Having loved his own which were in the world, he loved them unto the end. (John 13:1) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 810 | The Faithfulness of Jesus
 
 > Having loved his own which were in the world, he loved them unto the end.  

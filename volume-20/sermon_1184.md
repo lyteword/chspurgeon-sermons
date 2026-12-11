@@ -1,3 +1,10 @@
+---
+title: "Sermon 1184 — The Sad Plight and Sure Relief"
+linkTitle: "Sermon 1184"
+description: "For when we were yet without strength, in due time Christ died for the ungodly. (Romans 5:6) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1184 | The Sad Plight and Sure Relief
 
 > For when we were yet without strength, in due time Christ died for the ungodly.  

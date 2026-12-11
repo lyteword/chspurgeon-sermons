@@ -1,3 +1,10 @@
+---
+title: "Sermon 2304 — Blinded By Satan"
+linkTitle: "Sermon 2304"
+description: "The god of this world has blinded the minds of them which believe not. (2 Corinthians 4:4) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2304 | Blinded By Satan
 
 > The god of this world has blinded the minds of them which believe not.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1659 — A Feast for the Upright"
+linkTitle: "Sermon 1659"
+description: "For the Lord God is a sun and shield: the Lord will give grace and glory: no good thing will He withhold from those who walk uprightly. O Lord of... (Psalm 84:11,12) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1659 | A Feast for the Upright
 
 > For the Lord God is a sun and shield: the Lord will give grace and glory: no good thing will He withhold from those who walk uprightly. O Lord of Hosts, blessed is the man that trusts in You!  

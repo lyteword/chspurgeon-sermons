@@ -1,3 +1,10 @@
+---
+title: "Sermon 3545 — Our Glorious Leader"
+linkTitle: "Sermon 3545"
+description: "And when He had thus spoken, He went on ahead, ascending up to Jerusalem. (Luke 19:28) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3545 | Our Glorious Leader
 
 > And when He had thus spoken, He went on ahead, ascending up to Jerusalem.  

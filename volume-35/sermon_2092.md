@@ -1,3 +1,10 @@
+---
+title: "Sermon 2092 — God's Own Gospel Call"
+linkTitle: "Sermon 2092"
+description: "Incline your ear and come unto Me: hear and your soul shall live. And I will make an Everlasting Covenant with you, even the sure mercies of David. (Isaiah 55:3) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2092 | God's Own Gospel Call
 
 > Incline your ear and come unto Me: hear and your soul shall live. And I will make an Everlasting Covenant with you, even the sure mercies of David.  

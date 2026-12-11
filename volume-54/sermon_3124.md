@@ -1,3 +1,10 @@
+---
+title: "Sermon 3124 — Real Contact With Jesus"
+linkTitle: "Sermon 3124"
+description: "And Jesus said, Somebody touched Me: for I perceived power going out from Me. (Luke 8:46) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3124 | Real Contact With Jesus
 
 > And Jesus said, Somebody touched Me: for I perceived power going out from Me.  

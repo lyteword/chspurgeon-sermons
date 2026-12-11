@@ -1,3 +1,10 @@
+---
+title: "Sermon 1158 — The Sieve"
+linkTitle: "Sermon 1158"
+description: "Not everyone that says unto Me, Lord, Lord, shall enter into the kingdom of Heaven; but he that does the will of My Father which is in Heaven. (Matthew 7:21) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1158 | The Sieve
 
 > Not everyone that says unto Me, Lord, Lord, shall enter into the kingdom of Heaven; but he that does the will of My Father which is in Heaven.  

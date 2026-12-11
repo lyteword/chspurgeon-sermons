@@ -1,3 +1,10 @@
+---
+title: "Sermon 1629 — Two Good Things"
+linkTitle: "Sermon 1629"
+description: "It is good for me that I have been afflicted; that I might learn Your statutes. (Psalm 119:71) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1629 | Two Good Things
 
 > It is good for me that I have been afflicted; that I might learn Your statutes.  

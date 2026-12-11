@@ -1,3 +1,10 @@
+---
+title: "Sermon 1893 — Jesus Angry with Hard Hearts"
+linkTitle: "Sermon 1893"
+description: "And when he had looked round about on them with anger, being grieved for the hardness of their hearts, he saith unto the man, Stretch forth thine hand. (Mark 3:5) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1893 | Jesus Angry with Hard Hearts
 
 > And when he had looked round about on them with anger, being grieved for the hardness of their hearts, he saith unto the man, Stretch forth thine hand.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2249 — Even Now"
+linkTitle: "Sermon 2249"
+description: "Even now. (John 11:22) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2249 | Even Now
 
 > Even now.  

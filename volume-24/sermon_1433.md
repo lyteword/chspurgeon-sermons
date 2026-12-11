@@ -1,3 +1,10 @@
+---
+title: "Sermon 1433 — An Anxious Enquiry for a Beloved Son"
+linkTitle: "Sermon 1433"
+description: "And the king said, Is the young man Absalom safe? (2 Samuel 18:29) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1433 | An Anxious Enquiry for a Beloved Son
 
 > And the king said, Is the young man Absalom safe?  

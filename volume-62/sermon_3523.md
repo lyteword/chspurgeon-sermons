@@ -1,3 +1,10 @@
+---
+title: "Sermon 3523 — A Type and Its Teaching"
+linkTitle: "Sermon 3523"
+description: "And Abraham said, My son, God will provide Himself a lamb for a burnt offering. (Genesis 22:8) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 3523 | A Type and Its Teaching
 
 > And Abraham said, My son, God will provide Himself a lamb for a burnt offering.  

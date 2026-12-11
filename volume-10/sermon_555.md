@@ -1,3 +1,10 @@
+---
+title: "Sermon 555 — Nothing But Leaves"
+linkTitle: "Sermon 555"
+description: "He found nothing but leaves. (Mark 11:13) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 555 | Nothing But Leaves
 
 > He found nothing but leaves.  

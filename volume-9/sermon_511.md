@@ -1,3 +1,10 @@
+---
+title: "Sermon 511 — Pentecost"
+linkTitle: "Sermon 511"
+description: "When the day of Pentecost was fully come, they were all with one accord in one place. And suddenly there came a sound from Heaven as of a rushing... (Acts 2:1-4) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 511 | Pentecost
 
 > When the day of Pentecost was fully come, they were all with one accord in one place. And suddenly there came a sound from Heaven as of a rushing mighty wind, and it filled all the house where they were sitting. And there appeared unto them cloven tongues like as of fire, and it sat upon each of them. And they were all filled with the Holy Spirit and began to speak with other tongues, as the Spirit gave them utterance.  

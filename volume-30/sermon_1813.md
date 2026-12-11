@@ -1,3 +1,10 @@
+---
+title: "Sermon 1813 — Jonah's Resolve, or \"Look Again!\""
+linkTitle: "Sermon 1813"
+description: "Then I said, I am cast out of Your sight; yet I will look again toward Your holy Temple. (Jonah 2:4) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1813 | Jonah's Resolve, or "Look Again!"
 
 > Then I said, I am cast out of Your sight; yet I will look again toward Your holy Temple.  

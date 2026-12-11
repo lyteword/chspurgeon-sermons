@@ -1,3 +1,10 @@
+---
+title: "Sermon 1399 — Am I My Brother's Keeper?"
+linkTitle: "Sermon 1399"
+description: "Am I my brother's keeper? (Genesis 4:9) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1399 | Am I My Brother's Keeper?
 
 > Am I my brother's keeper?  

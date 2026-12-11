@@ -1,3 +1,10 @@
+---
+title: "Sermon 1454A — The Empty Seat"
+linkTitle: "Sermon 1454A"
+description: "David's place was empty. (1 Samuel 20:27) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1454A | The Empty Seat
 
 > David's place was empty.  

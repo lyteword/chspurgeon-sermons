@@ -1,3 +1,10 @@
+---
+title: "Sermon 2374 — Blessed Discipline"
+linkTitle: "Sermon 2374"
+description: "Blessed is the man whom You chasten, O Lord, and teach out of Your Law; that You may give him rest from the days of adversity, until the pit is dug... (Psalm 94:12-15) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2374 | Blessed Discipline
 
 > Blessed is the man whom You chasten, O Lord, and teach out of Your Law; that You may give him rest from the days of adversity, until the pit is dug for the wicked. For the Lord will not cast off His people, neither will He forsake His inheritance. But judgment shall return unto righteousness: and all the upright in heart shall follow it.  

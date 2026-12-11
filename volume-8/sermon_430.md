@@ -1,3 +1,10 @@
+---
+title: "Sermon 430 — Two Advents Of Christ"
+linkTitle: "Sermon 430"
+description: "And as is appointed unto men once to die but after this the judgment: So Christ was once offered to bear the sins of many, and unto them that... (Hebrews 9:27, 28) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 430 | Two Advents Of Christ
 
 > And as is appointed unto men once to die but after this the judgment: So Christ was once offered to bear the sins of many, and unto them that look for Him shall He appear the second time without sin unto salvation.  

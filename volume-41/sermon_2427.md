@@ -1,3 +1,10 @@
+---
+title: "Sermon 2427 — \"The Ark of His Covenant\""
+linkTitle: "Sermon 2427"
+description: "And the Temple of God was opened in Heaven, and there was seen in His Temple the ark of His testament and there were lightning, and voices, and... (Revelation 11:19) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2427 | "The Ark of His Covenant"
 
 > And the Temple of God was opened in Heaven, and there was seen in His Temple the ark of His testament and there were lightning, and voices, and thundering, and an earthquake, and great hail.  

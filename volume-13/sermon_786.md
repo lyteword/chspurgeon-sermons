@@ -1,3 +1,10 @@
+---
+title: "Sermon 786 — The Great Mystery of Godliness"
+linkTitle: "Sermon 786"
+description: "And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto... (1 Timothy 3:16) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 786 | The Great Mystery of Godliness
 
 > And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory.  

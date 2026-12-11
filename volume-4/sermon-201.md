@@ -1,3 +1,10 @@
+---
+title: "Sermon 201 — The Outpouring of the Holy Spirit"
+linkTitle: "Sermon 201"
+description: "While Peter yet spake these words, the Holy Ghost fell on all them which heard the Word (Acts 10:44) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 201 | The Outpouring of the Holy Spirit
 
 > While Peter yet spake these words, the Holy Ghost fell on all them which heard the Word  

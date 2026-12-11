@@ -1,3 +1,10 @@
+---
+title: "Sermon 198 — The Heavenly Race"
+linkTitle: "Sermon 198"
+description: "So run, that ye may obtain. (1 Corinthians 9:24) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 198 | The Heavenly Race
 
 > So run, that ye may obtain.  

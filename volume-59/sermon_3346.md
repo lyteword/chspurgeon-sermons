@@ -1,3 +1,10 @@
+---
+title: "Sermon 3346 — Resurrection for the Just and the Unjust"
+linkTitle: "Sermon 3346"
+description: "There shall be a resurrection both for the just and the unjust. (Acts 24:15) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3346 | Resurrection for the Just and the Unjust
 
 > There shall be a resurrection both for the just and the unjust.  

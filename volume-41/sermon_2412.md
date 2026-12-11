@@ -1,3 +1,10 @@
+---
+title: "Sermon 2412 — A Special Benediction"
+linkTitle: "Sermon 2412"
+description: "Jude, the servant of Jesus Christ, and brother of James, to them that are sanctified by God the Father, and preserved in Jesus Christ, and called: mercy unto you, and peace, and..."
+weight: 19
+---
+
 # Sermon 2412 | A Special Benediction
 
 > Jude, the servant of Jesus Christ, and brother of James, to them that are sanctified by God the Father, and preserved in Jesus Christ, and called: mercy unto you, and peace, and love, be multiplied.  

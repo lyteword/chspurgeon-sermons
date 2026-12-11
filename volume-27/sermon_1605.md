@@ -1,3 +1,10 @@
+---
+title: "Sermon 1605 — Jesus Knew What He Would Do"
+linkTitle: "Sermon 1605"
+description: "This He said to test him: for He Himself knew what He would do. (John 6:6) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1605 | Jesus Knew What He Would Do
 
 > This He said to test him: for He Himself knew what He would do.  

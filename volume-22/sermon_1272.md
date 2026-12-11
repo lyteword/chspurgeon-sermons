@@ -1,3 +1,10 @@
+---
+title: "Sermon 1272 — A God Ready to Pardon"
+linkTitle: "Sermon 1272"
+description: "Thou art a God ready to pardon. (Nehemiah 9:17) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1272 | A God Ready to Pardon
 
 > Thou art a God ready to pardon.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3379 — Rough, But Friendly"
+linkTitle: "Sermon 3379"
+description: "Then Joseph commanded to fill their sacks with corn, and to restore every man's money into his sack, and to give them provisions for the way: and... (Genesis 42:25) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3379 | Rough, But Friendly
 
 > Then Joseph commanded to fill their sacks with corn, and to restore every man's money into his sack, and to give them provisions for the way: and thus did he unto them.  

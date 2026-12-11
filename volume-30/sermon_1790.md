@@ -1,3 +1,10 @@
+---
+title: "Sermon 1790 — Receiving the Holy Spirit"
+linkTitle: "Sermon 1790"
+description: "He said unto them, Have you received the Holy Spirit since you believed? (Acts 19:2) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1790 | Receiving the Holy Spirit
 
 > He said unto them, Have you received the Holy Spirit since you believed?  

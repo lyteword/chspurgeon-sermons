@@ -1,3 +1,10 @@
+---
+title: "Sermon 1667 — \"Love and I,\" a Mystery"
+linkTitle: "Sermon 1667"
+description: "I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them. (John 17:26) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1667 | "Love and I," a Mystery
 
 > I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them.  

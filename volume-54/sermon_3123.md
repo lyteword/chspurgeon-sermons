@@ -1,3 +1,10 @@
+---
+title: "Sermon 3123 — \"The King of the Jews\""
+linkTitle: "Sermon 3123"
+description: "And Pilate wrote a title, and put it on the Cross. And the writing was, Jesus of Nazareth, the King of the Jews. (John 19:19) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3123 | "The King of the Jews"
 
 > And Pilate wrote a title, and put it on the Cross. And the writing was, Jesus of Nazareth, the King of the Jews.  

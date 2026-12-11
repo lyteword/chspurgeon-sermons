@@ -1,3 +1,10 @@
+---
+title: "Sermon 3528 — A Promise and a Providence"
+linkTitle: "Sermon 3528"
+description: "I will feed My flock, and I will make them lie down, says the Lord. (Ezekiel 34:15) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3528 | A Promise and a Providence
 
 > I will feed My flock, and I will make them lie down, says the Lord.  

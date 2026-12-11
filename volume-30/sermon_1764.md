@@ -1,3 +1,10 @@
+---
+title: "Sermon 1764 — The Rocky Fortress and Its Inhabitant"
+linkTitle: "Sermon 1764"
+description: "He who walks righteously and speaks uprightly; he that despises the gain of oppressions, that shakes his hands from holding of bribes, that stops... (Isaiah 33:15,16) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1764 | The Rocky Fortress and Its Inhabitant
 
 > He who walks righteously and speaks uprightly; he that despises the gain of oppressions, that shakes his hands from holding of bribes, that stops his ears from hearing of blood, and shuts his eyes from seeing evil, he shall dwell on high: his place of defense shall be the munitions of rocks: bread shall be given him; his waters shall be sure.  

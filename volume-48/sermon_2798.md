@@ -1,3 +1,10 @@
+---
+title: "Sermon 2798 — Sweet Stimulants for the Fainting Soul"
+linkTitle: "Sermon 2798"
+description: "O my God, my soul is cast down within me: therefore will I remember You from the land of Jordan, and of the Hermonites, from the Hill Mizar. (Psalm 42:6) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2798 | Sweet Stimulants for the Fainting Soul
 
 > O my God, my soul is cast down within me: therefore will I remember You from the land of Jordan, and of the Hermonites, from the Hill Mizar.  

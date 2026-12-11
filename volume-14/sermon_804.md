@@ -1,3 +1,10 @@
+---
+title: "Sermon 804 — Apostolic Exhortation"
+linkTitle: "Sermon 804"
+description: "Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord. (Acts 3:19) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 804 | Apostolic Exhortation
 
 > Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord.  

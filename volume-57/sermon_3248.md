@@ -1,3 +1,10 @@
+---
+title: "Sermon 3248 — Gathering Without Planting"
+linkTitle: "Sermon 3248"
+description: "You eat of the vineyards and olive groves which you did not plant. (Joshua 24:13) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 3248 | Gathering Without Planting
 
 > You eat of the vineyards and olive groves which you did not plant.  

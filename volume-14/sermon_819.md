@@ -1,3 +1,10 @@
+---
+title: "Sermon 819 — The Minstrelsy of Hope"
+linkTitle: "Sermon 819"
+description: "God, even our own God, shall bless us. God shall bless us. (Psalm 67:6, 7) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 819 | The Minstrelsy of Hope
 
 > God, even our own God, shall bless us. God shall bless us.  

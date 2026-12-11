@@ -1,3 +1,10 @@
+---
+title: "Sermon 2430 — Christians, and Their Communion With God"
+linkTitle: "Sermon 2430"
+description: "Yes, in the way of Your judgments, O Lord have we waited for You, the desire of our soul is for Your name, and for the remembrance of You. With my... (Isaiah 26:8,9) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2430 | Christians, and Their Communion With God
 
 > Yes, in the way of Your judgments, O Lord have we waited for You, the desire of our soul is for Your name, and for the remembrance of You. With my soul have I desired You in the night; yes, by my spirit within me will I seek You early.  

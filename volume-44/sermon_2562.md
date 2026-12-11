@@ -1,3 +1,10 @@
+---
+title: "Sermon 2562 — Cries From the Cross"
+linkTitle: "Sermon 2562"
+description: "My God, My God, why have You forsaken Me? Why are You so far from helping me, and from the words of My roaring? (Psalm 22:1) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2562 | Cries From the Cross
 
 > My God, My God, why have You forsaken Me? Why are You so far from helping me, and from the words of My roaring?  

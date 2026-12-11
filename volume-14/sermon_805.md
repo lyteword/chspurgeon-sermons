@@ -1,3 +1,10 @@
+---
+title: "Sermon 805 — Resurrection With Christ"
+linkTitle: "Sermon 805"
+description: "But God, who is rich in mercy, because of His great love with which He loved us, even when we were dead in sins, has quickened us together with... (Ephesians 2:4, 5) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 805 | Resurrection With Christ
 
 > But God, who is rich in mercy, because of His great love with which He loved us, even when we were dead in sins, has quickened us together with Christ, (by Grace you are saved).  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 755 — Alive or Dead: Which?"
+linkTitle: "Sermon 755"
+description: "He that hath the Son hath life; and he that hath not the Son of God hath not life. (1 John 5:12) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 755 | Alive or Dead: Which?
 
 > He that hath the Son hath life; and he that hath not the Son of God hath not life.  

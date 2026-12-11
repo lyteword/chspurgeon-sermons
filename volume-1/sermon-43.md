@@ -1,3 +1,10 @@
+---
+title: "Sermon 43 — The Death of the Christian"
+linkTitle: "Sermon 43"
+description: "Thou shalt come to thy grave in a full age, like as a shock of corn cometh in in his season. (Job 5:26) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 43 | The Death of the Christian
 
 > Thou shalt come to thy grave in a full age, like as a shock of corn cometh in in his season.  

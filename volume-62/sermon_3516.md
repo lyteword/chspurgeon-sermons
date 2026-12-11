@@ -1,3 +1,10 @@
+---
+title: "Sermon 3516 — Love and Jealousy"
+linkTitle: "Sermon 3516"
+description: "Love is strong as death; jealousy is cruel as the grave. (Song of Solomon 8:6) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 3516 | Love and Jealousy
 
 > Love is strong as death; jealousy is cruel as the grave.  

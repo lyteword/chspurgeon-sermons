@@ -1,3 +1,10 @@
+---
+title: "Sermon 1949 — A Sermon for the Worst Man on Earth"
+linkTitle: "Sermon 1949"
+description: "And the publican, standing afar off, would not lift up so much as his eyes unto Heaven, but smote upon his breast, saying, God be merciful to me a... (Luke 18:13) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1949 | A Sermon for the Worst Man on Earth
 
 > And the publican, standing afar off, would not lift up so much as his eyes unto Heaven, but smote upon his breast, saying, God be merciful to me a sinner.  

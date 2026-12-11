@@ -1,3 +1,10 @@
+---
+title: "Sermon 12 — The Peculiar Sleep of the Beloved"
+linkTitle: "Sermon 12"
+description: "For so he giveth his beloved sleep. (Psalm 127:2) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 12 | The Peculiar Sleep of the Beloved
 
 > For so he giveth his beloved sleep.  

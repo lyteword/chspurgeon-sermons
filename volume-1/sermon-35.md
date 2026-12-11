@@ -1,3 +1,10 @@
+---
+title: "Sermon 35 — God's People in the Furnace"
+linkTitle: "Sermon 35"
+description: "I have chosen thee in the furnace of affliction. (Isaiah 48:10) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 35 | God's People in the Furnace
 
 > I have chosen thee in the furnace of affliction.  

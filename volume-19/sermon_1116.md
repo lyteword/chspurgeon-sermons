@@ -1,3 +1,10 @@
+---
+title: "Sermon 1116 — Medicine For The Distracted"
+linkTitle: "Sermon 1116"
+description: "In the multitude of my thoughts within me Your comforts delight my soul. (Psalm 94:19) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1116 | Medicine For The Distracted
 
 > In the multitude of my thoughts within me Your comforts delight my soul.  

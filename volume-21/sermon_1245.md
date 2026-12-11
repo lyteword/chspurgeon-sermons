@@ -1,3 +1,10 @@
+---
+title: "Sermon 1245 — Why Men Cannot Believe in Christ"
+linkTitle: "Sermon 1245"
+description: "How can you believe, which receive honor one of another, and seek not the honor that comes from God only? (John 5:44) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1245 | Why Men Cannot Believe in Christ
 
 > How can you believe, which receive honor one of another, and seek not the honor that comes from God only?  

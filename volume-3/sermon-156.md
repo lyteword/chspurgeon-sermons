@@ -1,3 +1,10 @@
+---
+title: "Sermon 156 — Fear Not"
+linkTitle: "Sermon 156"
+description: "Fear not, thou worm Jacob, and ye men of Israel; I will help thee, saith the Lord and thy redeemer the Holy one of Israel. (Isaiah 41:14) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 156 | Fear Not
 
 > Fear not, thou worm Jacob, and ye men of Israel; I will help thee, saith the Lord and thy redeemer the Holy one of Israel.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3356 — David's Sublime Consolation"
+linkTitle: "Sermon 3356"
+description: "Although my house is not so with God; yet He has made with me an everlasting Covenant, ordered in all things and sure: for this is all my salvation... (2 Samuel 23:5) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 3356 | David's Sublime Consolation
 
 > Although my house is not so with God; yet He has made with me an everlasting Covenant, ordered in all things and sure: for this is all my salvation, and all my desire, although He makes it not to grow.  

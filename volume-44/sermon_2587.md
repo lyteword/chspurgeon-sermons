@@ -1,3 +1,10 @@
+---
+title: "Sermon 2587 — \"Much More\""
+linkTitle: "Sermon 2587"
+description: "Much more, being reconciled, we shall be saved by His life. (Romans 5:10) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2587 | "Much More"
 
 > Much more, being reconciled, we shall be saved by His life.  

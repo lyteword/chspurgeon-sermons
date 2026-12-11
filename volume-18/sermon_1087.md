@@ -1,3 +1,10 @@
+---
+title: "Sermon 1087 — The Hexapla of Mystery"
+linkTitle: "Sermon 1087"
+description: "And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto... (1 Timothy 3:16) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1087 | The Hexapla of Mystery
 
 > And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory.  

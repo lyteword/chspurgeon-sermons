@@ -1,3 +1,10 @@
+---
+title: "Sermon 2308 — Ten Wrong Kinds of Hearers"
+linkTitle: "Sermon 2308"
+description: "Cry aloud, spare not, lift up your voice like a trumpet, and show My people their transgression, and the house of Jacob their sins. Yet they seek Me... (Isaiah 58:1,2) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2308 | Ten Wrong Kinds of Hearers
 
 > Cry aloud, spare not, lift up your voice like a trumpet, and show My people their transgression, and the house of Jacob their sins. Yet they seek Me daily and delight to know My ways, as a nation that did righteousness, and forsook not the ordinance of their God: they ask of Me the ordinances of justice; they take delight in approaching to God.  

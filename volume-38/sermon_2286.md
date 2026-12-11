@@ -1,3 +1,10 @@
+---
+title: "Sermon 2286 — An Ancient Question Modernized"
+linkTitle: "Sermon 2286"
+description: "And the people said unto me, Will you not tell us what these things mean to us, that you behave so? (Ezekiel 24:19) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2286 | An Ancient Question Modernized
 
 > And the people said unto me, Will you not tell us what these things mean to us, that you behave so?  

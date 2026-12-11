@@ -1,3 +1,10 @@
+---
+title: "Sermon 751 — More Than Conquerors"
+linkTitle: "Sermon 751"
+description: "No, in all these things we are more than conquerors through Him that loved us. (Romans 8:37) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 751 | More Than Conquerors
 
 > No, in all these things we are more than conquerors through Him that loved us.  

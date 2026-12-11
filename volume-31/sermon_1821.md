@@ -1,3 +1,10 @@
+---
+title: "Sermon 1821 — Cords and Cart-Ropes"
+linkTitle: "Sermon 1821"
+description: "Woe unto them that draw iniquity with cords of vanity, and sin as it were with a cart rope. (Isaiah 5:18) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1821 | Cords and Cart-Ropes
 
 > Woe unto them that draw iniquity with cords of vanity, and sin as it were with a cart rope.  

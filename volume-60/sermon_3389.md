@@ -1,3 +1,10 @@
+---
+title: "Sermon 3389 — The Soul's Awakening"
+linkTitle: "Sermon 3389"
+description: "Verily, verily, I say unto you, the hour is coming when the dead shall hear the voice of the Son of God, and they that hear shall live. (John 5:25) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3389 | The Soul's Awakening
 
 > Verily, verily, I say unto you, the hour is coming when the dead shall hear the voice of the Son of God, and they that hear shall live.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1126 — A Song Concerning Loving Kindnesses"
+linkTitle: "Sermon 1126"
+description: "I will mention the loving kindnesses of the Lord, and the praises of the Lord, according to all that the Lord has bestowed on us, and the great... (Isaiah 63:7) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1126 | A Song Concerning Loving Kindnesses
 
 > I will mention the loving kindnesses of the Lord, and the praises of the Lord, according to all that the Lord has bestowed on us, and the great goodness toward the house of Israel, which He has bestowed on them according to His mercies, and according to the multitude of His loving kindnesses.  

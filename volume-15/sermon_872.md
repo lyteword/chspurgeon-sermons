@@ -1,3 +1,10 @@
+---
+title: "Sermon 872 — The Perseverance of the Saints"
+linkTitle: "Sermon 872"
+description: "Being confident of this very thing, that He who has begun a good work in you will perform it until the day of Jesus Christ. (Philippians 1:6) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 872 | The Perseverance of the Saints
 
 > Being confident of this very thing, that He who has begun a good work in you will perform it until the day of Jesus Christ.  

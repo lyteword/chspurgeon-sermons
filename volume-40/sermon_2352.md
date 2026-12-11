@@ -1,3 +1,10 @@
+---
+title: "Sermon 2352 — Great Joy In the City"
+linkTitle: "Sermon 2352"
+description: "And there was great joy in that city. (Acts 8:8) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2352 | Great Joy In the City
 
 > And there was great joy in that city.  

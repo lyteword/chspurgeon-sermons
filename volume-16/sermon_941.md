@@ -1,3 +1,10 @@
+---
+title: "Sermon 941 — The Tender Pity of the Lord"
+linkTitle: "Sermon 941"
+description: "Like as a father pities his children, so the Lord pities them that fear Him. For he knows our frame. He remembers that we are dust. (Psalm 103:13,14) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 941 | The Tender Pity of the Lord
 
 > Like as a father pities his children, so the Lord pities them that fear Him. For he knows our frame. He remembers that we are dust.  

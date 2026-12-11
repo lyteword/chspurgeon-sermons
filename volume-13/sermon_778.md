@@ -1,3 +1,10 @@
+---
+title: "Sermon 778 — Plain Words With the Careless"
+linkTitle: "Sermon 778"
+description: "When he saw Jesus, he cried out, fell down before Him, and with a loud voice said, What have I to do with You, Jesus, You Son of the Most High God? I... (Luke 8:28) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 778 | Plain Words With the Careless
 
 > When he saw Jesus, he cried out, fell down before Him, and with a loud voice said, What have I to do with You, Jesus, You Son of the Most High God? I beg You, do not torment me..  

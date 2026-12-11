@@ -1,3 +1,10 @@
+---
+title: "Sermon 1565 — Maschil Of Ethan, a Majestic Song"
+linkTitle: "Sermon 1565"
+description: "I will sing of the mercies of the Lord forever: with my mouth will I make known Your faithfulness to all generations. For I have said, Mercy shall be... (Psalm 89:1,2) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1565 | Maschil Of Ethan, a Majestic Song
 
 > I will sing of the mercies of the Lord forever: with my mouth will I make known Your faithfulness to all generations. For I have said, Mercy shall be built up forever: Your faithfulness shall You establish in the very heavens.  

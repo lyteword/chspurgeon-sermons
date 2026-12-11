@@ -1,3 +1,10 @@
+---
+title: "Sermon 3489 — Encouragement for the Depressed"
+linkTitle: "Sermon 3489"
+description: "For who has despised the day of small things? (Zechariah 4:10) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3489 | Encouragement for the Depressed
 
 > For who has despised the day of small things?  

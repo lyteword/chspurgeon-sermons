@@ -1,3 +1,10 @@
+---
+title: "Sermon 3364 — Surveying the Field"
+linkTitle: "Sermon 3364"
+description: "And I arose in the night, I and some few men with me: neither told I any man what God had put into my heart to do at Jerusalem: neither was there... (Nehemiah 2:12) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 3364 | Surveying the Field
 
 > And I arose in the night, I and some few men with me: neither told I any man what God had put into my heart to do at Jerusalem: neither was there any beast with me, save the beast that I rode upon.  

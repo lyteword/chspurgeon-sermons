@@ -1,3 +1,10 @@
+---
+title: "Sermon 999 — The Withering Work of the Spirit"
+linkTitle: "Sermon 999"
+description: "The voice said, Cry. And he said, What shall I cry? All flesh is grass, and all the goodliness thereof is as the flower of the field: the grass... (Isaiah 40:6-8) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 999 | The Withering Work of the Spirit
 
 > The voice said, Cry. And he said, What shall I cry? All flesh is grass, and all the goodliness thereof is as the flower of the field: the grass withers, the flower fades: because the Spirit of the Lord blows upon it surely the people is grass. The grass withers, the flower fades: but the Word of our God shall stand forever.  

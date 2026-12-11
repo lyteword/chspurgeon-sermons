@@ -1,3 +1,10 @@
+---
+title: "Sermon 1137 — To Sunday School Teachers And Other Soul-winners"
+linkTitle: "Sermon 1137"
+description: "Brethren, if any of you do err from the truth, and one converts him, let him know, that he which converts the sinner from the error of his way shall... (James 5:19,20) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1137 | To Sunday School Teachers And Other Soul-winners
 
 > Brethren, if any of you do err from the truth, and one converts him, let him know, that he which converts the sinner from the error of his way shall save a soul from death, and shall hide a multitude of sins.  

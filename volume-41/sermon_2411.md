@@ -1,3 +1,10 @@
+---
+title: "Sermon 2411 — Why Some Seekers Are Not Saved"
+linkTitle: "Sermon 2411"
+description: "Behold the Lord's hand is not shortened, that it cannot save; neither His ear heavy, that it cannot hear: but your iniquities have separated between... (Isaiah 59:1,2) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2411 | Why Some Seekers Are Not Saved
 
 > Behold the Lord's hand is not shortened, that it cannot save; neither His ear heavy, that it cannot hear: but your iniquities have separated between you and your God, and your sins have hid His face from you, that He will not hear.  

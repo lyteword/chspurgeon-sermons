@@ -1,3 +1,10 @@
+---
+title: "Sermon 2418 — \"All of One\""
+linkTitle: "Sermon 2418"
+description: "For both He that sanctifies and they who are sanctified are all of one: for which cause He is not ashamed to call them brethren, saying, I will... (Hebrews 2:11-13) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2418 | "All of One"
 
 > For both He that sanctifies and they who are sanctified are all of one: for which cause He is not ashamed to call them brethren, saying, I will declare Your name unto My brethren, in the midst of the Church will I sing praise unto You. And again, I will put My trust in Him. And again, Behold I and the children whom God has given Me.  

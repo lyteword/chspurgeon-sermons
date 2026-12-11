@@ -1,3 +1,10 @@
+---
+title: "Sermon 1595 — The Valley Of The Shadow Of Death"
+linkTitle: "Sermon 1595"
+description: "Yea, though I walk through the valley of the shadow of death, I will fear no evil, for You are with me; Your rod and Your staff, they comfort me. (Psalm 23:4) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1595 | The Valley Of The Shadow Of Death
 
 > Yea, though I walk through the valley of the shadow of death, I will fear no evil, for You are with me; Your rod and Your staff, they comfort me.  

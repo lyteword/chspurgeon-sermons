@@ -1,3 +1,10 @@
+---
+title: "Sermon 2755 — Must He?"
+linkTitle: "Sermon 2755"
+description: "And when Jesus came to the place, He looked up, and saw him, and said unto him, Zacchaeus, make haste, and come down; for today I must stay at your... (Luke 19:5) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2755 | Must He?
 
 > And when Jesus came to the place, He looked up, and saw him, and said unto him, Zacchaeus, make haste, and come down; for today I must stay at your house.  

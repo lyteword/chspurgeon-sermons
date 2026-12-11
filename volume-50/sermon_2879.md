@@ -1,3 +1,10 @@
+---
+title: "Sermon 2879 — The Wide-open Mouth Filled"
+linkTitle: "Sermon 2879"
+description: "I am the Lord your God, which brought you out of the land of Egypt: open your mouth wide, and I will fill it. (Psalm 81:10) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2879 | The Wide-open Mouth Filled
 
 > I am the Lord your God, which brought you out of the land of Egypt: open your mouth wide, and I will fill it.  

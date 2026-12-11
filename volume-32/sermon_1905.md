@@ -1,3 +1,10 @@
+---
+title: "Sermon 1905 — Healing and Pardon"
+linkTitle: "Sermon 1905"
+description: "And the inhabitant shall not say, I am sick: the people that dwell in it shall be forgiven their iniquity. (Isaiah 33:24) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1905 | Healing and Pardon
 
 > And the inhabitant shall not say, I am sick: the people that dwell in it shall be forgiven their iniquity.  

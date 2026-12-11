@@ -1,3 +1,10 @@
+---
+title: "Sermon 3230 — The Last Message for the Year"
+linkTitle: "Sermon 3230"
+description: "All that the Father gives Me shall come to Me; and him that comes to Me I will in no wise cast out. (John 6:37) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 3230 | The Last Message for the Year
 
 > All that the Father gives Me shall come to Me; and him that comes to Me I will in no wise cast out.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2613 — Sonship Questioned"
+linkTitle: "Sermon 2613"
+description: "And when the tempter came to Him, he said, If You are the Son of God. (Matthew 4:3) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2613 | Sonship Questioned
 
 > And when the tempter came to Him, he said, If You are the Son of God.  

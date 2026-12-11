@@ -1,3 +1,10 @@
+---
+title: "Sermon 70 — Good Works"
+linkTitle: "Sermon 70"
+description: "Zealous of good works. (Titus 2:14) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 70 | Good Works
 
 > Zealous of good works.  

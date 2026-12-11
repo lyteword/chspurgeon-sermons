@@ -1,3 +1,10 @@
+---
+title: "Sermon 3130 — \"In Remembrance\""
+linkTitle: "Sermon 3130"
+description: "This do in remembrance of Me...This do you, as often as you drink it, in remembrance of Me. (1 Corinthians 11:24,25) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 3130 | "In Remembrance"
 
 > This do in remembrance of Me...This do you, as often as you drink it, in remembrance of Me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1558 — Rare Fruit"
+linkTitle: "Sermon 1558"
+description: "I create the fruit of the lips: Peace, peace. (Isaiah 57:19) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1558 | Rare Fruit
 
 > I create the fruit of the lips: Peace, peace.  

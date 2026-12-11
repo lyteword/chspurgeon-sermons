@@ -1,3 +1,10 @@
+---
+title: "Sermon 2468 — Solitude, Silence, Submission"
+linkTitle: "Sermon 2468"
+description: "He sits alone and keeps silent, because He has borne it upon him. He puts his mouth in the dust; if so be there may be hope. (Lamentations 3:28,29) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2468 | Solitude, Silence, Submission
 
 > He sits alone and keeps silent, because He has borne it upon him. He puts his mouth in the dust; if so be there may be hope.  

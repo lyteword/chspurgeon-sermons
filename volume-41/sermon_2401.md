@@ -1,3 +1,10 @@
+---
+title: "Sermon 2401 — The Child of Light and the Works of Darkness"
+linkTitle: "Sermon 2401"
+description: "Have no fellowship with the unfruitful works of darkness, but rather reprove them. (Ephesians 5:11) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2401 | The Child of Light and the Works of Darkness
 
 > Have no fellowship with the unfruitful works of darkness, but rather reprove them.  

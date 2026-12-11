@@ -1,3 +1,10 @@
+---
+title: "Sermon 1644 — Our Lord's First Appearance before Pilate"
+linkTitle: "Sermon 1644"
+description: "Pilate said unto them, I find in Him no fault at all. (John 18:38) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1644 | Our Lord's First Appearance before Pilate
 
 > Pilate said unto them, I find in Him no fault at all.  

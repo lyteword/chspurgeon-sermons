@@ -1,3 +1,10 @@
+---
+title: "Sermon 520 — Confession With The Mouth"
+linkTitle: "Sermon 520"
+description: "With the heart man believes unto righteousness. And with the mouth confession is made unto salvation. (Romans 10:10) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 520 | Confession With The Mouth
 
 > With the heart man believes unto righteousness. And with the mouth confession is made unto salvation.  

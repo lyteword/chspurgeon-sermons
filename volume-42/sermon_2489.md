@@ -1,3 +1,10 @@
+---
+title: "Sermon 2489 — Singing Saints"
+linkTitle: "Sermon 2489"
+description: "Sing to the Lord, O you saints of His, and give thanks at the remembrance of His holiness. (Psalm 30:4) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2489 | Singing Saints
 
 > Sing to the Lord, O you saints of His, and give thanks at the remembrance of His holiness.  

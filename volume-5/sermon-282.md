@@ -1,3 +1,10 @@
+---
+title: "Sermon 282 — Christ's Estimate of His People"
+linkTitle: "Sermon 282"
+description: "How fair is thy love, my sister, my spouse! how much better is thy love than wine! and the smell of thine ointments than all spices! Thy... (Song of Solomon 4:10-11) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 282 | Christ's Estimate of His People
 
 > How fair is thy love, my sister, my spouse! how much better is thy love than wine! and the smell of thine ointments than all spices! Thy lips, O my spouse, drop as the honeycomb: honey and milk are under thy tongue, and the smell of thy garments is like the smell of Lebanon.  

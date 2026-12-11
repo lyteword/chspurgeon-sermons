@@ -1,3 +1,10 @@
+---
+title: "Sermon 2465 — Our Omnipotent Leader"
+linkTitle: "Sermon 2465"
+description: "And Jesus came and spoke to them, saying, All power is given to Me in Heaven and on earth. (Matthew 28:18) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2465 | Our Omnipotent Leader
 
 > And Jesus came and spoke to them, saying, All power is given to Me in Heaven and on earth.  

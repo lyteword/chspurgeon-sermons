@@ -1,3 +1,10 @@
+---
+title: "Sermon 1625 — Without Christ: Nothing"
+linkTitle: "Sermon 1625"
+description: "Without Me you can do nothing. (John 15:5) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1625 | Without Christ: Nothing
 
 > Without Me you can do nothing.  

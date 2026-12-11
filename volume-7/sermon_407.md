@@ -1,3 +1,10 @@
+---
+title: "Sermon 407 — Natural or Spiritual?"
+linkTitle: "Sermon 407"
+description: "But the natural man receiveth not the things of the spirit of God, neither can he know then because they are spiritually discerned. (1 Corinthians 2:14) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 407 | Natural or Spiritual?
 
 > But the natural man receiveth not the things of the spirit of God, neither can he know then because they are spiritually discerned.  

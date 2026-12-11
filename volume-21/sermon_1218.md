@@ -1,3 +1,10 @@
+---
+title: "Sermon 1218 — The Miracle of the Loaves"
+linkTitle: "Sermon 1218"
+description: "They considered not the miracle of the loaves. (Mark 6:52) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1218 | The Miracle of the Loaves
 
 > They considered not the miracle of the loaves.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2098 — Where Go You?"
+linkTitle: "Sermon 2098"
+description: "But He knows the way that I take: when He has tried me, I shall come forth as gold. (Job 23:10) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2098 | Where Go You?
 
 > But He knows the way that I take: when He has tried me, I shall come forth as gold.  

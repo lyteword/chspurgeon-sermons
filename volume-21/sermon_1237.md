@@ -1,3 +1,10 @@
+---
+title: "Sermon 1237 — How They Conquered the Dragon"
+linkTitle: "Sermon 1237"
+description: "They overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death. (Revelation 12:11) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1237 | How They Conquered the Dragon
 
 > They overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death.  

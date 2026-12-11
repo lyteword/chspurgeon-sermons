@@ -1,3 +1,10 @@
+---
+title: "Sermon 2467 — Christ and His Co-workers"
+linkTitle: "Sermon 2467"
+description: "And they went out and preached everywhere, the Lord working with them, and confirming the Word through accompanying signs. Amen. (Mark 16:20) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2467 | Christ and His Co-workers
 
 > And they went out and preached everywhere, the Lord working with them, and confirming the Word through accompanying signs. Amen.  

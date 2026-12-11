@@ -1,3 +1,10 @@
+---
+title: "Sermon 2540 — Declaring the Works of the Lord"
+linkTitle: "Sermon 2540"
+description: "I shall not die, but live, and declare the works of the Lord. (Psalm 118:17) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2540 | Declaring the Works of the Lord
 
 > I shall not die, but live, and declare the works of the Lord.  

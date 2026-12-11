@@ -1,3 +1,10 @@
+---
+title: "Sermon 1911 — Hideous Discovery"
+linkTitle: "Sermon 1911"
+description: "And He said, That which comes out of the man, that defiles the man. For from within, out of the heart of men, proceed evil thoughts, adulteries... (Mark 7:20-23) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1911 | Hideous Discovery
 
 > And He said, That which comes out of the man, that defiles the man. For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders, thefts, covetousness, wickedness, deceit, lasciviousness, an evil eye, blasphemy, pride, foolishness: all these evil things come from within and defile the man.  

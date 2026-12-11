@@ -1,3 +1,10 @@
+---
+title: "Sermon 2479 — Spices, Flowers, Lilies and Myrrh"
+linkTitle: "Sermon 2479"
+description: "His cheeks are as a bed of spices, as sweet flowers: His lips like lilies, dropping sweet-smelling myrrh. (Song of Solomon 5:13) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2479 | Spices, Flowers, Lilies and Myrrh
 
 > His cheeks are as a bed of spices, as sweet flowers: His lips like lilies, dropping sweet-smelling myrrh.  

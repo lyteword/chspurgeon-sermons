@@ -1,3 +1,10 @@
+---
+title: "Sermon 2588 — Perfect Restoration"
+linkTitle: "Sermon 2588"
+description: "They shall be as though I had not cast them aside. (Zechariah 10:6) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2588 | Perfect Restoration
 
 > They shall be as though I had not cast them aside.  

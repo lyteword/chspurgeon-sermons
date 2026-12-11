@@ -1,3 +1,10 @@
+---
+title: "Sermon 1766 — A Waiting God and a Waiting People"
+linkTitle: "Sermon 1766"
+description: "And therefore will the Lord wait, that He may be gracious unto you and, therefore, will He be exalted, that He may have mercy upon you: for the Lord... (Isaiah 30:18) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1766 | A Waiting God and a Waiting People
 
 > And therefore will the Lord wait, that He may be gracious unto you and, therefore, will He be exalted, that He may have mercy upon you: for the Lord is a God of judgment: blessed are all they that wait for Him.  

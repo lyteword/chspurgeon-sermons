@@ -1,3 +1,10 @@
+---
+title: "Sermon 1686 — With the Disciples on the Lake of Galilee"
+linkTitle: "Sermon 1686"
+description: "The men marveled, saying, What manner of Man is this, that even the winds and the sea obey Him! (Matthew 8:27) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1686 | With the Disciples on the Lake of Galilee
 
 > The men marveled, saying, What manner of Man is this, that even the winds and the sea obey Him!  

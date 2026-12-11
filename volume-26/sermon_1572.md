@@ -1,3 +1,10 @@
+---
+title: "Sermon 1572 — Untitled Sermon"
+linkTitle: "Sermon 1572"
+description: "The righteousness of Your testimonies is everlasting: give me understanding and I shall live. (Psalm 119:144) — A sermon by Charles H. Spurgeon."
+weight: 61
+---
+
 # Sermon 1572 | Untitled Sermon
 
 > The righteousness of Your testimonies is everlasting: give me understanding and I shall live.  

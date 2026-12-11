@@ -1,3 +1,10 @@
+---
+title: "Sermon 1673 — Who Is This?"
+linkTitle: "Sermon 1673"
+description: "For who is this that engaged His heart to approach unto Me? says the Lord. (Jeremiah 30:21) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1673 | Who Is This?
 
 > For who is this that engaged His heart to approach unto Me? says the Lord.  

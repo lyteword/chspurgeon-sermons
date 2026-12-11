@@ -1,3 +1,10 @@
+---
+title: "Sermon 1339 — Idols Abolished"
+linkTitle: "Sermon 1339"
+description: "Ephraim shall say, What have I to do any more with idols? (Hosea 14:8) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1339 | Idols Abolished
 
 > Ephraim shall say, What have I to do any more with idols?  

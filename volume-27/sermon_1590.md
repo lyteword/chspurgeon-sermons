@@ -1,3 +1,10 @@
+---
+title: "Sermon 1590 — The Barrier"
+linkTitle: "Sermon 1590"
+description: "And there shall in nowise enter into it anything that defiles, neither whatever works abomination, or makes a lie: but they which are written in... (Revelation 21:27) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1590 | The Barrier
 
 > And there shall in nowise enter into it anything that defiles, neither whatever works abomination, or makes a lie: but they which are written in the Lamb's Book of Life.  

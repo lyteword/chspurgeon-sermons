@@ -1,3 +1,10 @@
+---
+title: "Sermon 3437 — Friendship's Guide"
+linkTitle: "Sermon 3437"
+description: "You are My friends if you do whatever I command you. (John 15:14) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3437 | Friendship's Guide
 
 > You are My friends if you do whatever I command you.  

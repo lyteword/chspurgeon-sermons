@@ -1,3 +1,10 @@
+---
+title: "Sermon 362 — None But Jesus: Second Part"
+linkTitle: "Sermon 362"
+description: "He that believeth on him is not condemned (John 3:18) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 362 | None But Jesus: Second Part
 
 > He that believeth on him is not condemned  

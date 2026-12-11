@@ -1,3 +1,10 @@
+---
+title: "Sermon 172 — Search the Scriptures"
+linkTitle: "Sermon 172"
+description: "To the law and to the testimony; if they speak not according to this word, it is because there is no light in them. (Isaiah 8:20) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 172 | Search the Scriptures
 
 > To the law and to the testimony; if they speak not according to this word, it is because there is no light in them.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1769 — Before Daybreak with Christ"
+linkTitle: "Sermon 1769"
+description: "And in the morning, rising up a great while before day, He went out, and departed into a solitary place, and there prayed. And Simon and they that... (Mark 1:35-39) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1769 | Before Daybreak with Christ
 
 > And in the morning, rising up a great while before day, He went out, and departed into a solitary place, and there prayed. And Simon and they that were with Him followed after Him. And when they had found Him, they said unto Him, All men seek for You. And He said unto them, Let us go into the next towns, that I may preach there also for therefore came I forth. And He preached in their synagogues throughout all Galilee, and cast out devils.  

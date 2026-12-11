@@ -1,3 +1,10 @@
+---
+title: "Sermon 2737 — Who Should Be Baptized?"
+linkTitle: "Sermon 2737"
+description: "If you believe with all your heart, you may. (Acts 8:37) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2737 | Who Should Be Baptized?
 
 > If you believe with all your heart, you may.  

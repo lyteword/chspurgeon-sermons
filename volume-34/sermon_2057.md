@@ -1,3 +1,10 @@
+---
+title: "Sermon 2057 — The Lord's Own Salvation"
+linkTitle: "Sermon 2057"
+description: "But I will have mercy upon the house of Judah and will save them by the Lord their God and will not save them by bow, nor by sword, nor by battle, by... (Hosea 1:7) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 2057 | The Lord's Own Salvation
 
 > But I will have mercy upon the house of Judah and will save them by the Lord their God and will not save them by bow, nor by sword, nor by battle, by horses, nor by horsemen  

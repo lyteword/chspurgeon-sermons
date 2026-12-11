@@ -1,3 +1,10 @@
+---
+title: "Sermon 26 — The Two Effects of the Gospel"
+linkTitle: "Sermon 26"
+description: "For we are unto God a sweet savour of Christ, in them that are saved, and in them that perish: To the one we are the savour of death unto... (2 Corinthians 2:15-16) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 26 | The Two Effects of the Gospel
 
 > For we are unto God a sweet savour of Christ, in them that are saved, and in them that perish: To the one we are the savour of death unto death; and to the other the savour of life unto life. And who is sufficient for these things?  

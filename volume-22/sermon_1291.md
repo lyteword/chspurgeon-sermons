@@ -1,3 +1,10 @@
+---
+title: "Sermon 1291 — The Best Burden for Young Shoulders"
+linkTitle: "Sermon 1291"
+description: "It is good for a man that he bear the yoke in his youth. (Lamentations 3:27) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1291 | The Best Burden for Young Shoulders
 
 > It is good for a man that he bear the yoke in his youth.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3541 — A Memorable Interview"
+linkTitle: "Sermon 3541"
+description: "Then He said to Thomas, Reach here your finger, and behold My hands; and reach here your hand, and thrust it into My side; and be not faithless, but... (John 20:27,28) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 3541 | A Memorable Interview
 
 > Then He said to Thomas, Reach here your finger, and behold My hands; and reach here your hand, and thrust it into My side; and be not faithless, but believing. And Thomas answered, and said unto Him, My Lord and my God.  

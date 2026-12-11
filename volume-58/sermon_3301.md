@@ -1,3 +1,10 @@
+---
+title: "Sermon 3301 — A Prophetic Warning"
+linkTitle: "Sermon 3301"
+description: "And because iniquity shall abound, the love of many shall grow cold. (Matthew 24:12) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 3301 | A Prophetic Warning
 
 > And because iniquity shall abound, the love of many shall grow cold.  

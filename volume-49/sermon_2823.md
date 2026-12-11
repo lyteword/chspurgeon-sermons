@@ -1,3 +1,10 @@
+---
+title: "Sermon 2823 — One Trophy for Two Exploits"
+linkTitle: "Sermon 2823"
+description: "For by You I have run through a troop; and by My God have I leaped over a wall. (Psalm 18:29) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2823 | One Trophy for Two Exploits
 
 > For by You I have run through a troop; and by My God have I leaped over a wall.  

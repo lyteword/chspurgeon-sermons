@@ -1,3 +1,10 @@
+---
+title: "Sermon 2158 — Christ's Testimony Received"
+linkTitle: "Sermon 2158"
+description: "He that has received His testimony has set to his seal that God is true. (John 3:33) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2158 | Christ's Testimony Received
 
 > He that has received His testimony has set to his seal that God is true.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3096 — The Second Time"
+linkTitle: "Sermon 3096"
+description: "And at the second time Joseph was made known to his brothers. (Acts 7:13) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 3096 | The Second Time
 
 > And at the second time Joseph was made known to his brothers.  

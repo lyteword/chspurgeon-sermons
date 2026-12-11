@@ -1,3 +1,10 @@
+---
+title: "Sermon 2012 — Grace Abounding Over Abounding Sin"
+linkTitle: "Sermon 2012"
+description: "Moreover the Law entered, that the offense might abound. But where sin abounded, grace did much more abound. (Romans 5:20) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2012 | Grace Abounding Over Abounding Sin
 
 > Moreover the Law entered, that the offense might abound. But where sin abounded, grace did much more abound.  

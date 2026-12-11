@@ -1,3 +1,10 @@
+---
+title: "Sermon 2277 — Sychar's Sinner Saved"
+linkTitle: "Sermon 2277"
+description: "Jesus answered and said unto her, If you knew the gift of God, and who it is that says to you, Give Me to drink; you would have asked of Him, and He... (John 4:10) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2277 | Sychar's Sinner Saved
 
 > Jesus answered and said unto her, If you knew the gift of God, and who it is that says to you, Give Me to drink; you would have asked of Him, and He would have given you living water.  

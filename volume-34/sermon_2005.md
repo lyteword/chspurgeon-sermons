@@ -1,3 +1,10 @@
+---
+title: "Sermon 2005 — The Hairs of Your Head Numbered"
+linkTitle: "Sermon 2005"
+description: "But the very hairs of your head are all numbered. (Matthew 10:30) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2005 | The Hairs of Your Head Numbered
 
 > But the very hairs of your head are all numbered.  

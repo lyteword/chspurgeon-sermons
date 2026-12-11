@@ -1,3 +1,10 @@
+---
+title: "Sermon 1389 — A Gospel Sermon To Outsiders"
+linkTitle: "Sermon 1389"
+description: "Be of good comfort, rise; He calls you. (Mark 10:49) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1389 | A Gospel Sermon To Outsiders
 
 > Be of good comfort, rise; He calls you.  

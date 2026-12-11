@@ -1,3 +1,10 @@
+---
+title: "Sermon 161 — The Security of the Church"
+linkTitle: "Sermon 161"
+description: "As the mountains are round about Jerusalem, so the Lord is round about his people from henceforth even for ever. (Psalm 125:2) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 161 | The Security of the Church
 
 > As the mountains are round about Jerusalem, so the Lord is round about his people from henceforth even for ever.  

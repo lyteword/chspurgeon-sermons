@@ -1,3 +1,10 @@
+---
+title: "Sermon 1785 — The Children and Their Hosannas"
+linkTitle: "Sermon 1785"
+description: "But when the chief priests and scribes saw the wonderful things that He did, and the children crying in the Temple, and saying, \"Hosanna to the... (Matthew 21:15,16) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1785 | The Children and Their Hosannas
 
 > But when the chief priests and scribes saw the wonderful things that He did, and the children crying in the Temple, and saying, "Hosanna to the son of David!" they were sorely displeased, and said unto Him, "Do You hear what these are saying?" And Jesus said unto them, "Yes. Have you never read, Out of the mouth of babes and sucklings you have perfected praise?"  

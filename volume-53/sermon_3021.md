@@ -1,3 +1,10 @@
+---
+title: "Sermon 3021 — Landlord and Tenant"
+linkTitle: "Sermon 3021"
+description: "Set your house in order; for you shall die, and not live. (Isaiah 38:1) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3021 | Landlord and Tenant
 
 > Set your house in order; for you shall die, and not live.  

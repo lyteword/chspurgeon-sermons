@@ -1,3 +1,10 @@
+---
+title: "Sermon 1147 — The Gentleness Of Jesus"
+linkTitle: "Sermon 1147"
+description: "He shall not strive, nor cry; neither shall any man hear His voice in the streets. A bruised reed shall He not break, and smoking flax shall... (Matthew 12:19,20,21) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1147 | The Gentleness Of Jesus
 
 > He shall not strive, nor cry; neither shall any man hear His voice in the streets. A bruised reed shall He not break, and smoking flax shall He not quench, till He sends forth judgment unto victory. And in His name shall the Gentiles trust.  

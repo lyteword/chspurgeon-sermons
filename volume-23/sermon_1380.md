@@ -1,3 +1,10 @@
+---
+title: "Sermon 1380 — Vanities and Verities"
+linkTitle: "Sermon 1380"
+description: "We look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things... (2 Corinthians 4:18) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1380 | Vanities and Verities
 
 > We look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1454B — The Poor Man's Prayer"
+linkTitle: "Sermon 1454B"
+description: "Remember me, O Lord, with the favor that You bear unto Your people: O visit me with Your salvation; that I may see the good of Your chosen, that I... (Psalm 106:4,5) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1454B | The Poor Man's Prayer
 
 > Remember me, O Lord, with the favor that You bear unto Your people: O visit me with Your salvation; that I may see the good of Your chosen, that I may rejoice in the gladness of Your nation, that I may glory with Your inheritance.  

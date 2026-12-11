@@ -1,3 +1,10 @@
+---
+title: "Sermon 166 — The Destroyer Destroyed"
+linkTitle: "Sermon 166"
+description: "That through death he might destroy him that had the power of death, that is the devil (Hebrews 2:14) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 166 | The Destroyer Destroyed
 
 > That through death he might destroy him that had the power of death, that is the devil  

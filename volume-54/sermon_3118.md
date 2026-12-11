@@ -1,3 +1,10 @@
+---
+title: "Sermon 3118 — What Had Become of Peter?"
+linkTitle: "Sermon 3118"
+description: "Now as soon as it was day, there was no small stir among the soldiers about what had become of Peter. (Acts 12:18) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 3118 | What Had Become of Peter?
 
 > Now as soon as it was day, there was no small stir among the soldiers about what had become of Peter.  

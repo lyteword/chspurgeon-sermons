@@ -1,3 +1,10 @@
+---
+title: "Sermon 2082 — A Free Grace Promise"
+linkTitle: "Sermon 2082"
+description: "And it shall come to pass, that whosoever shall call on the name of the Lord shall be delivered. (Joel 2:32) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2082 | A Free Grace Promise
 
 > And it shall come to pass, that whosoever shall call on the name of the Lord shall be delivered.  

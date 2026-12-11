@@ -1,3 +1,10 @@
+---
+title: "Sermon 2712 — Bonds Which Could Not Hold"
+linkTitle: "Sermon 2712"
+description: "Whom God has raised up, having loosed the pains of death, because it was not possible that He should be held by it. (Acts 2:24) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2712 | Bonds Which Could Not Hold
 
 > Whom God has raised up, having loosed the pains of death, because it was not possible that He should be held by it.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 126 — Justification by Grace"
+linkTitle: "Sermon 126"
+description: "Being justified freely by his grace, through the redemption that is in Christ Jesus. (Romans 3:24) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 126 | Justification by Grace
 
 > Being justified freely by his grace, through the redemption that is in Christ Jesus.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2201 — The Sword of the Spirit"
+linkTitle: "Sermon 2201"
+description: "Take the sword of the Spirit, which is the Word of God. (Ephesians 6:17) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2201 | The Sword of the Spirit
 
 > Take the sword of the Spirit, which is the Word of God.  

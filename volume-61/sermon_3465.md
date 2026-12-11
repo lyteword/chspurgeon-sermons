@@ -1,3 +1,10 @@
+---
+title: "Sermon 3465 — The Suffering Christ Satisfied"
+linkTitle: "Sermon 3465"
+description: "He shall see of the travail of His soul and shall be satisfied. By His knowledge shall My righteous Servant justify many. (Isaiah 53:11) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 3465 | The Suffering Christ Satisfied
 
 > He shall see of the travail of His soul and shall be satisfied. By His knowledge shall My righteous Servant justify many.  

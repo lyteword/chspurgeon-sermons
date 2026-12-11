@@ -1,3 +1,10 @@
+---
+title: "Sermon 6 — Sweet Comfort for Feeble Saints"
+linkTitle: "Sermon 6"
+description: "A bruised reed shall he not break, and smoking flax shall he not quench, till he send forth judgment unto victory (Matthew 12:20) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 6 | Sweet Comfort for Feeble Saints
 
 > A bruised reed shall he not break, and smoking flax shall he not quench, till he send forth judgment unto victory  

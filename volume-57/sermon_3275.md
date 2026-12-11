@@ -1,3 +1,10 @@
+---
+title: "Sermon 3275 — \"A Kind of First Fruits\""
+linkTitle: "Sermon 3275"
+description: "Of His own will He brought us forth by the Word of Truth, that we might be a kind of first fruits of His creatures. (James 1:18) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3275 | "A Kind of First Fruits"
 
 > Of His own will He brought us forth by the Word of Truth, that we might be a kind of first fruits of His creatures.  

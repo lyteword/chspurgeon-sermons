@@ -1,3 +1,10 @@
+---
+title: "Sermon 1718 — Certain Singular Subjects"
+linkTitle: "Sermon 1718"
+description: "And I gave unto Isaac, Jacob and Esau: and I gave unto Esau Mount Seir, to possess it; but Jacob and his children went down into Egypt. (Joshua 24:4) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1718 | Certain Singular Subjects
 
 > And I gave unto Isaac, Jacob and Esau: and I gave unto Esau Mount Seir, to possess it; but Jacob and his children went down into Egypt.  

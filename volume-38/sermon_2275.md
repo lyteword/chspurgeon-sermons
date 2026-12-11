@@ -1,3 +1,10 @@
+---
+title: "Sermon 2275 — Belief, Baptism, Blessing"
+linkTitle: "Sermon 2275"
+description: "And he took them the same hour of the night, and washed their stripes; and was baptized, he and all his, straightway. And when he had brought them... (Acts 16:33,34) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2275 | Belief, Baptism, Blessing
 
 > And he took them the same hour of the night, and washed their stripes; and was baptized, he and all his, straightway. And when he had brought them into his house, he set meat before them, and rejoiced, believing in God with all his house.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1945 — Christ's Work No Failure"
+linkTitle: "Sermon 1945"
+description: "He shall not fail nor be discouraged till He has set judgment in the earth: and the isles shall wait for His Law. (Isaiah 42:4) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1945 | Christ's Work No Failure
 
 > He shall not fail nor be discouraged till He has set judgment in the earth: and the isles shall wait for His Law.  

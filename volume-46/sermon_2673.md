@@ -1,3 +1,10 @@
+---
+title: "Sermon 2673 — Christ Crucified"
+linkTitle: "Sermon 2673"
+description: "For I determined not to know anything among you except Jesus Christ and Him crucified. (1 Corinthians 2:2) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2673 | Christ Crucified
 
 > For I determined not to know anything among you except Jesus Christ and Him crucified.  

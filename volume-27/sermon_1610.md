@@ -1,3 +1,10 @@
+---
+title: "Sermon 1610 — A Miniature Portrait Of Joseph"
+linkTitle: "Sermon 1610"
+description: "The Lord was with Joseph. (Genesis 39:2) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1610 | A Miniature Portrait Of Joseph
 
 > The Lord was with Joseph.  

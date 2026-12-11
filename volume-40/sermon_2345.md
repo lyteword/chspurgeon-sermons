@@ -1,3 +1,10 @@
+---
+title: "Sermon 2345 — Moses' Dying Charge to Israel"
+linkTitle: "Sermon 2345"
+description: "And you shall remember all the way which the Lord your God led you these forty years in the wilderness, to humble you, and to prove you, to know... (Deuteronomy 8:2) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2345 | Moses' Dying Charge to Israel
 
 > And you shall remember all the way which the Lord your God led you these forty years in the wilderness, to humble you, and to prove you, to know what was in your heart, whether you would keep His commandments, or no.  

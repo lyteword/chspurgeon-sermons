@@ -1,3 +1,10 @@
+---
+title: "Sermon 2863 — Great Forgiveness for Great Sin"
+linkTitle: "Sermon 2863"
+description: "In whom we have redemption through the blood, the forgiveness of sins, according to the riches of His Grace. (Ephesians 1:7) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2863 | Great Forgiveness for Great Sin
 
 > In whom we have redemption through the blood, the forgiveness of sins, according to the riches of His Grace.  

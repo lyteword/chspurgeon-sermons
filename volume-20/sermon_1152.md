@@ -1,3 +1,10 @@
+---
+title: "Sermon 1152 — A Lesson from the Life of King Asa"
+linkTitle: "Sermon 1152"
+description: "Herein you have done foolishly: therefore from henceforth you shall have wars. (2 Chronicles 16:9) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1152 | A Lesson from the Life of King Asa
 
 > Herein you have done foolishly: therefore from henceforth you shall have wars.  

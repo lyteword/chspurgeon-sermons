@@ -1,3 +1,10 @@
+---
+title: "Sermon 339 — The Sons of God"
+linkTitle: "Sermon 339"
+description: "The Spirit itself beareth witness with our spirit, that we are the children of God; and if children, then heirs; heirs of God, and joint heirs... (Romans 8:16, 17) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 339 | The Sons of God
 
 > The Spirit itself beareth witness with our spirit, that we are the children of God; and if children, then heirs; heirs of God, and joint heirs with Christ; if so be that we suffer with him, that we may be also glorified together.  

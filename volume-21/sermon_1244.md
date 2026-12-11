@@ -1,3 +1,10 @@
+---
+title: "Sermon 1244 — Faith's Ultimatum"
+linkTitle: "Sermon 1244"
+description: "Though He slay me, yet will I trust in Him. (Job 13:15) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1244 | Faith's Ultimatum
 
 > Though He slay me, yet will I trust in Him.  

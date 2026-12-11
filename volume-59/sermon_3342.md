@@ -1,3 +1,10 @@
+---
+title: "Sermon 3342 — Faith Seeing God's Glory"
+linkTitle: "Sermon 3342"
+description: "Jesus said unto her, Said I not unto you that if you would believe, you would see the Glory of God? (John 11:40) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3342 | Faith Seeing God's Glory
 
 > Jesus said unto her, Said I not unto you that if you would believe, you would see the Glory of God?  

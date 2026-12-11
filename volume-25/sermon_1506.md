@@ -1,3 +1,10 @@
+---
+title: "Sermon 1506 — Choice Comfort for a Young Believer"
+linkTitle: "Sermon 1506"
+description: "The Lord will perfect that which concerns me: Your mercy, O Lord, endures forever: forsake not the works of Your own hands. (Psalm 138:8) — A sermon by Charles H. Spurgeon."
+weight: 65
+---
+
 # Sermon 1506 | Choice Comfort for a Young Believer
 
 > The Lord will perfect that which concerns me: Your mercy, O Lord, endures forever: forsake not the works of Your own hands.  

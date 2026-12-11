@@ -1,3 +1,10 @@
+---
+title: "Sermon 3038 — Justice Vindicated And Righteousness Exemplified"
+linkTitle: "Sermon 3038"
+description: "Being justified freely by His Grace through the redemption that is in Christ Jesus; whom God has set forth to be a propitiation through faith in... (Romans 3:24-26) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 3038 | Justice Vindicated And Righteousness Exemplified
 
 > Being justified freely by His Grace through the redemption that is in Christ Jesus; whom God has set forth to be a propitiation through faith in His blood, to declare His righteousness for the remission of sins that are past, through the forbearance of God; to declare, I say, at this time His righteousness: that He might be just, and the justifier of him who believes in Jesus.  

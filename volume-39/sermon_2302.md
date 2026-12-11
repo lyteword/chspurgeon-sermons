@@ -1,3 +1,10 @@
+---
+title: "Sermon 2302 — Watching For Christ's Coming"
+linkTitle: "Sermon 2302"
+description: "Blessed are those servants whom the master, when he comes, shall find watching: verily I say unto you, that he shall gird himself, and make them to... (Luke 12:37,38) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2302 | Watching For Christ's Coming
 
 > Blessed are those servants whom the master, when he comes, shall find watching: verily I say unto you, that he shall gird himself, and make them to sit down to eat, and will come forth and serve them. And if he shall come in the second watch, or come in the third watch, and find them so, blessed are those servants.  

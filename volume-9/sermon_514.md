@@ -1,3 +1,10 @@
+---
+title: "Sermon 514 — Tell It All"
+linkTitle: "Sermon 514"
+description: "But the woman fearing and trembling, knowing what was done in her, came and fell down before Him and told Him all the truth. (Mark 5:33) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 514 | Tell It All
 
 > But the woman fearing and trembling, knowing what was done in her, came and fell down before Him and told Him all the truth.  

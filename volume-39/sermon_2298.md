@@ -1,3 +1,10 @@
+---
+title: "Sermon 2298 — The Christ-Given Rest"
+linkTitle: "Sermon 2298"
+description: "I will give you rest. (Matthew 11:28) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2298 | The Christ-Given Rest
 
 > I will give you rest.  

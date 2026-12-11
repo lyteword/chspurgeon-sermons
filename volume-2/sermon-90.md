@@ -1,3 +1,10 @@
+---
+title: "Sermon 90 — Men Chosen; Fallen Angels Rejected"
+linkTitle: "Sermon 90"
+description: "Verily he took not on him the nature of angels; but he took on him the seed of Abraham. (Hebrews 2:16) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 90 | Men Chosen; Fallen Angels Rejected
 
 > Verily he took not on him the nature of angels; but he took on him the seed of Abraham.  

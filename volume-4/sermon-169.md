@@ -1,3 +1,10 @@
+---
+title: "Sermon 169 — What Have I Done?"
+linkTitle: "Sermon 169"
+description: "What have I done? (Jeremiah 8:6) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 169 | What Have I Done?
 
 > What have I done?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 69 — The Allegories of Sarah and Hagar"
+linkTitle: "Sermon 69"
+description: "These are the two covenants. (Galatians 4:24) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 69 | The Allegories of Sarah and Hagar
 
 > These are the two covenants.  

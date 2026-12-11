@@ -1,3 +1,10 @@
+---
+title: "Sermon 3563 — Cheering Congratulation"
+linkTitle: "Sermon 3563"
+description: "Blessed is he who transgression is forgiven; whose sin is covered. (Psalm 32:1) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 3563 | Cheering Congratulation
 
 > Blessed is he who transgression is forgiven; whose sin is covered.  

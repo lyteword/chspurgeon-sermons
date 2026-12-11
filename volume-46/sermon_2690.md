@@ -1,3 +1,10 @@
+---
+title: "Sermon 2690 — Meditation on God"
+linkTitle: "Sermon 2690"
+description: "My meditation of Him shall be sweet. (Psalm 104:34) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2690 | Meditation on God
 
 > My meditation of Him shall be sweet.  

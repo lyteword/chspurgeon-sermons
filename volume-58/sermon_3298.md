@@ -1,3 +1,10 @@
+---
+title: "Sermon 3298 — Lessons From Christ's Baptism"
+linkTitle: "Sermon 3298"
+description: "And Jesus, when He was baptized, went up immediately out of the water: and, lo, the heavens were opened unto Him, and He saw the Spirit God... (Matthew 3:16,17) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 3298 | Lessons From Christ's Baptism
 
 > And Jesus, when He was baptized, went up immediately out of the water: and, lo, the heavens were opened unto Him, and He saw the Spirit God descending like a dove, and lighting upon Him: and lo, a Voice from Heaven, saying, This is My Beloved Son, in whom I am well-pleased.  

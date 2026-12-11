@@ -1,3 +1,10 @@
+---
+title: "Sermon 841 — Crowding to Touch the Savior"
+linkTitle: "Sermon 841"
+description: "For He had healed many; insomuch that they pressed upon Him for to touch Him, as many as had plagues. (Mark 3:10) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 841 | Crowding to Touch the Savior
 
 > For He had healed many; insomuch that they pressed upon Him for to touch Him, as many as had plagues.  

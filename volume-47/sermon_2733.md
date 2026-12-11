@@ -1,3 +1,10 @@
+---
+title: "Sermon 2733 — Christ's Manifestation to Mary Magdalene"
+linkTitle: "Sermon 2733"
+description: "Jesus said unto her, Touch Me not; for I am not yet ascended to My Father: but go to My brethren, and say unto them, I ascend unto My Father, and your... (John 20:17) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2733 | Christ's Manifestation to Mary Magdalene
 
 > Jesus said unto her, Touch Me not; for I am not yet ascended to My Father: but go to My brethren, and say unto them, I ascend unto My Father, and your Father; and to My God, and your God.  

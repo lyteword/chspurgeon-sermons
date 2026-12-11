@@ -1,3 +1,10 @@
+---
+title: "Sermon 903 — The Way Everlasting"
+linkTitle: "Sermon 903"
+description: "Lead me in the way everlasting. (Psalm 139:24) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 903 | The Way Everlasting
 
 > Lead me in the way everlasting.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1651 — A Delusion Dispelled"
+linkTitle: "Sermon 1651"
+description: "Though Noah, Daniel and Job were in it, as I live, says the Lord God, they shall deliver neither son nor daughter; they shall but deliver their own... (Ezekiel 14:20) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1651 | A Delusion Dispelled
 
 > Though Noah, Daniel and Job were in it, as I live, says the Lord God, they shall deliver neither son nor daughter; they shall but deliver their own souls by their righteousness.  

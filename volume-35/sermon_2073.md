@@ -1,3 +1,10 @@
+---
+title: "Sermon 2073 — Two Essential Things"
+linkTitle: "Sermon 2073"
+description: "Testifying both to the Jews, and also to the Greeks, repentance toward God, and faith toward our Lord Jesus Christ. (Acts 20:21) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2073 | Two Essential Things
 
 > Testifying both to the Jews, and also to the Greeks, repentance toward God, and faith toward our Lord Jesus Christ.  

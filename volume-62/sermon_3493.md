@@ -1,3 +1,10 @@
+---
+title: "Sermon 3493 — Daily Blessings for God's People"
+linkTitle: "Sermon 3493"
+description: "Blessed be the Lord, who daily loadeth us with benefits, even the God of our salvation. He that is our God is the God of salvation, and unto God... (Psalm 68:19-20) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3493 | Daily Blessings for God's People
 
 > Blessed be the Lord, who daily loadeth us with benefits, even the God of our salvation. He that is our God is the God of salvation, and unto God the Lord belong the issues from death.  

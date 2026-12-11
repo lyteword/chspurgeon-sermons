@@ -1,3 +1,10 @@
+---
+title: "Sermon 957 — Jesus No Phantom"
+linkTitle: "Sermon 957"
+description: "And when the disciples saw Him walking on the sea, they were troubled, saying, It is a ghost. And they cried out for fear. (Matthew 14:26) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 957 | Jesus No Phantom
 
 > And when the disciples saw Him walking on the sea, they were troubled, saying, It is a ghost. And they cried out for fear.  

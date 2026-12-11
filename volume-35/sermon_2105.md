@@ -1,3 +1,10 @@
+---
+title: "Sermon 2105 — Preparation for the Coming of the Lord"
+linkTitle: "Sermon 2105"
+description: "And now, little children, abide in Him. That, when He shall appear, we may have confidence and not be ashamed before Him at His coming. (1 John 2:28) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2105 | Preparation for the Coming of the Lord
 
 > And now, little children, abide in Him. That, when He shall appear, we may have confidence and not be ashamed before Him at His coming.  

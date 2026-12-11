@@ -1,3 +1,10 @@
+---
+title: "Sermon 852 — Constancy And Inconstancy: A Contrast"
+linkTitle: "Sermon 852"
+description: "Then shall we know, if we follow on to know the Lord: His going forth is prepared as the morning; and He shall come unto us as the rain, as the latter... (Hosea 6:3,4) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 852 | Constancy And Inconstancy: A Contrast
 
 > Then shall we know, if we follow on to know the Lord: His going forth is prepared as the morning; and He shall come unto us as the rain, as the latter and former rain unto the earth. O Ephraim, what shall I do unto you? O Judah, what shall I do unto you? For your goodness is as a morning cloud and as the early dew it goes away.  

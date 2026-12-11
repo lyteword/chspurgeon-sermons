@@ -1,3 +1,10 @@
+---
+title: "Sermon 973 — The Power of Christ Illustrated by the Resurrection"
+linkTitle: "Sermon 973"
+description: "For our conversation is in heaven; from whence we also we look for the Savior; the Lord Jesus Christ: who shall change our vile body, that it... (Philippians 3:20, 21) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 973 | The Power of Christ Illustrated by the Resurrection
 
 > For our conversation is in heaven; from whence we also we look for the Savior; the Lord Jesus Christ: who shall change our vile body, that it may be fashioned like unto his glorious body, according to the working whereby he is able even to subdue all things unto himself,  

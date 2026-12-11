@@ -1,3 +1,10 @@
+---
+title: "Sermon 896 — The Coming Resurrection"
+linkTitle: "Sermon 896"
+description: "Marvel not at this: for the hour is coming in the which all that are in the graves shall hear His voice and shall come forth, they that have done... (John 5:28,29) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 896 | The Coming Resurrection
 
 > Marvel not at this: for the hour is coming in the which all that are in the graves shall hear His voice and shall come forth, they that have done good, unto the resurrection of life, and they that have done evil, unto the resurrection of damnation.  

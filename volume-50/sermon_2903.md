@@ -1,3 +1,10 @@
+---
+title: "Sermon 2903 — Sleepers Awakened"
+linkTitle: "Sermon 2903"
+description: "But Jonah was gone down into the lowest part of the ship; and he lay there and was fast asleep. (Jonah 1:5) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2903 | Sleepers Awakened
 
 > But Jonah was gone down into the lowest part of the ship; and he lay there and was fast asleep.  

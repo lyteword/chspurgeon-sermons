@@ -1,3 +1,10 @@
+---
+title: "Sermon 650 — Judgment Threatening But Mercy Sparing"
+linkTitle: "Sermon 650"
+description: "Cut it down; why does it use up the ground? But he answered and said to him, Lord, let it alone this year also. (Luke 13:7,8) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 650 | Judgment Threatening But Mercy Sparing
 
 > Cut it down; why does it use up the ground? But he answered and said to him, Lord, let it alone this year also.  

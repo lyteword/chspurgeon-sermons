@@ -1,3 +1,10 @@
+---
+title: "Sermon 714 — A Savior Such As You Need"
+linkTitle: "Sermon 714"
+description: "But the Holy Spirit also witnesses to us: for after He had said before, This is the covenant that I will make with them after those days, says... (Hebrews 10:15-18) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 714 | A Savior Such As You Need
 
 > But the Holy Spirit also witnesses to us: for after He had said before, This is the covenant that I will make with them after those days, says the Lord, I will put My laws into their hearts, and in their minds will I write them, then He adds, Their sins and iniquities I will remember no more. Now where there is remission of these, there is no longer an offering for sin.  

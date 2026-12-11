@@ -1,3 +1,10 @@
+---
+title: "Sermon 959 — Right Replies To Right Requests"
+linkTitle: "Sermon 959"
+description: "If a son shall ask for bread of any of you that is a father, will he give him a stone? Or if he asks for a fish, will he for a fish give him a... (Luke 11:11-13) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 959 | Right Replies To Right Requests
 
 > If a son shall ask for bread of any of you that is a father, will he give him a stone? Or if he asks for a fish, will he for a fish give him a serpent? Or if he shall ask for an egg, will he offer him a scorpion? If you then, being evil, know how to give good gifts unto your children: how much more shall your heavenly Father give the Holy Spirit to them that ask Him?  

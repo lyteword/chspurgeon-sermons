@@ -1,3 +1,10 @@
+---
+title: "Sermon 3453 — The Wandering Bird"
+linkTitle: "Sermon 3453"
+description: "As a bird that wanders from her nest, so is a man that wanders from his place. (Proverbs 27:8) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 3453 | The Wandering Bird
 
 > As a bird that wanders from her nest, so is a man that wanders from his place.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1816 — Sermon for New Year's-Day"
+linkTitle: "Sermon 1816"
+description: "And he that sat upon the throne said, Behold, I make all things new. (Revelation 21:5) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1816 | Sermon for New Year's-Day
 
 > And he that sat upon the throne said, Behold, I make all things new.  

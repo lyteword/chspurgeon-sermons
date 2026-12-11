@@ -1,3 +1,10 @@
+---
+title: "Sermon 3497 — A Solemn Embassy"
+linkTitle: "Sermon 3497"
+description: "Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ's stead, be ye reconciled to God. (2 Corinthians 5:20) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3497 | A Solemn Embassy
 
 > Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ's stead, be ye reconciled to God.  

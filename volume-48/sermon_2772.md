@@ -1,3 +1,10 @@
+---
+title: "Sermon 2772 — The Minister's Trumpet Blast and Church Member's Warning"
+linkTitle: "Sermon 2772"
+description: "Set the trumpet to your mouth. He shall come as an eagle against the house of the Lord, because they have transgressed My Covenant, and trespassed... (Hosea 8:1,2) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2772 | The Minister's Trumpet Blast and Church Member's Warning
 
 > Set the trumpet to your mouth. He shall come as an eagle against the house of the Lord, because they have transgressed My Covenant, and trespassed against My Law. Israel shall cry unto Me, My God, we know You!  

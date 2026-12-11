@@ -1,3 +1,10 @@
+---
+title: "Sermon 2452 — Hope for the Worst Backsliders"
+linkTitle: "Sermon 2452"
+description: "Return, you backsliding children, and I will heal your backslidings. Behold, we come to You; for You are the Lord our God. Truly in vain is... (Jeremiah 3:22,23) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2452 | Hope for the Worst Backsliders
 
 > Return, you backsliding children, and I will heal your backslidings. Behold, we come to You; for You are the Lord our God. Truly in vain is salvation hoped for from the hills, and from the multitude of mountains: truly in the Lord our God is the salvation of Israel.  

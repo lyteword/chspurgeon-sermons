@@ -1,3 +1,10 @@
+---
+title: "Sermon 2476 — \"This Thing Is From Me\""
+linkTitle: "Sermon 2476"
+description: "Thus says the Lord, You shall not go up, nor fight against your brethren, the children of Israel: return every man to his house; for this thing is... (1 Kings 12:24) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2476 | "This Thing Is From Me"
 
 > Thus says the Lord, You shall not go up, nor fight against your brethren, the children of Israel: return every man to his house; for this thing is from Me.  

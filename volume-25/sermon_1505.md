@@ -1,3 +1,10 @@
+---
+title: "Sermon 1505 — Prayer to God in Trouble an Acceptable Sacrifice"
+linkTitle: "Sermon 1505"
+description: "And call upon Me in the day of trouble; I will deliver you, and you shall glorify Me. (Psalm 50:15) — A sermon by Charles H. Spurgeon."
+weight: 64
+---
+
 # Sermon 1505 | Prayer to God in Trouble an Acceptable Sacrifice
 
 > And call upon Me in the day of trouble; I will deliver you, and you shall glorify Me.  

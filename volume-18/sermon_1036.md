@@ -1,3 +1,10 @@
+---
+title: "Sermon 1036 — Precious Deaths"
+linkTitle: "Sermon 1036"
+description: "Precious in the sight of the Lord is the death of his saints. (Psalm 116:15) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1036 | Precious Deaths
 
 > Precious in the sight of the Lord is the death of his saints.  

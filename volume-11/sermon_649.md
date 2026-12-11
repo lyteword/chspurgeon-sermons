@@ -1,3 +1,10 @@
+---
+title: "Sermon 649 — Songs For Desolate Hearts"
+linkTitle: "Sermon 649"
+description: "Sing, O barren, you that did not bear. Break forth into singing, and cry aloud, you that did not travail with child: for more are the children of the... (Isaiah 54:1) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 649 | Songs For Desolate Hearts
 
 > Sing, O barren, you that did not bear. Break forth into singing, and cry aloud, you that did not travail with child: for more are the children of the desolate than the children of the married wife, says the Lord.  

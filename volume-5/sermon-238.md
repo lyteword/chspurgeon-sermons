@@ -1,3 +1,10 @@
+---
+title: "Sermon 238 — Reform"
+linkTitle: "Sermon 238"
+description: "Now when all this was finished, all Israel that were present went out to the cities of Judah, and brake the images in pieces, and cut down the... (2 Chronicles 31:1) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 238 | Reform
 
 > Now when all this was finished, all Israel that were present went out to the cities of Judah, and brake the images in pieces, and cut down the groves, and threw down the high places and the altars out of all Judah and Benjamin, in Ephraim also and Manasseh, until they had utterly destroyed them all.  

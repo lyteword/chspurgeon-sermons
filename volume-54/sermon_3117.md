@@ -1,3 +1,10 @@
+---
+title: "Sermon 3117 — Eyes Opened"
+linkTitle: "Sermon 3117"
+description: "And Elisha prayed, and said, Lord, I pray you, open his eyes, that he may see. And the Lord opened the eyes of the young man; and he saw: and behold... (2 Kings 6:17) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3117 | Eyes Opened
 
 > And Elisha prayed, and said, Lord, I pray you, open his eyes, that he may see. And the Lord opened the eyes of the young man; and he saw: and behold, the mountain was full of horses and chariots of fire round about Elisha.  

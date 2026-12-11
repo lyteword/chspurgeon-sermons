@@ -1,3 +1,10 @@
+---
+title: "Sermon 1119 — The Spur"
+linkTitle: "Sermon 1119"
+description: "Whatever your hand finds to do, do it with all your might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, where you... (Ecclesiastes 9:10) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1119 | The Spur
 
 > Whatever your hand finds to do, do it with all your might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, where you go.  

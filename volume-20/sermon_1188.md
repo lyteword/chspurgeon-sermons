@@ -1,3 +1,10 @@
+---
+title: "Sermon 1188 — A Word for the Persecuted"
+linkTitle: "Sermon 1188"
+description: "What if thy father answer thee roughly? (1 Samuel 20:10) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1188 | A Word for the Persecuted
 
 > What if thy father answer thee roughly?  

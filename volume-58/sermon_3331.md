@@ -1,3 +1,10 @@
+---
+title: "Sermon 3331 — Knowing and Believing"
+linkTitle: "Sermon 3331"
+description: "I know whom I have believed. (2 Timothy 1:12) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 3331 | Knowing and Believing
 
 > I know whom I have believed.  

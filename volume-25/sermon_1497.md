@@ -1,3 +1,10 @@
+---
+title: "Sermon 1497 — Self-righteousness; a Smoldering Heap of Rubbish"
+linkTitle: "Sermon 1497"
+description: "Which say, Stand by yourself, come not near to me; for I am holier than you. These are a smoke in My nose, a fire that burns all the day. (Isaiah 65:5) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1497 | Self-righteousness; a Smoldering Heap of Rubbish
 
 > Which say, Stand by yourself, come not near to me; for I am holier than you. These are a smoke in My nose, a fire that burns all the day.  

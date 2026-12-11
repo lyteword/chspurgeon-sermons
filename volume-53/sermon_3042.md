@@ -1,3 +1,10 @@
+---
+title: "Sermon 3042 — The Parable of the Ark"
+linkTitle: "Sermon 3042"
+description: "And they went in unto Noah into the ark, two and two of all flesh, wherein is the breath of life. (Genesis 7:15) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 3042 | The Parable of the Ark
 
 > And they went in unto Noah into the ark, two and two of all flesh, wherein is the breath of life.  

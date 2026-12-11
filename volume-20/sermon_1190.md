@@ -1,3 +1,10 @@
+---
+title: "Sermon 1190 — A Song Among the Lilies"
+linkTitle: "Sermon 1190"
+description: "My beloved is mine, and I am his: he feedeth among the lilies. (Song of Solomon 2:16) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1190 | A Song Among the Lilies
 
 > My beloved is mine, and I am his: he feedeth among the lilies.  

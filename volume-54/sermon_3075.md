@@ -1,3 +1,10 @@
+---
+title: "Sermon 3075 — Looking for One Thing and Finding Another"
+linkTitle: "Sermon 3075"
+description: "And the donkeys of Kish, Saul's father, were lost. And Kish said to Saul, his son, Take now one of the servants with you, and arise, go seek the... (1 Samuel 9:3,20) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 3075 | Looking for One Thing and Finding Another
 
 > And the donkeys of Kish, Saul's father, were lost. And Kish said to Saul, his son, Take now one of the servants with you, and arise, go seek the donkeys... And as for your donkeys that were lost three days ago, set not your mind on them; for they are found. And on whom is all the desire of Israel? Is it not on you, and on all your father's house?  

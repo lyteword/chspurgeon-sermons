@@ -1,3 +1,10 @@
+---
+title: "Sermon 1436 — What The Church Should Be"
+linkTitle: "Sermon 1436"
+description: "That you may know how you ought to behave yourself in the house of God, which is the Church of the living God, the pillar and basement of the Truth. (1 Timothy 3:15) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1436 | What The Church Should Be
 
 > That you may know how you ought to behave yourself in the house of God, which is the Church of the living God, the pillar and basement of the Truth.  

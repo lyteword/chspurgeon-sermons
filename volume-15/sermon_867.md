@@ -1,3 +1,10 @@
+---
+title: "Sermon 867 — Tearful Sowing and Joyful Reaping"
+linkTitle: "Sermon 867"
+description: "He that goes forth and weeps, bearing precious seed, shall doubtless come again with rejoicing, bringing his sheaves with him. (Psalm 126:6) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 867 | Tearful Sowing and Joyful Reaping
 
 > He that goes forth and weeps, bearing precious seed, shall doubtless come again with rejoicing, bringing his sheaves with him.  

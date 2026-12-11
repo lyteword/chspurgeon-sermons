@@ -1,3 +1,10 @@
+---
+title: "Sermon 199 — A Free Salvation"
+linkTitle: "Sermon 199"
+description: "Yea, come, buy wine and milk without money and without price. (Isaiah 55:1) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 199 | A Free Salvation
 
 > Yea, come, buy wine and milk without money and without price.  

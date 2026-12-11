@@ -1,3 +1,10 @@
+---
+title: "Sermon 1973 — God's Nearness To Us"
+linkTitle: "Sermon 1973"
+description: "Though He is not far from each one of us. (Acts 17:27) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1973 | God's Nearness To Us
 
 > Though He is not far from each one of us.  

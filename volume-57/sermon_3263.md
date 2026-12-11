@@ -1,3 +1,10 @@
+---
+title: "Sermon 3263 — Intelligent Obedience"
+linkTitle: "Sermon 3263"
+description: "Keep and seek for all the commandments of the Lord your God. (1 Chronicles 28:8) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3263 | Intelligent Obedience
 
 > Keep and seek for all the commandments of the Lord your God.  

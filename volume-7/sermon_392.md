@@ -1,3 +1,10 @@
+---
+title: "Sermon 392 — Trust In God: True Wisdom"
+linkTitle: "Sermon 392"
+description: "He who handles a matter wisely shall find good: and whoever trusts in the Lord, happy is he. (Proverbs 16:20) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 392 | Trust In God: True Wisdom
 
 > He who handles a matter wisely shall find good: and whoever trusts in the Lord, happy is he.  

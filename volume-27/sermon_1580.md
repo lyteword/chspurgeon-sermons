@@ -1,3 +1,10 @@
+---
+title: "Sermon 1580 — An Indictment with Four Counts"
+linkTitle: "Sermon 1580"
+description: "She obeyed not His voice; she received not correction; she trusted not in the Lord; she drew not near to her God. (Zephaniah 3:2) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1580 | An Indictment with Four Counts
 
 > She obeyed not His voice; she received not correction; she trusted not in the Lord; she drew not near to her God.  

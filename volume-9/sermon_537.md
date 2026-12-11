@@ -1,3 +1,10 @@
+---
+title: "Sermon 537 — Encourage Your Minister!"
+linkTitle: "Sermon 537"
+description: "Encourage him. (Deuteronomy 1:38) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 537 | Encourage Your Minister!
 
 > Encourage him.  

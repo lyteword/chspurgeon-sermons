@@ -1,3 +1,10 @@
+---
+title: "Sermon 1370 — Sheep Among Wolves"
+linkTitle: "Sermon 1370"
+description: "Behold, I send you forth as sheep in the midst of wolves: be you therefore wise as serpents, and harmless as doves. (Matthew 10:16) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1370 | Sheep Among Wolves
 
 > Behold, I send you forth as sheep in the midst of wolves: be you therefore wise as serpents, and harmless as doves.  

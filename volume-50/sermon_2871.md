@@ -1,3 +1,10 @@
+---
+title: "Sermon 2871 — Anxiety, Ambition, Indecision"
+linkTitle: "Sermon 2871"
+description: "Neither be you of a doubtful mind. (Luke 12:29) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2871 | Anxiety, Ambition, Indecision
 
 > Neither be you of a doubtful mind.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 337 — Sin Slain"
+linkTitle: "Sermon 337"
+description: "And, behold, as Barak pursued Sisera, Jael came out to meet him, and said unto him. Come, and I will shew thee the man whom thou, seekest. And when he... (Judges 4:22) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 337 | Sin Slain
 
 > And, behold, as Barak pursued Sisera, Jael came out to meet him, and said unto him. Come, and I will shew thee the man whom thou, seekest. And when he came into her tent, behold, Sisera lay dead and the nail was in his temples.  

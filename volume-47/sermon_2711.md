@@ -1,3 +1,10 @@
+---
+title: "Sermon 2711 — The Sight of Iniquity"
+linkTitle: "Sermon 2711"
+description: "Why do You show me iniquity, and cause me to behold grievance? (Habakkuk 1:3) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2711 | The Sight of Iniquity
 
 > Why do You show me iniquity, and cause me to behold grievance?  

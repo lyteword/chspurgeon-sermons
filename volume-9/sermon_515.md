@@ -1,3 +1,10 @@
+---
+title: "Sermon 515 — The Sinner's Advocate"
+linkTitle: "Sermon 515"
+description: "My little children, these things write I unto you, that you sin not. And if any man sins, we have an Advocate with the Father, Jesus Christ the... (1 John 2:1) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 515 | The Sinner's Advocate
 
 > My little children, these things write I unto you, that you sin not. And if any man sins, we have an Advocate with the Father, Jesus Christ the righteous.  

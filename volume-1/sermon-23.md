@@ -1,3 +1,10 @@
+---
+title: "Sermon 23 — Thoughts on the Last Battle"
+linkTitle: "Sermon 23"
+description: "The sting of death is sin; and the strength of sin is the law. But, thanks be unto God, which giveth us the victory through our Lord Jesus... (1 Corinthians 15:56-57) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 23 | Thoughts on the Last Battle
 
 > The sting of death is sin; and the strength of sin is the law. But, thanks be unto God, which giveth us the victory through our Lord Jesus Christ.  

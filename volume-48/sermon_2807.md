@@ -1,3 +1,10 @@
+---
+title: "Sermon 2807 — Spared!"
+linkTitle: "Sermon 2807"
+description: "I was left. (Ezekiel 9:8) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2807 | Spared!
 
 > I was left.  

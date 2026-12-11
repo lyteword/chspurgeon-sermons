@@ -1,3 +1,10 @@
+---
+title: "Sermon 442 — God's Will and Man's Will"
+linkTitle: "Sermon 442"
+description: "So then it is not of him that willeth, nor of him that runneth, but of God that showeth mercy. (Romans 9:16) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 442 | God's Will and Man's Will
 
 > So then it is not of him that willeth, nor of him that runneth, but of God that showeth mercy.  

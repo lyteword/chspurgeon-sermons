@@ -1,3 +1,10 @@
+---
+title: "Sermon 2857 — God's Goodness Leading to Repentance"
+linkTitle: "Sermon 2857"
+description: "The goodness of God leads you to repentance. (Romans 2:4) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2857 | God's Goodness Leading to Repentance
 
 > The goodness of God leads you to repentance.  

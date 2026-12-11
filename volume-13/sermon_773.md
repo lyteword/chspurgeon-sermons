@@ -1,3 +1,10 @@
+---
+title: "Sermon 773 — David's Holy Wonder at The Lord's Great Goodness"
+linkTitle: "Sermon 773"
+description: "Oh how great is Your goodness, which You have laid up for them that fear You, which You have worked for them that trust in You before the sons of men. (Psalm 31:19) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 773 | David's Holy Wonder at The Lord's Great Goodness
 
 > Oh how great is Your goodness, which You have laid up for them that fear You, which You have worked for them that trust in You before the sons of men.  

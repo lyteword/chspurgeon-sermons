@@ -1,3 +1,10 @@
+---
+title: "Sermon 3534 — The Light of the World"
+linkTitle: "Sermon 3534"
+description: "Then spoke Jesus again unto them, saying, I am the light of the world; he who follows Me shall not walk in darkness, but shall have the light of life. (John 8:12) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 3534 | The Light of the World
 
 > Then spoke Jesus again unto them, saying, I am the light of the world; he who follows Me shall not walk in darkness, but shall have the light of life.  

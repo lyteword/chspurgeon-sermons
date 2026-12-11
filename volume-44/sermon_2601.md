@@ -1,3 +1,10 @@
+---
+title: "Sermon 2601 — Small Things Not to Be Despised"
+linkTitle: "Sermon 2601"
+description: "For who has despised the day of small things? (Zechariah 4:10) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2601 | Small Things Not to Be Despised
 
 > For who has despised the day of small things?  

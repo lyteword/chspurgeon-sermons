@@ -1,3 +1,10 @@
+---
+title: "Sermon 2078 — The Believing Thief"
+linkTitle: "Sermon 2078"
+description: "And he said unto Jesus, Lord, remember me when thou comest into thy kingdom. And Jesus said unto him, Verily I say unto thee, To day shalt thou be... (Luke 23:42-43) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2078 | The Believing Thief
 
 > And he said unto Jesus, Lord, remember me when thou comest into thy kingdom. And Jesus said unto him, Verily I say unto thee, To day shalt thou be with me in paradise.  

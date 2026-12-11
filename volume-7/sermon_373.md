@@ -1,3 +1,10 @@
+---
+title: "Sermon 373 — Christ Set Forth As a Propitiation"
+linkTitle: "Sermon 373"
+description: "Christ Jesus whom God has set forth to be a propitiation through faith in His blood (Romans 3:25) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 373 | Christ Set Forth As a Propitiation
 
 > Christ Jesus whom God has set forth to be a propitiation through faith in His blood  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3231 — A New Year's Wish"
+linkTitle: "Sermon 3231"
+description: "But my God shall supply all your need according to His riches in Glory by Christ Jesus. (Philippians 4:19) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3231 | A New Year's Wish
 
 > But my God shall supply all your need according to His riches in Glory by Christ Jesus.  

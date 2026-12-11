@@ -1,3 +1,10 @@
+---
+title: "Sermon 1792 — Understandest Thou What Thou Readest?"
+linkTitle: "Sermon 1792"
+description: "And Philip ran thither to him, and heard him read the prophet Esaiah, and said, Understandest thou what thou readest? And he said, How can I, except... (Acts 8:30-33) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1792 | Understandest Thou What Thou Readest?
 
 > And Philip ran thither to him, and heard him read the prophet Esaiah, and said, Understandest thou what thou readest? And he said, How can I, except some man should guide me? And he desired Philip that he would come up and sit with him. The place of the scripture which he read was this, He was led as a sheep to the slaughter; and like a lamb dumb before his shearer, so opened he not his mouth: In his humiliation his judgment was taken away: and who shall declare his generation? for his life is taken from the earth.  

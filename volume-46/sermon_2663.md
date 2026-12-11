@@ -1,3 +1,10 @@
+---
+title: "Sermon 2663 — A Leap Year Sermon"
+linkTitle: "Sermon 2663"
+description: "One born out of due time. (1 Corinthians 15:8) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2663 | A Leap Year Sermon
 
 > One born out of due time.  

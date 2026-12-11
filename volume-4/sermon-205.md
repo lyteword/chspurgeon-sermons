@@ -1,3 +1,10 @@
+---
+title: "Sermon 205 — A Lecture for Little-Faith"
+linkTitle: "Sermon 205"
+description: "We are bound to thank God always for you, brethren, as it is meet, because that your faith groweth exceedingly, and the charity of everyone of... (2 Thessalonians 1:3) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 205 | A Lecture for Little-Faith
 
 > We are bound to thank God always for you, brethren, as it is meet, because that your faith groweth exceedingly, and the charity of everyone of you all toward each other aboundeth  

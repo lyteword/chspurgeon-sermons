@@ -1,3 +1,10 @@
+---
+title: "Sermon 2180 — A Mediator"
+linkTitle: "Sermon 2180"
+description: "Now a mediator is not a mediator of one, but God is one. (Galatians 3:20) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 2180 | A Mediator
 
 > Now a mediator is not a mediator of one, but God is one.  

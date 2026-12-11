@@ -1,3 +1,10 @@
+---
+title: "Sermon 372 — Meeting Of The Neighboring Churches"
+linkTitle: "Sermon 372"
+description: "The invitation to the ministers and members of neighboring churches, to show their support in the opening of the new Tabernacle, by attending especially at a meeting held this..."
+weight: 24
+---
+
 # Sermon 372 | Meeting Of The Neighboring Churches
 
 The invitation to the ministers and members of neighboring churches, to show their support in the opening of the new Tabernacle, by attending especially at a meeting held this evening, was most cordially accepted, and the number present proved the heartiness of the response. An audience approaching four thousand in number assembled on the occasion, while on the platform and pulpit were a goodly array of ministerial Brothers. The chair was occupied by the Rev. Dr. Steane.

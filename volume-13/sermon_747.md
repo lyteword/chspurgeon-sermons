@@ -1,3 +1,10 @@
+---
+title: "Sermon 747 — \"Make This Valley Full of Ditches\""
+linkTitle: "Sermon 747"
+description: "And he said, Thus says the Lord, Make this valley full of ditches. For thus says the Lord, You shall not see wind, neither shall you see rain yet... (2 Kings 3:16-18) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 747 | "Make This Valley Full of Ditches"
 
 > And he said, Thus says the Lord, Make this valley full of ditches. For thus says the Lord, You shall not see wind, neither shall you see rain yet that valley shall be filled with water, that you may drink both you, and your cattle, and your beasts. And this is but a light thing in the sight of the Lord: He will deliver the Moabites also into your hand.  

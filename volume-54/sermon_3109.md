@@ -1,3 +1,10 @@
+---
+title: "Sermon 3109 — Sowing and Reaping"
+linkTitle: "Sermon 3109"
+description: "Be not deceived; God is not mocked: for whatever a man sows, that shall he also reap. (Galatians 6:7) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 3109 | Sowing and Reaping
 
 > Be not deceived; God is not mocked: for whatever a man sows, that shall he also reap.  

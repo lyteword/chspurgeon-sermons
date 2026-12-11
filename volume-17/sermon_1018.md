@@ -1,3 +1,10 @@
+---
+title: "Sermon 1018 — Pleading"
+linkTitle: "Sermon 1018"
+description: "But I am poor and needy: make haste unto me, O God: You are my help and my deliverer; O Lord, make no tarrying. (Psalm 70:5) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1018 | Pleading
 
 > But I am poor and needy: make haste unto me, O God: You are my help and my deliverer; O Lord, make no tarrying.  

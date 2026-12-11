@@ -1,3 +1,10 @@
+---
+title: "Sermon 2013 — The Infallibility of Scripture"
+linkTitle: "Sermon 2013"
+description: "The mouth of the Lord has spoken it. (Isaiah 1:20) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2013 | The Infallibility of Scripture
 
 > The mouth of the Lord has spoken it.  

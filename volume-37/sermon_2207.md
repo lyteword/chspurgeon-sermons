@@ -1,3 +1,10 @@
+---
+title: "Sermon 2207 — Redemption Through Blood: The Gracious Forgiveness Of Sins"
+linkTitle: "Sermon 2207"
+description: "In whom we have redemption through His blood, the forgiveness of sins, according to the riches of His Grace. (Ephesians 1:7) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2207 | Redemption Through Blood: The Gracious Forgiveness Of Sins
 
 > In whom we have redemption through His blood, the forgiveness of sins, according to the riches of His Grace.  

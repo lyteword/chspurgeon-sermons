@@ -1,3 +1,10 @@
+---
+title: "Sermon 1754 — The Blind Man's Eyes Opened, or, Practical Christianity"
+linkTitle: "Sermon 1754"
+description: "Jesus answered, Neither has this man sinned, nor his parents: but that the works of God should be made manifest in him. I must work the works of Him... (John 9:3,4) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1754 | The Blind Man's Eyes Opened, or, Practical Christianity
 
 > Jesus answered, Neither has this man sinned, nor his parents: but that the works of God should be made manifest in him. I must work the works of Him that sent Me, while it is day: the night comes, when no man can work.  

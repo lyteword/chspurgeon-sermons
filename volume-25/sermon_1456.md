@@ -1,3 +1,10 @@
+---
+title: "Sermon 1456 — Peace: a Fact and a Feeling"
+linkTitle: "Sermon 1456"
+description: "Therefore being justified by faith, we have peace with God through our Lord Jesus Christ. (Romans 5:1) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1456 | Peace: a Fact and a Feeling
 
 > Therefore being justified by faith, we have peace with God through our Lord Jesus Christ.  

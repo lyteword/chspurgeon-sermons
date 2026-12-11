@@ -1,3 +1,10 @@
+---
+title: "Sermon 1583 — Choice Food for Pilgrims to Canaan"
+linkTitle: "Sermon 1583"
+description: "And He said, My Presence will go with you, and I will give you rest. (Exodus 33:14) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1583 | Choice Food for Pilgrims to Canaan
 
 > And He said, My Presence will go with you, and I will give you rest.  

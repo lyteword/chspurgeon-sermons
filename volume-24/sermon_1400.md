@@ -1,3 +1,10 @@
+---
+title: "Sermon 1400 — With the King for His Work!"
+linkTitle: "Sermon 1400"
+description: "These were the potters, and those that dwelt among plants and hedges: there they dwelt with the king for his work. (1 Chronicles 4:23) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1400 | With the King for His Work!
 
 > These were the potters, and those that dwelt among plants and hedges: there they dwelt with the king for his work.  

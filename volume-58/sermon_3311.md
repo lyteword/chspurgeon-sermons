@@ -1,3 +1,10 @@
+---
+title: "Sermon 3311 — The Water and the Blood"
+linkTitle: "Sermon 3311"
+description: "But one of the soldiers with a spear pierced His side, and forthwith came there out blood and water. (John 19:34) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 3311 | The Water and the Blood
 
 > But one of the soldiers with a spear pierced His side, and forthwith came there out blood and water.  

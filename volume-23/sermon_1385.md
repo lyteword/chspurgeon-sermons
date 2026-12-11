@@ -1,3 +1,10 @@
+---
+title: "Sermon 1385 — Jesus Interceding For Transgressors"
+linkTitle: "Sermon 1385"
+description: "And made intercession for the transgressors. (Isaiah 53:12) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1385 | Jesus Interceding For Transgressors
 
 > And made intercession for the transgressors.  

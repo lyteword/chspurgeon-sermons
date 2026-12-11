@@ -1,3 +1,10 @@
+---
+title: "Sermon 1270 — \"God With Us\""
+linkTitle: "Sermon 1270"
+description: "They shall call His name Emmanuel, which being interpreted is, God with us. (Matthew 1:23) — A sermon by Charles H. Spurgeon."
+weight: 61
+---
+
 # Sermon 1270 | "God With Us"
 
 > They shall call His name Emmanuel, which being interpreted is, God with us.  

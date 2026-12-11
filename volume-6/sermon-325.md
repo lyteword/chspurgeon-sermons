@@ -1,3 +1,10 @@
+---
+title: "Sermon 325 — Constraining Love"
+linkTitle: "Sermon 325"
+description: "Oh love the Lord, all you His saints. (Psalm 31:23) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 325 | Constraining Love
 
 > Oh love the Lord, all you His saints.  

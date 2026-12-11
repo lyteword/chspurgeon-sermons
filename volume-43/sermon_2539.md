@@ -1,3 +1,10 @@
+---
+title: "Sermon 2539 — The Joy of Holy Households"
+linkTitle: "Sermon 2539"
+description: "The voice of rejoicing and salvation is in the tabernacles of the righteous: the right hand of the Lord does valiantly. The right hand of the Lord... (Psalm 118:15,16) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2539 | The Joy of Holy Households
 
 > The voice of rejoicing and salvation is in the tabernacles of the righteous: the right hand of the Lord does valiantly. The right hand of the Lord is exalted: the right hand of the Lord does valiantly.  

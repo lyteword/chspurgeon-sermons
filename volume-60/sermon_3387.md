@@ -1,3 +1,10 @@
+---
+title: "Sermon 3387 — A New Year's Benediction"
+linkTitle: "Sermon 3387"
+description: "Let your conversation be without covetousness; and be content with such things as you have, for He has said, I will never leave you, nor forsake you. (Hebrews 13:5) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3387 | A New Year's Benediction
 
 > Let your conversation be without covetousness; and be content with such things as you have, for He has said, I will never leave you, nor forsake you.  

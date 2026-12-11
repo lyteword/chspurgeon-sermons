@@ -1,3 +1,10 @@
+---
+title: "Sermon 1993 — Driving the Vultures Away from the Sacrifice"
+linkTitle: "Sermon 1993"
+description: "And when the fowls came down upon the carcasses, Abram drove them away. (Genesis 15:11) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1993 | Driving the Vultures Away from the Sacrifice
 
 > And when the fowls came down upon the carcasses, Abram drove them away.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1740 — The Exeter-Hall Sermon to Young Men"
+linkTitle: "Sermon 1740"
+description: "O Lord, truly I am Your servant; I am Your servant, and the son of Your handmaid; You have loosed my bonds. (Psalm 116:16) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1740 | The Exeter-Hall Sermon to Young Men
 
 > O Lord, truly I am Your servant; I am Your servant, and the son of Your handmaid; You have loosed my bonds.  

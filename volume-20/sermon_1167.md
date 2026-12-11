@@ -1,3 +1,10 @@
+---
+title: "Sermon 1167 — Additions to the Church"
+linkTitle: "Sermon 1167"
+description: "And the Lord added to the Church daily such as should be saved. (Acts 2:47) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1167 | Additions to the Church
 
 > And the Lord added to the Church daily such as should be saved.  

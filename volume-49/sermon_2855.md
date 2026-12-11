@@ -1,3 +1,10 @@
+---
+title: "Sermon 2855 — The Lesson of Uzza"
+linkTitle: "Sermon 2855"
+description: "And David and all Israel played before God with all their might, and with singing and with harps and with psalteries, and with timbrels, and... (1 Chronicles 13:8) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2855 | The Lesson of Uzza
 
 > And David and all Israel played before God with all their might, and with singing and with harps and with psalteries, and with timbrels, and with cymbals, and with trumpets.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3149 — The Commissariat of the Universe"
+linkTitle: "Sermon 3149"
+description: "What You give them they gather. (Psalm 104:28) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 3149 | The Commissariat of the Universe
 
 > What You give them they gather.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3055 — Accomplices in Sin"
+linkTitle: "Sermon 3055"
+description: "Neither be partaker of other men's sins. (1 Timothy 5:22) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3055 | Accomplices in Sin
 
 > Neither be partaker of other men's sins.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3196 — Noah's Eminence"
+linkTitle: "Sermon 3196"
+description: "And the Lord said unto Noah, Come you and all your house into the ark, for you have I seen righteous before Me in this generation. (Genesis 7:1) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 3196 | Noah's Eminence
 
 > And the Lord said unto Noah, Come you and all your house into the ark, for you have I seen righteous before Me in this generation.  

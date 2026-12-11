@@ -1,3 +1,10 @@
+---
+title: "Sermon 1307 — Enoch"
+linkTitle: "Sermon 1307"
+description: "And Enoch lived sixty and five years, and begat Methuselah: and Enoch walked with God, after he begat Methuselah, three hundred years, and begat... (Genesis 5:21-24) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1307 | Enoch
 
 > And Enoch lived sixty and five years, and begat Methuselah: and Enoch walked with God, after he begat Methuselah, three hundred years, and begat sons and daughters: and all the days of Enoch were three hundred sixty and five years: and Enoch walked with God: and he was not; for God took him.  

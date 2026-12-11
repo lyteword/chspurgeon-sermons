@@ -1,3 +1,10 @@
+---
+title: "Sermon 509 — Lead Us Not Into Temptation"
+linkTitle: "Sermon 509"
+description: "Lead us not into temptation, but deliver us from evil. (Matthew 6:13) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 509 | Lead Us Not Into Temptation
 
 > Lead us not into temptation, but deliver us from evil.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1371 — Brave Waiting"
+linkTitle: "Sermon 1371"
+description: "Wait on the Lord: be of good courage and He shall strengthen your heart: wait, I say, on the Lord. (Psalm 27:14) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1371 | Brave Waiting
 
 > Wait on the Lord: be of good courage and He shall strengthen your heart: wait, I say, on the Lord.  

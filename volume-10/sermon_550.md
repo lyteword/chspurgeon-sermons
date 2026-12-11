@@ -1,3 +1,10 @@
+---
+title: "Sermon 550 — The Ship on Fire: A Voice of Warning"
+linkTitle: "Sermon 550"
+description: "Escape for thy life. (Genesis 19:17) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 550 | The Ship on Fire: A Voice of Warning
 
 > Escape for thy life.  

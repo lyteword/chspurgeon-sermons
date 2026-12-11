@@ -1,3 +1,10 @@
+---
+title: "Sermon 2648 — Sacred Memories"
+linkTitle: "Sermon 2648"
+description: "Let Jerusalem come into Your mind. (Jeremiah 51:50) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2648 | Sacred Memories
 
 > Let Jerusalem come into Your mind.  

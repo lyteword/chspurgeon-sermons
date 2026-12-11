@@ -1,3 +1,10 @@
+---
+title: "Sermon 1550 — The Unspeakable Gift"
+linkTitle: "Sermon 1550"
+description: "Thanks be unto God for His unspeakable gift! (2 Corinthians 9:15) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1550 | The Unspeakable Gift
 
 > Thanks be unto God for His unspeakable gift!  

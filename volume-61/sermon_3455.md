@@ -1,3 +1,10 @@
+---
+title: "Sermon 3455 — A Message From God"
+linkTitle: "Sermon 3455"
+description: "I have a message from God unto you. (Judges 3:20) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 3455 | A Message From God
 
 > I have a message from God unto you.  

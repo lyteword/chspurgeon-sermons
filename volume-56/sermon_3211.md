@@ -1,3 +1,10 @@
+---
+title: "Sermon 3211 — \"Feed My Sheep\""
+linkTitle: "Sermon 3211"
+description: "He said unto him, Feed My sheep. (John 21:16) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 3211 | "Feed My Sheep"
 
 > He said unto him, Feed My sheep.  

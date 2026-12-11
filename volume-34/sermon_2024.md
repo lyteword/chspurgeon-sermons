@@ -1,3 +1,10 @@
+---
+title: "Sermon 2024 — What Is the Wedding Garment?"
+linkTitle: "Sermon 2024"
+description: "And when the king came in to see the guests he saw there a man which had not on a wedding garment: and he said unto him, Friend, how came you in... (Matthew 22:11-13) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2024 | What Is the Wedding Garment?
 
 > And when the king came in to see the guests he saw there a man which had not on a wedding garment: and he said unto him, Friend, how came you in here not having a wedding garment? And he was speechless. Then said the king to the servants, Bind him hand and foot and take him away and cast him into outer darkness; there shall be weeping and gnashing of teeth.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 396 — Climbing the Mountain"
+linkTitle: "Sermon 396"
+description: "Who shall ascend into the hill of the Lord? (Psalm 24:3) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 396 | Climbing the Mountain
 
 > Who shall ascend into the hill of the Lord?  

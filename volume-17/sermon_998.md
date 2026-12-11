@@ -1,3 +1,10 @@
+---
+title: "Sermon 998 — More and More"
+linkTitle: "Sermon 998"
+description: "But I will hope continually, and will yet praise You more and more. (Psalm 71:14) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 998 | More and More
 
 > But I will hope continually, and will yet praise You more and more.  

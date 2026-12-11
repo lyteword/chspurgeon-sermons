@@ -1,3 +1,10 @@
+---
+title: "Sermon 1396 — Reasons for Turning to the Lord"
+linkTitle: "Sermon 1396"
+description: "Come, and let us return unto the Lord. For He has torn, but He will heal us. He has struck us, but He will bind us up. After two days will He revive... (Hosea 6:1,2) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1396 | Reasons for Turning to the Lord
 
 > Come, and let us return unto the Lord. For He has torn, but He will heal us. He has struck us, but He will bind us up. After two days will He revive us. On the third day He will raise us up, and we shall live in His sight.  

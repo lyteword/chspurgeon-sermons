@@ -1,3 +1,10 @@
+---
+title: "Sermon 1959 — The Watchword For Today: \"Stand Fast\""
+linkTitle: "Sermon 1959"
+description: "For our citizenship is in Heaven, from where, also, we look for the Savior, the Lord Jesus Christ, who shall change our vile body, that... (Philippians 3:20,21; 4:1) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1959 | The Watchword For Today: "Stand Fast"
 
 > For our citizenship is in Heaven, from where, also, we look for the Savior, the Lord Jesus Christ, who shall change our vile body, that it may be fashioned like unto His glorious body according to the working whereby He is able even to subdue all things unto Himself. Therefore, my brethren, dearly beloved and longed for, my joy and crown, stand fast in the Lord my dearly beloved.  

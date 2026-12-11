@@ -1,3 +1,10 @@
+---
+title: "Sermon 2942 — The Objective of the Lord's Supper"
+linkTitle: "Sermon 2942"
+description: "For as often as you eat this bread, and drink this cup, you proclaim the Lord's death till He comes. (1 Corinthians 11:26) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2942 | The Objective of the Lord's Supper
 
 > For as often as you eat this bread, and drink this cup, you proclaim the Lord's death till He comes.  

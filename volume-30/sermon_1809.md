@@ -1,3 +1,10 @@
+---
+title: "Sermon 1809 — May I?"
+linkTitle: "Sermon 1809"
+description: "If I may. (Matthew 9:21) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1809 | May I?
 
 > If I may.  

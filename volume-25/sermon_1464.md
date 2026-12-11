@@ -1,3 +1,10 @@
+---
+title: "Sermon 1464 — A Refreshing Promise"
+linkTitle: "Sermon 1464"
+description: "I will water it every moment, (Isaiah 27:3) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1464 | A Refreshing Promise
 
 > I will water it every moment,  

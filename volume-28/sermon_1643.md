@@ -1,3 +1,10 @@
+---
+title: "Sermon 1643 — Our Lord's Trial before the Sanhedrin"
+linkTitle: "Sermon 1643"
+description: "And they all condemned Him to be guilty of death. (Mark 14:64) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1643 | Our Lord's Trial before the Sanhedrin
 
 > And they all condemned Him to be guilty of death.  

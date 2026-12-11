@@ -1,3 +1,10 @@
+---
+title: "Sermon 374 — The Interest Of Christ And His People In Each Other"
+linkTitle: "Sermon 374"
+description: "My Beloved is mine, and I am His. (Song of Solomon 2:16) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 374 | The Interest Of Christ And His People In Each Other
 
 > My Beloved is mine, and I am His.  

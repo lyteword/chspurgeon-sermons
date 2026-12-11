@@ -1,3 +1,10 @@
+---
+title: "Sermon 1173 — \"I Thought\""
+linkTitle: "Sermon 1173"
+description: "I thought. (2 Kings 5:11) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1173 | "I Thought"
 
 > I thought.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 243 — Weak Hands and Feeble Knees"
+linkTitle: "Sermon 243"
+description: "Strengthen ye the weak hands and confirm the feeble knees. (Isaiah 35:3) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 243 | Weak Hands and Feeble Knees
 
 > Strengthen ye the weak hands and confirm the feeble knees.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1612 — The Minstrel"
+linkTitle: "Sermon 1612"
+description: "But now bring me a minstrel. And it came to pass, when the minstrel played, that the hand of the Lord came upon him. (2 Kings 3:15) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1612 | The Minstrel
 
 > But now bring me a minstrel. And it came to pass, when the minstrel played, that the hand of the Lord came upon him.  

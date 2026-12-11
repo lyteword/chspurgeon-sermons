@@ -1,3 +1,10 @@
+---
+title: "Sermon 1539 — \"The Disciple Whom Jesus Loved\""
+linkTitle: "Sermon 1539"
+description: "The disciple whom Jesus loved; who also leaned on His breast at supper. (John 21:20) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1539 | "The Disciple Whom Jesus Loved"
 
 > The disciple whom Jesus loved; who also leaned on His breast at supper.  

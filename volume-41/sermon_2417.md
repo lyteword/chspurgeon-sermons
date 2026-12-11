@@ -1,3 +1,10 @@
+---
+title: "Sermon 2417 — First Forgiveness, Then Healing"
+linkTitle: "Sermon 2417"
+description: "When He saw their faith, He said to him, Man, your sins are forgiven you. (Luke 5:20) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2417 | First Forgiveness, Then Healing
 
 > When He saw their faith, He said to him, Man, your sins are forgiven you.  

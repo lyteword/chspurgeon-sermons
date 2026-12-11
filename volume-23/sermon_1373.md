@@ -1,3 +1,10 @@
+---
+title: "Sermon 1373 — Our Last Journey"
+linkTitle: "Sermon 1373"
+description: "When a few years are come, then I shall go the way from where I shall not return. (Job 16:22) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1373 | Our Last Journey
 
 > When a few years are come, then I shall go the way from where I shall not return.  

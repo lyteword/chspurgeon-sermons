@@ -1,3 +1,10 @@
+---
+title: "Sermon 2867 — The Life-look"
+linkTitle: "Sermon 2867"
+description: "Look unto Me, and be you saved, all the ends of the earth: for I am God, and there is no other. (Isaiah 45:22) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2867 | The Life-look
 
 > Look unto Me, and be you saved, all the ends of the earth: for I am God, and there is no other.  

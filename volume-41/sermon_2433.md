@@ -1,3 +1,10 @@
+---
+title: "Sermon 2433 — Heman's Sorrowful Psalm"
+linkTitle: "Sermon 2433"
+description: "But unto You have I cried, O Lord; and in the morning shall my prayer come before You. (Psalm 88:13) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2433 | Heman's Sorrowful Psalm
 
 > But unto You have I cried, O Lord; and in the morning shall my prayer come before You.  

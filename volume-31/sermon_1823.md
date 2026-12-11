@@ -1,3 +1,10 @@
+---
+title: "Sermon 1823 — Peter's Blunder: A Lesson for Ourselves"
+linkTitle: "Sermon 1823"
+description: "But Peter said, Not so, Lord; for I have never eaten anything that is common or unclean. (Acts 10:14) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1823 | Peter's Blunder: A Lesson for Ourselves
 
 > But Peter said, Not so, Lord; for I have never eaten anything that is common or unclean.  

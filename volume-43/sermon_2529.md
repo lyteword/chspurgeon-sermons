@@ -1,3 +1,10 @@
+---
+title: "Sermon 2529 — Compassion on the Ignorant"
+linkTitle: "Sermon 2529"
+description: "Who can have compassion on the ignorant, and on them that are out of the way. (Hebrews 5:2) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2529 | Compassion on the Ignorant
 
 > Who can have compassion on the ignorant, and on them that are out of the way.  

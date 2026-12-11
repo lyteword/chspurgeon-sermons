@@ -1,3 +1,10 @@
+---
+title: "Sermon 2806 — \"Jesus Our Lord\""
+linkTitle: "Sermon 2806"
+description: "Jesus our Lord. (Romans 4:24) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2806 | "Jesus Our Lord"
 
 > Jesus our Lord.  

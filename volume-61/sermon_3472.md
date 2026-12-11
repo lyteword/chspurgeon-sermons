@@ -1,3 +1,10 @@
+---
+title: "Sermon 3472 — A Solemn Deprival"
+linkTitle: "Sermon 3472"
+description: "Without Christ. (Ephesians 2:12) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3472 | A Solemn Deprival
 
 > Without Christ.  

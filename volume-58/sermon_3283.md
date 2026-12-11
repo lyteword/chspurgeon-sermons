@@ -1,3 +1,10 @@
+---
+title: "Sermon 3283 — The Voices of Our Days"
+linkTitle: "Sermon 3283"
+description: "I said, Days should speak and multitude of years should teach wisdom. (Job 32:7) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3283 | The Voices of Our Days
 
 > I said, Days should speak and multitude of years should teach wisdom.  

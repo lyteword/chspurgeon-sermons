@@ -1,3 +1,10 @@
+---
+title: "Sermon 2321 — The Heavenly Singers and Their Song"
+linkTitle: "Sermon 2321"
+description: "And when He had taken the Book, the four beasts and twenty-four elders fell down before the Lamb, having, every one of them, harps and golden... (Revelation 5:8-10) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2321 | The Heavenly Singers and Their Song
 
 > And when He had taken the Book, the four beasts and twenty-four elders fell down before the Lamb, having, every one of them, harps and golden vials full of odors, which are the prayers of saints. And they sung a new song, saying, You are worthy to take the Book, and to open its seals: for You were slain and have redeemed us to God by Your blood out of every kindred, and tongue, and people, and nation; and have made us unto our God kings and priests: and we shall reign on the earth.  

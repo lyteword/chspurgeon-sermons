@@ -1,3 +1,10 @@
+---
+title: "Sermon 2511 — Brought Out to Be Brought In"
+linkTitle: "Sermon 2511"
+description: "He brought us out from there, that He might bring us in, to give us the land which He swore unto our fathers. (Deuteronomy 6:23) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2511 | Brought Out to Be Brought In
 
 > He brought us out from there, that He might bring us in, to give us the land which He swore unto our fathers.  

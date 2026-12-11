@@ -1,3 +1,10 @@
+---
+title: "Sermon 1828 — How \"The Unspeakable\" is Spoken of"
+linkTitle: "Sermon 1828"
+description: "And men shall speak of the might of Your terrible acts: and I will declare Your greatness. They shall abundantly utter the memory of Your great... (Psalm 145:6, 7) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1828 | How "The Unspeakable" is Spoken of
 
 > And men shall speak of the might of Your terrible acts: and I will declare Your greatness. They shall abundantly utter the memory of Your great goodness, and shall sing of Your righteousness.  

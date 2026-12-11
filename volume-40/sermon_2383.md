@@ -1,3 +1,10 @@
+---
+title: "Sermon 2383 — Seeing and Testifying"
+linkTitle: "Sermon 2383"
+description: "And we have seen and testify that the Father sent the Son to be the Savior of the world. (1 John 4:14) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2383 | Seeing and Testifying
 
 > And we have seen and testify that the Father sent the Son to be the Savior of the world.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1920 — Believers as Blessed as the Blessed Virgin"
+linkTitle: "Sermon 1920"
+description: "And it came to pass, as He spoke those things, a certain woman of the company lifted up her voice, and said to Him, Blessed is the womb that bore... (Luke 11:27,28) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1920 | Believers as Blessed as the Blessed Virgin
 
 > And it came to pass, as He spoke those things, a certain woman of the company lifted up her voice, and said to Him, Blessed is the womb that bore You and the breasts which nursed You. But He said, More than that, blessed are those who hear the Word of God and keep it!  

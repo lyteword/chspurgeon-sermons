@@ -1,3 +1,10 @@
+---
+title: "Sermon 534 — The Mighty Power Which Creates And Sustains Faith"
+linkTitle: "Sermon 534"
+description: "The exceeding greatness of His power to us-ward who believe, according to the working of His mighty power, which He worked in Christ, when He... (Ephesians 1:19-23) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 534 | The Mighty Power Which Creates And Sustains Faith
 
 > The exceeding greatness of His power to us-ward who believe, according to the working of His mighty power, which He worked in Christ, when He raised Him from the dead and set Him at His own right hand in the heavenly places, far above all principality and power and might and dominion and every name that is named, not only in this world, but also in that which is to come. And has put all things under His feet and gave Him to be the head over all things to the Church, which is His body, the fullness of Him that fills all in all.  

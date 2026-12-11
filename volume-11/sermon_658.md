@@ -1,3 +1,10 @@
+---
+title: "Sermon 658 — From The Dunghill To The Throne"
+linkTitle: "Sermon 658"
+description: "He raises up the poor out of the dust and lifts the needy out of the dunghill, that He may set him with princes, even with the princes of His people. (Psalm 113:7,8) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 658 | From The Dunghill To The Throne
 
 > He raises up the poor out of the dust and lifts the needy out of the dunghill, that He may set him with princes, even with the princes of His people.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2114 — The Burden of the Word of the Lord"
+linkTitle: "Sermon 2114"
+description: "The burden of the Word of the Lord. (Malachi 1:1) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 2114 | The Burden of the Word of the Lord
 
 > The burden of the Word of the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1098 — Wonders"
+linkTitle: "Sermon 1098"
+description: "And praise the name of the Lord your God, that has dealt wondrously with you. (Joel 2:26) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1098 | Wonders
 
 > And praise the name of the Lord your God, that has dealt wondrously with you.  

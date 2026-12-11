@@ -1,3 +1,10 @@
+---
+title: "Sermon 3434 — Fruitless Faith"
+linkTitle: "Sermon 3434"
+description: "Even so faith, if it has not works, is dead, being alone. (James 2:17) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3434 | Fruitless Faith
 
 > Even so faith, if it has not works, is dead, being alone.  

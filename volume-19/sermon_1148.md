@@ -1,3 +1,10 @@
+---
+title: "Sermon 1148 — The Parent's and Pastor's Joy"
+linkTitle: "Sermon 1148"
+description: "I have no greater joy than to hear that my children walk in truth. (3 John 1:4) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1148 | The Parent's and Pastor's Joy
 
 > I have no greater joy than to hear that my children walk in truth.  

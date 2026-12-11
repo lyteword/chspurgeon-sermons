@@ -1,3 +1,10 @@
+---
+title: "Sermon 2015 — The Rent Veil"
+linkTitle: "Sermon 2015"
+description: "Jesus, when he had cried again with a loud voice, yielded up the ghost. And, behold, the veil of the temple was rent in twain from the top to the... (Matthew 27:50-51) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2015 | The Rent Veil
 
 > Jesus, when he had cried again with a loud voice, yielded up the ghost. And, behold, the veil of the temple was rent in twain from the top to the bottom.  

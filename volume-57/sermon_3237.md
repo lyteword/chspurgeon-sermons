@@ -1,3 +1,10 @@
+---
+title: "Sermon 3237 — Our Lord's Preaching"
+linkTitle: "Sermon 3237"
+description: "The Lord has anointed Me to preach good tidings unto the meek; He has sent Me to bind up the brokenhearted. (Isaiah 61:1) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3237 | Our Lord's Preaching
 
 > The Lord has anointed Me to preach good tidings unto the meek; He has sent Me to bind up the brokenhearted.  

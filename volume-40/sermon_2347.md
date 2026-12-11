@@ -1,3 +1,10 @@
+---
+title: "Sermon 2347 — The Lord's Famous Titles"
+linkTitle: "Sermon 2347"
+description: "The Lord looses the prisoners: the Lord opens the eyes of the blind: the Lord raises them that are bowed down: the Lord loves the righteous: the... (Psalm 146:7-9) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2347 | The Lord's Famous Titles
 
 > The Lord looses the prisoners: the Lord opens the eyes of the blind: the Lord raises them that are bowed down: the Lord loves the righteous: the Lord preserves the strangers, He relieves the fatherless and widow: but the way of the wicked He turns upside down.  

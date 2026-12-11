@@ -1,3 +1,10 @@
+---
+title: "Sermon 1328 — Christ the Maker of All Things New"
+linkTitle: "Sermon 1328"
+description: "Therefore if any man is in Christ, he is a new creature: old things are passed away; behold, all things are become new. (2 Corinthians 5:17) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1328 | Christ the Maker of All Things New
 
 > Therefore if any man is in Christ, he is a new creature: old things are passed away; behold, all things are become new.  

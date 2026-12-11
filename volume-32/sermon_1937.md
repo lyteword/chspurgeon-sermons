@@ -1,3 +1,10 @@
+---
+title: "Sermon 1937 — A Mingled Strain"
+linkTitle: "Sermon 1937"
+description: "Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow. (Psalm 51:7) — A sermon by Charles H. Spurgeon."
+weight: 61
+---
+
 # Sermon 1937 | A Mingled Strain
 
 > Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow.  

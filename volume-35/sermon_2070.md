@@ -1,3 +1,10 @@
+---
+title: "Sermon 2070 — Christ's Connection With Sinners the Source of His Glory"
+linkTitle: "Sermon 2070"
+description: "Therefore will I divide Him a portion with the great. And He shall divide the spoil with the strong. Because He has poured out His soul unto death.... (Isaiah 53:12) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2070 | Christ's Connection With Sinners the Source of His Glory
 
 > Therefore will I divide Him a portion with the great. And He shall divide the spoil with the strong. Because He has poured out His soul unto death. And He was numbered with the transgressors. And He bore the sin of many and made intercession for the transgressors.  

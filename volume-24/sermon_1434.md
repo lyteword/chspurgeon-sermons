@@ -1,3 +1,10 @@
+---
+title: "Sermon 1434 — Jesus!"
+linkTitle: "Sermon 1434"
+description: "And she shall bring forth a Son, and you shall call His name Jesus: for He shall save His people from their sins. (Matthew 1:21) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1434 | Jesus!
 
 > And she shall bring forth a Son, and you shall call His name Jesus: for He shall save His people from their sins.  

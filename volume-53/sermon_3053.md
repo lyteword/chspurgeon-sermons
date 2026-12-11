@@ -1,3 +1,10 @@
+---
+title: "Sermon 3053 — Jesus Christ's Idiom"
+linkTitle: "Sermon 3053"
+description: "Jesus answered, Verily, verily. (John 3:5) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3053 | Jesus Christ's Idiom
 
 > Jesus answered, Verily, verily.  

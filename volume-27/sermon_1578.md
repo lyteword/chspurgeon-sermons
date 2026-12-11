@@ -1,3 +1,10 @@
+---
+title: "Sermon 1578 — Taught That We May Teach"
+linkTitle: "Sermon 1578"
+description: "And the Man said to me, Son of man, behold with your eyes, and hear with your ears, and set your heart upon all that I shall show you; for to the... (Ezekiel 40:4) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1578 | Taught That We May Teach
 
 > And the Man said to me, Son of man, behold with your eyes, and hear with your ears, and set your heart upon all that I shall show you; for to the intent that I might show them unto you are you brought here: declare all that you see to the house of Israel.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 983 — Moab Is My Wash Pot"
+linkTitle: "Sermon 983"
+description: "Moab is my wash pot. (Psalm 60:8) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 983 | Moab Is My Wash Pot
 
 > Moab is my wash pot.  

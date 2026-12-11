@@ -1,3 +1,10 @@
+---
+title: "Sermon 276 — A Divided Heart"
+linkTitle: "Sermon 276"
+description: "Their heart is divided; now shall they be found faulty. (Hosea 10:2) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 276 | A Divided Heart
 
 > Their heart is divided; now shall they be found faulty.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 262 — Distinguishing Grace"
+linkTitle: "Sermon 262"
+description: "For who maketh thee to differ from another? (1 Corinthians 4:7) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 262 | Distinguishing Grace
 
 > For who maketh thee to differ from another?  

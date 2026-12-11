@@ -1,3 +1,10 @@
+---
+title: "Sermon 2365 — \"Goodness, as a Morning Cloud\""
+linkTitle: "Sermon 2365"
+description: "And Joash did that which was right in the sight of the Lord all the days of Jehoiada the priest. (2 Chronicles 24:2) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2365 | "Goodness, as a Morning Cloud"
 
 > And Joash did that which was right in the sight of the Lord all the days of Jehoiada the priest.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3151 — The Lord's Supper: Simple But Sublime!"
+linkTitle: "Sermon 3151"
+description: "This do you, as often as you drink it, in remembrance of Me. For as often as you eat this bread, and drink this cup, you proclaim the... (1 Corinthians 11:25,26) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 3151 | The Lord's Supper: Simple But Sublime!
 
 > This do you, as often as you drink it, in remembrance of Me. For as often as you eat this bread, and drink this cup, you proclaim the Lord's death till He comes.  

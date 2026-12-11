@@ -1,3 +1,10 @@
+---
+title: "Sermon 2574 — \"Persecuted, But Not Forsaken\""
+linkTitle: "Sermon 2574"
+description: "Many a time have they afflicted me from my youth. Let Israel now say: many a time have they afflicted me from my youth: yet they have not prevailed against me. The plowers plowed..."
+weight: 25
+---
+
 # Sermon 2574 | "Persecuted, But Not Forsaken"
 
 > Many a time have they afflicted me from my youth. Let Israel now say: many a time have they afflicted me from my youth: yet they have not prevailed against me. The plowers plowed upon my back: they made long their furrows. The Lord is righteous: He has cut asunder the cords of the wicked. Let them all be confounded and turned back that hate Zion. Let them be as the grass upon the housetops, which withers before it grows up: which the mower fills not his hand; nor he that binds sheaves his arms. Neither do they which go by say, The blessing of the Lord be upon you: we bless you in the name of the Lord.  

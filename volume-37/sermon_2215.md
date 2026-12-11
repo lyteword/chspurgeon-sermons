@@ -1,3 +1,10 @@
+---
+title: "Sermon 2215 — Young Man! A Prayer For You"
+linkTitle: "Sermon 2215"
+description: "And Elisha prayed, and said, Lord, I pray, open his eyes, that he may see! And the Lord opened the eyes of the young man, and he saw. And, behold... (2 Kings 6:17) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2215 | Young Man! A Prayer For You
 
 > And Elisha prayed, and said, Lord, I pray, open his eyes, that he may see! And the Lord opened the eyes of the young man, and he saw. And, behold, the mountain was full of horses and chariots of fire all around Elisha  

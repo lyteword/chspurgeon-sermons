@@ -1,3 +1,10 @@
+---
+title: "Sermon 844 — Justification by Faith: Illustrated by Abram's Righteousness"
+linkTitle: "Sermon 844"
+description: "And he believed in the Lord; and he counted it to him for righteousness. (Genesis 15:6) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 844 | Justification by Faith: Illustrated by Abram's Righteousness
 
 > And he believed in the Lord; and he counted it to him for righteousness.  

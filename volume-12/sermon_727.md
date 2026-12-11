@@ -1,3 +1,10 @@
+---
+title: "Sermon 727 — God Incarnate, The End Of Fear"
+linkTitle: "Sermon 727"
+description: "And the angel said unto them, Fear not. (Luke 2:10) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 727 | God Incarnate, The End Of Fear
 
 > And the angel said unto them, Fear not.  

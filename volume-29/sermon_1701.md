@@ -1,3 +1,10 @@
+---
+title: "Sermon 1701 — Gladness For Sadness"
+linkTitle: "Sermon 1701"
+description: "Make us glad according to the days in which You have afflicted us, and the years in which we have seen evil. Let Your work appear to Your servants... (Psalm 90:15-17) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1701 | Gladness For Sadness
 
 > Make us glad according to the days in which You have afflicted us, and the years in which we have seen evil. Let Your work appear to Your servants, and Your glory to their children. And let the beauty of the Lord our God be upon us, and establish the work of our hands for us; yes, establish the work of our hands.  

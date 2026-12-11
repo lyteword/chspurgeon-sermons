@@ -1,3 +1,10 @@
+---
+title: "Sermon 1056 — Perseverance Without Presumption"
+linkTitle: "Sermon 1056"
+description: "I give them eternal life, and they shall never perish, neither shall any man pluck them out of My hand. (John 10:28) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1056 | Perseverance Without Presumption
 
 > I give them eternal life, and they shall never perish, neither shall any man pluck them out of My hand.  

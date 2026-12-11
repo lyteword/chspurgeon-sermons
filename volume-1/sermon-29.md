@@ -1,3 +1,10 @@
+---
+title: "Sermon 29 — Christ Manifesting Himself to His People"
+linkTitle: "Sermon 29"
+description: "Judas saith unto him, not Iscariot, Lord, how is it that thou wilt manifest thyself unto us, and not unto the world? (John 14:22) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 29 | Christ Manifesting Himself to His People
 
 > Judas saith unto him, not Iscariot, Lord, how is it that thou wilt manifest thyself unto us, and not unto the world?  

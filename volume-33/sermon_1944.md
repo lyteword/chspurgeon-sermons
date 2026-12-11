@@ -1,3 +1,10 @@
+---
+title: "Sermon 1944 — Might Have Been, or May Be"
+linkTitle: "Sermon 1944"
+description: "And some of them said, Could not this Man, which opened the eyes of the blind, have caused that even this man should not have died? (John 11:37) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1944 | Might Have Been, or May Be
 
 > And some of them said, Could not this Man, which opened the eyes of the blind, have caused that even this man should not have died?  

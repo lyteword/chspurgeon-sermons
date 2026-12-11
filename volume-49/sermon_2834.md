@@ -1,3 +1,10 @@
+---
+title: "Sermon 2834 — Conceit Rebuked"
+linkTitle: "Sermon 2834"
+description: "Should it be according to your mind? (Job 34:33) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2834 | Conceit Rebuked
 
 > Should it be according to your mind?  

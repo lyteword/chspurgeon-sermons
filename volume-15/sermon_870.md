@@ -1,3 +1,10 @@
+---
+title: "Sermon 870 — Things Present"
+linkTitle: "Sermon 870"
+description: "Things present, all are yours. (1 Corinthians 3:22) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 870 | Things Present
 
 > Things present, all are yours.  

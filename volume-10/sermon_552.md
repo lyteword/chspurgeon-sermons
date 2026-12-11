@@ -1,3 +1,10 @@
+---
+title: "Sermon 552 — Do You Know Him?"
+linkTitle: "Sermon 552"
+description: "That I may know him. (Philippians 3:10) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 552 | Do You Know Him?
 
 > That I may know him.  

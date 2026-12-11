@@ -1,3 +1,10 @@
+---
+title: "Sermon 3007 — Gadding About"
+linkTitle: "Sermon 3007"
+description: "Why do you gad about so much to change your way? (Jeremiah 2:36) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3007 | Gadding About
 
 > Why do you gad about so much to change your way?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 828 — Dying Daily"
+linkTitle: "Sermon 828"
+description: "I die daily. (1 Corinthians 15:31) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 828 | Dying Daily
 
 > I die daily.  

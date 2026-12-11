@@ -1,3 +1,10 @@
+---
+title: "Sermon 2827 — The Redeemer Described by Himself"
+linkTitle: "Sermon 2827"
+description: "Why, when I came, was there no man? Why, when I called, was there none to answer? Is My hand shortened at all, that it cannot redeem? Or have I no... (Isaiah 50:2-6) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2827 | The Redeemer Described by Himself
 
 > Why, when I came, was there no man? Why, when I called, was there none to answer? Is My hand shortened at all, that it cannot redeem? Or have I no power to deliver? Behold, at My rebuke I dry up the sea, I make the rivers a wilderness: their fish stink because there is no water, and die for thirst. I clothe the heavens with blackness, and I make sackcloth their covering. The Lord God has given Me the tongue of the learned, that I should know how to speak a word in season to him that is weary: He wakens Me morning by morning, he wakens My ears to hear as the learned. The Lord God has opened My ears, and I was not rebellious, nor did I turn away. I gave My back to the smiters, and My cheeks to them that plucked off the hair: I hid not My face from shame and spitting.  

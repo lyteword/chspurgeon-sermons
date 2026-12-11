@@ -1,3 +1,10 @@
+---
+title: "Sermon 3440 — Attention!"
+linkTitle: "Sermon 3440"
+description: "Hear you Him. (Matthew 17:5) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 3440 | Attention!
 
 > Hear you Him.  

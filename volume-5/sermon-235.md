@@ -1,3 +1,10 @@
+---
+title: "Sermon 235 — The Fainting Warrior"
+linkTitle: "Sermon 235"
+description: "O wretched man that I am! who shall deliver me from the body of this death? I thank God, through Jesus Christ our Lord. (Romans 7:24, 25) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 235 | The Fainting Warrior
 
 > O wretched man that I am! who shall deliver me from the body of this death? I thank God, through Jesus Christ our Lord.  

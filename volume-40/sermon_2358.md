@@ -1,3 +1,10 @@
+---
+title: "Sermon 2358 — The Unchangeable Christ"
+linkTitle: "Sermon 2358"
+description: "Jesus Christ, the same yesterday, and today and forever. (Hebrews 13:8) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2358 | The Unchangeable Christ
 
 > Jesus Christ, the same yesterday, and today and forever.  

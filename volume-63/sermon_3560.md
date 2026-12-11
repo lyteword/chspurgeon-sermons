@@ -1,3 +1,10 @@
+---
+title: "Sermon 3560 — The Strait Gate"
+linkTitle: "Sermon 3560"
+description: "Strive to enter in at the strait gate; for many, I say unto you, will seek to enter in, and shall not be able. (Luke 13:24) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 3560 | The Strait Gate
 
 > Strive to enter in at the strait gate; for many, I say unto you, will seek to enter in, and shall not be able.  

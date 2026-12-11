@@ -1,3 +1,10 @@
+---
+title: "Sermon 7 & 8 — Christ Crucified"
+linkTitle: "Sermon 7 & 8"
+description: "But we preach Christ crucified, unto the Jews a stumblingblock, and unto the Greeks foolishness; but unto them which are called, both Jews... (1 Corinthians 1:23-24) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 7 & 8 | Christ Crucified
 
 > But we preach Christ crucified, unto the Jews a stumblingblock, and unto the Greeks foolishness; but unto them which are called, both Jews and Greeks, Christ the power of God, and the wisdom of God.  

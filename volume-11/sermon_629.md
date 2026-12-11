@@ -1,3 +1,10 @@
+---
+title: "Sermon 629 — Jericho Captured"
+linkTitle: "Sermon 629"
+description: "And the Lord said unto Joshua, See, I have given into your hands Jericho and the king thereof and the mighty men of valor. And you shall compass the... (Joshua 6:2,3) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 629 | Jericho Captured
 
 > And the Lord said unto Joshua, See, I have given into your hands Jericho and the king thereof and the mighty men of valor. And you shall compass the city, all you men of war and go round about the city once. Thus shall you do six days.  

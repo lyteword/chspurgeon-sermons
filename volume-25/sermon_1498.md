@@ -1,3 +1,10 @@
+---
+title: "Sermon 1498 — Mistrust of God Deplored and Denounced"
+linkTitle: "Sermon 1498"
+description: "How long will it be before they believe Me? (Numbers 14:11) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1498 | Mistrust of God Deplored and Denounced
 
 > How long will it be before they believe Me?  

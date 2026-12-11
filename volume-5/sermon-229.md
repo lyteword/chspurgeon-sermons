@@ -1,3 +1,10 @@
+---
+title: "Sermon 229 — Love"
+linkTitle: "Sermon 229"
+description: "We love him, because he first loved us. (1 John 4:19) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 229 | Love
 
 > We love him, because he first loved us.  

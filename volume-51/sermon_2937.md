@@ -1,3 +1,10 @@
+---
+title: "Sermon 2937 — Too Little for the Lamb"
+linkTitle: "Sermon 2937"
+description: "They shall take to them every man a lamb, according to the house of their father, a lamb for an house: and if the household is too little for the... (Exodus 12:3, 4) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2937 | Too Little for the Lamb
 
 > They shall take to them every man a lamb, according to the house of their father, a lamb for an house: and if the household is too little for the lamb, let him and his neighbor next unto his house take it according to the number of the souls; every man according to his eating shall make your count for the lamb.  

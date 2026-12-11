@@ -1,3 +1,10 @@
+---
+title: "Sermon 2986 — One Aspect of Christ's Death"
+linkTitle: "Sermon 2986"
+description: "Greater love has no man than this, that a man lay down his life for his friends. (John 15:13) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2986 | One Aspect of Christ's Death
 
 > Greater love has no man than this, that a man lay down his life for his friends.  

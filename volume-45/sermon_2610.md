@@ -1,3 +1,10 @@
+---
+title: "Sermon 2610 — A Witness and a Partaker"
+linkTitle: "Sermon 2610"
+description: "The elders which are among you I exhort, who am also an elder, and a witness of the sufferings of Christ, and also a partaker of the glory that shall... (1 Peter 5:1) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2610 | A Witness and a Partaker
 
 > The elders which are among you I exhort, who am also an elder, and a witness of the sufferings of Christ, and also a partaker of the glory that shall be revealed.  

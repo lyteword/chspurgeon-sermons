@@ -1,3 +1,10 @@
+---
+title: "Sermon 2323 — Obedience Rewarded"
+linkTitle: "Sermon 2323"
+description: "And they departed quickly from the sepulcher with fear and great joy; and did run to bring His disciples word. And as they went to tell His... (Matthew 28:8-10) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2323 | Obedience Rewarded
 
 > And they departed quickly from the sepulcher with fear and great joy; and did run to bring His disciples word. And as they went to tell His disciples, behold, Jesus met them, saying, All hail. And they came and held Him by the feet, and worshipped Him. Then said Jesus unto them, Be not afraid: go tell My brethren to go into Galilee, and there shall they see Me.  

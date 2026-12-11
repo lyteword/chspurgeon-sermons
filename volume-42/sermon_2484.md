@@ -1,3 +1,10 @@
+---
+title: "Sermon 2484 — The Very Friend You Need"
+linkTitle: "Sermon 2484"
+description: "A friend of publicans and sinners. (Luke 7:34) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2484 | The Very Friend You Need
 
 > A friend of publicans and sinners.  

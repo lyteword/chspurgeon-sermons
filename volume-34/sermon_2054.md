@@ -1,3 +1,10 @@
+---
+title: "Sermon 2054 — Judgments and No Repentance; Repentance and No Salvation"
+linkTitle: "Sermon 2054"
+description: "They repented not to give Him glory. (Revelation 16:9) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2054 | Judgments and No Repentance; Repentance and No Salvation
 
 > They repented not to give Him glory.  

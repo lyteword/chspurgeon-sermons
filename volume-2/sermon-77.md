@@ -1,3 +1,10 @@
+---
+title: "Sermon 77 — Divine Sovereignty"
+linkTitle: "Sermon 77"
+description: "Is it not lawful for me to do what I will with mine own? (Matthew 20:15) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 77 | Divine Sovereignty
 
 > Is it not lawful for me to do what I will with mine own?  

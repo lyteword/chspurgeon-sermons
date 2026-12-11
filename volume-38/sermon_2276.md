@@ -1,3 +1,10 @@
+---
+title: "Sermon 2276 — Forgiveness, Freedom, Favor"
+linkTitle: "Sermon 2276"
+description: "And this is the manner of the release: Every creditor that lends anything unto his neighbor shall release it; he shall not exact it of his... (Deuteronomy 15:2) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2276 | Forgiveness, Freedom, Favor
 
 > And this is the manner of the release: Every creditor that lends anything unto his neighbor shall release it; he shall not exact it of his neighbor, or of his brother; because it is called the Lord's release.  

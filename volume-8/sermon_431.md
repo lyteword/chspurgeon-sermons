@@ -1,3 +1,10 @@
+---
+title: "Sermon 431 — A Secret And Yet No Secret"
+linkTitle: "Sermon 431"
+description: "A garden enclosed is My sister, My spouse; a spring shut up, a fountain sealed. A fountain of gardens, a well of living waters and streams... (Song of Solomon 4:12,15) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 431 | A Secret And Yet No Secret
 
 > A garden enclosed is My sister, My spouse; a spring shut up, a fountain sealed. A fountain of gardens, a well of living waters and streams from Lebanon.  

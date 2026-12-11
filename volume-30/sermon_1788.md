@@ -1,3 +1,10 @@
+---
+title: "Sermon 1788 — The Proof of Our Ministry"
+linkTitle: "Sermon 1788"
+description: "Since you seek a proof of Christ speaking in me, who is not weak towards you, but is mighty in you. For though He was crucified in weakness... (2 Corinthians 13:3,4) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1788 | The Proof of Our Ministry
 
 > Since you seek a proof of Christ speaking in me, who is not weak towards you, but is mighty in you. For though He was crucified in weakness, yet He lives by the power of God. For we, also, are weak in Him, but we shall live with Him by the power of God toward you. Examine yourselves, as to whether you are in the faith. Test yourselves. Do you not know, yourselves, that Jesus Christ is in you, unless you are reprobates?  

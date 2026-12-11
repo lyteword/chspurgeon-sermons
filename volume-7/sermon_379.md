@@ -1,3 +1,10 @@
+---
+title: "Sermon 379 — Perfect Cleansing"
+linkTitle: "Sermon 379"
+description: "For I will cleanse their blood that I have not cleansed. (Joel 3:21) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 379 | Perfect Cleansing
 
 > For I will cleanse their blood that I have not cleansed.  

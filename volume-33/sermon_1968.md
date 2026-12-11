@@ -1,3 +1,10 @@
+---
+title: "Sermon 1968 — Jubilee Joy: or, Believers Joyful In Their King"
+linkTitle: "Sermon 1968"
+description: "Let the children of Zion be joyful in their King. (Psalm 149:2) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1968 | Jubilee Joy: or, Believers Joyful In Their King
 
 > Let the children of Zion be joyful in their King.  

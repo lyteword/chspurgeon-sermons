@@ -1,3 +1,10 @@
+---
+title: "Sermon 3249 — Under the Apple Tree"
+linkTitle: "Sermon 3249"
+description: "I sat down under His shadow with great delight, and His fruit was sweet to my taste. Solomon's Song 2:3"
+weight: 19
+---
+
 # Sermon 3249 | Under the Apple Tree
 
 > I sat down under His shadow with great delight, and His fruit was sweet to my taste.  

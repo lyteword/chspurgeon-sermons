@@ -1,3 +1,10 @@
+---
+title: "Sermon 1647 — The Dream of Pilate's Wife"
+linkTitle: "Sermon 1647"
+description: "When he was set down on the judgment seat, his wife sent unto him, saying, Have you nothing to do with that just Man: for I have suffered many... (Matthew 27:19) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1647 | The Dream of Pilate's Wife
 
 > When he was set down on the judgment seat, his wife sent unto him, saying, Have you nothing to do with that just Man: for I have suffered many things this day in a dream because of Him.  

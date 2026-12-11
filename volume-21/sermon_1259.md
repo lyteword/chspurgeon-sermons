@@ -1,3 +1,10 @@
+---
+title: "Sermon 1259 — There Go The Ships"
+linkTitle: "Sermon 1259"
+description: "There go the ships. (Psalm 104:26) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1259 | There Go The Ships
 
 > There go the ships.  

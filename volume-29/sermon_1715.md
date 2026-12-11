@@ -1,3 +1,10 @@
+---
+title: "Sermon 1715 — A Description of Young Men in Christ"
+linkTitle: "Sermon 1715"
+description: "I write unto you, young men, because you have overcome the Wicked One... I have written unto you, young men, because you are strong, and the Word... (1 John 2:13,14) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1715 | A Description of Young Men in Christ
 
 > I write unto you, young men, because you have overcome the Wicked One... I have written unto you, young men, because you are strong, and the Word of God abides in you, and you have overcome the Wicked One.  

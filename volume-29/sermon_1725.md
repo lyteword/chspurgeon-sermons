@@ -1,3 +1,10 @@
+---
+title: "Sermon 1725 — Imitators of God"
+linkTitle: "Sermon 1725"
+description: "Be you therefore followers of God, as dear children. (Ephesians 5:1) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1725 | Imitators of God
 
 > Be you therefore followers of God, as dear children.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2022 — The Wedding Was Furnished with Guests"
+linkTitle: "Sermon 2022"
+description: "The wedding was furnished with guests. (Matthew 22:10) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2022 | The Wedding Was Furnished with Guests
 
 > The wedding was furnished with guests.  

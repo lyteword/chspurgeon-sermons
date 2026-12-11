@@ -1,3 +1,10 @@
+---
+title: "Sermon 143 — A Preacher from the Dead"
+linkTitle: "Sermon 143"
+description: "And he said unto him, if they hear not Moses and the prophets, neither will they be persuaded though one rose from the dead. (Luke 16:31) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 143 | A Preacher from the Dead
 
 > And he said unto him, if they hear not Moses and the prophets, neither will they be persuaded though one rose from the dead.  

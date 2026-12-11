@@ -1,3 +1,10 @@
+---
+title: "Sermon 891 — The Vital Force"
+linkTitle: "Sermon 891"
+description: "Now, the just shall live by faith. (Hebrews 10:38) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 891 | The Vital Force
 
 > Now, the just shall live by faith.  

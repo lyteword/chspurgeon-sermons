@@ -1,3 +1,10 @@
+---
+title: "Sermon 2117 — The Father's Love to His Dying Son"
+linkTitle: "Sermon 2117"
+description: "Therefore does My Father love Me, because I lay down My life, that I might take it again. (John 10:17) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 2117 | The Father's Love to His Dying Son
 
 > Therefore does My Father love Me, because I lay down My life, that I might take it again.  

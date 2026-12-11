@@ -1,3 +1,10 @@
+---
+title: "Sermon 1251 — The Sacred Love-Token"
+linkTitle: "Sermon 1251"
+description: "And the blood shall be to you for a token. (Exodus 12:13) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1251 | The Sacred Love-Token
 
 > And the blood shall be to you for a token.  

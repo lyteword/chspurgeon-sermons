@@ -1,3 +1,10 @@
+---
+title: "Sermon 993 — The Northern Iron and the Steel"
+linkTitle: "Sermon 993"
+description: "Shall iron break the northern iron and the steel? (Jeremiah 15:12) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 993 | The Northern Iron and the Steel
 
 > Shall iron break the northern iron and the steel?  

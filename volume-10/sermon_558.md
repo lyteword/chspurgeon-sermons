@@ -1,3 +1,10 @@
+---
+title: "Sermon 558 — A Bundle of Myrrh"
+linkTitle: "Sermon 558"
+description: "A bundle of myrrh is my well-beloved unto me; he shall lie all night betwixt my breasts. (Song of Solomon 1:13) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 558 | A Bundle of Myrrh
 
 > A bundle of myrrh is my well-beloved unto me; he shall lie all night betwixt my breasts.  

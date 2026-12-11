@@ -1,3 +1,10 @@
+---
+title: "Sermon 3468 — Consolation for Poor Petitioners"
+linkTitle: "Sermon 3468"
+description: "Like a crane or a swallow, so did I chatter: I did mourn as a dove: my eyes fail with looking upward. O Lord, I am oppressed; undertake for me. (Isaiah 38:14) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 3468 | Consolation for Poor Petitioners
 
 > Like a crane or a swallow, so did I chatter: I did mourn as a dove: my eyes fail with looking upward. O Lord, I am oppressed; undertake for me.  

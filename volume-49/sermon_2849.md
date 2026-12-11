@@ -1,3 +1,10 @@
+---
+title: "Sermon 2849 — Remembering God's Works"
+linkTitle: "Sermon 2849"
+description: "He has made His wonderful works to be remembered: the Lord is gracious and full of compassion. He has given meat unto them that fear Him: He will... (Psalm 111:4, 5) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2849 | Remembering God's Works
 
 > He has made His wonderful works to be remembered: the Lord is gracious and full of compassion. He has given meat unto them that fear Him: He will ever be mindful of His Covenant.  

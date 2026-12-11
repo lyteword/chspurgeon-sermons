@@ -1,3 +1,10 @@
+---
+title: "Sermon 1831 — Smoking Flax"
+linkTitle: "Sermon 1831"
+description: "The smoking flax shall He not quench. (Isaiah 42:3) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1831 | Smoking Flax
 
 > The smoking flax shall He not quench.  

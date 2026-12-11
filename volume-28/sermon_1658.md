@@ -1,3 +1,10 @@
+---
+title: "Sermon 1658 — Healed or Deluded? Which?"
+linkTitle: "Sermon 1658"
+description: "They have healed the hurt of the daughter of My people slightly, saying, Peace, peace; when there is no peace. (Jeremiah 8:11) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1658 | Healed or Deluded? Which?
 
 > They have healed the hurt of the daughter of My people slightly, saying, Peace, peace; when there is no peace.  

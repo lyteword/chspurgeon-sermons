@@ -1,3 +1,10 @@
+---
+title: "Sermon 3027 — God's Time for Comforting"
+linkTitle: "Sermon 3027"
+description: "My eyes fail from searching Your Word, saying, When will You comfort me? (Psalm 119:82) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3027 | God's Time for Comforting
 
 > My eyes fail from searching Your Word, saying, When will You comfort me?  

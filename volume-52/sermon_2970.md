@@ -1,3 +1,10 @@
+---
+title: "Sermon 2970 — God's Jewels"
+linkTitle: "Sermon 2970"
+description: "And they shall be Mine, says the Lord of Hosts, in that day when I make up My jewels. (Malachi 3:17) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2970 | God's Jewels
 
 > And they shall be Mine, says the Lord of Hosts, in that day when I make up My jewels.  

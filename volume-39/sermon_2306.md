@@ -1,3 +1,10 @@
+---
+title: "Sermon 2306 — Servitude or Service, Which?"
+linkTitle: "Sermon 2306"
+description: "Nevertheless they shall be his servants; that they may know My service, and the service of the kingdoms of the countries. (2 Chronicles 12:8) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2306 | Servitude or Service, Which?
 
 > Nevertheless they shall be his servants; that they may know My service, and the service of the kingdoms of the countries.  

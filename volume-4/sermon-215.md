@@ -1,3 +1,10 @@
+---
+title: "Sermon 215 — His Name: The Counsellor"
+linkTitle: "Sermon 215"
+description: "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor. (Isaiah 9:6) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 215 | His Name: The Counsellor
 
 > For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor.  

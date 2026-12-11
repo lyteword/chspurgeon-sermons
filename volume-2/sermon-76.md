@@ -1,3 +1,10 @@
+---
+title: "Sermon 76 — Gospel Missions"
+linkTitle: "Sermon 76"
+description: "And the word of the Lord was published throughout all the region. (Acts 13:49) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 76 | Gospel Missions
 
 > And the word of the Lord was published throughout all the region.  

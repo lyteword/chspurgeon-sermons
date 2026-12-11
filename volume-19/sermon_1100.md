@@ -1,3 +1,10 @@
+---
+title: "Sermon 1100 — Good News for the Lost"
+linkTitle: "Sermon 1100"
+description: "For the Son of Man is come to seek and to save that which was lost. (Luke 19:10) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1100 | Good News for the Lost
 
 > For the Son of Man is come to seek and to save that which was lost.  

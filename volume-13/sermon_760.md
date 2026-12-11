@@ -1,3 +1,10 @@
+---
+title: "Sermon 760 — The Sweet Harp of Consolation"
+linkTitle: "Sermon 760"
+description: "Fear not, for I am with you. (Isaiah 41:10) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 760 | The Sweet Harp of Consolation
 
 > Fear not, for I am with you.  

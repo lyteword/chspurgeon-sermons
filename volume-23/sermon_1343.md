@@ -1,3 +1,10 @@
+---
+title: "Sermon 1343 — The Jewel of Peace"
+linkTitle: "Sermon 1343"
+description: "Now the Lord of Peace Himself give you peace always by all means. The Lord be with you all. (2 Thessalonians 3:16) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1343 | The Jewel of Peace
 
 > Now the Lord of Peace Himself give you peace always by all means. The Lord be with you all.  

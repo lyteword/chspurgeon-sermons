@@ -1,3 +1,10 @@
+---
+title: "Sermon 2361 — Hopeful, Yet Doubtful"
+linkTitle: "Sermon 2361"
+description: "And a certain scribe came and said unto Him, Master I will follow You wherever You go. And Jesus said to him, The foxes have holes, and the birds... (Matthew 8:19,20) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2361 | Hopeful, Yet Doubtful
 
 > And a certain scribe came and said unto Him, Master I will follow You wherever You go. And Jesus said to him, The foxes have holes, and the birds of the air have nests; but the Son of Man has not where to lay His head.  

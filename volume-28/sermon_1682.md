@@ -1,3 +1,10 @@
+---
+title: "Sermon 1682 — Ask and Have"
+linkTitle: "Sermon 1682"
+description: "You lust, and have not: you kill, and desire to have, and cannot obtain: you fight and war, yet you have not, because you ask not. You ask, and... (James 4:2,3) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1682 | Ask and Have
 
 > You lust, and have not: you kill, and desire to have, and cannot obtain: you fight and war, yet you have not, because you ask not. You ask, and receive not, because you ask amiss, that you may consume it upon your lusts.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1260 — The Unbroken Line Of True Nobles"
+linkTitle: "Sermon 1260"
+description: "Instead of your fathers shall be your children, whom you may make princes in all the earth. (Psalm 45:16) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1260 | The Unbroken Line Of True Nobles
 
 > Instead of your fathers shall be your children, whom you may make princes in all the earth.  

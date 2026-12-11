@@ -1,3 +1,10 @@
+---
+title: "Sermon 1387 — God's Thoughts and Ways Far Above Ours"
+linkTitle: "Sermon 1387"
+description: "For My thoughts are not your thoughts, neither are your ways My ways, says the Lord. For as the heavens are higher than the earth, so are My ways... (Isaiah 55:8,9) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1387 | God's Thoughts and Ways Far Above Ours
 
 > For My thoughts are not your thoughts, neither are your ways My ways, says the Lord. For as the heavens are higher than the earth, so are My ways higher than your ways, and My thoughts than your thoughts.  

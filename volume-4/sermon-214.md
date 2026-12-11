@@ -1,3 +1,10 @@
+---
+title: "Sermon 214 — His Name: Wonderful!"
+linkTitle: "Sermon 214"
+description: "His name shall be called Wonderful. (Isaiah 9:6) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 214 | His Name: Wonderful!
 
 > His name shall be called Wonderful.  

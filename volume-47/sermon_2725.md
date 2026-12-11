@@ -1,3 +1,10 @@
+---
+title: "Sermon 2725 — Elijah Fainting"
+linkTitle: "Sermon 2725"
+description: "He himself went a day's journey into the wilderness, and came and sat down under a juniper tree: and he requested for himself that he might die; and... (1 Kings 19:4) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2725 | Elijah Fainting
 
 > He himself went a day's journey into the wilderness, and came and sat down under a juniper tree: and he requested for himself that he might die; and said, It is enough; now, O Lord, take away my life; for I am no better than my fathers.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2116 — The Unchanging God Cheering Jacob in His Change of Dwelling Place"
+linkTitle: "Sermon 2116"
+description: "And Israel took his journey with all that he had and came to Beersheba, and offered sacrifices unto the God of his father Isaac. And God spoke unto... (Genesis 46:1-4) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 2116 | The Unchanging God Cheering Jacob in His Change of Dwelling Place
 
 > And Israel took his journey with all that he had and came to Beersheba, and offered sacrifices unto the God of his father Isaac. And God spoke unto Israel in the visions of the night and said, Jacob, Jacob. And he said, Here am I. And He said, I am God, the God of your father: fear not to go down into Egypt. For I will there make of you a great nation: I will go down with you into Egypt. And I will also surely bring you up again: and Joseph shall put his hand upon your eyes.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2753 — Patience, Comfort and Hope From the Scriptures"
+linkTitle: "Sermon 2753"
+description: "For whatever things were written before were written for our learning, that we through the patience and comfort of the Scriptures might have hope. (Romans 15:4) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2753 | Patience, Comfort and Hope From the Scriptures
 
 > For whatever things were written before were written for our learning, that we through the patience and comfort of the Scriptures might have hope.  

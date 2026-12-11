@@ -1,3 +1,10 @@
+---
+title: "Sermon 2268 — A Question for Communicants"
+linkTitle: "Sermon 2268"
+description: "What do you mean by this service? (Exodus 12:26) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2268 | A Question for Communicants
 
 > What do you mean by this service?  

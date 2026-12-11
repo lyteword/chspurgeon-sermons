@@ -1,3 +1,10 @@
+---
+title: "Sermon 1716 — The Bridegroom's Parting Words"
+linkTitle: "Sermon 1716"
+description: "You that dwells in the gardens, the companions hearken to your voice: cause Me to hear it. (Song of Solomon 8:13) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1716 | The Bridegroom's Parting Words
 
 > You that dwells in the gardens, the companions hearken to your voice: cause Me to hear it.  

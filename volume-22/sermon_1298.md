@@ -1,3 +1,10 @@
+---
+title: "Sermon 1298 — Gathering to the Center"
+linkTitle: "Sermon 1298"
+description: "They came to Him from every quarter. (Mark 1:45) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1298 | Gathering to the Center
 
 > They came to Him from every quarter.  

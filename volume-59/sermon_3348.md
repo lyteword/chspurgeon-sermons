@@ -1,3 +1,10 @@
+---
+title: "Sermon 3348 — Knowing and Doing"
+linkTitle: "Sermon 3348"
+description: "If you know these things, happy are you if you do them. (John 13:17) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 3348 | Knowing and Doing
 
 > If you know these things, happy are you if you do them.  

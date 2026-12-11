@@ -1,3 +1,10 @@
+---
+title: "Sermon 370 — Evangelical Congratulations"
+linkTitle: "Sermon 370"
+description: "Christ is preached, and I therein do rejoice, yes, and will rejoice. (Philippians 1:18) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 370 | Evangelical Congratulations
 
 > Christ is preached, and I therein do rejoice, yes, and will rejoice.  

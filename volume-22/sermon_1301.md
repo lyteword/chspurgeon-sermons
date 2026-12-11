@@ -1,3 +1,10 @@
+---
+title: "Sermon 1301 — A Prince and a Savior"
+linkTitle: "Sermon 1301"
+description: "Him has God exalted with His right hand to be a Prince and a Savior, for to give repentance to Israel and forgiveness of sins. (Acts 5:31) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1301 | A Prince and a Savior
 
 > Him has God exalted with His right hand to be a Prince and a Savior, for to give repentance to Israel and forgiveness of sins.  

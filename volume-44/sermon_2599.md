@@ -1,3 +1,10 @@
+---
+title: "Sermon 2599 — A Visit From the Lord"
+linkTitle: "Sermon 2599"
+description: "O visit me with Your salvation. (Psalm 106:4) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2599 | A Visit From the Lord
 
 > O visit me with Your salvation.  

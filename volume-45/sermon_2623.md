@@ -1,3 +1,10 @@
+---
+title: "Sermon 2623 — How Faith Comes"
+linkTitle: "Sermon 2623"
+description: "And many of the Samaritans of that city believed on Him for the saying of the woman who testified, He told me all that I ever did. So when the... (John 4:39-42) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2623 | How Faith Comes
 
 > And many of the Samaritans of that city believed on Him for the saying of the woman who testified, He told me all that I ever did. So when the Samaritans were come unto Him, they sought Him that He would tarry with them: and He abode there two days. And many more believed because of His own word; and said unto the woman, Now we believe not because of your saying: for we have heard Him ourselves, and know that this is, indeed, the Christ, the Savior of the world.  

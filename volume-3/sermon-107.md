@@ -1,3 +1,10 @@
+---
+title: "Sermon 107 — Faith"
+linkTitle: "Sermon 107"
+description: "Without faith it is impossible to please God. (Hebrews 11:6) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 107 | Faith
 
 > Without faith it is impossible to please God.  

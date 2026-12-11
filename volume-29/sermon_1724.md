@@ -1,3 +1,10 @@
+---
+title: "Sermon 1724 — Supposing Him to Have Been in the Company"
+linkTitle: "Sermon 1724"
+description: "Supposing Him to have been in the company. (Luke 2:44) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1724 | Supposing Him to Have Been in the Company
 
 > Supposing Him to have been in the company.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1535 — Christ's Universal Kingdom and How It Comes"
+linkTitle: "Sermon 1535"
+description: "Ask of Me and I shall give You the heathen for Your inheritance and the uttermost parts of the earth for Your possession. You shall break them with a... (Psalms 2:8,9) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1535 | Christ's Universal Kingdom and How It Comes
 
 > Ask of Me and I shall give You the heathen for Your inheritance and the uttermost parts of the earth for Your possession. You shall break them with a rod of iron; You shall dash them in pieces like a potter's vessel.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 265 — The Meek and Lowly One"
+linkTitle: "Sermon 265"
+description: "Come unto me, all ye that labour and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly... (Matthew 11:28-30) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 265 | The Meek and Lowly One
 
 > Come unto me, all ye that labour and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly in heart; and ye shall find rest unto your souls. For my yoke is easy, and my burden is light.  

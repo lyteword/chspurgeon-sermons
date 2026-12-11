@@ -1,3 +1,10 @@
+---
+title: "Sermon 918 — The Two Builders and Their Houses"
+linkTitle: "Sermon 918"
+description: "Therefore whosoever hears these sayings of Mine, and does them, I will liken him unto a wise man, which built his house upon a rock: and the rain... (Matthew 7:24-27) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 918 | The Two Builders and Their Houses
 
 > Therefore whosoever hears these sayings of Mine, and does them, I will liken him unto a wise man, which built his house upon a rock: and the rain descended, and the floods came, and the winds blew, and beat upon that house. And it fell not: for it was founded upon a rock. And everyone that hears these sayings of Mine, and does them not, shall be likened unto a foolish man, which built his house upon the sand: and the rain descended, and the floods came, and the winds blew, and beat upon that house. And it fell: and great was the fall of it.  

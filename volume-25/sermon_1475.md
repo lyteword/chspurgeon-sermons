@@ -1,3 +1,10 @@
+---
+title: "Sermon 1475 — Crowning Blessings Ascribed to God"
+linkTitle: "Sermon 1475"
+description: "You crown the year with Your goodness. (Psalm 65:11) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1475 | Crowning Blessings Ascribed to God
 
 > You crown the year with Your goodness.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2331 — Christ's Pastoral Prayer for His People"
+linkTitle: "Sermon 2331"
+description: "I pray for them: I pray not for the world, but for them which You have given Me; for they are Yours. And all Mine are Yours, and Yours are Mine; and... (John 17:9,10) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2331 | Christ's Pastoral Prayer for His People
 
 > I pray for them: I pray not for the world, but for them which You have given Me; for they are Yours. And all Mine are Yours, and Yours are Mine; and I am glorified in them.  

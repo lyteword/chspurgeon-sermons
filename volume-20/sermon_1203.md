@@ -1,3 +1,10 @@
+---
+title: "Sermon 1203 — The Consecration of Priests"
+linkTitle: "Sermon 1203"
+description: "This is the thing that you shall do onto them to hallow them, to minister unto Me in the priest's office. (Exodus 29:1) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1203 | The Consecration of Priests
 
 > This is the thing that you shall do onto them to hallow them, to minister unto Me in the priest's office.  

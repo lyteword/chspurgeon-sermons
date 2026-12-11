@@ -1,3 +1,10 @@
+---
+title: "Sermon 2717 — Man's Extremity, God's Opportunity"
+linkTitle: "Sermon 2717"
+description: "For the Lord shall judge His people, and repent Himself for His servants, when He sees that their power is gone, and there is none shut up, or... (Deuteronomy 32:36) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2717 | Man's Extremity, God's Opportunity
 
 > For the Lord shall judge His people, and repent Himself for His servants, when He sees that their power is gone, and there is none shut up, or left.  

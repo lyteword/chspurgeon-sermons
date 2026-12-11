@@ -1,3 +1,10 @@
+---
+title: "Sermon 745 — The Unsearchable Riches of Christ"
+linkTitle: "Sermon 745"
+description: "Unto me, who am less than the least of all saints, is this Grace given, that I should preach among the Gentiles the unsearchable riches of Christ. (Ephesians 3:8) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 745 | The Unsearchable Riches of Christ
 
 > Unto me, who am less than the least of all saints, is this Grace given, that I should preach among the Gentiles the unsearchable riches of Christ.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1703 — Hands Full of Honey"
+linkTitle: "Sermon 1703"
+description: "And Samson turned aside to see the carcass of the lion: and, behold, there was a swarm of bees and honey in the carcass of the lion. And he took... (Judges 14:8,9) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1703 | Hands Full of Honey
 
 > And Samson turned aside to see the carcass of the lion: and, behold, there was a swarm of bees and honey in the carcass of the lion. And he took some in his hands, and went on eating, and came to his father and mother, and he gave some to them, and they did eat: but he did not tell them that he had taken the honey out of the carcass of the lion.  

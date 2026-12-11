@@ -1,3 +1,10 @@
+---
+title: "Sermon 1738 — \"Glory Be Unto the Father\""
+linkTitle: "Sermon 1738"
+description: "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with all spiritual blessings in heavenly places in Christ: according as... (Ephesians 1:3-4) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1738 | "Glory Be Unto the Father"
 
 > Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with all spiritual blessings in heavenly places in Christ: according as He has chosen us in Him before the foundation of the world, that we should be holy and without blame before Him in love.  

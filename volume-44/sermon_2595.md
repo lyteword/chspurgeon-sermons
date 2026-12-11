@@ -1,3 +1,10 @@
+---
+title: "Sermon 2595 — What the Lord's Supper Sees and Says"
+linkTitle: "Sermon 2595"
+description: "For as often as you eat this bread, and drink this cup, you do show the Lord's death till He comes. (1 Corinthians 11:26) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2595 | What the Lord's Supper Sees and Says
 
 > For as often as you eat this bread, and drink this cup, you do show the Lord's death till He comes.  

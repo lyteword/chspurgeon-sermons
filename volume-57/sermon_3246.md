@@ -1,3 +1,10 @@
+---
+title: "Sermon 3246 — God's Thoughts and Ours"
+linkTitle: "Sermon 3246"
+description: "How precious also are Your thoughts unto me, O God! How great is the sum of them! (Psalm 139:17) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 3246 | God's Thoughts and Ours
 
 > How precious also are Your thoughts unto me, O God! How great is the sum of them!  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1660 — The Perpetuity of the Law of God"
+linkTitle: "Sermon 1660"
+description: "For verily I say unto you, Till Heaven and earth pass, one jot or one tittle shall in no wise pass from the Law till all is fulfilled. (Matthew 5:18) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1660 | The Perpetuity of the Law of God
 
 > For verily I say unto you, Till Heaven and earth pass, one jot or one tittle shall in no wise pass from the Law till all is fulfilled.  

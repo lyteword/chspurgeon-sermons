@@ -1,3 +1,10 @@
+---
+title: "Sermon 931 — Three Precious Things"
+linkTitle: "Sermon 931"
+description: "He is precious. (1 Peter 2:7) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 931 | Three Precious Things
 
 > He is precious.  

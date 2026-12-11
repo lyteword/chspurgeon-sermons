@@ -1,3 +1,10 @@
+---
+title: "Sermon 1102 — Royal Homage"
+linkTitle: "Sermon 1102"
+description: "And cast their crowns before the Throne. (Revelation 4:10) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1102 | Royal Homage
 
 > And cast their crowns before the Throne.  

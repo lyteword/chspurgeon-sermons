@@ -1,3 +1,10 @@
+---
+title: "Sermon 1943 — Love Joying In Love"
+linkTitle: "Sermon 1943"
+description: "I am come into My garden, My Sister, My Spouse: I have gathered My myrrh with My spice; I have eaten My honeycomb with My honey; I have drunk... (Song of Solomon 5:1) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1943 | Love Joying In Love
 
 > I am come into My garden, My Sister, My Spouse: I have gathered My myrrh with My spice; I have eaten My honeycomb with My honey; I have drunk My wine with My milk: eat, O friends; drink, yes, drink abundantly, O Beloved.  

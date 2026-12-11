@@ -1,3 +1,10 @@
+---
+title: "Sermon 496 — The New Song"
+linkTitle: "Sermon 496"
+description: "O sing unto the Lord a new song; for he hath done marvellous things: his right hand, and his holy arm, hath gotten him the victory. (Psalm 98:1) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 496 | The New Song
 
 > O sing unto the Lord a new song; for he hath done marvellous things: his right hand, and his holy arm, hath gotten him the victory.  

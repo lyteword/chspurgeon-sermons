@@ -1,3 +1,10 @@
+---
+title: "Sermon 2735 — Fountains of Repentant Tears"
+linkTitle: "Sermon 2735"
+description: "And when he thought about it, he wept. (Mark 14:72) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2735 | Fountains of Repentant Tears
 
 > And when he thought about it, he wept.  

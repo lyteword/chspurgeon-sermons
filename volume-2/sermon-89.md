@@ -1,3 +1,10 @@
+---
+title: "Sermon 89 — Hatred Without Cause"
+linkTitle: "Sermon 89"
+description: "They hated me without a cause. (John 15:25) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 89 | Hatred Without Cause
 
 > They hated me without a cause.  

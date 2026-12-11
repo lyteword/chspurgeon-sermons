@@ -1,3 +1,10 @@
+---
+title: "Sermon 3451 — Grand Glorying"
+linkTitle: "Sermon 3451"
+description: "But God forbid that I should glory, save in the Cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world. (Galatians 6:14) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3451 | Grand Glorying
 
 > But God forbid that I should glory, save in the Cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world.  

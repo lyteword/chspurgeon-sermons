@@ -1,3 +1,10 @@
+---
+title: "Sermon 36 — What Are the Clouds?"
+linkTitle: "Sermon 36"
+description: "That clouds are the dust of his feet. (Nahum 1:3) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 36 | What Are the Clouds?
 
 > That clouds are the dust of his feet.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3381 — The Broken Fence"
+linkTitle: "Sermon 3381"
+description: "I went by the field of the lazy man, and by the vineyard of the man void of understanding; and lo, it was all grown over with thorns, and... (Proverbs 24:30-32) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 3381 | The Broken Fence
 
 > I went by the field of the lazy man, and by the vineyard of the man void of understanding; and lo, it was all grown over with thorns, and nettles had covered its surface, and the stone wall was broken down. Then I saw, and considered it well: I looked on it and received instruction.  

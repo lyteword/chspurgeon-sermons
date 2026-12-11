@@ -1,3 +1,10 @@
+---
+title: "Sermon 1819 — A Sweet Silver Bell Ringing in Each Believer's Heart"
+linkTitle: "Sermon 1819"
+description: "My God will hear me. (Micah 7:7) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1819 | A Sweet Silver Bell Ringing in Each Believer's Heart
 
 > My God will hear me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1430 — Refined, But Not With Silver"
+linkTitle: "Sermon 1430"
+description: "Behold, I have refined you, but not with silver; I have chosen you in the furnace of affliction. (Isaiah 48:10) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1430 | Refined, But Not With Silver
 
 > Behold, I have refined you, but not with silver; I have chosen you in the furnace of affliction.  

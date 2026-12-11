@@ -1,3 +1,10 @@
+---
+title: "Sermon 258 — His Name: The Mighty God"
+linkTitle: "Sermon 258"
+description: "The mighty God. (Isaiah 9:6) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 258 | His Name: The Mighty God
 
 > The mighty God.  

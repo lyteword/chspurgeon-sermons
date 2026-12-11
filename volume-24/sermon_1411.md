@@ -1,3 +1,10 @@
+---
+title: "Sermon 1411 — Under Constraint"
+linkTitle: "Sermon 1411"
+description: "For the love of Christ constrains us; because we thus judge, that if One died for all, then were all dead. (2 Corinthians 5:14) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1411 | Under Constraint
 
 > For the love of Christ constrains us; because we thus judge, that if One died for all, then were all dead.  

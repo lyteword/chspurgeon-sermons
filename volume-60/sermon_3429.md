@@ -1,3 +1,10 @@
+---
+title: "Sermon 3429 — \"Accepted in the Beloved\""
+linkTitle: "Sermon 3429"
+description: "Accepted in the Beloved. (Ephesians 1:6) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 3429 | "Accepted in the Beloved"
 
 > Accepted in the Beloved.  

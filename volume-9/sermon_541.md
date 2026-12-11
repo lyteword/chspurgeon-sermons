@@ -1,3 +1,10 @@
+---
+title: "Sermon 541 — Direction In Dilemma"
+linkTitle: "Sermon 541"
+description: "Stand still and see the salvation of the Lord. (Exodus 14:13) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 541 | Direction In Dilemma
 
 > Stand still and see the salvation of the Lord.  

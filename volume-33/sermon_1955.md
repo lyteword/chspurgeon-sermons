@@ -1,3 +1,10 @@
+---
+title: "Sermon 1955 — Jesus Declining the Legions"
+linkTitle: "Sermon 1955"
+description: "Do you think that I cannot now pray to My Father, and He shall presently give me more than twelve legions of angels? But how, then, shall the... (Matthew 26:53, 54) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1955 | Jesus Declining the Legions
 
 > Do you think that I cannot now pray to My Father, and He shall presently give me more than twelve legions of angels? But how, then, shall the Scriptures be fulfilled, that thus it must be?  

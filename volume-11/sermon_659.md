@@ -1,3 +1,10 @@
+---
+title: "Sermon 659 — Simeon"
+linkTitle: "Sermon 659"
+description: "And, behold, there was a man in Jerusalem whose name was Simeon. And the same man was just and devout, waiting for the Consolation of Israel: and the... (Luke 2:25) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 659 | Simeon
 
 > And, behold, there was a man in Jerusalem whose name was Simeon. And the same man was just and devout, waiting for the Consolation of Israel: and the Holy Spirit was upon him.  

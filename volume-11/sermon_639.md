@@ -1,3 +1,10 @@
+---
+title: "Sermon 639 — Zealots"
+linkTitle: "Sermon 639"
+description: "Simon called the Zealot. (Luke 6:15) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 639 | Zealots
 
 > Simon called the Zealot.  

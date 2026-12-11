@@ -1,3 +1,10 @@
+---
+title: "Sermon 2591 — Pride the Destroyer"
+linkTitle: "Sermon 2591"
+description: "Behold the proud, his soul which is lifted up is not upright in him; but the just shall live by his faith. (Habakkuk 2:4) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2591 | Pride the Destroyer
 
 > Behold the proud, his soul which is lifted up is not upright in him; but the just shall live by his faith.  

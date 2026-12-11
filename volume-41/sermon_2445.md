@@ -1,3 +1,10 @@
+---
+title: "Sermon 2445 — The Last Sermon for the Year"
+linkTitle: "Sermon 2445"
+description: "Give an account of your stewardship, for you may no longer be steward. (Luke 16:2) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2445 | The Last Sermon for the Year
 
 > Give an account of your stewardship, for you may no longer be steward.  

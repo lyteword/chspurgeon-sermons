@@ -1,3 +1,10 @@
+---
+title: "Sermon 3362 — Fearing and Trusting, Trusting and Not Fearing"
+linkTitle: "Sermon 3362"
+description: "What time I am afraid, I will trust in You. (Psalm 56:3) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 3362 | Fearing and Trusting, Trusting and Not Fearing
 
 > What time I am afraid, I will trust in You.  

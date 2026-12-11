@@ -1,3 +1,10 @@
+---
+title: "Sermon 119 — Rahab's Faith"
+linkTitle: "Sermon 119"
+description: "By faith the harlot Rahab perished not with them that believed not, when she had received the spies with peace. (Hebrews 11:31) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 119 | Rahab's Faith
 
 > By faith the harlot Rahab perished not with them that believed not, when she had received the spies with peace.  

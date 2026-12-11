@@ -1,3 +1,10 @@
+---
+title: "Sermon 913 — Method and Music, Or the Art of Holy and Happy Living"
+linkTitle: "Sermon 913"
+description: "And whatever you do in word or deed, do all in the name of the Lord Jesus, giving thanks to God the Father by Him. (Colossians 3:17) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 913 | Method and Music, Or the Art of Holy and Happy Living
 
 > And whatever you do in word or deed, do all in the name of the Lord Jesus, giving thanks to God the Father by Him.  

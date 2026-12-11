@@ -1,3 +1,10 @@
+---
+title: "Sermon 1527 — Perfect Sanctification"
+linkTitle: "Sermon 1527"
+description: "By that will we have been sanctified through the offering of the body of Jesus Christ once for all. (Hebrews 10:10) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1527 | Perfect Sanctification
 
 > By that will we have been sanctified through the offering of the body of Jesus Christ once for all.  

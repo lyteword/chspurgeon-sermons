@@ -1,3 +1,10 @@
+---
+title: "Sermon 3561 — The Drawings of Love"
+linkTitle: "Sermon 3561"
+description: "The Lord has appeared of old unto me, saying, Yes, I have loved you with an everlasting love; therefore, with loving kindness have I drawn you. (Jeremiah 31:3) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 3561 | The Drawings of Love
 
 > The Lord has appeared of old unto me, saying, Yes, I have loved you with an everlasting love; therefore, with loving kindness have I drawn you.  

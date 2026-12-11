@@ -1,3 +1,10 @@
+---
+title: "Sermon 3222 — \"The Lamb of God\""
+linkTitle: "Sermon 3222"
+description: "Behold the Lamb of God, which takes away the sin of the world. (John 1:29) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3222 | "The Lamb of God"
 
 > Behold the Lamb of God, which takes away the sin of the world.  

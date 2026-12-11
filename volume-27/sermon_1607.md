@@ -1,3 +1,10 @@
+---
+title: "Sermon 1607 — The Swiftly Running Word"
+linkTitle: "Sermon 1607"
+description: "His Word runs very swiftly. (Psalms 147:15) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1607 | The Swiftly Running Word
 
 > His Word runs very swiftly.  

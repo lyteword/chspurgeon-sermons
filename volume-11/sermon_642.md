@@ -1,3 +1,10 @@
+---
+title: "Sermon 642 — Withholding Corn"
+linkTitle: "Sermon 642"
+description: "He that withholds corn, the people shall curse him but blessing shall be upon the head of him that sells it. (Proverbs 11:26) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 642 | Withholding Corn
 
 > He that withholds corn, the people shall curse him but blessing shall be upon the head of him that sells it.  

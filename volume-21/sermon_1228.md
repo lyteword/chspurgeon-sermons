@@ -1,3 +1,10 @@
+---
+title: "Sermon 1228 — Salvation by Faith and the Work of the Spirit"
+linkTitle: "Sermon 1228"
+description: "For we, through the Spirit, wait for the hope of righteousness by faith (Galatians 5:5) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1228 | Salvation by Faith and the Work of the Spirit
 
 > For we, through the Spirit, wait for the hope of righteousness by faith  

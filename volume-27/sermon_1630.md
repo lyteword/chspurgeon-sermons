@@ -1,3 +1,10 @@
+---
+title: "Sermon 1630 — Four Choice Sentences"
+linkTitle: "Sermon 1630"
+description: "Behold I am with you. (Genesis 28:15) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1630 | Four Choice Sentences
 
 > Behold I am with you.  

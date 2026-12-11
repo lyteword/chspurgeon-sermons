@@ -1,3 +1,10 @@
+---
+title: "Sermon 3177 — Christ Seen as God's Salvation"
+linkTitle: "Sermon 3177"
+description: "My eyes have seen Your Salvation (Luke 2:30) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 3177 | Christ Seen as God's Salvation
 
 > My eyes have seen Your Salvation  

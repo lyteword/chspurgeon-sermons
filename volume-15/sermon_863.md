@@ -1,3 +1,10 @@
+---
+title: "Sermon 863 — The Stone Rolled Away"
+linkTitle: "Sermon 863"
+description: "The angel of the Lord descended from Heaven and came and rolled back the stone from the door, and sat upon it. (Matthew 28:2) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 863 | The Stone Rolled Away
 
 > The angel of the Lord descended from Heaven and came and rolled back the stone from the door, and sat upon it.  

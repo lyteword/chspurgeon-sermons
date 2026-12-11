@@ -1,3 +1,10 @@
+---
+title: "Sermon 87 — The Majestic Voice"
+linkTitle: "Sermon 87"
+description: "The voice of the Lord is full of majesty. (Psalm 29:4) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 87 | The Majestic Voice
 
 > The voice of the Lord is full of majesty.  

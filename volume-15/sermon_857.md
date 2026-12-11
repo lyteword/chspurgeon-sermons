@@ -1,3 +1,10 @@
+---
+title: "Sermon 857 — Timely Reflections"
+linkTitle: "Sermon 857"
+description: "Now is our salvation nearer than when we believed. (Romans 13:11) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 857 | Timely Reflections
 
 > Now is our salvation nearer than when we believed.  

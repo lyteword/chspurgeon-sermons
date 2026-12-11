@@ -1,3 +1,10 @@
+---
+title: "Sermon 1008 — Love's Logic"
+linkTitle: "Sermon 1008"
+description: "We love him because he first loved us. (1 John 4:19) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1008 | Love's Logic
 
 > We love him because he first loved us.  

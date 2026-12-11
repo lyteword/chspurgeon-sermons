@@ -1,3 +1,10 @@
+---
+title: "Sermon 159 — The True Christian's Blessedness"
+linkTitle: "Sermon 159"
+description: "We know that all things work together for good to them that love God, to them who are the called according to his purpose. (Romans 8:28) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 159 | The True Christian's Blessedness
 
 > We know that all things work together for good to them that love God, to them who are the called according to his purpose.  

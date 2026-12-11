@@ -1,3 +1,10 @@
+---
+title: "Sermon 1603 — What the Farm Laborers Can Do and What They Cannot Do"
+linkTitle: "Sermon 1603"
+description: "And He said, The kingdom of God is as if a man should cast seed into the ground and should sleep and rise night and day and the seed should spring... (Mark 4:26-29) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1603 | What the Farm Laborers Can Do and What They Cannot Do
 
 > And He said, The kingdom of God is as if a man should cast seed into the ground and should sleep and rise night and day and the seed should spring and grow up, he knows not how. For the earth brings forth fruit of herself; first the blade, then the ear, after that the full corn in the ear. But when the fruit is brought forth, immediately he puts in the sickle, because the harvest is come.  

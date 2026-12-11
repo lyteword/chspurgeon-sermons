@@ -1,3 +1,10 @@
+---
+title: "Sermon 1914 — Secret Drawings Graciously Explained"
+linkTitle: "Sermon 1914"
+description: "The Lord has appeared of old unto me, saying, Yes, I have loved you with an everlasting love: therefore with loving kindness have I drawn you. (Jeremiah 31:3) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1914 | Secret Drawings Graciously Explained
 
 > The Lord has appeared of old unto me, saying, Yes, I have loved you with an everlasting love: therefore with loving kindness have I drawn you.  

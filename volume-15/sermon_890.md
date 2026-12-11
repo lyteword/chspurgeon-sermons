@@ -1,3 +1,10 @@
+---
+title: "Sermon 890 — The Bellows Burned"
+linkTitle: "Sermon 890"
+description: "The bellows are burned. (Jeremiah 6:29) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 890 | The Bellows Burned
 
 > The bellows are burned.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3484 — Daniel: a Pattern for Pleaders"
+linkTitle: "Sermon 3484"
+description: "O Lord, hear; O Lord, forgive; O Lord, listen and do; defer not, for Your own sake, O my God, for Your city and Your people are called by Your name. (Daniel 9:19) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3484 | Daniel: a Pattern for Pleaders
 
 > O Lord, hear; O Lord, forgive; O Lord, listen and do; defer not, for Your own sake, O my God, for Your city and Your people are called by Your name.  

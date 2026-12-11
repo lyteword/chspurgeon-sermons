@@ -1,3 +1,10 @@
+---
+title: "Sermon 1676 — Despair Denounced and Grace Glorified"
+linkTitle: "Sermon 1676"
+description: "Then He said unto me, Son of man, these bones are the whole house of Israel: behold, they say, Our bones are dried, and our hope is lost: we... (Ezekiel 37:11,12,13) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1676 | Despair Denounced and Grace Glorified
 
 > Then He said unto me, Son of man, these bones are the whole house of Israel: behold, they say, Our bones are dried, and our hope is lost: we are cut off for our parts. Therefore prophesy and say unto them, Thus says the Lord God, Behold, O My people, I will open your graves, and cause you to come up out of your graves, and bring you into the land of Israel. And you shall know that I am the Lord, when I have opened your graves, O My people, and brought you up out of your graves.  

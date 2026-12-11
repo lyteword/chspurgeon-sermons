@@ -1,3 +1,10 @@
+---
+title: "Sermon 3313 — A Practical Discourse"
+linkTitle: "Sermon 3313"
+description: "A month they were in Lebanon, and two months at home. (1 Kings 5:14) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 3313 | A Practical Discourse
 
 > A month they were in Lebanon, and two months at home.  

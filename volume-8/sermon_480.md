@@ -1,3 +1,10 @@
+---
+title: "Sermon 480 — A Message from God for Thee"
+linkTitle: "Sermon 480"
+description: "The punishment of thine iniquity is accomplished, O daughter of Zion; he will no more carry thee away into captivity: he will visit thine... (Lamentations 4:22) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 480 | A Message from God for Thee
 
 > The punishment of thine iniquity is accomplished, O daughter of Zion; he will no more carry thee away into captivity: he will visit thine iniquity, O daughter of Edom; he will discover thy sins.  

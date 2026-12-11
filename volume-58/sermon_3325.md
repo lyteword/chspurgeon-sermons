@@ -1,3 +1,10 @@
+---
+title: "Sermon 3325 — Solace for Sad Hearts"
+linkTitle: "Sermon 3325"
+description: "To console them that mourn in Zion. (Isaiah 61:3) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 3325 | Solace for Sad Hearts
 
 > To console them that mourn in Zion.  

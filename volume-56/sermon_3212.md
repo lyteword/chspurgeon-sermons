@@ -1,3 +1,10 @@
+---
+title: "Sermon 3212 — A Command and a Promise"
+linkTitle: "Sermon 3212"
+description: "Draw near to God, and He will draw near to you. (James 4:8) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3212 | A Command and a Promise
 
 > Draw near to God, and He will draw near to you.  

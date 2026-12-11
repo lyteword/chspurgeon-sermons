@@ -1,3 +1,10 @@
+---
+title: "Sermon 2533 — The Ever-present Crisis"
+linkTitle: "Sermon 2533"
+description: "You therefore, Beloved, seeing you know these things before, beware lest you, also, being led away with the error of the wicked, fall from your own... (2 Peter 3:17) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2533 | The Ever-present Crisis
 
 > You therefore, Beloved, seeing you know these things before, beware lest you, also, being led away with the error of the wicked, fall from your own steadfastness.  

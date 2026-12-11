@@ -1,3 +1,10 @@
+---
+title: "Sermon 3133 — Christ's Prayer for Believers"
+linkTitle: "Sermon 3133"
+description: "Neither pray I for these alone, but for them also who shall believe on Me through their word. (John 17:20) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3133 | Christ's Prayer for Believers
 
 > Neither pray I for these alone, but for them also who shall believe on Me through their word.  

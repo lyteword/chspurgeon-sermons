@@ -1,3 +1,10 @@
+---
+title: "Sermon 2482 — An Unparalleled Cure"
+linkTitle: "Sermon 2482"
+description: "As they went out, behold, they brought to Him a dumb man possessed with a devil. And when the devil was cast out, the mute spoke: and the... (Matthew 9:32,33) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2482 | An Unparalleled Cure
 
 > As they went out, behold, they brought to Him a dumb man possessed with a devil. And when the devil was cast out, the mute spoke: and the multitudes marveled, saying, It was never seen like this in Israel  

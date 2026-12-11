@@ -1,3 +1,10 @@
+---
+title: "Sermon 662 — Consolation In The Furnace"
+linkTitle: "Sermon 662"
+description: "He answered and said, Lo, I see four men loose, walking in the midst of the fire and they have no hurt. And the form of the fourth is like the Son of... (Daniel 3:25) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 662 | Consolation In The Furnace
 
 > He answered and said, Lo, I see four men loose, walking in the midst of the fire and they have no hurt. And the form of the fourth is like the Son of God.  

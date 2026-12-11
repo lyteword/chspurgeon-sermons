@@ -1,3 +1,10 @@
+---
+title: "Sermon 3085 — An Exciting Enquiry"
+linkTitle: "Sermon 3085"
+description: "And when He was come into Jerusalem, all the city was moved, saying, Who is this? (Matthew 21:10) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 3085 | An Exciting Enquiry
 
 > And when He was come into Jerusalem, all the city was moved, saying, Who is this?  

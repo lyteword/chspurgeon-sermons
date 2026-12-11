@@ -1,3 +1,10 @@
+---
+title: "Sermon 1063 — Moses' Decision"
+linkTitle: "Sermon 1063"
+description: "By faith Moses, when came of age, refused to be called the son of Pharaoh's daughter, choosing rather to suffer affliction with the people of... (Hebrews 11:24,25,26) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1063 | Moses' Decision
 
 > By faith Moses, when came of age, refused to be called the son of Pharaoh's daughter, choosing rather to suffer affliction with the people of God than to enjoy the pleasures of sin for a season; esteeming the reproach of Christ greater riches than the treasures in Egypt: for he had respect unto the recompense of the reward.  

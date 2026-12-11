@@ -1,3 +1,10 @@
+---
+title: "Sermon 264 — How Saints May Help the Devil"
+linkTitle: "Sermon 264"
+description: "That thou mayest bear thine own shame, and mayest be confounded in all that thou hast done, in that thou art a comfort unto them. (Ezekiel 16:54) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 264 | How Saints May Help the Devil
 
 > That thou mayest bear thine own shame, and mayest be confounded in all that thou hast done, in that thou art a comfort unto them.  

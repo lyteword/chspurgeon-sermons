@@ -1,3 +1,10 @@
+---
+title: "Sermon 1198 — The Master"
+linkTitle: "Sermon 1198"
+description: "She called Mary her sister secretly, saying, The Master is come, and calls for you. (John 11:28) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1198 | The Master
 
 > She called Mary her sister secretly, saying, The Master is come, and calls for you.  

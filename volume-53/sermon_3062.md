@@ -1,3 +1,10 @@
+---
+title: "Sermon 3062 — The Spirit's Office Towards Disciples"
+linkTitle: "Sermon 3062"
+description: "He shall glorify Me: for He shall receive of Mine, and shall show it unto you. (John 16:14) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 3062 | The Spirit's Office Towards Disciples
 
 > He shall glorify Me: for He shall receive of Mine, and shall show it unto you.  

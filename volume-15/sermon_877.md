@@ -1,3 +1,10 @@
+---
+title: "Sermon 877 — Leaning On Our Beloved"
+linkTitle: "Sermon 877"
+description: "Who is this that comes up from the wilderness, leaning upon her Beloved? (Song of Solomon 8:5) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 877 | Leaning On Our Beloved
 
 > Who is this that comes up from the wilderness, leaning upon her Beloved?  

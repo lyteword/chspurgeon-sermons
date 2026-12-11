@@ -1,3 +1,10 @@
+---
+title: "Sermon 1680 — Bochim, Or, the Weepers"
+linkTitle: "Sermon 1680"
+description: "And it came to pass, when the Angel of the Lord spoke these words unto all the children of Israel, that the people lifted up their voice, and wept.... (Judges 2:4, 5) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1680 | Bochim, Or, the Weepers
 
 > And it came to pass, when the Angel of the Lord spoke these words unto all the children of Israel, that the people lifted up their voice, and wept. And they called the name of that place Bochim: and they sacrificed there unto the Lord.  

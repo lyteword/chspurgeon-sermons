@@ -1,3 +1,10 @@
+---
+title: "Sermon 2801 — A Fear to Be Desired"
+linkTitle: "Sermon 2801"
+description: "They shall fear the Lord and His goodness in the latter days. (Hosea 3:5) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2801 | A Fear to Be Desired
 
 > They shall fear the Lord and His goodness in the latter days.  

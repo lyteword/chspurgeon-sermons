@@ -1,3 +1,10 @@
+---
+title: "Sermon 904 — The Eye: A Similitude"
+linkTitle: "Sermon 904"
+description: "Keep me as the apple of the eye. (Psalm 17:8) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 904 | The Eye: A Similitude
 
 > Keep me as the apple of the eye.  

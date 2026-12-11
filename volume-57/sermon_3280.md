@@ -1,3 +1,10 @@
+---
+title: "Sermon 3280 — Christ's Prayer and Plea"
+linkTitle: "Sermon 3280"
+description: "Preserve Me, O God: for in You do I put My trust. (Psalm 16:1) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3280 | Christ's Prayer and Plea
 
 > Preserve Me, O God: for in You do I put My trust.  

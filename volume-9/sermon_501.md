@@ -1,3 +1,10 @@
+---
+title: "Sermon 501 — Grace Abounding"
+linkTitle: "Sermon 501"
+description: "I will love them freely. (Hosea 14:4) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 501 | Grace Abounding
 
 > I will love them freely.  

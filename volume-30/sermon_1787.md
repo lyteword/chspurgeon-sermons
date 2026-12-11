@@ -1,3 +1,10 @@
+---
+title: "Sermon 1787 — Humility, the Friend of Prayer"
+linkTitle: "Sermon 1787"
+description: "I am not worthy of the least of all the mercies, and of all the truth which You have showed unto Your servant, for with my staff I passed over this... (Genesis 32:10) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1787 | Humility, the Friend of Prayer
 
 > I am not worthy of the least of all the mercies, and of all the truth which You have showed unto Your servant, for with my staff I passed over this Jordan; and now I am become two bands.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3555 — With Golden Band Girded"
+linkTitle: "Sermon 3555"
+description: "He was girded about the chest with a golden band. (Revelation 1:13) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 3555 | With Golden Band Girded
 
 > He was girded about the chest with a golden band.  

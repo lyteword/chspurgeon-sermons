@@ -1,3 +1,10 @@
+---
+title: "Sermon 1402 — \"Lead Us Not Into Temptation\""
+linkTitle: "Sermon 1402"
+description: "Lead us not into temptation. (Matthew 6:13) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1402 | "Lead Us Not Into Temptation"
 
 > Lead us not into temptation.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 661 — The Great Arbitration Case"
+linkTitle: "Sermon 661"
+description: "Neither is there any mediator between us, that might lay his hand upon us both. (Job 9:33) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 661 | The Great Arbitration Case
 
 > Neither is there any mediator between us, that might lay his hand upon us both.  

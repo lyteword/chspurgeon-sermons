@@ -1,3 +1,10 @@
+---
+title: "Sermon 2055 — The Trial of Your Faith"
+linkTitle: "Sermon 2055"
+description: "The trial of your faith. (1 Peter 1:7) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 2055 | The Trial of Your Faith
 
 > The trial of your faith.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3317 — A Sweet Bow"
+linkTitle: "Sermon 3317"
+description: "He delights in mercy. (Micah 7:18) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3317 | A Sweet Bow
 
 > He delights in mercy.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2210 — The Agreement Of Salvation By Grace With Walking In Good Works"
+linkTitle: "Sermon 2210"
+description: "Not of works, lest any man should boast. For we are His workmanship, created in Christ Jesus unto good works, which God has before ordained that... (Ephesians 2:9,10) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2210 | The Agreement Of Salvation By Grace With Walking In Good Works
 
 > Not of works, lest any man should boast. For we are His workmanship, created in Christ Jesus unto good works, which God has before ordained that we should walk in them  

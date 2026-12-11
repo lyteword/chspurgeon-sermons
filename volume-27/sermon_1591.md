@@ -1,3 +1,10 @@
+---
+title: "Sermon 1591 — Honey From a Lion"
+linkTitle: "Sermon 1591"
+description: "But the free gift is not like the offense. For if through the offense of one, many are dead, much more the Grace of God, and the gift by Grace, which... (Romans 5:15) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1591 | Honey From a Lion
 
 > But the free gift is not like the offense. For if through the offense of one, many are dead, much more the Grace of God, and the gift by Grace, which is by one Man, Jesus Christ, has abounded unto many.  

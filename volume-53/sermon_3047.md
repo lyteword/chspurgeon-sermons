@@ -1,3 +1,10 @@
+---
+title: "Sermon 3047 — If So, What Then?"
+linkTitle: "Sermon 3047"
+description: "If the righteous are scarcely saved, where shall the ungodly and the sinner appear? (1 Peter 4:18) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 3047 | If So, What Then?
 
 > If the righteous are scarcely saved, where shall the ungodly and the sinner appear?  

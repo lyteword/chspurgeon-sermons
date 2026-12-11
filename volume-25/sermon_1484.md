@@ -1,3 +1,10 @@
+---
+title: "Sermon 1484 — Our Motto"
+linkTitle: "Sermon 1484"
+description: "With goodwill doing service, as to the Lord, and not to men. (Ephesians 6:7) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1484 | Our Motto
 
 > With goodwill doing service, as to the Lord, and not to men.  

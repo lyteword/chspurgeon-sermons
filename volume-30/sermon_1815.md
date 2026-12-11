@@ -1,3 +1,10 @@
+---
+title: "Sermon 1815 — The Great Birthday and Our Coming of Age"
+linkTitle: "Sermon 1815"
+description: "Even so we, when we were children, were in bondage under the elements of the world. But when the fullness of the time had come, God sent forth His... (Galatians 4:3-6) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1815 | The Great Birthday and Our Coming of Age
 
 > Even so we, when we were children, were in bondage under the elements of the world. But when the fullness of the time had come, God sent forth His Son, made of a woman, born under the Law, to redeem those who were under the Law, that we might receive the adoption of sons. And because you are sons, God has sent forth the Spirit of His Son into your hearts, crying, "Abba, Father."  

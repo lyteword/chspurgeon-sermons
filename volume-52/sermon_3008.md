@@ -1,3 +1,10 @@
+---
+title: "Sermon 3008 — An All-important Question"
+linkTitle: "Sermon 3008"
+description: "Do you believe in the Son of God? (John 9:35) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 3008 | An All-important Question
 
 > Do you believe in the Son of God?  

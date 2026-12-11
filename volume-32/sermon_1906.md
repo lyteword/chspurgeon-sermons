@@ -1,3 +1,10 @@
+---
+title: "Sermon 1906 — How To Become Fishers of Men"
+linkTitle: "Sermon 1906"
+description: "And Jesus saith unto them, Follow me, and I will make you fishers of men. (Matthew 4:19) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1906 | How To Become Fishers of Men
 
 > And Jesus saith unto them, Follow me, and I will make you fishers of men.  

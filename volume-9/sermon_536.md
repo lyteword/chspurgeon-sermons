@@ -1,3 +1,10 @@
+---
+title: "Sermon 536 — Jehovah-Shammah"
+linkTitle: "Sermon 536"
+description: "Whereas the Lord was there. (Ezekiel 35:10) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 536 | Jehovah-Shammah
 
 > Whereas the Lord was there.  

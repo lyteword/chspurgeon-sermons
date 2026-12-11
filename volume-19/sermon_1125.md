@@ -1,3 +1,10 @@
+---
+title: "Sermon 1125 — The World On Fire"
+linkTitle: "Sermon 1125"
+description: "But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall... (2 Peter 3:10,11) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1125 | The World On Fire
 
 > But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up. Seeing then that all these things shall be dissolved, what manner of persons ought you to be in all holy conversation and godliness?  

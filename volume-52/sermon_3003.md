@@ -1,3 +1,10 @@
+---
+title: "Sermon 3003 — A Vivid Contrast"
+linkTitle: "Sermon 3003"
+description: "And every man went unto his own house. (John 7:53) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3003 | A Vivid Contrast
 
 > And every man went unto his own house.  

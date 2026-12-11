@@ -1,3 +1,10 @@
+---
+title: "Sermon 3425 — Days of Heaven Upon the Earth"
+linkTitle: "Sermon 3425"
+description: "As the days of Heaven upon the earth. (Deuteronomy 11:21) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 3425 | Days of Heaven Upon the Earth
 
 > As the days of Heaven upon the earth.  

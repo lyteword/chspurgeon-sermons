@@ -1,3 +1,10 @@
+---
+title: "Sermon 989 — A Last Look-Out"
+linkTitle: "Sermon 989"
+description: "The time of my departure is at hand. (2 Timothy 4:6) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 989 | A Last Look-Out
 
 > The time of my departure is at hand.  

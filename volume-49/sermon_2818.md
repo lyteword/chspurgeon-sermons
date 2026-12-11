@@ -1,3 +1,10 @@
+---
+title: "Sermon 2818 — Jesus and His Forerunner"
+linkTitle: "Sermon 2818"
+description: "Therefore they sought again to take Him: but He escaped out of their hands, and went away again beyond the Jordan to the place where John at first... (John 10:39-42) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2818 | Jesus and His Forerunner
 
 > Therefore they sought again to take Him: but He escaped out of their hands, and went away again beyond the Jordan to the place where John at first baptized, and there He abode. And many resorted unto Him and said, John did no miracle: but all things that John spoke of this Man were true. And many believed on Him there.  

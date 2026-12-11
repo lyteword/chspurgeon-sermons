@@ -1,3 +1,10 @@
+---
+title: "Sermon 3050 — The Errand of Mercy"
+linkTitle: "Sermon 3050"
+description: "For the Son of Mann is come to seek and to save that which was lost. (Luke 19:10) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 3050 | The Errand of Mercy
 
 > For the Son of Mann is come to seek and to save that which was lost.  

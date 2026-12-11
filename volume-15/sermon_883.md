@@ -1,3 +1,10 @@
+---
+title: "Sermon 883 — Multitudinous Thoughts And Sacred Comforts"
+linkTitle: "Sermon 883"
+description: "In the multitude of my thoughts within me, Your comforts delight my soul. (Psalm 94:19) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 883 | Multitudinous Thoughts And Sacred Comforts
 
 > In the multitude of my thoughts within me, Your comforts delight my soul.  

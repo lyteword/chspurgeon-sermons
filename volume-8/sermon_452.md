@@ -1,3 +1,10 @@
+---
+title: "Sermon 452 — The Lord's Care Of His People"
+linkTitle: "Sermon 452"
+description: "He that touches you, touches the apple of My eye. (Zechariah 2:8) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 452 | The Lord's Care Of His People
 
 > He that touches you, touches the apple of My eye.  

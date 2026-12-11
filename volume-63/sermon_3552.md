@@ -1,3 +1,10 @@
+---
+title: "Sermon 3552 — The Soul's Desertion"
+linkTitle: "Sermon 3552"
+description: "My beloved had withdrawn himself, and was gone. (Song of Solomon 5:6) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 3552 | The Soul's Desertion
 
 > My beloved had withdrawn himself, and was gone.  

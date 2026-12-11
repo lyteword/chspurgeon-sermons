@@ -1,3 +1,10 @@
+---
+title: "Sermon 2382 — The Holy Spirit's Chief Office"
+linkTitle: "Sermon 2382"
+description: "He shall glorify Me: for He shall take of Mine, and shall show it to you. All things that the Father has are Mine: therefore said I, that He shall... (John 16:14,15) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2382 | The Holy Spirit's Chief Office
 
 > He shall glorify Me: for He shall take of Mine, and shall show it to you. All things that the Father has are Mine: therefore said I, that He shall take of Mine and shall show it to you.  

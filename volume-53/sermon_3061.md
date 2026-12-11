@@ -1,3 +1,10 @@
+---
+title: "Sermon 3061 — The Rule of Grace"
+linkTitle: "Sermon 3061"
+description: "Many lepers were in Israel in the time of Elisha the Prophet; and none of them was cleansed except Naaman the Syrian. (Luke 4:27) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 3061 | The Rule of Grace
 
 > Many lepers were in Israel in the time of Elisha the Prophet; and none of them was cleansed except Naaman the Syrian.  

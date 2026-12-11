@@ -1,3 +1,10 @@
+---
+title: "Sermon 2757 — Victorious Faith"
+linkTitle: "Sermon 2757"
+description: "For whatever is born of God overcomes the world. And this is the victory that overcomes the world, our faith. Who is he that overcomes the world, but... (1 John 5:4,5) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2757 | Victorious Faith
 
 > For whatever is born of God overcomes the world. And this is the victory that overcomes the world, our faith. Who is he that overcomes the world, but he that believes that Jesus is the Son of God?  

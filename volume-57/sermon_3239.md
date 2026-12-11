@@ -1,3 +1,10 @@
+---
+title: "Sermon 3239 — Woe and Weal"
+linkTitle: "Sermon 3239"
+description: "I will bear the indignation of the Lord, because I have sinned against Him, until He pleads my cause, and executes judgment for me, He will bring me... (Micah 7:9) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3239 | Woe and Weal
 
 > I will bear the indignation of the Lord, because I have sinned against Him, until He pleads my cause, and executes judgment for me, He will bring me forth to the light and I shall behold His righteousness.  

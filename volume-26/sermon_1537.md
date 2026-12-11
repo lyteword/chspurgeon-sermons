@@ -1,3 +1,10 @@
+---
+title: "Sermon 1537 — Samuel: An Example of Intercession"
+linkTitle: "Sermon 1537"
+description: "Moreover as for me, God forbid that I should sin against the Lord in ceasing to pray for you: but I will teach you the good and the right way. (1 Samuel 12:23) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1537 | Samuel: An Example of Intercession
 
 > Moreover as for me, God forbid that I should sin against the Lord in ceasing to pray for you: but I will teach you the good and the right way.  

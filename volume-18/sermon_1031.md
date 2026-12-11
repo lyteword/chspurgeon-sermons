@@ -1,3 +1,10 @@
+---
+title: "Sermon 1031 — How Can I Obtain Faith?"
+linkTitle: "Sermon 1031"
+description: "So then faith cometh by hearing, and hearing by the word of God. (Romans 10:17) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1031 | How Can I Obtain Faith?
 
 > So then faith cometh by hearing, and hearing by the word of God.  

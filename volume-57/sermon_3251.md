@@ -1,3 +1,10 @@
+---
+title: "Sermon 3251 — Christ the Tree of Life"
+linkTitle: "Sermon 3251"
+description: "In the middle of its street, and on either side of the river, was the Tree of Life, which bore twelve fruits, each tree yielding its fruit every... (Revelation 22:2) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 3251 | Christ the Tree of Life
 
 > In the middle of its street, and on either side of the river, was the Tree of Life, which bore twelve fruits, each tree yielding its fruit every month. The leaves of the tree were for the healing of the nations.  

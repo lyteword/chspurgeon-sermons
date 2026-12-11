@@ -1,3 +1,10 @@
+---
+title: "Sermon 2840 — Laying the Hand on the Sacrifice"
+linkTitle: "Sermon 2840"
+description: "And he shall lay his hand upon the head of the sin offering. (Leviticus 4:29) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2840 | Laying the Hand on the Sacrifice
 
 > And he shall lay his hand upon the head of the sin offering.  

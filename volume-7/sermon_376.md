@@ -1,3 +1,10 @@
+---
+title: "Sermon 376 — Public Meeting Of Our London Baptist Brethren"
+linkTitle: "Sermon 376"
+description: "Sir Morton Peto in the Chair."
+weight: 28
+---
+
 # Sermon 376 | Public Meeting Of Our London Baptist Brethren
 
 Sir Morton Peto in the Chair.

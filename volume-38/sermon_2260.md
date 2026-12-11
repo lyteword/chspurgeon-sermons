@@ -1,3 +1,10 @@
+---
+title: "Sermon 2260 — Christ's Hospital"
+linkTitle: "Sermon 2260"
+description: "He heals the broken in heart, and binds up their wounds. (Psalm 147:3) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2260 | Christ's Hospital
 
 > He heals the broken in heart, and binds up their wounds.  

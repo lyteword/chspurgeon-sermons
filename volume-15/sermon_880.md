@@ -1,3 +1,10 @@
+---
+title: "Sermon 880 — The Former and the Latter Rain"
+linkTitle: "Sermon 880"
+description: "Let us now fear the Lord our God, who gives rain, both the former and the latter, in its season. He reserves for us the appointed weeks of the... (Jeremiah 5:24) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 880 | The Former and the Latter Rain
 
 > Let us now fear the Lord our God, who gives rain, both the former and the latter, in its season. He reserves for us the appointed weeks of the harvest.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3250 — The Growth of Faith"
+linkTitle: "Sermon 3250"
+description: "We are bound to thank God always for you, brethren, as it is meet, because that your faith grows exceedingly. (2 Thessalonians 1:3) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 3250 | The Growth of Faith
 
 > We are bound to thank God always for you, brethren, as it is meet, because that your faith grows exceedingly.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2396 — Eternal Life!"
+linkTitle: "Sermon 2396"
+description: "This is life eternal, that they might know You, the only true God, and Jesus Christ, whom You have sent. (John 17:3) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2396 | Eternal Life!
 
 > This is life eternal, that they might know You, the only true God, and Jesus Christ, whom You have sent.  

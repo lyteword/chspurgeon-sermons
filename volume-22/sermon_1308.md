@@ -1,3 +1,10 @@
+---
+title: "Sermon 1308 — The Recorders"
+linkTitle: "Sermon 1308"
+description: "To record, and to thank and praise the Lord God of Israel. (1 Chronicles 16:4) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1308 | The Recorders
 
 > To record, and to thank and praise the Lord God of Israel.  

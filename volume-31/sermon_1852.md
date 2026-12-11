@@ -1,3 +1,10 @@
+---
+title: "Sermon 1852 — The Modern Dead Sea and the Living Waters"
+linkTitle: "Sermon 1852"
+description: "The waters shall be healed. (Ezekiel 47:8) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1852 | The Modern Dead Sea and the Living Waters
 
 > The waters shall be healed.  

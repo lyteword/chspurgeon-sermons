@@ -1,3 +1,10 @@
+---
+title: "Sermon 616 — The Special Call And The Unfailing Result"
+linkTitle: "Sermon 616"
+description: "God is faithful, by whom you were called unto the fellowship of His Son Jesus Christ our Lord. (1 Corinthians 1:9) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 616 | The Special Call And The Unfailing Result
 
 > God is faithful, by whom you were called unto the fellowship of His Son Jesus Christ our Lord.  

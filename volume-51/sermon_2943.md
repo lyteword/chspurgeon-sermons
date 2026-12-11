@@ -1,3 +1,10 @@
+---
+title: "Sermon 2943 — Restraining Prayer"
+linkTitle: "Sermon 2943"
+description: "You...restrain prayer before God. (Job 15:4) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2943 | Restraining Prayer
 
 > You...restrain prayer before God.  

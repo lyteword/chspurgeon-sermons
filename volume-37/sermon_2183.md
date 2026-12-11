@@ -1,3 +1,10 @@
+---
+title: "Sermon 2183 — A Gracious Dismissal"
+linkTitle: "Sermon 2183"
+description: "And He said to the woman, Your faith has saved you; go in peace. (Luke 7:50) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2183 | A Gracious Dismissal
 
 > And He said to the woman, Your faith has saved you; go in peace.  

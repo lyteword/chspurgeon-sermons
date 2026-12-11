@@ -1,3 +1,10 @@
+---
+title: "Sermon 1514 — The Key-Note of a Choice Sonnet"
+linkTitle: "Sermon 1514"
+description: "My soul doth magnify the Lord. (Luke 1:46) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1514 | The Key-Note of a Choice Sonnet
 
 > My soul doth magnify the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 446 — The Old, Old Story"
+linkTitle: "Sermon 446"
+description: "In due time Christ died for the ungodly. (Romans 5:6) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 446 | The Old, Old Story
 
 > In due time Christ died for the ungodly.  

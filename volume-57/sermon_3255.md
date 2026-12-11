@@ -1,3 +1,10 @@
+---
+title: "Sermon 3255 — The Pearl of Patience"
+linkTitle: "Sermon 3255"
+description: "You have heard of the patience of Job, and have seen the end of the Lord, that the Lord is full of pity and of tender mercy. (James 5:11) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 3255 | The Pearl of Patience
 
 > You have heard of the patience of Job, and have seen the end of the Lord, that the Lord is full of pity and of tender mercy.  

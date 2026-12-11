@@ -1,3 +1,10 @@
+---
+title: "Sermon 2448 — \"Herein Is Love\""
+linkTitle: "Sermon 2448"
+description: "Herein is love, not that we loved God, but that He loved us, and sent His Son to be the propitiation for our sins. (1 John 4:10) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2448 | "Herein Is Love"
 
 > Herein is love, not that we loved God, but that He loved us, and sent His Son to be the propitiation for our sins.  

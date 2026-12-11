@@ -1,3 +1,10 @@
+---
+title: "Sermon 897 — The First Cry from the Cross"
+linkTitle: "Sermon 897"
+description: "Then said Jesus, Father, forgive them; for they know not what they do. (Luke 23:34) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 897 | The First Cry from the Cross
 
 > Then said Jesus, Father, forgive them; for they know not what they do.  

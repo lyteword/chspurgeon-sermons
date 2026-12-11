@@ -1,3 +1,10 @@
+---
+title: "Sermon 3385 — The Savior's Thirst"
+linkTitle: "Sermon 3385"
+description: "After this, Jesus, knowing that all things were now accomplished, that the Scripture might be fulfilled, said, I thirst. (John 19:28) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 3385 | The Savior's Thirst
 
 > After this, Jesus, knowing that all things were now accomplished, that the Scripture might be fulfilled, said, I thirst.  

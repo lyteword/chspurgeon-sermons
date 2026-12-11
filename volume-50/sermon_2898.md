@@ -1,3 +1,10 @@
+---
+title: "Sermon 2898 — The Search Warrant"
+linkTitle: "Sermon 2898"
+description: "But there are some of you that believe not. (John 6:64) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2898 | The Search Warrant
 
 > But there are some of you that believe not.  

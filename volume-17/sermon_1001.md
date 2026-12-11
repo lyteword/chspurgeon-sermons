@@ -1,3 +1,10 @@
+---
+title: "Sermon 1001 — Altogether Lovely"
+linkTitle: "Sermon 1001"
+description: "Yes, he is altogether lovely. (Song of Solomon 5:16) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1001 | Altogether Lovely
 
 > Yes, he is altogether lovely.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1221 — Opening the Mouth"
+linkTitle: "Sermon 1221"
+description: "Open your mouth wide, and I will fill it. (Psalm 81:10) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1221 | Opening the Mouth
 
 > Open your mouth wide, and I will fill it.  

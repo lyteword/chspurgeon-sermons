@@ -1,3 +1,10 @@
+---
+title: "Sermon 1696 — The Bird Escaped from the Snare"
+linkTitle: "Sermon 1696"
+description: "Our soul is escaped as a bird out of the snare of the fowlers; the snare is broken, and we are escaped. (Psalm 124:7) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1696 | The Bird Escaped from the Snare
 
 > Our soul is escaped as a bird out of the snare of the fowlers; the snare is broken, and we are escaped.  

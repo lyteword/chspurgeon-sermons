@@ -1,3 +1,10 @@
+---
+title: "Sermon 2888 — \"Christ Is All\""
+linkTitle: "Sermon 2888"
+description: "Where there is neither Greek nor Jew, circumcised nor uncircumcised, Barbarian, Scythian, slave nor free, but Christ is All and in all. (Colossians 3:11) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2888 | "Christ Is All"
 
 > Where there is neither Greek nor Jew, circumcised nor uncircumcised, Barbarian, Scythian, slave nor free, but Christ is All and in all.  

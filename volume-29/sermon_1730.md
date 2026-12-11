@@ -1,3 +1,10 @@
+---
+title: "Sermon 1730 — A Cure For Unsavory Meats, or, Salt for the White of an Egg"
+linkTitle: "Sermon 1730"
+description: "Can that which is unsavory be eaten without salt? Or is there any taste in the white of an egg? (Job 6:6) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1730 | A Cure For Unsavory Meats, or, Salt for the White of an Egg
 
 > Can that which is unsavory be eaten without salt? Or is there any taste in the white of an egg?  

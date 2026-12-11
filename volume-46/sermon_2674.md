@@ -1,3 +1,10 @@
+---
+title: "Sermon 2674 — Learning in Private What to Teach in Public"
+linkTitle: "Sermon 2674"
+description: "What I tell you in darkness, speak in light: and what you hear in the ear, preach on the housetops. (Matthew 10:27) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2674 | Learning in Private What to Teach in Public
 
 > What I tell you in darkness, speak in light: and what you hear in the ear, preach on the housetops.  

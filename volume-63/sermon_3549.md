@@ -1,3 +1,10 @@
+---
+title: "Sermon 3549 — Little, But Lovely"
+linkTitle: "Sermon 3549"
+description: "Fear not, little flock, for it is your Father's good pleasure to give you the kingdom. (Luke 12:32) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3549 | Little, But Lovely
 
 > Fear not, little flock, for it is your Father's good pleasure to give you the kingdom.  

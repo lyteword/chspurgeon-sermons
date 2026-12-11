@@ -1,3 +1,10 @@
+---
+title: "Sermon 1757 — The New Year's Guest"
+linkTitle: "Sermon 1757"
+description: "I was a stranger, and you took Me in. (Matthew 25:35) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1757 | The New Year's Guest
 
 > I was a stranger, and you took Me in.  

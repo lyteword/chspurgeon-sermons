@@ -1,3 +1,10 @@
+---
+title: "Sermon 3441 — God's Memorial Of His People"
+linkTitle: "Sermon 3441"
+description: "Behold I have engraved you upon the palms of My hands. (Isaiah 49:16) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3441 | God's Memorial Of His People
 
 > Behold I have engraved you upon the palms of My hands.  

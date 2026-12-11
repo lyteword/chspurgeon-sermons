@@ -1,3 +1,10 @@
+---
+title: "Sermon 2664 — Things Unknown"
+linkTitle: "Sermon 2664"
+description: "Call unto Me, and I will answer you, and show you great and mighty things which you know not. (Jeremiah 33:3) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2664 | Things Unknown
 
 > Call unto Me, and I will answer you, and show you great and mighty things which you know not.  

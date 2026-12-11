@@ -1,3 +1,10 @@
+---
+title: "Sermon 2876 — Christ's Crowning Glory"
+linkTitle: "Sermon 2876"
+description: "His glory is great in Your salvation: honor and majesty have You laid upon Him. (Psalm 21:5) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2876 | Christ's Crowning Glory
 
 > His glory is great in Your salvation: honor and majesty have You laid upon Him.  

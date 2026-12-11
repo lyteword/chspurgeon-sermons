@@ -1,3 +1,10 @@
+---
+title: "Sermon 1046 — Covenant Blessings"
+linkTitle: "Sermon 1046"
+description: "A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give... (Ezekiel 36:26-27) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1046 | Covenant Blessings
 
 > A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh. And I will put My Spirit within you, and cause you to walk in My statutes and you shall keep My judgments, and do them.  

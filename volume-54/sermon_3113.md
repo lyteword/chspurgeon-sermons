@@ -1,3 +1,10 @@
+---
+title: "Sermon 3113 — Gratitude for Great Deliverances"
+linkTitle: "Sermon 3113"
+description: "For He has looked down from the height of His sanctuary; from Heaven did the Lord behold the earth, to hear the groaning of the prisoner, to loose... (Psalm 102:19-22) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 3113 | Gratitude for Great Deliverances
 
 > For He has looked down from the height of His sanctuary; from Heaven did the Lord behold the earth, to hear the groaning of the prisoner, to loose those that are appointed to death; to declare the name of the Lord in Zion, and His praise in Jerusalem; when the people are gathered together, and the kingdoms, to serve the Lord.  

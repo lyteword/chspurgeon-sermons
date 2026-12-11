@@ -1,3 +1,10 @@
+---
+title: "Sermon 2424 — The New Song On Earth"
+linkTitle: "Sermon 2424"
+description: "He has put a new song in my mouth, even praise unto our God: many shall see it, and fear, and shall trust in the Lord. (Psalm 40:3) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2424 | The New Song On Earth
 
 > He has put a new song in my mouth, even praise unto our God: many shall see it, and fear, and shall trust in the Lord.  

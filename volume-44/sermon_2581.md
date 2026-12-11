@@ -1,3 +1,10 @@
+---
+title: "Sermon 2581 — Perfection in Christ"
+linkTitle: "Sermon 2581"
+description: "Perfect in Christ Jesus. (Colossians 1:28) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2581 | Perfection in Christ
 
 > Perfect in Christ Jesus.  

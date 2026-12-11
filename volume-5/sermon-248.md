@@ -1,3 +1,10 @@
+---
+title: "Sermon 248 — Little Sins"
+linkTitle: "Sermon 248"
+description: "Is it not a little one? (Genesis 19:20) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 248 | Little Sins
 
 > Is it not a little one?  

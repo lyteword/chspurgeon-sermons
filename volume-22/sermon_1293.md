@@ -1,3 +1,10 @@
+---
+title: "Sermon 1293 — The Unknown Ways of Love"
+linkTitle: "Sermon 1293"
+description: "Jesus answered and said unto him, What I do you know not now; but you shall know hereafter. (John 13:7) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1293 | The Unknown Ways of Love
 
 > Jesus answered and said unto him, What I do you know not now; but you shall know hereafter.  

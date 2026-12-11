@@ -1,3 +1,10 @@
+---
+title: "Sermon 334 — Man's Weakness, God's Anointing"
+linkTitle: "Sermon 334"
+description: "I am this day weak, though anointed king; and these men, the sons of Zeruiah, are too hard for me. (2 Samuel 3:39) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 334 | Man's Weakness, God's Anointing
 
 > I am this day weak, though anointed king; and these men, the sons of Zeruiah, are too hard for me.  

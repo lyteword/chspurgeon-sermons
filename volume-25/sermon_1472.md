@@ -1,3 +1,10 @@
+---
+title: "Sermon 1472 — The Glory, Unity and Triumph of the Church"
+linkTitle: "Sermon 1472"
+description: "And the Glory which You gave Me, I have given them; that they may be one, even as We are One: in them, and You in Me, that they may be made perfect... (John 17:22-23) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1472 | The Glory, Unity and Triumph of the Church
 
 > And the Glory which You gave Me, I have given them; that they may be one, even as We are One: in them, and You in Me, that they may be made perfect in one; and that the world may know that You have sent Me and have loved them, as You have loved Me.  

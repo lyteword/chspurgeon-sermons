@@ -1,3 +1,10 @@
+---
+title: "Sermon 1606 — Ziklag: Or David Encouraging Himself In God"
+linkTitle: "Sermon 1606"
+description: "And David was greatly distressed; for the people spoke of stoning him because the soul of all the people was grieved, every man for his sons and... (1 Samuel 30:6,8) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1606 | Ziklag: Or David Encouraging Himself In God
 
 > And David was greatly distressed; for the people spoke of stoning him because the soul of all the people was grieved, every man for his sons and for his daughters. But David encouraged himself in the Lord his God. And David enquired of the Lord, saying, Shall I pursue after this troop? Shall I overtake them? And He answered him, Pursue, for you shall surely overtake them and without fail recover all.  

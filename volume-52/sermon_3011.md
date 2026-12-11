@@ -1,3 +1,10 @@
+---
+title: "Sermon 3011 — Faith First, Confession Following"
+linkTitle: "Sermon 3011"
+description: "For with the heart, man believes unto righteousness, and with the mouth, confession is made unto salvation. (Romans 10:10) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 3011 | Faith First, Confession Following
 
 > For with the heart, man believes unto righteousness, and with the mouth, confession is made unto salvation.  

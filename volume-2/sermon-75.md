@@ -1,3 +1,10 @@
+---
+title: "Sermon 75 — Final Perseverance"
+linkTitle: "Sermon 75"
+description: "For it is impossible for those who were once enlightened, and have tasted of the heavenly gift, and were made partakers of the Holy Ghost, And have... (Hebrews 6:4-6) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 75 | Final Perseverance
 
 > For it is impossible for those who were once enlightened, and have tasted of the heavenly gift, and were made partakers of the Holy Ghost, And have tasted the good word of God, and the powers of the world to come, If they shall fall away, to renew them again unto repentance; seeing they crucify to themselves the Son of God afresh, and put him to an open shame.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2441 — The Lord's Knowledge, Our Safeguard"
+linkTitle: "Sermon 2441"
+description: "The Lord knows how to deliver the godly out of temptations, and to reserve the unjust unto the Day of Judgment to be punished. (2 Peter 2:9) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2441 | The Lord's Knowledge, Our Safeguard
 
 > The Lord knows how to deliver the godly out of temptations, and to reserve the unjust unto the Day of Judgment to be punished.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1006 — Christ Is All"
+linkTitle: "Sermon 1006"
+description: "Christ is all in all. (Colossians 3:11) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1006 | Christ Is All
 
 > Christ is all in all.  

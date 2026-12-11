@@ -1,3 +1,10 @@
+---
+title: "Sermon 1028 — The Glorious Master and the Swooning Disciple"
+linkTitle: "Sermon 1028"
+description: "And when I saw him, I fell at his feet as dead. And he laid his right hand upon me, saying unto me, Fear not; I am the first and the last: I am... (Revelation 1:17-18) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1028 | The Glorious Master and the Swooning Disciple
 
 > And when I saw him, I fell at his feet as dead. And he laid his right hand upon me, saying unto me, Fear not; I am the first and the last: I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 11 — The People's Christ"
+linkTitle: "Sermon 11"
+description: "I have exalted one chosen out of the people. (Psalm 89:19) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 11 | The People's Christ
 
 > I have exalted one chosen out of the people.  

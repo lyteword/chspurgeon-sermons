@@ -1,3 +1,10 @@
+---
+title: "Sermon 2106 — In the Garden With Him"
+linkTitle: "Sermon 2106"
+description: "One of the servants of the high priest, being his kinsman whose ear Peter cut off, said, Did not I see you in the garden with Him? (John 18:26) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2106 | In the Garden With Him
 
 > One of the servants of the high priest, being his kinsman whose ear Peter cut off, said, Did not I see you in the garden with Him?  

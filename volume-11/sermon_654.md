@@ -1,3 +1,10 @@
+---
+title: "Sermon 654 — Memory: The Handmaid Of Hope"
+linkTitle: "Sermon 654"
+description: "This I recall to my mind, therefore have I hope. (Lamentations 3:21) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 654 | Memory: The Handmaid Of Hope
 
 > This I recall to my mind, therefore have I hope.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 209 — The Way of Salvation"
+linkTitle: "Sermon 209"
+description: "Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved. (Acts 4:12) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 209 | The Way of Salvation
 
 > Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.  

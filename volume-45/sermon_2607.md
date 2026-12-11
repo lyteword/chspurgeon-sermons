@@ -1,3 +1,10 @@
+---
+title: "Sermon 2607 — Foretastes of the Heavenly Life"
+linkTitle: "Sermon 2607"
+description: "And they took of the fruit of the land in their hands, and brought it down unto us, and brought us word again, and said, It is a good land which... (Deuteronomy 1:25) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2607 | Foretastes of the Heavenly Life
 
 > And they took of the fruit of the land in their hands, and brought it down unto us, and brought us word again, and said, It is a good land which the Lord our God does give us.  

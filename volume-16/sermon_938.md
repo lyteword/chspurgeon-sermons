@@ -1,3 +1,10 @@
+---
+title: "Sermon 938 — A Good Soldier of Jesus Christ"
+linkTitle: "Sermon 938"
+description: "A good soldier of Jesus Christ. (2 Timothy 2:2,3) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 938 | A Good Soldier of Jesus Christ
 
 > A good soldier of Jesus Christ.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1357 — A Business-Like Account"
+linkTitle: "Sermon 1357"
+description: "But what things were gain to me, those I counted loss for Christ. Yet indeed, I also count all things loss for the excellency of the knowledge... (Philippians 3:7-9) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1357 | A Business-Like Account
 
 > But what things were gain to me, those I counted loss for Christ. Yet indeed, I also count all things loss for the excellency of the knowledge of Christ Jesus my Lord, for whom I have suffered the loss of all things, and count them but dung, that I may win Christ, and be found in Him, not having my own righteousness, which is of the law, but that which is through the faith of Christ, the righteousness which is of God by faith.  

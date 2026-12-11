@@ -1,3 +1,10 @@
+---
+title: "Sermon 3558 — A Plea From the Cross"
+linkTitle: "Sermon 3558"
+description: "Father, forgive them, for they know not what they do. (Luke 23:34) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 3558 | A Plea From the Cross
 
 > Father, forgive them, for they know not what they do.  

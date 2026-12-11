@@ -1,3 +1,10 @@
+---
+title: "Sermon 3474 — Blessings Manifold and Marvelous"
+linkTitle: "Sermon 3474"
+description: "He delivered me, because He delighted in me. (Psalm 18:19) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3474 | Blessings Manifold and Marvelous
 
 > He delivered me, because He delighted in me.  

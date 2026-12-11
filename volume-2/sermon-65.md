@@ -1,3 +1,10 @@
+---
+title: "Sermon 65 — Lions Lacking, But the Children Satisfied"
+linkTitle: "Sermon 65"
+description: "The young lions do lack, and suffer hunger; but they that seek the Lord shall not want any good thing. (Psalm 34:10) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 65 | Lions Lacking, But the Children Satisfied
 
 > The young lions do lack, and suffer hunger; but they that seek the Lord shall not want any good thing.  

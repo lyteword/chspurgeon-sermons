@@ -1,3 +1,10 @@
+---
+title: "Sermon 1178 — Glorying in the Lord"
+linkTitle: "Sermon 1178"
+description: "He that glories, let him glory in the Lord. (1 Corinthians 1:31) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1178 | Glorying in the Lord
 
 > He that glories, let him glory in the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2957 — Advance!"
+linkTitle: "Sermon 2957"
+description: "The Lord our God spoke unto us in Horeb, saying, You have dwelt long enough in this mountain. (Deuteronomy 1:6) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2957 | Advance!
 
 > The Lord our God spoke unto us in Horeb, saying, You have dwelt long enough in this mountain.  

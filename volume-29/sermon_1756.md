@@ -1,3 +1,10 @@
+---
+title: "Sermon 1756 — Renewing Strength"
+linkTitle: "Sermon 1756"
+description: "They that wait upon the Lord shall renew their strength. (Isaiah 40:31) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1756 | Renewing Strength
 
 > They that wait upon the Lord shall renew their strength.  

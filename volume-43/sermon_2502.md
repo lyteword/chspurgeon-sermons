@@ -1,3 +1,10 @@
+---
+title: "Sermon 2502 — Grace and Glory"
+linkTitle: "Sermon 2502"
+description: "The Lord will give grace and glory. (Psalm 84:11) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2502 | Grace and Glory
 
 > The Lord will give grace and glory.  

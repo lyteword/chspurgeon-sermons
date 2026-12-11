@@ -1,3 +1,10 @@
+---
+title: "Sermon 1017 — The Talking Book"
+linkTitle: "Sermon 1017"
+description: "When you awake, it shall talk with you. (Proverbs 6:22) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1017 | The Talking Book
 
 > When you awake, it shall talk with you.  

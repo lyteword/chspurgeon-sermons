@@ -1,3 +1,10 @@
+---
+title: "Sermon 2701 — Jesus Joyfully Received"
+linkTitle: "Sermon 2701"
+description: "He... received Him joyfully. (Luke 19:6) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2701 | Jesus Joyfully Received
 
 > He... received Him joyfully.  

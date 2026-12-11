@@ -1,3 +1,10 @@
+---
+title: "Sermon 3470 — An Earnest Entreaty"
+linkTitle: "Sermon 3470"
+description: "Show Your marvelous loving kindness. (Psalm 17:7) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 3470 | An Earnest Entreaty
 
 > Show Your marvelous loving kindness.  

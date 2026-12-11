@@ -1,3 +1,10 @@
+---
+title: "Sermon 1224 — Jesus, The Stumbling Stone Of Unbelievers"
+linkTitle: "Sermon 1224"
+description: "Unto you therefore which believe He is precious: but unto them which are disobedient, the stone which the builders disallowed, the same is made the... (1 Peter 2:7,8) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1224 | Jesus, The Stumbling Stone Of Unbelievers
 
 > Unto you therefore which believe He is precious: but unto them which are disobedient, the stone which the builders disallowed, the same is made the head of the corner, and a stone of stumbling, and a rock of offense, even to them which stumble at the word, being disobedient.  

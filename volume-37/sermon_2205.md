@@ -1,3 +1,10 @@
+---
+title: "Sermon 2205 — \"My Times Are In Your Hand\""
+linkTitle: "Sermon 2205"
+description: "My times are in Your hand. (Psalm 31:15) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2205 | "My Times Are In Your Hand"
 
 > My times are in Your hand.  

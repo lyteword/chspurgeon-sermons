@@ -1,3 +1,10 @@
+---
+title: "Sermon 257 — The Scales of Judgment"
+linkTitle: "Sermon 257"
+description: "Tekel; Thou art weighed in the balances, and art found wanting. (Daniel 5:27) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 257 | The Scales of Judgment
 
 > Tekel; Thou art weighed in the balances, and art found wanting.  

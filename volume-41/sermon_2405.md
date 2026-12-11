@@ -1,3 +1,10 @@
+---
+title: "Sermon 2405 — Joy, a Duty"
+linkTitle: "Sermon 2405"
+description: "Rejoice in the Lord always: and again I say, Rejoice. (Philippians 4:4) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2405 | Joy, a Duty
 
 > Rejoice in the Lord always: and again I say, Rejoice.  

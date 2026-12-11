@@ -1,3 +1,10 @@
+---
+title: "Sermon 2907 — The Holy Spirit Glorifying Christ"
+linkTitle: "Sermon 2907"
+description: "He will glorify Me, for He will take of what is Mine and declare it to you. (John 16:14) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2907 | The Holy Spirit Glorifying Christ
 
 > He will glorify Me, for He will take of what is Mine and declare it to you.  

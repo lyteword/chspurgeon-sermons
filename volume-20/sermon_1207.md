@@ -1,3 +1,10 @@
+---
+title: "Sermon 1207 — A Solemn Impeachment of Unbelievers"
+linkTitle: "Sermon 1207"
+description: "He that believes not God has made Him a liar; because he believes not the record that God gave of His Son. (1 John 5:10) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1207 | A Solemn Impeachment of Unbelievers
 
 > He that believes not God has made Him a liar; because he believes not the record that God gave of His Son.  

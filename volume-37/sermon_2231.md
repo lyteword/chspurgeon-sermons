@@ -1,3 +1,10 @@
+---
+title: "Sermon 2231 — An Urgent Request for an Immediate Answer"
+linkTitle: "Sermon 2231"
+description: "And now if you will deal kindly and truly with my master, tell me: and if not, tell me; that I may turn to the right hand, or to the left. (Genesis 24:49) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2231 | An Urgent Request for an Immediate Answer
 
 > And now if you will deal kindly and truly with my master, tell me: and if not, tell me; that I may turn to the right hand, or to the left.  

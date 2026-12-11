@@ -1,3 +1,10 @@
+---
+title: "Sermon 2059 — The Miracles of Our Lord's Death"
+linkTitle: "Sermon 2059"
+description: "Jesus, when He had cried again with a loud voice, yielded up the ghost. And, behold, the veil of the temple was rent in two from the top to the... (Matthew 27:50-53) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 2059 | The Miracles of Our Lord's Death
 
 > Jesus, when He had cried again with a loud voice, yielded up the ghost. And, behold, the veil of the temple was rent in two from the top to the bottom. And the earth did quake and the rocks rent; and the graves were opened. And many bodies of the saints which slept, arose and came out of the graves after His resurrection and went into the holy city and appeared unto many.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 435 — Obtaining Promises"
+linkTitle: "Sermon 435"
+description: "Who through faith obtained promises. (Hebrews 11:33) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 435 | Obtaining Promises
 
 > Who through faith obtained promises.  

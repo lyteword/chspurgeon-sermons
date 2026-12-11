@@ -1,3 +1,10 @@
+---
+title: "Sermon 589 — Jesus Meeting His Warriors"
+linkTitle: "Sermon 589"
+description: "And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the Most High God. And he blessed him and said, Blessed be... (Genesis 14:18-20) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 589 | Jesus Meeting His Warriors
 
 > And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the Most High God. And he blessed him and said, Blessed be Abram of the Most High God, possessor of Heaven and earth: and blessed be the Most High God, which has delivered your enemies into your hand. And he gave him tithes of all.  

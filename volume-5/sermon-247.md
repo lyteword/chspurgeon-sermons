@@ -1,3 +1,10 @@
+---
+title: "Sermon 247 — The Best of Masters"
+linkTitle: "Sermon 247"
+description: "Peace I leave with you; my peace I give unto you; not as the world giveth, I give unto you. (John 14:27) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 247 | The Best of Masters
 
 > Peace I leave with you; my peace I give unto you; not as the world giveth, I give unto you.  

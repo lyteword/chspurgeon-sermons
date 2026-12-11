@@ -1,3 +1,10 @@
+---
+title: "Sermon 2531 — A Boundless Benediction"
+linkTitle: "Sermon 2531"
+description: "By the Almighty, who shall bless you with blessings of Heaven above, blessings of the deep that lies under. (Genesis 49:25) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2531 | A Boundless Benediction
 
 > By the Almighty, who shall bless you with blessings of Heaven above, blessings of the deep that lies under.  

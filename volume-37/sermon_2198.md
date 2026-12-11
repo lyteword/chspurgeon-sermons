@@ -1,3 +1,10 @@
+---
+title: "Sermon 2198 — The Census of Israel"
+linkTitle: "Sermon 2198"
+description: "These are they that were numbered by Moses and Eleazar, the priest, who numbered the children of Israel in the plains of Moab by Jordan near... (Numbers 26:63-65) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2198 | The Census of Israel
 
 > These are they that were numbered by Moses and Eleazar, the priest, who numbered the children of Israel in the plains of Moab by Jordan near Jericho. But among these there was not a man of them whom Moses and Aaron, the Priest, numbered, when they numbered the children of Israel in the wilderness of Sinai. For the Lord had said of them, They shall surely die in the wilderness. And there was not left a man of them, save Caleb the son of Jephunneh, and Joshua the son of Nun.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1138 — Morning And Evening Songs"
+linkTitle: "Sermon 1138"
+description: "To show forth Your loving kindness in the morning, and Your faithfulness every night. (Psalm 92:2) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1138 | Morning And Evening Songs
 
 > To show forth Your loving kindness in the morning, and Your faithfulness every night.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2292 — Abraham, a Pattern To Believers"
+linkTitle: "Sermon 2292"
+description: "By faith he (Abraham) sojourned in the land of promise, as in a strange country, dwelling in tabernacles with Isaac and Jacob, the heirs with him... (Hebrews 11:9,10) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2292 | Abraham, a Pattern To Believers
 
 > By faith he (Abraham) sojourned in the land of promise, as in a strange country, dwelling in tabernacles with Isaac and Jacob, the heirs with him of the same promise: for he looked for a city which has foundations, whose Builder and Maker is God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3310 — Prompt Obedience"
+linkTitle: "Sermon 3310"
+description: "As soon as they hear of me, they shall obey me: the strangers shall submit themselves unto me. (Psalm 18:44) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 3310 | Prompt Obedience
 
 > As soon as they hear of me, they shall obey me: the strangers shall submit themselves unto me.  

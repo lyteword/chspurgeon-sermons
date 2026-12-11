@@ -1,3 +1,10 @@
+---
+title: "Sermon 3399 — Good Talk"
+linkTitle: "Sermon 3399"
+description: "Talk you of all His wondrous works. (1 Chronicles 16:9) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 3399 | Good Talk
 
 > Talk you of all His wondrous works.  

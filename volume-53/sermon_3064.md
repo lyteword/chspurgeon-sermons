@@ -1,3 +1,10 @@
+---
+title: "Sermon 3064 — \"And It Was So\""
+linkTitle: "Sermon 3064"
+description: "And it was so. (Genesis 1:7) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 3064 | "And It Was So"
 
 > And it was so.  

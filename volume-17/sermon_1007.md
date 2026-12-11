@@ -1,3 +1,10 @@
+---
+title: "Sermon 1007 — North and South"
+linkTitle: "Sermon 1007"
+description: "I will say to the north, Give up; and to the south, keep not back. (Isaiah 43:6) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1007 | North and South
 
 > I will say to the north, Give up; and to the south, keep not back.  

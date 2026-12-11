@@ -1,3 +1,10 @@
+---
+title: "Sermon 538 — Caleb: The Man For The Times"
+linkTitle: "Sermon 538"
+description: "But My servant Caleb, because he had another spirit in him and has followed Me fully, him will I bring into the land he went. And his seed shall... (Numbers 14:24) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 538 | Caleb: The Man For The Times
 
 > But My servant Caleb, because he had another spirit in him and has followed Me fully, him will I bring into the land he went. And his seed shall possess it.  

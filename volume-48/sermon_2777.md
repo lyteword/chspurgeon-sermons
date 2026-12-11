@@ -1,3 +1,10 @@
+---
+title: "Sermon 2777 — The Queen of Sheba, a Sign"
+linkTitle: "Sermon 2777"
+description: "The queen of the South will rise up in the judgment with this generation and condemn it, for she came from the ends of the earth to hear the wisdom... (Matthew 12:42) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2777 | The Queen of Sheba, a Sign
 
 > The queen of the South will rise up in the judgment with this generation and condemn it, for she came from the ends of the earth to hear the wisdom of Solomon; and indeed a greater than Solomon is here.  

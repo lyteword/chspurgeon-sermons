@@ -1,3 +1,10 @@
+---
+title: "Sermon 2386 — The Drawings Of Divine Love"
+linkTitle: "Sermon 2386"
+description: "No man can come to Me, except the Father who sent Me draws him and I will raise him up at the last day. It is written in the Prophets, 'And they... (John 6:44,45) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2386 | The Drawings Of Divine Love
 
 > No man can come to Me, except the Father who sent Me draws him and I will raise him up at the last day. It is written in the Prophets, 'And they shall all be taught by God.' Therefore, everyone who has heard, and has learned of the Father, comes unto Me.  

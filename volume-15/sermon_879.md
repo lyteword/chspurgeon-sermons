@@ -1,3 +1,10 @@
+---
+title: "Sermon 879 — An Assuredly Good Thing"
+linkTitle: "Sermon 879"
+description: "It is good for me to draw near to God. (Psalm 73:28) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 879 | An Assuredly Good Thing
 
 > It is good for me to draw near to God.  

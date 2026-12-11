@@ -1,3 +1,10 @@
+---
+title: "Sermon 1226 — The Secret Of Health"
+linkTitle: "Sermon 1226"
+description: "I shall yet praise Him who is the health of my countenance and my God. (Psalm 42:11) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1226 | The Secret Of Health
 
 > I shall yet praise Him who is the health of my countenance and my God.  

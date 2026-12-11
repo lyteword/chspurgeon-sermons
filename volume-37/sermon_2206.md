@@ -1,3 +1,10 @@
+---
+title: "Sermon 2206 — \"Am I a Sea, Or a Whale?\""
+linkTitle: "Sermon 2206"
+description: "Am I a sea, or a whale, that You set a watch over me? (Job 7:12) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2206 | "Am I a Sea, Or a Whale?"
 
 > Am I a sea, or a whale, that You set a watch over me?  

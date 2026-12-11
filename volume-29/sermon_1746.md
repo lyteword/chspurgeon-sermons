@@ -1,3 +1,10 @@
+---
+title: "Sermon 1746 — The Devil's Last Throw"
+linkTitle: "Sermon 1746"
+description: "And as he was yet a coming, the devil threw him down, and tare him. (Luke 9:42) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1746 | The Devil's Last Throw
 
 > And as he was yet a coming, the devil threw him down, and tare him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2976 — Order Is Heaven's First Law"
+linkTitle: "Sermon 2976"
+description: "Neither shall one thrust another; they shall walk everyone in his path. (Joel 2:8) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2976 | Order Is Heaven's First Law
 
 > Neither shall one thrust another; they shall walk everyone in his path.  

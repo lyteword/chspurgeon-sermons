@@ -1,3 +1,10 @@
+---
+title: "Sermon 2824 — Mocked of the Soldiers"
+linkTitle: "Sermon 2824"
+description: "And when they had platted a crown of thorns, they put it upon His head, and a reed in His right hand: and they bowed the knee before Him, and mocked... (Matthew 27:29) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2824 | Mocked of the Soldiers
 
 > And when they had platted a crown of thorns, they put it upon His head, and a reed in His right hand: and they bowed the knee before Him, and mocked Him, saying, Hail, King of the Jews!  

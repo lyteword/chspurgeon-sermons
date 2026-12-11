@@ -1,3 +1,10 @@
+---
+title: "Sermon 1712 — Filling the Empty Vessels"
+linkTitle: "Sermon 1712"
+description: "But my God shall supply all your need according to His riches in glory by Christ Jesus. (Philippians 4:19) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1712 | Filling the Empty Vessels
 
 > But my God shall supply all your need according to His riches in glory by Christ Jesus.  

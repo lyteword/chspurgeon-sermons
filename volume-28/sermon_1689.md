@@ -1,3 +1,10 @@
+---
+title: "Sermon 1689 — The General Convocation Around Mount Zion"
+linkTitle: "Sermon 1689"
+description: "But you are come unto mount Zion, and unto the city of the living God, the heavenly Jerusalem, and to an innumerable company of angels, to the... (Hebrews 12:22-24) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1689 | The General Convocation Around Mount Zion
 
 > But you are come unto mount Zion, and unto the city of the living God, the heavenly Jerusalem, and to an innumerable company of angels, to the general assembly and church of the first-born, which are written in Heaven, and to God the Judge of all, and to the spirits of just men made perfect, and to Jesus the Mediator of the new covenant, and to the blood of sprinkling, that speaks better things than that of Abel.  

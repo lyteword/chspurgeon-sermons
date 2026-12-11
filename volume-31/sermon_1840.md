@@ -1,3 +1,10 @@
+---
+title: "Sermon 1840 — The Bond of the Covenant"
+linkTitle: "Sermon 1840"
+description: "And I will bring you out from the people, and will gather you out of the countries where you are scattered, with a mighty hand, and with an... (Ezekiel 20:34-38) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1840 | The Bond of the Covenant
 
 > And I will bring you out from the people, and will gather you out of the countries where you are scattered, with a mighty hand, and with an outstretched arm, and with fury poured out. And I will bring you into the wilderness of the people, and there will I plead with you face to face. Like as I pleaded with your fathers in the wilderness of the land of Egypt, so will I plead with you, says the Lord God. And I will cause you to pass under the rod, and I will bring you into the bond of the Covenant: And I will purge out from among you the rebels, and them that transgress against Me: I will bring them forth out of the country where they sojourn, and they shall not enter into the land of Israel: and you shall know that I am the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 637 — The Dove's Return To The Ark"
+linkTitle: "Sermon 637"
+description: "But the dove found no rest for the soles of her feet and she returned unto him into the ark, for the waters were on the face of the whole earth. Then... (Genesis 8:9) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 637 | The Dove's Return To The Ark
 
 > But the dove found no rest for the soles of her feet and she returned unto him into the ark, for the waters were on the face of the whole earth. Then he put forth his hand and took her and pulled her in unto him into the ark.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1639 — Acceptable Service"
+linkTitle: "Sermon 1639"
+description: "Therefore, since we are receiving a kingdom which cannot be moved, let us have grace, by which we may serve God acceptably with reverence and... (Hebrews 12:28,29) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1639 | Acceptable Service
 
 > Therefore, since we are receiving a kingdom which cannot be moved, let us have grace, by which we may serve God acceptably with reverence and godly fear. For our God is a consuming fire.  

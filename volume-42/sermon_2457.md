@@ -1,3 +1,10 @@
+---
+title: "Sermon 2457 — Job's Resignation"
+linkTitle: "Sermon 2457"
+description: "Then Job arose, tore his clothes, and shaved his head, and fell to the ground, and worshipped, and said, Naked I came from my mother's womb, and naked... (Job 1:20-22) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2457 | Job's Resignation
 
 > Then Job arose, tore his clothes, and shaved his head, and fell to the ground, and worshipped, and said, Naked I came from my mother's womb, and naked shall I return there: the Lord gave, and the Lord has taken away; blessed be the name of the Lord. In all this Job sinned not, nor charged God foolishly.  

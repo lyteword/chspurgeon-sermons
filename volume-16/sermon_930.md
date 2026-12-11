@@ -1,3 +1,10 @@
+---
+title: "Sermon 930 — Away With Fear"
+linkTitle: "Sermon 930"
+description: "Fear you not. For I am with you; be not dismayed; for I am your God: I will strengthen you; yes, I will help you; yes, I will uphold you with the... (Isaiah 41:10) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 930 | Away With Fear
 
 > Fear you not. For I am with you; be not dismayed; for I am your God: I will strengthen you; yes, I will help you; yes, I will uphold you with the right hand of My righteousness.  

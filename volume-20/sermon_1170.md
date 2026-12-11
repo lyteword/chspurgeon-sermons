@@ -1,3 +1,10 @@
+---
+title: "Sermon 1170 — \"By All Means, Save Some\""
+linkTitle: "Sermon 1170"
+description: "That I might, by all means, save some. (1 Corinthians 9:22) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1170 | "By All Means, Save Some"
 
 > That I might, by all means, save some.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2140 — A Homily for Humble Folks"
+linkTitle: "Sermon 2140"
+description: "Surely I am more stupid than any man, and have not the understanding of a man. (Proverbs 30:2) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2140 | A Homily for Humble Folks
 
 > Surely I am more stupid than any man, and have not the understanding of a man.  

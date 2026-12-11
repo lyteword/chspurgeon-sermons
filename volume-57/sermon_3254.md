@@ -1,3 +1,10 @@
+---
+title: "Sermon 3254 — The Curse Removed"
+linkTitle: "Sermon 3254"
+description: "Christ has redeemed us from the curse of the Law, being made a curse for us: for it is written, Cursed is every one that hangs on a tree. (Galatians 3:13) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 3254 | The Curse Removed
 
 > Christ has redeemed us from the curse of the Law, being made a curse for us: for it is written, Cursed is every one that hangs on a tree.  

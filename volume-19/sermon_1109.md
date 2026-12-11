@@ -1,3 +1,10 @@
+---
+title: "Sermon 1109 — The Light of the World"
+linkTitle: "Sermon 1109"
+description: "You are the light of the world. (Matthew 5:14) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1109 | The Light of the World
 
 > You are the light of the world.  

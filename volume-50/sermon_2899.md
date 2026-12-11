@@ -1,3 +1,10 @@
+---
+title: "Sermon 2899 — \"To You\""
+linkTitle: "Sermon 2899"
+description: "To you is the word of this salvation sent. (Acts 13:26) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2899 | "To You"
 
 > To you is the word of this salvation sent.  

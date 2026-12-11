@@ -1,3 +1,10 @@
+---
+title: "Sermon 1797 — How To Meet the Doctrine of Election"
+linkTitle: "Sermon 1797"
+description: "But He answered and said, I am not sent but unto the lost sheep of the house of Israel. Then came she and worshipped Him, saying, Lord, help me. (Matthew 15:24,25) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1797 | How To Meet the Doctrine of Election
 
 > But He answered and said, I am not sent but unto the lost sheep of the house of Israel. Then came she and worshipped Him, saying, Lord, help me.  

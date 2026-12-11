@@ -1,3 +1,10 @@
+---
+title: "Sermon 3257 — Thoughts and Their Fruit"
+linkTitle: "Sermon 3257"
+description: "The fruit of their thoughts. (Jeremiah 6:19) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 3257 | Thoughts and Their Fruit
 
 > The fruit of their thoughts.  

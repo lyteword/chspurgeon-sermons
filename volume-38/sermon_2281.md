@@ -1,3 +1,10 @@
+---
+title: "Sermon 2281 — Our Lord in the Valley of Humiliation"
+linkTitle: "Sermon 2281"
+description: "And being found in fashion as a Man, He humbled Himself, and became obedient unto death, even the death of the Cross. (Philippians 2:8) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2281 | Our Lord in the Valley of Humiliation
 
 > And being found in fashion as a Man, He humbled Himself, and became obedient unto death, even the death of the Cross.  

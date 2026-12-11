@@ -1,3 +1,10 @@
+---
+title: "Sermon 1835 — The Man Christ Jesus"
+linkTitle: "Sermon 1835"
+description: "Now consider how great this man was. (Hebrews 7:4) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1835 | The Man Christ Jesus
 
 > Now consider how great this man was.  

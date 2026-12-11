@@ -1,3 +1,10 @@
+---
+title: "Sermon 960 — Iconoclast"
+linkTitle: "Sermon 960"
+description: "He removed the high places, and broke the images, and cut down the groves, and broke in pieces the bronze serpent that Moses had made; for until... (2 Kings 18:4,5) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 960 | Iconoclast
 
 > He removed the high places, and broke the images, and cut down the groves, and broke in pieces the bronze serpent that Moses had made; for until those days the children of Israel did burn incense to it. And he called it Nehushtan. He trusted in the Lord God of Israel, so that after him was none like him among all the kings of Judah, nor any that were before him.  

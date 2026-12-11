@@ -1,3 +1,10 @@
+---
+title: "Sermon 1687 — The Law Written in the Heart"
+linkTitle: "Sermon 1687"
+description: "After those days, says the Lord, I will put My Law in their inward parts, and write it in their hearts. (Jeremiah 31:33) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1687 | The Law Written in the Heart
 
 > After those days, says the Lord, I will put My Law in their inward parts, and write it in their hearts.  

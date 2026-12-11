@@ -1,3 +1,10 @@
+---
+title: "Sermon 1543 — The Sheep Before The Shearers"
+linkTitle: "Sermon 1543"
+description: "As a sheep before her shearers is dumb, so He opens not His mouth. (Isaiah 53:7) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1543 | The Sheep Before The Shearers
 
 > As a sheep before her shearers is dumb, so He opens not His mouth.  

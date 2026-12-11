@@ -1,3 +1,10 @@
+---
+title: "Sermon 737 — God: All in All"
+linkTitle: "Sermon 737"
+description: "When He gives quietness, who then can make trouble? And when He hides His face, who then can behold Him? Whether it is done against a nation, or against... (Job 34:29) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 737 | God: All in All
 
 > When He gives quietness, who then can make trouble? And when He hides His face, who then can behold Him? Whether it is done against a nation, or against a man only.  

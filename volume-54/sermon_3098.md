@@ -1,3 +1,10 @@
+---
+title: "Sermon 3098 — Needless Fears"
+linkTitle: "Sermon 3098"
+description: "Who are you that...have feared continually every day because of the fury of the oppressor, as if he were ready to destroy? And where is the fury... (Isaiah 51:12,13) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 3098 | Needless Fears
 
 > Who are you that...have feared continually every day because of the fury of the oppressor, as if he were ready to destroy? And where is the fury of the oppressor?  

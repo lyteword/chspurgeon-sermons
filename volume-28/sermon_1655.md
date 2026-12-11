@@ -1,3 +1,10 @@
+---
+title: "Sermon 1655 — The Blessed Guest Detained"
+linkTitle: "Sermon 1655"
+description: "Then they drew near unto the village where they were going, and He made as though He would have gone further. But they constrained Him, saying... (Luke 24:28,29) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1655 | The Blessed Guest Detained
 
 > Then they drew near unto the village where they were going, and He made as though He would have gone further. But they constrained Him, saying, Abide with us, for it is toward evening, and the day is far spent. And He went in to stay with them.  

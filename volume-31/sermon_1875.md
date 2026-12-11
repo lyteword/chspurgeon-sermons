@@ -1,3 +1,10 @@
+---
+title: "Sermon 1875 — The Preacher's Last Sermon for the Season"
+linkTitle: "Sermon 1875"
+description: "On the last day, that great day of the feast, Jesus stood and cried, saying, If any man thirsts, let him come unto Me and drink. (John 7:37) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1875 | The Preacher's Last Sermon for the Season
 
 > On the last day, that great day of the feast, Jesus stood and cried, saying, If any man thirsts, let him come unto Me and drink.  

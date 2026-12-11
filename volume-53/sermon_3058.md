@@ -1,3 +1,10 @@
+---
+title: "Sermon 3058 — The Joy of Harvest"
+linkTitle: "Sermon 3058"
+description: "They joy before You according to the joy in harvest. (Isaiah 9:3) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 3058 | The Joy of Harvest
 
 > They joy before You according to the joy in harvest.  

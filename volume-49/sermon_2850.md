@@ -1,3 +1,10 @@
+---
+title: "Sermon 2850 — The New Song and the Old Story"
+linkTitle: "Sermon 2850"
+description: "O sing unto the Lord a new song: sing unto the Lord, all the earth. Sing unto the Lord, bless His name; show forth His salvation from day to day.... (Psalm 96:1-3) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2850 | The New Song and the Old Story
 
 > O sing unto the Lord a new song: sing unto the Lord, all the earth. Sing unto the Lord, bless His name; show forth His salvation from day to day. Declare His glory among the heathen, His wonders among all people.  

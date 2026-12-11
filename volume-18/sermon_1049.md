@@ -1,3 +1,10 @@
+---
+title: "Sermon 1049 — Intercessory Prayer"
+linkTitle: "Sermon 1049"
+description: "For yet my prayer also shall be in their calamities. (Psalm 141:5) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1049 | Intercessory Prayer
 
 > For yet my prayer also shall be in their calamities.  

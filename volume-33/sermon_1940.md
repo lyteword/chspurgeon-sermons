@@ -1,3 +1,10 @@
+---
+title: "Sermon 1940 — The Best Bread"
+linkTitle: "Sermon 1940"
+description: "I am that bread of life. (John 6:48) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1940 | The Best Bread
 
 > I am that bread of life.  

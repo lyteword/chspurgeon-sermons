@@ -1,3 +1,10 @@
+---
+title: "Sermon 453 — Compassion For The Multitude"
+linkTitle: "Sermon 453"
+description: "And they say unto Him, We have here but five loaves and two fishes. He said, Bring them here to Me. (Matthew 14:17,18) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 453 | Compassion For The Multitude
 
 > And they say unto Him, We have here but five loaves and two fishes. He said, Bring them here to Me.  

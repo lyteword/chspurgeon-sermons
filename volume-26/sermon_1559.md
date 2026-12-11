@@ -1,3 +1,10 @@
+---
+title: "Sermon 1559 — Tokens For Good"
+linkTitle: "Sermon 1559"
+description: "Show me a token for good; that they which hate me may see it and be ashamed: because You, Lord, have helped me and comforted me. (Psalm 86:17) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1559 | Tokens For Good
 
 > Show me a token for good; that they which hate me may see it and be ashamed: because You, Lord, have helped me and comforted me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1453 — Eternal Faithfulness Unaffected By Human Unbelief"
+linkTitle: "Sermon 1453"
+description: "If we believe not, yet He abides faithful: He cannot deny Himself. (2 Timothy 2:13) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1453 | Eternal Faithfulness Unaffected By Human Unbelief
 
 > If we believe not, yet He abides faithful: He cannot deny Himself.  

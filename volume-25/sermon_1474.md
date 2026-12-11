@@ -1,3 +1,10 @@
+---
+title: "Sermon 1474 — The Middle Passage"
+linkTitle: "Sermon 1474"
+description: "O Lord, I have heard Your speech, and was afraid; O Lord, revive Your work in the midst of the years, in the midst of the years make known; in wrath... (Habakkuk 3:2) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1474 | The Middle Passage
 
 > O Lord, I have heard Your speech, and was afraid; O Lord, revive Your work in the midst of the years, in the midst of the years make known; in wrath remember mercy.  

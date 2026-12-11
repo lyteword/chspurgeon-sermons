@@ -1,3 +1,10 @@
+---
+title: "Sermon 3357 — Heedful Hearing"
+linkTitle: "Sermon 3357"
+description: "Take heed, therefore, how you hear. (Luke 8:18) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 3357 | Heedful Hearing
 
 > Take heed, therefore, how you hear.  

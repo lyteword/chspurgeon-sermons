@@ -1,3 +1,10 @@
+---
+title: "Sermon 722 — The Captive Savior Freeing His People"
+linkTitle: "Sermon 722"
+description: "Jesus answered, 'I have told you that I am He. If therefore you seek Me, let these go their way,' that the saying might be fulfilled, which He spoke... (John 18:8,9) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 722 | The Captive Savior Freeing His People
 
 > Jesus answered, 'I have told you that I am He. If therefore you seek Me, let these go their way,' that the saying might be fulfilled, which He spoke, 'Of them whom You gave Me have I lost none.'  

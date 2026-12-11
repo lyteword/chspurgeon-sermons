@@ -1,3 +1,10 @@
+---
+title: "Sermon 1075 — A Root Out of a Dry Ground"
+linkTitle: "Sermon 1075"
+description: "A root out of a dry ground. (Isaiah 53:2) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1075 | A Root Out of a Dry Ground
 
 > A root out of a dry ground.  

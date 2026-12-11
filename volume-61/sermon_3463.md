@@ -1,3 +1,10 @@
+---
+title: "Sermon 3463 — Why Men Do Not Believe"
+linkTitle: "Sermon 3463"
+description: "How can you believe, who receive honor one of mother (John 5:46) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 3463 | Why Men Do Not Believe
 
 > How can you believe, who receive honor one of mother  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3070 — A Visit to Christ's Hospital"
+linkTitle: "Sermon 3070"
+description: "Fools because of their transgression and because of their iniquities, are afflicted. Their soul abhors all manner of meat; and they draw near unto... (Psalm 107:17-22) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3070 | A Visit to Christ's Hospital
 
 > Fools because of their transgression and because of their iniquities, are afflicted. Their soul abhors all manner of meat; and they draw near unto the gates of death. Then they cry unto the Lord in their trouble, and He saves them out of their distresses. He sent His Word and healed them, and delivered them from their destructions. Oh that men would praise the Lord for His goodness, and for His wonderful works to the children of men! And let them sacrifice the sacrifices of thanksgiving, and declare His works with rejoicing.  

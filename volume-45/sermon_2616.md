@@ -1,3 +1,10 @@
+---
+title: "Sermon 2616 — Christ's Care of His Disciples"
+linkTitle: "Sermon 2616"
+description: "If, therefore, you seek Me, let these go their way. (John 18:8) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2616 | Christ's Care of His Disciples
 
 > If, therefore, you seek Me, let these go their way.  

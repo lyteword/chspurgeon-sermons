@@ -1,3 +1,10 @@
+---
+title: "Sermon 3116 — Preparing to Depart"
+linkTitle: "Sermon 3116"
+description: "And it came to pass, as they still went on, and talked, that, behold, there appeared a chariot of fire, and horses of fire, and parted them both... (2 Kings 2:11) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 3116 | Preparing to Depart
 
 > And it came to pass, as they still went on, and talked, that, behold, there appeared a chariot of fire, and horses of fire, and parted them both asunder; and Elijah went up by a whirlwind into Heaven.  

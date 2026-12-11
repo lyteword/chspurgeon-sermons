@@ -1,3 +1,10 @@
+---
+title: "Sermon 1634B — Loved and Loving"
+linkTitle: "Sermon 1634B"
+description: "My Beloved is mine, and I am His: He feeds among the lilies. (Song of Solomon 2:16) — A sermon by Charles H. Spurgeon."
+weight: 61
+---
+
 # Sermon 1634B | Loved and Loving
 
 > My Beloved is mine, and I am His: He feeds among the lilies.  

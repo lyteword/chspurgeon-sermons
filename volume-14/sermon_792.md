@@ -1,3 +1,10 @@
+---
+title: "Sermon 792 — Mary Magdalene"
+linkTitle: "Sermon 792"
+description: "Mary Magdalene, out of whom He had cast seven devils. (Mark 16:9) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 792 | Mary Magdalene
 
 > Mary Magdalene, out of whom He had cast seven devils.  

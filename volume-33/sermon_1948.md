@@ -1,3 +1,10 @@
+---
+title: "Sermon 1948 — The Hedge of Thorns and the Plain Way"
+linkTitle: "Sermon 1948"
+description: "The way of the slothful man is as a hedge of thorns: but the way of the righteous is made plain. (Proverbs 15:19) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1948 | The Hedge of Thorns and the Plain Way
 
 > The way of the slothful man is as a hedge of thorns: but the way of the righteous is made plain.  

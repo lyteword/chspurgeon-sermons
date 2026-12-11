@@ -1,3 +1,10 @@
+---
+title: "Sermon 59 — Watch-Night Service"
+linkTitle: "Sermon 59"
+description: "If it be enquired why I held a Watch-night, let the answer be, because I hoped that the Lord would own the service, and thus souls might be saved. I have preached at all hours the..."
+weight: 6
+---
+
 # Sermon 59 | Watch-Night Service
 
 > If it be enquired why I held a Watch-night, let the answer be, because I hoped that the Lord would own the service, and thus souls might be saved. I have preached at all hours the gospel of Jesus, and I see no reason why I may not preach at midnight, if I can obtain hearers. I have not done it from imitation, but for the best of reasons: the hope of doing good, and the wish to be the means of gathering in the outcasts of Israel. God is my witness, I would preach every hour of the day, if body and mind were equal to the task. When I consider how souls are being damned and how few there are who mourn and cry over them, I am constrained to cry with Paul, "Woe is me if I preach not the gospel." Oh, that the new year may be far better than the last.  

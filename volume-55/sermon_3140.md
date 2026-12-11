@@ -1,3 +1,10 @@
+---
+title: "Sermon 3140 — The Glory of Our Strength"
+linkTitle: "Sermon 3140"
+description: "For You are the glory of their strength. (Psalm 89:17) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 3140 | The Glory of Our Strength
 
 > For You are the glory of their strength.  

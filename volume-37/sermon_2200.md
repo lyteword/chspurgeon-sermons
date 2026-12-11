@@ -1,3 +1,10 @@
+---
+title: "Sermon 2200 — The Covenant Promise of the Spirit"
+linkTitle: "Sermon 2200"
+description: "And I will put My Spirit within you. (Ezekiel 36:27) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2200 | The Covenant Promise of the Spirit
 
 > And I will put My Spirit within you.  

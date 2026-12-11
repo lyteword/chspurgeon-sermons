@@ -1,3 +1,10 @@
+---
+title: "Sermon 1916 — The Great Sin Of Doing Nothing"
+linkTitle: "Sermon 1916"
+description: "But if you will not do so, behold, you have sinned against the Lord: and be sure your sin will find you out. (Numbers 32:23) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1916 | The Great Sin Of Doing Nothing
 
 > But if you will not do so, behold, you have sinned against the Lord: and be sure your sin will find you out.  

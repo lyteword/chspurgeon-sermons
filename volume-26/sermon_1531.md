@@ -1,3 +1,10 @@
+---
+title: "Sermon 1531 — On Whose Side Are You?"
+linkTitle: "Sermon 1531"
+description: "Then Moses stood in the gate of the camp and said, Who is on the Lord's side? Let him come unto me. (Exodus 32:26) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1531 | On Whose Side Are You?
 
 > Then Moses stood in the gate of the camp and said, Who is on the Lord's side? Let him come unto me.  

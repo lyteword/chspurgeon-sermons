@@ -1,3 +1,10 @@
+---
+title: "Sermon 3100 — Homage Offered to the Great King"
+linkTitle: "Sermon 3100"
+description: "And He shall live, and to Him shall be given of the gold of Sheba; prayer also shall be made for Him continually; and daily shall He be praised. (Psalm 72:15) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 3100 | Homage Offered to the Great King
 
 > And He shall live, and to Him shall be given of the gold of Sheba; prayer also shall be made for Him continually; and daily shall He be praised.  

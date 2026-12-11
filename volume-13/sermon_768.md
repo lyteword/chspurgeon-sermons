@@ -1,3 +1,10 @@
+---
+title: "Sermon 768 — A Prayer for the Church Militant"
+linkTitle: "Sermon 768"
+description: "Save Your people, and bless Your inheritance: feed them also, and lift them up forever. (Psalm 28:9) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 768 | A Prayer for the Church Militant
 
 > Save Your people, and bless Your inheritance: feed them also, and lift them up forever.  

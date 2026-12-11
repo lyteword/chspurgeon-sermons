@@ -1,3 +1,10 @@
+---
+title: "Sermon 2414 — The Prodigal's Climax"
+linkTitle: "Sermon 2414"
+description: "When he came to himself. (Luke 15:17) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2414 | The Prodigal's Climax
 
 > When he came to himself.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3419 — God, the Husband of His People"
+linkTitle: "Sermon 3419"
+description: "Although I was a Husband unto them, says the Lord. (Jeremiah 31:32) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 3419 | God, the Husband of His People
 
 > Although I was a Husband unto them, says the Lord.  

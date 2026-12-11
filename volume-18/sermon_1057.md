@@ -1,3 +1,10 @@
+---
+title: "Sermon 1057 — Untrodden Ways"
+linkTitle: "Sermon 1057"
+description: "For you have not passed this way before. (Joshua 3:4) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1057 | Untrodden Ways
 
 > For you have not passed this way before.  

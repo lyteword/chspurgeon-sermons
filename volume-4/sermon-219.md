@@ -1,3 +1,10 @@
+---
+title: "Sermon 219 — An Appeal To Sinners"
+linkTitle: "Sermon 219"
+description: "Dearly Beloved, It hath pleased the Lord by a painful illness to interrupt for a little while my usual labors. As I was unable to preach last Lord's day, accept this week the..."
+weight: 55
+---
+
 # Sermon 219 | An Appeal To Sinners
 
 > Dearly Beloved,  

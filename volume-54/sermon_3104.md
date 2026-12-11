@@ -1,3 +1,10 @@
+---
+title: "Sermon 3104 — Binding Up Broken Hearts"
+linkTitle: "Sermon 3104"
+description: "He has sent Me to bind up the brokenhearted. (Isaiah 61:1) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 3104 | Binding Up Broken Hearts
 
 > He has sent Me to bind up the brokenhearted.  

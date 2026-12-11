@@ -1,3 +1,10 @@
+---
+title: "Sermon 1789 — Joseph of Arimathaea"
+linkTitle: "Sermon 1789"
+description: "Joseph of Arimathaea, an honorable counselor, who also waited for the kingdom of God, came, and went in boldly unto Pilate, and craved the body of... (Mark 15:43-46) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1789 | Joseph of Arimathaea
 
 > Joseph of Arimathaea, an honorable counselor, who also waited for the kingdom of God, came, and went in boldly unto Pilate, and craved the body of Jesus. And Pilate marveled if He were already dead: and calling unto him the centurion, he asked him whether He had been any while dead. And when he knew it of the centurion, he gave the body to Joseph. And he bought fine linen, and took Him down, and wrapped Him in the linen, and laid Him in a sepulcher which was hewn out of a rock, and rolled a stone unto the door of the sepulcher.  

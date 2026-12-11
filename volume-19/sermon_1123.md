@@ -1,3 +1,10 @@
+---
+title: "Sermon 1123 — A Welcome Discovery"
+linkTitle: "Sermon 1123"
+description: "God opened her eyes, and she saw a well of water; and she went and filled the bottle with water, and gave the lad drink. (Genesis 21:19) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1123 | A Welcome Discovery
 
 > God opened her eyes, and she saw a well of water; and she went and filled the bottle with water, and gave the lad drink.  

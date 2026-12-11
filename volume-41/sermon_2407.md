@@ -1,3 +1,10 @@
+---
+title: "Sermon 2407 — Feeding On a Whole Christ"
+linkTitle: "Sermon 2407"
+description: "The fourteenth day of the second month at even they shall keep it, and eat it with unleavened bread and bitter herbs. They shall leave none of it... (Numbers 9:11,12) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2407 | Feeding On a Whole Christ
 
 > The fourteenth day of the second month at even they shall keep it, and eat it with unleavened bread and bitter herbs. They shall leave none of it unto the morning, nor break any bone of it: according to all the ordinances of the Passover they shall keep it.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1922 — Concerning Death"
+linkTitle: "Sermon 1922"
+description: "For I know that You will bring me to death, and to the house appointed for all living. (Job 30:23) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1922 | Concerning Death
 
 > For I know that You will bring me to death, and to the house appointed for all living.  

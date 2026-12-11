@@ -1,3 +1,10 @@
+---
+title: "Sermon 2190 — Bit and Bridle: How To Escape Them"
+linkTitle: "Sermon 2190"
+description: "I will instruct you and teach you in the way which you shall go: I will guide you with My eyes. Be you not as the horse, or as the mule, which have... (Psalm 32:8,9) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2190 | Bit and Bridle: How To Escape Them
 
 > I will instruct you and teach you in the way which you shall go: I will guide you with My eyes. Be you not as the horse, or as the mule, which have no understanding: whose mouth must be held in with bit and bridle, lest they come near to you.  

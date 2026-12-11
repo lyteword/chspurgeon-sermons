@@ -1,3 +1,10 @@
+---
+title: "Sermon 1106 — \"The Lord Is Risen, Indeed\""
+linkTitle: "Sermon 1106"
+description: "Why seek you the living among the dead? He is not here, but is risen! Remember how He spoke unto you when He was yet in Galilee. (Luke 24:5, 6) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1106 | "The Lord Is Risen, Indeed"
 
 > Why seek you the living among the dead? He is not here, but is risen! Remember how He spoke unto you when He was yet in Galilee.  

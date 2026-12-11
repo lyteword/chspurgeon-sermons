@@ -1,3 +1,10 @@
+---
+title: "Sermon 1451B — The Covenant Pleaded"
+linkTitle: "Sermon 1451B"
+description: "Have respect unto the Covenant. (Psalm 74:20) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1451B | The Covenant Pleaded
 
 > Have respect unto the Covenant.  

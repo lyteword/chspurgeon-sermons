@@ -1,3 +1,10 @@
+---
+title: "Sermon 21 — Christ's People: Imitators of Him"
+linkTitle: "Sermon 21"
+description: "Now when they saw the boldness of Peter and John, and perceived that they were unlearned and ignorant men, they marvelled; and they took knowledge of... (Acts 4:13) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 21 | Christ's People: Imitators of Him
 
 > Now when they saw the boldness of Peter and John, and perceived that they were unlearned and ignorant men, they marvelled; and they took knowledge of them, that they had been with Jesus.  

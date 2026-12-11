@@ -1,3 +1,10 @@
+---
+title: "Sermon 1723 — \"Knock!\""
+linkTitle: "Sermon 1723"
+description: "Knock, and it shall be opened unto you. (Matthew 7:7) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1723 | "Knock!"
 
 > Knock, and it shall be opened unto you.  

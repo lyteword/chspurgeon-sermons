@@ -1,3 +1,10 @@
+---
+title: "Sermon 302 — Jesus About His Father's Business"
+linkTitle: "Sermon 302"
+description: "Jesus saith unto them, my meat is to do the will of him that sent me, and to finish his work. (John 4:34) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 302 | Jesus About His Father's Business
 
 > Jesus saith unto them, my meat is to do the will of him that sent me, and to finish his work.  

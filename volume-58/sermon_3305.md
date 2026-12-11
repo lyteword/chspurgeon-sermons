@@ -1,3 +1,10 @@
+---
+title: "Sermon 3305 — A Clear Understanding"
+linkTitle: "Sermon 3305"
+description: "Jesus said unto them, Have you understood all these things? (Matthew 13:51) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 3305 | A Clear Understanding
 
 > Jesus said unto them, Have you understood all these things?  

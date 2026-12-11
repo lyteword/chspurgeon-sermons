@@ -1,3 +1,10 @@
+---
+title: "Sermon 2658 — Waking to See Christ's Glory"
+linkTitle: "Sermon 2658"
+description: "And when they were awake, they saw His glory and the two men that stood with Him. (Luke 9:32) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2658 | Waking to See Christ's Glory
 
 > And when they were awake, they saw His glory and the two men that stood with Him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1872 — My Comfort In Affliction"
+linkTitle: "Sermon 1872"
+description: "This is my comfort in my affliction, for Your Word has quickened me. (Psalm 119:50) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1872 | My Comfort In Affliction
 
 > This is my comfort in my affliction, for Your Word has quickened me.  

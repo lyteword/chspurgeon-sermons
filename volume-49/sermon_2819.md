@@ -1,3 +1,10 @@
+---
+title: "Sermon 2819 — A Caution for Sin-sick Souls"
+linkTitle: "Sermon 2819"
+description: "When Ephraim saw his sickness, and Judah saw his wound, then Ephraim went to Assyria, and sent to King Jareb: yet he cannot heal you, nor cure you of... (Hosea 5:13) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2819 | A Caution for Sin-sick Souls
 
 > When Ephraim saw his sickness, and Judah saw his wound, then Ephraim went to Assyria, and sent to King Jareb: yet he cannot heal you, nor cure you of your wound.  

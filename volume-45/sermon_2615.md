@@ -1,3 +1,10 @@
+---
+title: "Sermon 2615 — The Anxious Enquirer"
+linkTitle: "Sermon 2615"
+description: "Oh that I knew where I might find Him! (Job 23:3) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2615 | The Anxious Enquirer
 
 > Oh that I knew where I might find Him!  

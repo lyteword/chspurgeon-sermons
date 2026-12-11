@@ -1,3 +1,10 @@
+---
+title: "Sermon 1466 — The Three Whats"
+linkTitle: "Sermon 1466"
+description: "The eyes of your understanding being enlightened; that you may know what is the hope of His calling, and what are the riches of the glory of His... (Ephesians 1:18-20) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1466 | The Three Whats
 
 > The eyes of your understanding being enlightened; that you may know what is the hope of His calling, and what are the riches of the glory of His inheritance in the saints, and what is the exceeding greatness of His power toward us who believe, according to the working of His mighty power, which He worked in Christ, when He raised Him from the dead, and set Him at His own right hand in the heavenly places.  

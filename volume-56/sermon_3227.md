@@ -1,3 +1,10 @@
+---
+title: "Sermon 3227 — The Secret of Happiness"
+linkTitle: "Sermon 3227"
+description: "Son, be of good cheer; your sins are forgiven you. (Matthew 9:2) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3227 | The Secret of Happiness
 
 > Son, be of good cheer; your sins are forgiven you.  

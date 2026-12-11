@@ -1,3 +1,10 @@
+---
+title: "Sermon 3079 — A Searching Question"
+linkTitle: "Sermon 3079"
+description: "To whom do you belong? (1 Samuel 30:13) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3079 | A Searching Question
 
 > To whom do you belong?  

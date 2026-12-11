@@ -1,3 +1,10 @@
+---
+title: "Sermon 2219 — A Harp of Ten Strings"
+linkTitle: "Sermon 2219"
+description: "And Mary said, My soul does magnify the Lord, and my spirit has rejoiced in God my Savior. (Luke 1:46, 47) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2219 | A Harp of Ten Strings
 
 > And Mary said, My soul does magnify the Lord, and my spirit has rejoiced in God my Savior.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1899 — Zealous, But Wrong"
+linkTitle: "Sermon 1899"
+description: "Brethren, my heart's desire and prayer to God for Israel is that they might be saved. For I bear them record that they have a zeal of God, but not... (Romans 10:1,2,3) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1899 | Zealous, But Wrong
 
 > Brethren, my heart's desire and prayer to God for Israel is that they might be saved. For I bear them record that they have a zeal of God, but not according to knowledge. For they being ignorant of God's righteousness, and going about to establish their own righteousness, have not submitted themselves unto the righteousness of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1145 — The Great Jail, and How To Get Out Of It"
+linkTitle: "Sermon 1145"
+description: "But the Scripture has confined all under sin, that the promise by faith of Jesus Christ might be given to them that believe. (Galatians 3:22) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1145 | The Great Jail, and How To Get Out Of It
 
 > But the Scripture has confined all under sin, that the promise by faith of Jesus Christ might be given to them that believe.  

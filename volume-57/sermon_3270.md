@@ -1,3 +1,10 @@
+---
+title: "Sermon 3270 — The Truly Blessed Man"
+linkTitle: "Sermon 3270"
+description: "Blessed is the man that walks not in the counsel of the ungodly; nor stands in the way of sinners, nor sits in the seat of the scornful. But his... (Psalm 1:1-3) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 3270 | The Truly Blessed Man
 
 > Blessed is the man that walks not in the counsel of the ungodly; nor stands in the way of sinners, nor sits in the seat of the scornful. But his delight is in the Law of the Lord: and in His Law does he meditate day and night. And he shall be like a tree planted by the rivers of water, that brings forth his fruit in his season: his leaf also shall not wither, and whatever he does shall prosper.  

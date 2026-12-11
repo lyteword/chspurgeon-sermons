@@ -1,3 +1,10 @@
+---
+title: "Sermon 1694 — The Use of the Bow"
+linkTitle: "Sermon 1694"
+description: "And David lamented with this lamentation over Saul and over Jonathan his son: (Also he bade them teach the children of Judah the use of the bow... (2 Samuel 1:17,18) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1694 | The Use of the Bow
 
 > And David lamented with this lamentation over Saul and over Jonathan his son: (Also he bade them teach the children of Judah the use of the bow: behold, it is written in the book of Jasher).  

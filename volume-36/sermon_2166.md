@@ -1,3 +1,10 @@
+---
+title: "Sermon 2166 — Experience and Assurance"
+linkTitle: "Sermon 2166"
+description: "Because You have been my help, therefore in the shadow of Your wings will I rejoice. (Psalm 63:7) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2166 | Experience and Assurance
 
 > Because You have been my help, therefore in the shadow of Your wings will I rejoice.  

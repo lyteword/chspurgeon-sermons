@@ -1,3 +1,10 @@
+---
+title: "Sermon 2878 — Good Cheer for the Needy"
+linkTitle: "Sermon 2878"
+description: "For the needy shall not always be forgotten: the expectation of the poor shall not perish forever. (Psalm 9:18) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2878 | Good Cheer for the Needy
 
 > For the needy shall not always be forgotten: the expectation of the poor shall not perish forever.  

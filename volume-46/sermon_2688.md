@@ -1,3 +1,10 @@
+---
+title: "Sermon 2688 — \"Good Judgment\""
+linkTitle: "Sermon 2688"
+description: "You have dealt well with Your servant, O Lord, according unto Your Word. Teach me good judgment and knowledge: for I have believed Your... (Psalm 119:65, 66) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2688 | "Good Judgment"
 
 > You have dealt well with Your servant, O Lord, according unto Your Word. Teach me good judgment and knowledge: for I have believed Your Commandments.  

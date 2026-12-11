@@ -1,3 +1,10 @@
+---
+title: "Sermon 3316 — Their Desired Haven"
+linkTitle: "Sermon 3316"
+description: "So He brings them to their desired haven. (Psalm 107:30) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 3316 | Their Desired Haven
 
 > So He brings them to their desired haven.  

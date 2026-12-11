@@ -1,3 +1,10 @@
+---
+title: "Sermon 2655 — Decided Ungodliness"
+linkTitle: "Sermon 2655"
+description: "They have refused to return. (Jeremiah 5:3) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 2655 | Decided Ungodliness
 
 > They have refused to return.  

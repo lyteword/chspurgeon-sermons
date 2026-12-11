@@ -1,3 +1,10 @@
+---
+title: "Sermon 419 — The Roaring Lion"
+linkTitle: "Sermon 419"
+description: "Be sober, be vigilant, because your adversary the devil, as a roaring lion, walks about, seeking whom he may devour: whom resist steadfast in the... (1 Peter 5:8, 9) — A sermon by Charles H. Spurgeon."
+weight: 63
+---
+
 # Sermon 419 | The Roaring Lion
 
 > Be sober, be vigilant, because your adversary the devil, as a roaring lion, walks about, seeking whom he may devour: whom resist steadfast in the faith, knowing that the same afflictions are accomplished in your brethren that are in the world.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 952 — Negotiations For Peace"
+linkTitle: "Sermon 952"
+description: "Preaching peace by Jesus Christ; (He is Lord of all). (Acts 10:36) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 952 | Negotiations For Peace
 
 > Preaching peace by Jesus Christ; (He is Lord of all).  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2686 — The Deceived Heart"
+linkTitle: "Sermon 2686"
+description: "He feeds on ashes: a deceived heart has turned him aside, that he cannot deliver his soul, nor say, Is there not a lie in my right hand? (Isaiah 44:20) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2686 | The Deceived Heart
 
 > He feeds on ashes: a deceived heart has turned him aside, that he cannot deliver his soul, nor say, Is there not a lie in my right hand?  

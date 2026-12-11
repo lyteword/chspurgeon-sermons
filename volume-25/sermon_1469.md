@@ -1,3 +1,10 @@
+---
+title: "Sermon 1469 — Prayer Perfumed with Praise"
+linkTitle: "Sermon 1469"
+description: "In every thing by prayer and supplication with thanksgiving let your requests be made known unto God. (Philippians 4:6) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1469 | Prayer Perfumed with Praise
 
 > In every thing by prayer and supplication with thanksgiving let your requests be made known unto God.  

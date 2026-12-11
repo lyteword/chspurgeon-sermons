@@ -1,3 +1,10 @@
+---
+title: "Sermon 3382 — Our Lord's Transcendent Greatness"
+linkTitle: "Sermon 3382"
+description: "Now shall He be great unto the ends of the earth. (Micah 5:4) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 3382 | Our Lord's Transcendent Greatness
 
 > Now shall He be great unto the ends of the earth.  

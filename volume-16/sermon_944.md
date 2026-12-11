@@ -1,3 +1,10 @@
+---
+title: "Sermon 944 — An Encouraging Lesson From Paul's Conversion"
+linkTitle: "Sermon 944"
+description: "Then Ananias answered, Lord, I have heard by many of this man, how much evil he has done to Your saints at Jerusalem: and here he has authority from... (Acts 9:13-16) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 944 | An Encouraging Lesson From Paul's Conversion
 
 > Then Ananias answered, Lord, I have heard by many of this man, how much evil he has done to Your saints at Jerusalem: and here he has authority from the chief priests to bind all that call on Your name. But the Lord said unto him, Go your way: for he is a chosen vessel unto Me, to bear My name before the Gentiles, and kings, and the children of Israel: for I will show him how great things he must suffer for My name's sake.  

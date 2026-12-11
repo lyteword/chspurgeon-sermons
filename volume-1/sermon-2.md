@@ -1,3 +1,10 @@
+---
+title: "Sermon 2 — The Remembrance of Christ"
+linkTitle: "Sermon 2"
+description: "This do in remembrance of me. (1 Corinthians 11:24) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2 | The Remembrance of Christ
 
 > This do in remembrance of me.  

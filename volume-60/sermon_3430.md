@@ -1,3 +1,10 @@
+---
+title: "Sermon 3430 — Chiding and Cheering"
+linkTitle: "Sermon 3430"
+description: "Have I been with you so long, and yet have you not known Me, Philip? (John 14:9) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 3430 | Chiding and Cheering
 
 > Have I been with you so long, and yet have you not known Me, Philip?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 794 — Jesus and the Lambs"
+linkTitle: "Sermon 794"
+description: "He shall gather the lambs with His arm, and carry them in His bosom. (Isaiah 40:11) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 794 | Jesus and the Lambs
 
 > He shall gather the lambs with His arm, and carry them in His bosom.  

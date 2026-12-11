@@ -1,3 +1,10 @@
+---
+title: "Sermon 1492 — The First Note of My Song"
+linkTitle: "Sermon 1492"
+description: "Who forgives all your iniquities. (Psalm 103:3) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1492 | The First Note of My Song
 
 > Who forgives all your iniquities.  

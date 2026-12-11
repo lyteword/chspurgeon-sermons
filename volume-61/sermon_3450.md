@@ -1,3 +1,10 @@
+---
+title: "Sermon 3450 — Dangerous Lingering"
+linkTitle: "Sermon 3450"
+description: "He lingered. (Genesis 19:16) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 3450 | Dangerous Lingering
 
 > He lingered.  
