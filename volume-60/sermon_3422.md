@@ -1,3 +1,10 @@
+---
+title: "Sermon 3422 — A Call to the Depressed"
+linkTitle: "Sermon 3422"
+description: "Shake yourself from the dust, arise and sit down, O Jerusalem: loosen yourself from the bonds of your neck, O captive daughter of Zion. (Isaiah 52:2) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 3422 | A Call to the Depressed
 
 > Shake yourself from the dust, arise and sit down, O Jerusalem: loosen yourself from the bonds of your neck, O captive daughter of Zion.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3408 — Not Boasting, But Trusting"
+linkTitle: "Sermon 3408"
+description: "Not of works lest any man should boast (Ephesians 2:9) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 3408 | Not Boasting, But Trusting
 
 > Not of works lest any man should boast  

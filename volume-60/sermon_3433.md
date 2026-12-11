@@ -1,3 +1,10 @@
+---
+title: "Sermon 3433 — Love's Reward"
+linkTitle: "Sermon 3433"
+description: "Because he has set his love upon Me, therefore will I deliver him. I will set him on high because he has known My name. (Psalm 91:14) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 3433 | Love's Reward
 
 > Because he has set his love upon Me, therefore will I deliver him. I will set him on high because he has known My name.  

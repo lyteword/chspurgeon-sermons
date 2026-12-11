@@ -1,3 +1,10 @@
+---
+title: "Sermon 3417 — Our Youth Renewed"
+linkTitle: "Sermon 3417"
+description: "Who satisfies your mouth with good things, so that your youth is renewed like the eagle's. (Psalm 103:5) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 3417 | Our Youth Renewed
 
 > Who satisfies your mouth with good things, so that your youth is renewed like the eagle's.  

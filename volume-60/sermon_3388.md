@@ -1,3 +1,10 @@
+---
+title: "Sermon 3388 — Soul-threshing"
+linkTitle: "Sermon 3388"
+description: "For the black cummin are not threshed with a threshing instrument, neither is a cartwheel turned about upon the cummin, but the black cummin are... (Isaiah 28:27,28) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 3388 | Soul-threshing
 
 > For the black cummin are not threshed with a threshing instrument, neither is a cartwheel turned about upon the cummin, but the black cummin are beaten out with a stick and the cummin with a rod. Bread flour must be ground; therefore he does not thresh it forever, nor break it with his cartwheel, nor bruise it with his horsemen.  

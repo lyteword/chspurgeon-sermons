@@ -1,3 +1,10 @@
+---
+title: "Sermon 3438 — The Compassion of Jesus"
+linkTitle: "Sermon 3438"
+description: "He was moved with compassion. (Matthew 9:36) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 3438 | The Compassion of Jesus
 
 > He was moved with compassion.  

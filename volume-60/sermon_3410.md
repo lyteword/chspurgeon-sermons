@@ -1,3 +1,10 @@
+---
+title: "Sermon 3410 — Christ and His Hearers"
+linkTitle: "Sermon 3410"
+description: "Then drew near unto Him all the publicans and sinners to hear Him, and the Pharisees and Scribes murmured, saying, This Man receives sinners and eats... (Luke 15:1,2) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 3410 | Christ and His Hearers
 
 > Then drew near unto Him all the publicans and sinners to hear Him, and the Pharisees and Scribes murmured, saying, This Man receives sinners and eats with them.  

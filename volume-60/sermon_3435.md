@@ -1,3 +1,10 @@
+---
+title: "Sermon 3435 — Sanctified Sorrow"
+linkTitle: "Sermon 3435"
+description: "O you afflicted, tossed with tempest, and not comforted! Behold, I will lay your stones with fair colors, and lay your foundations with sapphires.... (Isaiah 54:11,12) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 3435 | Sanctified Sorrow
 
 > O you afflicted, tossed with tempest, and not comforted! Behold, I will lay your stones with fair colors, and lay your foundations with sapphires. And I will make your windows of agates, and your gates of carbuncles, and all your borders of pleasant stones.  

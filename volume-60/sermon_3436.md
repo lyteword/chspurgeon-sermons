@@ -1,3 +1,10 @@
+---
+title: "Sermon 3436 — Christ Glorified"
+linkTitle: "Sermon 3436"
+description: "He has glorified You. (Isaiah 55:5) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 3436 | Christ Glorified
 
 > He has glorified You.  

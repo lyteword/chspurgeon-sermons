@@ -1,3 +1,10 @@
+---
+title: "Sermon 3411 — Joining the Church"
+linkTitle: "Sermon 3411"
+description: "And this they did, not as we hoped, but first gave their own selves unto the Lord, and unto us by the will of God. (2 Corinthians 8:5) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 3411 | Joining the Church
 
 > And this they did, not as we hoped, but first gave their own selves unto the Lord, and unto us by the will of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3395 — The Savior's Precious Blood"
+linkTitle: "Sermon 3395"
+description: "The precious blood of Christ. (1 Peter 1:19) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 3395 | The Savior's Precious Blood
 
 > The precious blood of Christ.  

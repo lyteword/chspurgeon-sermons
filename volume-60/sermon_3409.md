@@ -1,3 +1,10 @@
+---
+title: "Sermon 3409 — Seeking Richly Rewarded"
+linkTitle: "Sermon 3409"
+description: "The young lions do lack and suffer hunger, but they who seek the Lord shall not want any good thing. (Psalm 34:10) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 3409 | Seeking Richly Rewarded
 
 > The young lions do lack and suffer hunger, but they who seek the Lord shall not want any good thing.  

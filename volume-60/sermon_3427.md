@@ -1,3 +1,10 @@
+---
+title: "Sermon 3427 — The Blessed Christ"
+linkTitle: "Sermon 3427"
+description: "Hosanna to the Son of David! Blessed is He that comes in the name of the Lord. (Matthew 21:9) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 3427 | The Blessed Christ
 
 > Hosanna to the Son of David! Blessed is He that comes in the name of the Lord.  

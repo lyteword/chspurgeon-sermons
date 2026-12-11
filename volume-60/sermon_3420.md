@@ -1,3 +1,10 @@
+---
+title: "Sermon 3420 — Could He Not? Ah! But He Would Not"
+linkTitle: "Sermon 3420"
+description: "And some of them said, Could not this Man, who opened the eyes of the blind, have caused that even this man should not have died? (John 11:37) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 3420 | Could He Not? Ah! But He Would Not
 
 > And some of them said, Could not this Man, who opened the eyes of the blind, have caused that even this man should not have died?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3393 — Wheat in the Barn"
+linkTitle: "Sermon 3393"
+description: "But gather the wheat into My barn. (Matthew 13:30) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3393 | Wheat in the Barn
 
 > But gather the wheat into My barn.  

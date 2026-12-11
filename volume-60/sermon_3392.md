@@ -1,3 +1,10 @@
+---
+title: "Sermon 3392 — Justification by Faith"
+linkTitle: "Sermon 3392"
+description: "Therefore, being justified by faith, we have peace with God through our Lord Jesus Christ. (Romans 5:1) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 3392 | Justification by Faith
 
 > Therefore, being justified by faith, we have peace with God through our Lord Jesus Christ.  

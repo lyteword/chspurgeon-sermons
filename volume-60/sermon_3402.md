@@ -1,3 +1,10 @@
+---
+title: "Sermon 3402 — The Nail in a Sure Place"
+linkTitle: "Sermon 3402"
+description: "And I will fasten him as a nail in a sure place, and he shall be for a glorious throne to his father's house. And they shall hang upon him all the... (Isaiah 22:23-25) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 3402 | The Nail in a Sure Place
 
 > And I will fasten him as a nail in a sure place, and he shall be for a glorious throne to his father's house. And they shall hang upon him all the glory of his father's house, the offspring and the issue, all vessels of small quantity, from the vessels of cups, even to all the vessels of flagons. In that day, says the Lord of Hosts, shall the nail that is fastened in the sure place be removed and be cut down and fall; and the burden that was upon it shall be cut off: for the Lord has spoken it.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3401 — Sharing Christ's Life"
+linkTitle: "Sermon 3401"
+description: "Yet a little while, and the world will see Me no more; but you will see Me. Because I live, you shall live also. (John 14:19) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 3401 | Sharing Christ's Life
 
 > Yet a little while, and the world will see Me no more; but you will see Me. Because I live, you shall live also.  

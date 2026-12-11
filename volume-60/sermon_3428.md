@@ -1,3 +1,10 @@
+---
+title: "Sermon 3428 — Private and Confidential"
+linkTitle: "Sermon 3428"
+description: "The secret of the Lord is with them that fear Him, and He will show them His Covenant. (Psalm 25:14) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 3428 | Private and Confidential
 
 > The secret of the Lord is with them that fear Him, and He will show them His Covenant.  

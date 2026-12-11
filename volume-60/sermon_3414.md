@@ -1,3 +1,10 @@
+---
+title: "Sermon 3414 — \"Brief Life Is Here Our Portion\""
+linkTitle: "Sermon 3414"
+description: "Lord make me to know my end and the measure of my days, what it is, that I may know how frail I am. (Psalm 39:4) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 3414 | "Brief Life Is Here Our Portion"
 
 > Lord make me to know my end and the measure of my days, what it is, that I may know how frail I am.  

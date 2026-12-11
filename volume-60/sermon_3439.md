@@ -1,3 +1,10 @@
+---
+title: "Sermon 3439 — Man Transient, God's Word Eternal"
+linkTitle: "Sermon 3439"
+description: "The grass withers, the flower fades; but the Word of our God stands forever. (Isaiah 40:8) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 3439 | Man Transient, God's Word Eternal
 
 > The grass withers, the flower fades; but the Word of our God stands forever.  

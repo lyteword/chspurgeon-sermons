@@ -1,3 +1,10 @@
+---
+title: "Sermon 3418 — An Unalterable Law"
+linkTitle: "Sermon 3418"
+description: "Without shedding of blood there is no remission. (Hebrews 9:22) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 3418 | An Unalterable Law
 
 > Without shedding of blood there is no remission.  

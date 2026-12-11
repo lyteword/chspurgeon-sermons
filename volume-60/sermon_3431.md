@@ -1,3 +1,10 @@
+---
+title: "Sermon 3431 — The King Passing Over Kidron"
+linkTitle: "Sermon 3431"
+description: "The king, himself, also passed over the Brook Kidron. (2 Samuel 15:23) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 3431 | The King Passing Over Kidron
 
 > The king, himself, also passed over the Brook Kidron.  

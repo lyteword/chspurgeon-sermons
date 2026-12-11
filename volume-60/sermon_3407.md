@@ -1,3 +1,10 @@
+---
+title: "Sermon 3407 — Peter's Prayer"
+linkTitle: "Sermon 3407"
+description: "When Simon Peter saw it, he fell down at Jesus' knees, saying, Depart from me, for I am a sinful man, O Lord. (Luke 5:8) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 3407 | Peter's Prayer
 
 > When Simon Peter saw it, he fell down at Jesus' knees, saying, Depart from me, for I am a sinful man, O Lord.  

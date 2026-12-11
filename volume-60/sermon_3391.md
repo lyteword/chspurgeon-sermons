@@ -1,3 +1,10 @@
+---
+title: "Sermon 3391 — Preparation for the Lord's Supper"
+linkTitle: "Sermon 3391"
+description: "Let a man examine himself, and so let him eat of that bread and drink of that cup. (1 Corinthians 11:28) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 3391 | Preparation for the Lord's Supper
 
 > Let a man examine himself, and so let him eat of that bread and drink of that cup.  

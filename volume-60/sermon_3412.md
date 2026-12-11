@@ -1,3 +1,10 @@
+---
+title: "Sermon 3412 — The Heavenly Rainbow"
+linkTitle: "Sermon 3412"
+description: "And there was a rainbow around about the Throne, in sight like unto an emerald. (Revelation 4:3) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 3412 | The Heavenly Rainbow
 
 > And there was a rainbow around about the Throne, in sight like unto an emerald.  

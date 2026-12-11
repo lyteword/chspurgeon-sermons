@@ -1,3 +1,10 @@
+---
+title: "Sermon 3421 — Prayer Meetings"
+linkTitle: "Sermon 3421"
+description: "These all continued with one accord in prayer and supplication. (Acts 1:14) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 3421 | Prayer Meetings
 
 > These all continued with one accord in prayer and supplication.  

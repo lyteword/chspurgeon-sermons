@@ -1,3 +1,10 @@
+---
+title: "Sermon 3413 — God's Mercy Going Before"
+linkTitle: "Sermon 3413"
+description: "The God of my mercy shall prevent me. (Psalm 59:10) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 3413 | God's Mercy Going Before
 
 > The God of my mercy shall prevent me.  
