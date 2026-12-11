@@ -1,3 +1,10 @@
+---
+title: "Sermon 3548 — The Saint's Trials and the Divine Deliverances"
+linkTitle: "Sermon 3548"
+description: "I cried unto God... You led Your people like a flock by the hand of Moses and Aaron. (Psalm 77:1-20) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 3548 | The Saint's Trials and the Divine Deliverances
 
 > I cried unto God... You led Your people like a flock by the hand of Moses and Aaron.  

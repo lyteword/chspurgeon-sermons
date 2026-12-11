@@ -1,3 +1,10 @@
+---
+title: "Sermon 3559 — The Pierced Heart of Jesus"
+linkTitle: "Sermon 3559"
+description: "Then came the soldiers and broke the legs of the first, and of the other which was crucified with Him. But when they came to Jesus and saw that He... (John 19:32-37) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 3559 | The Pierced Heart of Jesus
 
 > Then came the soldiers and broke the legs of the first, and of the other which was crucified with Him. But when they came to Jesus and saw that He was dead already, they broke not His legs, but one of the soldiers with a spear pierced His side, and forthwith there came out blood and water. And he that saw it bare record that his record is true: and he knows that he is telling the truth, that you might believe. For these things were done that the scripture should be fulfilled. A bone of Him shall not be broken. And again another scripture says, They shall look on Him whom they have pierced.  

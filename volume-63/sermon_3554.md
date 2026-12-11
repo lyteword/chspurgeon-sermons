@@ -1,3 +1,10 @@
+---
+title: "Sermon 3554 — Our Magnificent Savior"
+linkTitle: "Sermon 3554"
+description: "He shall see of the travail of His soul, and be satisfied. By His knowledge shall My righteous servant justify many, for He shall bear their... (Isaiah 53:11) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 3554 | Our Magnificent Savior
 
 > He shall see of the travail of His soul, and be satisfied. By His knowledge shall My righteous servant justify many, for He shall bear their iniquities.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 3562 — Peter Walking on the Sea"
+linkTitle: "Sermon 3562"
+description: "And Peter answered Him and said, Lord, if it is You, bid me come unto You on the water. And He said, Come. And when Peter was come down out of... (Matthew 14:28-31) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 3562 | Peter Walking on the Sea
 
 > And Peter answered Him and said, Lord, if it is You, bid me come unto You on the water. And He said, Come. And when Peter was come down out of the ship, he walked on the water. But when he saw the wind boisterous, he was afraid, and beginning to sink, he cried, saying, "Lord, save me!"  

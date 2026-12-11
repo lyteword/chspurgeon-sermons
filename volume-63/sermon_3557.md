@@ -1,3 +1,10 @@
+---
+title: "Sermon 3557 — An Urgent Necessity"
+linkTitle: "Sermon 3557"
+description: "It is time to seek the Lord till He comes and rains righteousness upon you. (Hosea 10:12) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 3557 | An Urgent Necessity
 
 > It is time to seek the Lord till He comes and rains righteousness upon you.  

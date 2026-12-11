@@ -1,3 +1,10 @@
+---
+title: "Sermon 3556 — Absconding and Apostasy"
+linkTitle: "Sermon 3556"
+description: "Will you also go away? (John 6:67) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 3556 | Absconding and Apostasy
 
 > Will you also go away?  

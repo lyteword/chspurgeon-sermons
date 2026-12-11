@@ -1,3 +1,10 @@
+---
+title: "Sermon 3551 — The Gospel in Power"
+linkTitle: "Sermon 3551"
+description: "For our gospel came not unto you in word only... From the wrath to come. (1 Thessalonians 1:5-10) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 3551 | The Gospel in Power
 
 > For our gospel came not unto you in word only... From the wrath to come.  
