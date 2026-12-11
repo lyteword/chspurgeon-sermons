@@ -1,3 +1,10 @@
+---
+title: "Sermon 2356 — The Truth Of God's Salvation"
+linkTitle: "Sermon 2356"
+description: "O God, in the multitude of Your mercy hear me, in the Truth of your salvation. (Psalm 69:13) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2356 | The Truth Of God's Salvation
 
 > O God, in the multitude of Your mercy hear me, in the Truth of your salvation.  

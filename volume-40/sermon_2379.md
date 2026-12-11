@@ -1,3 +1,10 @@
+---
+title: "Sermon 2379 — A Discourse to the Despairing"
+linkTitle: "Sermon 2379"
+description: "Now when Jacob saw that there was corn in Egypt, Jacob said to his sons, Why do you look, one upon another? And he said, Behold, I have heard that... (Genesis 42:1,2) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2379 | A Discourse to the Despairing
 
 > Now when Jacob saw that there was corn in Egypt, Jacob said to his sons, Why do you look, one upon another? And he said, Behold, I have heard that there is corn in Egypt: get down there, and buy for us there; that we may live, and not die.  

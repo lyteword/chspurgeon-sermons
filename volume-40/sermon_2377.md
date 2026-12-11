@@ -1,3 +1,10 @@
+---
+title: "Sermon 2377 — Love Stronger Than Death"
+linkTitle: "Sermon 2377"
+description: "When Jesus knew that His hour was come that He should depart out of this world unto the Father, having loved His own which were in the world, He loved... (John 13:1) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2377 | Love Stronger Than Death
 
 > When Jesus knew that His hour was come that He should depart out of this world unto the Father, having loved His own which were in the world, He loved them unto the end.  

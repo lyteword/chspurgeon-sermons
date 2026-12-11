@@ -1,3 +1,10 @@
+---
+title: "Sermon 2343 — Faint, but Not Faint-Hearted"
+linkTitle: "Sermon 2343"
+description: "Faint, yet pursuing. (Judges 8:4) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2343 | Faint, but Not Faint-Hearted
 
 > Faint, yet pursuing.  

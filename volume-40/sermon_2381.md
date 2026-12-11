@@ -1,3 +1,10 @@
+---
+title: "Sermon 2381 — \"I Would, But You Would Not\""
+linkTitle: "Sermon 2381"
+description: "O Jerusalem, Jerusalem, you that kill the Prophets, and stone them which are sent to you, how often would I have gathered your children together... (Matthew 23:37) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2381 | "I Would, But You Would Not"
 
 > O Jerusalem, Jerusalem, you that kill the Prophets, and stone them which are sent to you, how often would I have gathered your children together, even as a hen gathers her chicks under her wings, and you were not willing!  

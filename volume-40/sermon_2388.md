@@ -1,3 +1,10 @@
+---
+title: "Sermon 2388 — Once Dead, Now Alive"
+linkTitle: "Sermon 2388"
+description: "And you has He quickened, who were dead in trespasses and sins. (Ephesians 2:1) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2388 | Once Dead, Now Alive
 
 > And you has He quickened, who were dead in trespasses and sins.  

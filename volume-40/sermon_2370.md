@@ -1,3 +1,10 @@
+---
+title: "Sermon 2370 — \"Christ First, Me Last; Nothing Between But Love\""
+linkTitle: "Sermon 2370"
+description: "The faith of the Son of God, who loved me, and gave Himself for me, (Galatians 2:20) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2370 | "Christ First, Me Last; Nothing Between But Love"
 
 > The faith of the Son of God, who loved me, and gave Himself for me,  

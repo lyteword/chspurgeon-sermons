@@ -1,3 +1,10 @@
+---
+title: "Sermon 2368 — The Living Care of the Dying Christ"
+linkTitle: "Sermon 2368"
+description: "Jesus answered, I have told you that I am He: if, therefore, you seek Me, let these go their way: that the saying might be fulfilled which He spoke... (John 18:8,9) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2368 | The Living Care of the Dying Christ
 
 > Jesus answered, I have told you that I am He: if, therefore, you seek Me, let these go their way: that the saying might be fulfilled which He spoke, Of those which You gave Me have I lost none.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2360 — Come, My Beloved!"
+linkTitle: "Sermon 2360"
+description: "Make haste, my Beloved, and be like a roe or a young hart upon the mountains of spices. (Song of Solomon 8:14) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2360 | Come, My Beloved!
 
 > Make haste, my Beloved, and be like a roe or a young hart upon the mountains of spices.  

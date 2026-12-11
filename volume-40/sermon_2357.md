@@ -1,3 +1,10 @@
+---
+title: "Sermon 2357 — The Two Pillars Of Salvation"
+linkTitle: "Sermon 2357"
+description: "We believe on Him that raised up Jesus, our Lord, from the dead; who was delivered for our offenses, and was raised, again, for our justification. (Romans 4:24,25) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2357 | The Two Pillars Of Salvation
 
 > We believe on Him that raised up Jesus, our Lord, from the dead; who was delivered for our offenses, and was raised, again, for our justification.  

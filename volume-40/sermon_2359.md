@@ -1,3 +1,10 @@
+---
+title: "Sermon 2359 — Personal and Effectual Calling"
+linkTitle: "Sermon 2359"
+description: "He calls His own sheep by name, and leads them out. (John 10:3) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2359 | Personal and Effectual Calling
 
 > He calls His own sheep by name, and leads them out.  

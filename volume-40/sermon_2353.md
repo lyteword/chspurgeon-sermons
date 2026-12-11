@@ -1,3 +1,10 @@
+---
+title: "Sermon 2353 — \"Out Of The Depths\""
+linkTitle: "Sermon 2353"
+description: "For innumerable evils have compassed me about: my iniquities have taken hold upon me, so that I am not able to look up; they are more than the... (Psalm 40:12,13) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2353 | "Out Of The Depths"
 
 > For innumerable evils have compassed me about: my iniquities have taken hold upon me, so that I am not able to look up; they are more than the hairs of my head: therefore my heart fails me. Be pleased, O Lord, to deliver me: O Lord make haste to help me.  

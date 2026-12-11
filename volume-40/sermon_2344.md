@@ -1,3 +1,10 @@
+---
+title: "Sermon 2344 — Christ's Dying Word for His Church"
+linkTitle: "Sermon 2344"
+description: "It is finished. (John 19:30) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2344 | Christ's Dying Word for His Church
 
 > It is finished.  

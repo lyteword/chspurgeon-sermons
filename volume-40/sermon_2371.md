@@ -1,3 +1,10 @@
+---
+title: "Sermon 2371 — Freedom At Once and Forever"
+linkTitle: "Sermon 2371"
+description: "To proclaim liberty to the captives. (Isaiah 61:1) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2371 | Freedom At Once and Forever
 
 > To proclaim liberty to the captives.  

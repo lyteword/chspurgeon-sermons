@@ -1,3 +1,10 @@
+---
+title: "Sermon 2346 — Earth's Vanities and Heaven's Verities"
+linkTitle: "Sermon 2346"
+description: "Surely every man walks in a vain show: surely they are disquieted in vain: he heaps up riches and knows not who shall gather them. And now, Lord... (Psalm 39:6-8) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2346 | Earth's Vanities and Heaven's Verities
 
 > Surely every man walks in a vain show: surely they are disquieted in vain: he heaps up riches and knows not who shall gather them. And now, Lord, what wait I for? My hope is in You. Deliver me from all my transgressions: make me not the reproach of the foolish.  

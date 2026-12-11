@@ -1,3 +1,10 @@
+---
+title: "Sermon 2364 — Poverty and Riches"
+linkTitle: "Sermon 2364"
+description: "For you know the Grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor, that you, through His poverty... (2 Corinthians 8:9) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2364 | Poverty and Riches
 
 > For you know the Grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor, that you, through His poverty, might be rich,  

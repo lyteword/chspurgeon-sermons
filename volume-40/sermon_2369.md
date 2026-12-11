@@ -1,3 +1,10 @@
+---
+title: "Sermon 2369 — Blood Even on the Golden Altar"
+linkTitle: "Sermon 2369"
+description: "And the priest shall put some of the blood upon the horns of the altar of sweet incense before the Lord, which is in the Tabernacle of the... (Leviticus 4:7) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2369 | Blood Even on the Golden Altar
 
 > And the priest shall put some of the blood upon the horns of the altar of sweet incense before the Lord, which is in the Tabernacle of the Congregation.  

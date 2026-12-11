@@ -1,3 +1,10 @@
+---
+title: "Sermon 2380 — Encouragements To Prayer"
+linkTitle: "Sermon 2380"
+description: "I am the Lord your God, which brought you out of the land of Egypt: open your mouth wide, and I will fill it. (Psalm 81:10) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2380 | Encouragements To Prayer
 
 > I am the Lord your God, which brought you out of the land of Egypt: open your mouth wide, and I will fill it.  

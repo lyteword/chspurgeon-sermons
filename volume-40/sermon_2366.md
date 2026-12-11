@@ -1,3 +1,10 @@
+---
+title: "Sermon 2366 — \"The Sure Mercies of David\""
+linkTitle: "Sermon 2366"
+description: "And as concerning that He raised Him up from the dead, now no more to return to corruption, He said on this wise, I will give you the sure mercies of... (Acts 13:34) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2366 | "The Sure Mercies of David"
 
 > And as concerning that He raised Him up from the dead, now no more to return to corruption, He said on this wise, I will give you the sure mercies of David.  
