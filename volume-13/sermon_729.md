@@ -1,3 +1,10 @@
+---
+title: "Sermon 729 — Cheering Words and Solemn Warnings"
+linkTitle: "Sermon 729"
+description: "Say you to the righteous that it shall be well with them, for they shall eat the fruit of their doings. Woe to the wicked! It shall be ill with... (Isaiah 3:10,11) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 729 | Cheering Words and Solemn Warnings
 
 > Say you to the righteous that it shall be well with them, for they shall eat the fruit of their doings. Woe to the wicked! It shall be ill with him, for the reward of his hands shall be given him.  

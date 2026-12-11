@@ -1,3 +1,10 @@
+---
+title: "Sermon 743 — Ephraim Bemoaning Himself"
+linkTitle: "Sermon 743"
+description: "I have surely heard Ephraim bemoaning himself thus: You have chastised me, and I was chastised as a bull unaccustomed to the yoke. Turn You me, and... (Jeremiah 31:18) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 743 | Ephraim Bemoaning Himself
 
 > I have surely heard Ephraim bemoaning himself thus: You have chastised me, and I was chastised as a bull unaccustomed to the yoke. Turn You me, and I shall be turned, for You are the Lord my God.  

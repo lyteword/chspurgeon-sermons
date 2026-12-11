@@ -1,3 +1,10 @@
+---
+title: "Sermon 762 — The Relationship of Marriage"
+linkTitle: "Sermon 762"
+description: "Turn, O backsliding children, says the Lord; for I am married unto you. (Jeremiah 3:14) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 762 | The Relationship of Marriage
 
 > Turn, O backsliding children, says the Lord; for I am married unto you.  

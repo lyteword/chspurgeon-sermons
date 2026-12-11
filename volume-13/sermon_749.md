@@ -1,3 +1,10 @@
+---
+title: "Sermon 749 — The Righteous Holding On His Way"
+linkTitle: "Sermon 749"
+description: "The righteous also shall hold on his way. (Job 17:9) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 749 | The Righteous Holding On His Way
 
 > The righteous also shall hold on his way.  

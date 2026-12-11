@@ -1,3 +1,10 @@
+---
+title: "Sermon 764 — Our Life, Our Work, Our Change"
+linkTitle: "Sermon 764"
+description: "All the days of my appointed time will I wait, till my change comes. (Job 14:14) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 764 | Our Life, Our Work, Our Change
 
 > All the days of my appointed time will I wait, till my change comes.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 787 — A Song, a solace, a Sermon and a Summons"
+linkTitle: "Sermon 787"
+description: "For His mercy endures forever. (Psalm 136:1) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 787 | A Song, a solace, a Sermon and a Summons
 
 > For His mercy endures forever.  

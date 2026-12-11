@@ -1,3 +1,10 @@
+---
+title: "Sermon 734 — The Dawn of Revival, or Prayer Speedily Answered"
+linkTitle: "Sermon 734"
+description: "At the beginning of your supplications the commandment came forth, and I am come to show you; for you are greatly beloved. (Daniel 9:23) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 734 | The Dawn of Revival, or Prayer Speedily Answered
 
 > At the beginning of your supplications the commandment came forth, and I am come to show you; for you are greatly beloved.  

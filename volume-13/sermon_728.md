@@ -1,3 +1,10 @@
+---
+title: "Sermon 728 — Good Cheer for the New Year"
+linkTitle: "Sermon 728"
+description: "The eyes of the Lord your God are always upon it, from the beginning of the year even unto the end of the year. (Deuteronomy 11:12) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 728 | Good Cheer for the New Year
 
 > The eyes of the Lord your God are always upon it, from the beginning of the year even unto the end of the year.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 775 — The Great Attraction"
+linkTitle: "Sermon 775"
+description: "And I, if I am lifted up from the earth, will draw all men unto Me. (John 12:32) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 775 | The Great Attraction
 
 > And I, if I am lifted up from the earth, will draw all men unto Me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 785 — Wanted, a Guest Chamber!"
+linkTitle: "Sermon 785"
+description: "The Master says, Where is the guest chamber, where I shall eat the Passover with My disciples. (Mark 14:14) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 785 | Wanted, a Guest Chamber!
 
 > The Master says, Where is the guest chamber, where I shall eat the Passover with My disciples.  

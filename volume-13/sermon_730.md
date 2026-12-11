@@ -1,3 +1,10 @@
+---
+title: "Sermon 730 — Let Not Your Heart Be Troubled"
+linkTitle: "Sermon 730"
+description: "Let not your heart be troubled: you believe in God, believe also in Me. (John 14:1) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 730 | Let Not Your Heart Be Troubled
 
 > Let not your heart be troubled: you believe in God, believe also in Me.  

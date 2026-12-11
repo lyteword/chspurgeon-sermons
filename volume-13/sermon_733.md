@@ -1,3 +1,10 @@
+---
+title: "Sermon 733 — Unstaggering Faith"
+linkTitle: "Sermon 733"
+description: "And being not weak in faith, he considered not his own body now dead, when he was about an hundred years old, neither yet the deadness of Sarah's... (Romans 4:19-21) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 733 | Unstaggering Faith
 
 > And being not weak in faith, he considered not his own body now dead, when he was about an hundred years old, neither yet the deadness of Sarah's womb. He staggered not at the promise of God through unbelief; but was strong in faith, giving glory to God, and being fully persuaded that what He had promised, He was able also to perform.  

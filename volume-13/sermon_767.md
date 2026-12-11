@@ -1,3 +1,10 @@
+---
+title: "Sermon 767 — The Echo"
+linkTitle: "Sermon 767"
+description: "When You said, Seek you My face; my heart said unto You, Your face, Lord, will I seek. (Psalm 27:8) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 767 | The Echo
 
 > When You said, Seek you My face; my heart said unto You, Your face, Lord, will I seek.  

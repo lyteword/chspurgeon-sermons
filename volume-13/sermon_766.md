@@ -1,3 +1,10 @@
+---
+title: "Sermon 766 — Believing To See No."
+linkTitle: "Sermon 766"
+description: "I had fainted, unless I had believed to see the goodness of the Lord in the land of the living. (Psalm 27:13) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 766 | Believing To See No.
 
 > I had fainted, unless I had believed to see the goodness of the Lord in the land of the living.  

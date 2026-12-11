@@ -1,3 +1,10 @@
+---
+title: "Sermon 774 — A Sharp Knife for the Vine Branches"
+linkTitle: "Sermon 774"
+description: "Every branch in Me that bears not fruit He takes away: and every branch that bears fruit, He purges it, that it may bring forth more fruit. (John 15:2) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 774 | A Sharp Knife for the Vine Branches
 
 > Every branch in Me that bears not fruit He takes away: and every branch that bears fruit, He purges it, that it may bring forth more fruit.  

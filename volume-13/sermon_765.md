@@ -1,3 +1,10 @@
+---
+title: "Sermon 765 — Grace: The One Way of Salvation"
+linkTitle: "Sermon 765"
+description: "But we believe that through the grace of the Lord Jesus Christ we shall be saved, even as they. (Acts 15:11) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 765 | Grace: The One Way of Salvation
 
 > But we believe that through the grace of the Lord Jesus Christ we shall be saved, even as they.  

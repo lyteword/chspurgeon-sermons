@@ -1,3 +1,10 @@
+---
+title: "Sermon 753 — Nazareth: Or Jesus, Rejected by His Friends"
+linkTitle: "Sermon 753"
+description: "And all they in the synagogue, when they heard these things, were filled with wrath, and rose up, and thrust Him out of the city. And they led Him... (Luke 4:28-30) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 753 | Nazareth: Or Jesus, Rejected by His Friends
 
 > And all they in the synagogue, when they heard these things, were filled with wrath, and rose up, and thrust Him out of the city. And they led Him unto the brow of the hill on which their city was built, that they might throw Him down over the cliff. Then passing through the midst of them He went His way.  

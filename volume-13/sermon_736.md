@@ -1,3 +1,10 @@
+---
+title: "Sermon 736 — A Happy Christian"
+linkTitle: "Sermon 736"
+description: "And the Lord shall guide you continually, and satisfy your soul in drought, and make fat your bones; and you shall be like a watered garden, and like... (Isaiah 58:11) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 736 | A Happy Christian
 
 > And the Lord shall guide you continually, and satisfy your soul in drought, and make fat your bones; and you shall be like a watered garden, and like a spring of water, whose waters fail not.  

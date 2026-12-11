@@ -1,3 +1,10 @@
+---
+title: "Sermon 759 — Jesus Putting Away Sin"
+linkTitle: "Sermon 759"
+description: "...now once in the end of the age has He appeared to put away sin by the sacrifice of Himself. (Hebrews 9:26) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 759 | Jesus Putting Away Sin
 
 > ...now once in the end of the age has He appeared to put away sin by the sacrifice of Himself.  

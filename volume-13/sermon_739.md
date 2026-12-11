@@ -1,3 +1,10 @@
+---
+title: "Sermon 739 — The Sin Offering"
+linkTitle: "Sermon 739"
+description: "If the anointed priest sins, bringing guilt on the people; then let him bring for his sin, which he has sinned, a young bull without blemish unto... (Leviticus 4:3) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 739 | The Sin Offering
 
 > If the anointed priest sins, bringing guilt on the people; then let him bring for his sin, which he has sinned, a young bull without blemish unto the Lord for a sin offering.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 754 — The Saint and the Spirit"
+linkTitle: "Sermon 754"
+description: "But you know Him; for He dwells with you, and shall be in you. (John 14:17) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 754 | The Saint and the Spirit
 
 > But you know Him; for He dwells with you, and shall be in you.  

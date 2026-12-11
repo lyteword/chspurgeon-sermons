@@ -1,3 +1,10 @@
+---
+title: "Sermon 769 — Serving the Lord With Gladness"
+linkTitle: "Sermon 769"
+description: "Serve the Lord with gladness. (Psalm 100:2) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 769 | Serving the Lord With Gladness
 
 > Serve the Lord with gladness.  

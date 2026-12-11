@@ -1,3 +1,10 @@
+---
+title: "Sermon 750 — A Triumphal Entrance"
+linkTitle: "Sermon 750"
+description: "Lift up your heads, O you gates! Lift them up, you everlasting doors! And the King of glory shall come in. (Psalm 24:9) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 750 | A Triumphal Entrance
 
 > Lift up your heads, O you gates! Lift them up, you everlasting doors! And the King of glory shall come in.  

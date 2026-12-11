@@ -1,3 +1,10 @@
+---
+title: "Sermon 731 — A Word in Season"
+linkTitle: "Sermon 731"
+description: "When men are cast down, then you shall say, There is lifting up; and He shall save the humble person. (Job 22:29) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 731 | A Word in Season
 
 > When men are cast down, then you shall say, There is lifting up; and He shall save the humble person.  

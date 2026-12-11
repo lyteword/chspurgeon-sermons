@@ -1,3 +1,10 @@
+---
+title: "Sermon 782 — Saving Knowledge"
+linkTitle: "Sermon 782"
+description: "Jesus answered and said unto her, If you knew the gift of God, and who it is that says to you, Give Me to drink; you would have asked of Him, and He... (John 4:10) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 782 | Saving Knowledge
 
 > Jesus answered and said unto her, If you knew the gift of God, and who it is that says to you, Give Me to drink; you would have asked of Him, and He would have given you living water.  

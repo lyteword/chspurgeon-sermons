@@ -1,3 +1,10 @@
+---
+title: "Sermon 735 — Loving Advice for Anxious Seekers"
+linkTitle: "Sermon 735"
+description: "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him. (James 1:5) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 735 | Loving Advice for Anxious Seekers
 
 > If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.  

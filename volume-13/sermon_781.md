@@ -1,3 +1,10 @@
+---
+title: "Sermon 781 — Christus Et Ego"
+linkTitle: "Sermon 781"
+description: "I am crucified with Christ: nevertheless I live; yet not I, but Christ lives in me: and the life which I now live in the flesh I live by the faith... (Galatians 2:20) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 781 | Christus Et Ego
 
 > I am crucified with Christ: nevertheless I live; yet not I, but Christ lives in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave Himself for me.  

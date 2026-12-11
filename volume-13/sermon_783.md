@@ -1,3 +1,10 @@
+---
+title: "Sermon 783 — Sermons from Saintly Death Beds"
+linkTitle: "Sermon 783"
+description: "And when Jacob had made an end of commanding his sons, he gathered up his feet into the bed, and yielded up the ghost, and was gathered unto his... (Genesis 49:33) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 783 | Sermons from Saintly Death Beds
 
 > And when Jacob had made an end of commanding his sons, he gathered up his feet into the bed, and yielded up the ghost, and was gathered unto his people.  
