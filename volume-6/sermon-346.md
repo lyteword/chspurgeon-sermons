@@ -1,3 +1,10 @@
+---
+title: "Sermon 346 — All-Sufficiency Magnified"
+linkTitle: "Sermon 346"
+description: "I can do all things through Christ who strengthens me. (Philippians 4:13) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 346 | All-Sufficiency Magnified
 
 > I can do all things through Christ who strengthens me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 287 — Dilemma and Deliverance"
+linkTitle: "Sermon 287"
+description: "Thou, Lord, hast not forsaken them that seek thee. (Psalm 9:10) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 287 | Dilemma and Deliverance
 
 > Thou, Lord, hast not forsaken them that seek thee.  

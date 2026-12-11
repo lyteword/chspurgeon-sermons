@@ -1,3 +1,10 @@
+---
+title: "Sermon 328 — True Prayer: True Power!"
+linkTitle: "Sermon 328"
+description: "Therefore I say unto you, what things soever ye desire, when ye pray, believe that ye receive and ye shall have them. (Mark 11:24) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 328 | True Prayer: True Power!
 
 > Therefore I say unto you, what things soever ye desire, when ye pray, believe that ye receive and ye shall have them.  

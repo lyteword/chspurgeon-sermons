@@ -1,3 +1,10 @@
+---
+title: "Sermon 320 — Contentment"
+linkTitle: "Sermon 320"
+description: "For I have learned, in whatsoever state I am, therewith to be content. (Philippians 4:11) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 320 | Contentment
 
 > For I have learned, in whatsoever state I am, therewith to be content.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 324 — Effects Of Sound Doctrine"
+linkTitle: "Sermon 324"
+description: "For there shall arise false Christs and false prophets and shall show great signs and wonders; insomuch that, if it were possible, they shall... (Matthew 24:24) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 324 | Effects Of Sound Doctrine
 
 > For there shall arise false Christs and false prophets and shall show great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect.  

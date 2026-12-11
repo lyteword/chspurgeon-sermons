@@ -1,3 +1,10 @@
+---
+title: "Sermon 326 — Vessels Of Mercy: A Sermon Of Self-Examination"
+linkTitle: "Sermon 326"
+description: "And that He might make known the riches of His Glory on the vessels of mercy, which He had prepared beforehand for glory, even us, whom He called... (Romans 9:23,24) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 326 | Vessels Of Mercy: A Sermon Of Self-Examination
 
 > And that He might make known the riches of His Glory on the vessels of mercy, which He had prepared beforehand for glory, even us, whom He called, not of the Jews only, but also of the Gentiles.  

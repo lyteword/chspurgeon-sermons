@@ -1,3 +1,10 @@
+---
+title: "Sermon 317 — Characteristics of Faith"
+linkTitle: "Sermon 317"
+description: "Then said Jesus unto him, Except ye see signs and wonders, ye will not believe. (John 4:48) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 317 | Characteristics of Faith
 
 > Then said Jesus unto him, Except ye see signs and wonders, ye will not believe.  

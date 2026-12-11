@@ -1,3 +1,10 @@
+---
+title: "Sermon 338 — Love To Jesus"
+linkTitle: "Sermon 338"
+description: "O You whom my soul loves. (Song of Solomon 1:7) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 338 | Love To Jesus
 
 > O You whom my soul loves.  

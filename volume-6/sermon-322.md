@@ -1,3 +1,10 @@
+---
+title: "Sermon 322 — A Divine Challenge!"
+linkTitle: "Sermon 322"
+description: "Thus says the Lord, let My people go, that they may serve Me. (Exodus 8:1) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 322 | A Divine Challenge!
 
 > Thus says the Lord, let My people go, that they may serve Me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 307 — Importance of Small Things in Religion"
+linkTitle: "Sermon 307"
+description: "The Lord our God made a breach upon us for that we sought him not after the due order. (1 Chron 15:13) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 307 | Importance of Small Things in Religion
 
 > The Lord our God made a breach upon us for that we sought him not after the due order.  

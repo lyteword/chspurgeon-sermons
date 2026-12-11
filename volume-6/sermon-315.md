@@ -1,3 +1,10 @@
+---
+title: "Sermon 315 — The Teaching of the Holy Ghost"
+linkTitle: "Sermon 315"
+description: "But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your... (John 14:26) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 315 | The Teaching of the Holy Ghost
 
 > But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.  

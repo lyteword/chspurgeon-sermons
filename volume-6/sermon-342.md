@@ -1,3 +1,10 @@
+---
+title: "Sermon 342 — Grace Reviving Israel"
+linkTitle: "Sermon 342"
+description: "I will be as the dew unto Israel: he shall grow as the lily, and cast forth his roots as Lebanon. His branches shall spread, and his beauty shall be... (Hosea 14:5-7) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 342 | Grace Reviving Israel
 
 > I will be as the dew unto Israel: he shall grow as the lily, and cast forth his roots as Lebanon. His branches shall spread, and his beauty shall be as the olive tree, and his smell as Lebanon. They that dwell under his shadow shall return; they shall revive as the corn, and grow as the vine: the scent thereof shall be as the wine of Lebanon.  

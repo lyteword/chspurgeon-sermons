@@ -1,3 +1,10 @@
+---
+title: "Sermon 323 — Vile Ingratitude!"
+linkTitle: "Sermon 323"
+description: "Again the word of the Lord came unto me, saying, Son of man, cause Jerusalem to know her abominations. (Ezekiel 16:1-2) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 323 | Vile Ingratitude!
 
 > Again the word of the Lord came unto me, saying, Son of man, cause Jerusalem to know her abominations.  

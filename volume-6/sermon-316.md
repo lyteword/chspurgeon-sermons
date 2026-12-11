@@ -1,3 +1,10 @@
+---
+title: "Sermon 316 — A Sense of Pardoned Sin"
+linkTitle: "Sermon 316"
+description: "Thou hast cast all my sins behind thy back (Isaiah 38:17) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 316 | A Sense of Pardoned Sin
 
 > Thou hast cast all my sins behind thy back  

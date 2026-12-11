@@ -1,3 +1,10 @@
+---
+title: "Sermon 318 — High Doctrine"
+linkTitle: "Sermon 318"
+description: "And all things are of God. (2 Corinthians 5:18) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 318 | High Doctrine
 
 > And all things are of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 313 — Terrible Convictions and Gentle Drawings"
+linkTitle: "Sermon 313"
+description: "When I kept silence, my bones waxed old through my roaring all the day long. For day, and night thy hand was heavy upon me: my moisture is turned... (Psalm 32:3-4) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 313 | Terrible Convictions and Gentle Drawings
 
 > When I kept silence, my bones waxed old through my roaring all the day long. For day, and night thy hand was heavy upon me: my moisture is turned into the drought of summer.  

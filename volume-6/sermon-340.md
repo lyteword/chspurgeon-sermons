@@ -1,3 +1,10 @@
+---
+title: "Sermon 340 — \"Magnificat\""
+linkTitle: "Sermon 340"
+description: "Awake, awake, Deborah; quake, awake, utter a song; arise, Barak, and lead thy captivity captive, thou son of Abinoam. (Judges 5:12) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 340 | "Magnificat"
 
 > Awake, awake, Deborah; quake, awake, utter a song; arise, Barak, and lead thy captivity captive, thou son of Abinoam.  

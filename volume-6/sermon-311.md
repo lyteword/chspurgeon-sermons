@@ -1,3 +1,10 @@
+---
+title: "Sermon 311 — The Beginning, Increase, and End of the Divine Life"
+linkTitle: "Sermon 311"
+description: "Though thy beginning was small, yet thy latter end should greatly increase. (Job 8:7) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 311 | The Beginning, Increase, and End of the Divine Life
 
 > Though thy beginning was small, yet thy latter end should greatly increase.  

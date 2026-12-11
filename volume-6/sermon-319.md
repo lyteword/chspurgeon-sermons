@@ -1,3 +1,10 @@
+---
+title: "Sermon 319 — Special Thanksgiving to the Father"
+linkTitle: "Sermon 319"
+description: "Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light: who hath delivered us from... (Colossians 1:12,13) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 319 | Special Thanksgiving to the Father
 
 > Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light: who hath delivered us from the power of darkness, and hath translated us into the kingdom of his dear Son.  

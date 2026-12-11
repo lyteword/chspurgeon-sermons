@@ -1,3 +1,10 @@
+---
+title: "Sermon 305 — Separating the Precious From the Vile"
+linkTitle: "Sermon 305"
+description: "That ye may know how that the Lord hath put a difference between the Egyptians and Israel, (Exodus 11:7) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 305 | Separating the Precious From the Vile
 
 > That ye may know how that the Lord hath put a difference between the Egyptians and Israel,  

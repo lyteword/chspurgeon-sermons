@@ -1,3 +1,10 @@
+---
+title: "Sermon 329 — Christ's First and Last Subject"
+linkTitle: "Sermon 329"
+description: "From that time Jesus began to preach, and to say, Repent: for the kingdom of heaven is at hand (Matthew 4:17) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 329 | Christ's First and Last Subject
 
 > From that time Jesus began to preach, and to say, Repent: for the kingdom of heaven is at hand  

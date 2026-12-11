@@ -1,3 +1,10 @@
+---
+title: "Sermon 336 — Struggles of Conscience"
+linkTitle: "Sermon 336"
+description: "How many are mine iniquities and sins? make me to know my transgression and my sin. (Job 13:23) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 336 | Struggles of Conscience
 
 > How many are mine iniquities and sins? make me to know my transgression and my sin.  
