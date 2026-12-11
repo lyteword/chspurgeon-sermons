@@ -1,3 +1,10 @@
+---
+title: "Sermon 1025 — A Visit to the Harvest Field"
+linkTitle: "Sermon 1025"
+description: "Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waited for the precious fruit of the earth, and hath long patience... (James 5:7-8) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1025 | A Visit to the Harvest Field
 
 > Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waited for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain. Be ye also patient; stablish your hearts: for the coming of the Lord draweth nigh.  

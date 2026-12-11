@@ -1,3 +1,10 @@
+---
+title: "Sermon 1016 — Beauty for Ashes"
+linkTitle: "Sermon 1016"
+description: "To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of... (Isaiah 61:3) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1016 | Beauty for Ashes
 
 > To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness, that they might be called trees of righteousness, the planting of the Lord, that He might be glorified.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 994 — The Prayer of Jabez"
+linkTitle: "Sermon 994"
+description: "Oh that thou wouldest bless me indeed! (1 Chronicles 4:10) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 994 | The Prayer of Jabez
 
 > Oh that thou wouldest bless me indeed!  

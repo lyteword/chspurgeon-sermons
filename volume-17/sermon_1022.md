@@ -1,3 +1,10 @@
+---
+title: "Sermon 1022 — Sleep Not"
+linkTitle: "Sermon 1022"
+description: "Let us not sleep, as do others. (1 Thessalonians 5:6) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1022 | Sleep Not
 
 > Let us not sleep, as do others.  

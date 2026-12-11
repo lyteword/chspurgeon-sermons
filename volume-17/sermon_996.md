@@ -1,3 +1,10 @@
+---
+title: "Sermon 996 — The Alarum"
+linkTitle: "Sermon 996"
+description: "I myself will awake early. (Psalm 57:8) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 996 | The Alarum
 
 > I myself will awake early.  

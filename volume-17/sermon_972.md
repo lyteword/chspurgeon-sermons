@@ -1,3 +1,10 @@
+---
+title: "Sermon 972 — New Uses for Old Trophies"
+linkTitle: "Sermon 972"
+description: "King David's spears and shields, that were in the temple of the Lord. (2 Kings 11:10) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 972 | New Uses for Old Trophies
 
 > King David's spears and shields, that were in the temple of the Lord.  

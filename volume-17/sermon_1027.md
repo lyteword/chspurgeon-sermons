@@ -1,3 +1,10 @@
+---
+title: "Sermon 1027 — The Joy of the Lord, the Strength of His People"
+linkTitle: "Sermon 1027"
+description: "The joy of the Lord is your strength. (Nehemiah 8:10) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 1027 | The Joy of the Lord, the Strength of His People
 
 > The joy of the Lord is your strength.  

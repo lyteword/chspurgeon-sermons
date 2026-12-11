@@ -1,3 +1,10 @@
+---
+title: "Sermon 968 — Life In Christ"
+linkTitle: "Sermon 968"
+description: "Because I live, you shall live also. (John 14:19) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 968 | Life In Christ
 
 > Because I live, you shall live also.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1010 — Light for Those Who Sit in Darkness"
+linkTitle: "Sermon 1010"
+description: "The land of Zabulon, and the land of Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles. The people which sat in darkness... (Matthew 4:15, 16) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 1010 | Light for Those Who Sit in Darkness
 
 > The land of Zabulon, and the land of Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles. The people which sat in darkness saw great Light, and to them which sat in the region and shadow of death Light is sprung up.  

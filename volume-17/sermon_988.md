@@ -1,3 +1,10 @@
+---
+title: "Sermon 988 — The Pastor's Parting Blessing"
+linkTitle: "Sermon 988"
+description: "The grace of our Lord Jesus Christ be with you all. Amen. (Romans 16:24) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 988 | The Pastor's Parting Blessing
 
 > The grace of our Lord Jesus Christ be with you all. Amen.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 980 — Hidden Manna"
+linkTitle: "Sermon 980"
+description: "Your words were found, and I did eat them, and your word was unto me the joy and rejoicing of my heart: for I am called by your name, O Lord God of... (Jeremiah 15:16) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 980 | Hidden Manna
 
 > Your words were found, and I did eat them, and your word was unto me the joy and rejoicing of my heart: for I am called by your name, O Lord God of hosts.  

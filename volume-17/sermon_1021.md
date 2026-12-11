@@ -1,3 +1,10 @@
+---
+title: "Sermon 1021 — Heaven's Nurse Children"
+linkTitle: "Sermon 1021"
+description: "I taught Ephraim also to go, taking them by their arms. (Hosea 11:3) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1021 | Heaven's Nurse Children
 
 > I taught Ephraim also to go, taking them by their arms.  

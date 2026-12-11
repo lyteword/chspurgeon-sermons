@@ -1,3 +1,10 @@
+---
+title: "Sermon 1020 — \"The Sun of Righteousness\""
+linkTitle: "Sermon 1020"
+description: "In them has he set a tabernacle for the sun, which is as a bridegroom coming out of his chamber, and rejoices as a strong man to run a race. His... (Psalm 19:4, 5, 6) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1020 | "The Sun of Righteousness"
 
 > In them has he set a tabernacle for the sun, which is as a bridegroom coming out of his chamber, and rejoices as a strong man to run a race. His going forth is from the end of the heaven, and his circuit unto the ends of it: and there is nothing hid from the heat thereof.  

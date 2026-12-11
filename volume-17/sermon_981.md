@@ -1,3 +1,10 @@
+---
+title: "Sermon 981 — Carried by Four"
+linkTitle: "Sermon 981"
+description: "And He withdrew Himself into the wilderness, and prayed. And it came to pass on a certain day, as He was teaching, that there were Pharisees and... (Luke 5:16-26) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 981 | Carried by Four
 
 > And He withdrew Himself into the wilderness, and prayed. And it came to pass on a certain day, as He was teaching, that there were Pharisees and doctors of the law sitting by, which were come out of every town of Galilee, and Judaea, and Jerusalem: and the power of the Lord was present to heal them. And, behold, men brought in a bed a man which was taken with a palsy: and they sought means to bring him in, and to lay him before Him. And when they could not find by what way they might bring Him in because of the multitude, they went upon the housetop, and let Him down through the tiling with his couch into the midst before Jesus. And when He saw their faith, He said unto him, Man, your sins are forgiven you. And the scribes and the Pharisees began to reason, saying, Who is this which speaks blasphemies? Who can forgive sins, but God alone? But when Jesus perceived their thoughts, He answering said unto them, What reason you in your hearts? Which is easier to say, Your sins are forgiven you. Or to say, Rise up and walk? But that you may know that the Son of Man has power upon earth to forgive sins (He said unto the sick of the palsy), I say unto you, Arise, and take up your couch, and go into your house. And immediately he rose up before them, and took up that whereon he lay, and departed to his own house, glorifying God. And they were all amazed, and they glorified God, and were filled with fear, saying, We have seen strange things today.  

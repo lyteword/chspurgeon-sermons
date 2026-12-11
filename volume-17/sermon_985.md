@@ -1,3 +1,10 @@
+---
+title: "Sermon 985 — The Touchstone of Godly Sincerity"
+linkTitle: "Sermon 985"
+description: "Will he always call upon God? (Job 27:10) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 985 | The Touchstone of Godly Sincerity
 
 > Will he always call upon God?  

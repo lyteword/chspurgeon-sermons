@@ -1,3 +1,10 @@
+---
+title: "Sermon 971 — The Open Fountain"
+linkTitle: "Sermon 971"
+description: "In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness. (Zechariah 13:1) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 971 | The Open Fountain
 
 > In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness.  

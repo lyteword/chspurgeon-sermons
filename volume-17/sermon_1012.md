@@ -1,3 +1,10 @@
+---
+title: "Sermon 1012 — The Unbeliever's Unhappy Condition"
+linkTitle: "Sermon 1012"
+description: "He that believeth not the Son shall not see life; but the wrath of God abideth on him. (John 3:36) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1012 | The Unbeliever's Unhappy Condition
 
 > He that believeth not the Son shall not see life; but the wrath of God abideth on him.  

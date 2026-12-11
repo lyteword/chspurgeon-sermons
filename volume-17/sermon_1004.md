@@ -1,3 +1,10 @@
+---
+title: "Sermon 1004 — \"Bought with a Price\""
+linkTitle: "Sermon 1004"
+description: "You are not your own. For you are bought with a price: therefore glorify God in your body, and in your spirit, which are God's. (1 Corinthians 6:19, 20) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1004 | "Bought with a Price"
 
 > You are not your own. For you are bought with a price: therefore glorify God in your body, and in your spirit, which are God's.  

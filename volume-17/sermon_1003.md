@@ -1,3 +1,10 @@
+---
+title: "Sermon 1003 — Your Own Salvation"
+linkTitle: "Sermon 1003"
+description: "Your own salvation. (Philippians 2:12) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1003 | Your Own Salvation
 
 > Your own salvation.  

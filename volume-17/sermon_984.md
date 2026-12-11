@@ -1,3 +1,10 @@
+---
+title: "Sermon 984 — The Church As She Should Be"
+linkTitle: "Sermon 984"
+description: "Thou art beautiful, O my love as Tirzah, comely as Jerusalem, terrible as an army with banners. (Song of Solomon 6:4) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 984 | The Church As She Should Be
 
 > Thou art beautiful, O my love as Tirzah, comely as Jerusalem, terrible as an army with banners.  

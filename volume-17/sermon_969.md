@@ -1,3 +1,10 @@
+---
+title: "Sermon 969 — Rest, Rest"
+linkTitle: "Sermon 969"
+description: "Come unto me, all ye that labor and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly in... (Matthew 11:28-30) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 969 | Rest, Rest
 
 > Come unto me, all ye that labor and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly in heart; and ye shall find rest unto your souls. For my yoke is easy, and my burden is light.  

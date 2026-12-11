@@ -1,3 +1,10 @@
+---
+title: "Sermon 977 — The Master's Profession: The Disciples' Pursuit"
+linkTitle: "Sermon 977"
+description: "I have preached righteousness in the great congregation: lo, I have not refrained my lips, O Lord, You know. I have not hid Your righteousness... (Psalm 40:9-10) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 977 | The Master's Profession: The Disciples' Pursuit
 
 > I have preached righteousness in the great congregation: lo, I have not refrained my lips, O Lord, You know. I have not hid Your righteousness within my heart, I have declared Your faithfulness and Your salvation: I have not concealed Your loving kindness and Your truth from the great congregation.  

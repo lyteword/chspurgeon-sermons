@@ -1,3 +1,10 @@
+---
+title: "Sermon 986 — Victor Emmanuel, Emancipator"
+linkTitle: "Sermon 986"
+description: "To open the blind eyes, to bring out the prisoners from the prison, and them that sit in darkness out of the prison house. (Isaiah 42:7) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 986 | Victor Emmanuel, Emancipator
 
 > To open the blind eyes, to bring out the prisoners from the prison, and them that sit in darkness out of the prison house.  

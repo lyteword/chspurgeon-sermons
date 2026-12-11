@@ -1,3 +1,10 @@
+---
+title: "Sermon 1023 — Praises and Vows Accepted in Zion"
+linkTitle: "Sermon 1023"
+description: "Praise waiteth for thee, O God, in Sion: and unto thee shall the vow be performed. O thou that hearest prayer, unto thee shall all flesh come. (Psalm 65:1-2) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1023 | Praises and Vows Accepted in Zion
 
 > Praise waiteth for thee, O God, in Sion: and unto thee shall the vow be performed. O thou that hearest prayer, unto thee shall all flesh come.  
