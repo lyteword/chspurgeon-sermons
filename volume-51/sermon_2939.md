@@ -1,3 +1,10 @@
+---
+title: "Sermon 2939 — A Stir, and What Came of It"
+linkTitle: "Sermon 2939"
+description: "And when He had come into Jerusalem, all the city was moved, saying, Who is this? (Matthew 21:10) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2939 | A Stir, and What Came of It
 
 > And when He had come into Jerusalem, all the city was moved, saying, Who is this?  

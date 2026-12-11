@@ -1,3 +1,10 @@
+---
+title: "Sermon 2933 — Dead, Yet Alive"
+linkTitle: "Sermon 2933"
+description: "Likewise reckon you also yourselves to be dead indeed unto sin, but alive unto God through Jesus Christ our Lord. Let not sin, therefore, reign in... (Romans 6:11,12) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2933 | Dead, Yet Alive
 
 > Likewise reckon you also yourselves to be dead indeed unto sin, but alive unto God through Jesus Christ our Lord. Let not sin, therefore, reign in your mortal body, that you should obey it in the lusts thereof.  

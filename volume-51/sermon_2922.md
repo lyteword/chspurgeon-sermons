@@ -1,3 +1,10 @@
+---
+title: "Sermon 2922 — An Infallible Sign Of Revival"
+linkTitle: "Sermon 2922"
+description: "The Lord alone shall be exalted in that day. (Isaiah 2:11) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2922 | An Infallible Sign Of Revival
 
 > The Lord alone shall be exalted in that day.  

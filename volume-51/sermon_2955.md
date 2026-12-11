@@ -1,3 +1,10 @@
+---
+title: "Sermon 2955 — Simple But Sound"
+linkTitle: "Sermon 2955"
+description: "One thing I know, that whereas I was blind, now I see. (John 9:25) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2955 | Simple But Sound
 
 > One thing I know, that whereas I was blind, now I see.  

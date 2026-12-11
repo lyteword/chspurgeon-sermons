@@ -1,3 +1,10 @@
+---
+title: "Sermon 2918 — Facing the Wind"
+linkTitle: "Sermon 2918"
+description: "But you, brethren, be not weary in doing good, (2 Thessalonians 3:13) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2918 | Facing the Wind
 
 > But you, brethren, be not weary in doing good,  

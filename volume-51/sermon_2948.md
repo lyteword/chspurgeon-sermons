@@ -1,3 +1,10 @@
+---
+title: "Sermon 2948 — Stephen and Saul"
+linkTitle: "Sermon 2948"
+description: "And cast him out of the city, and stoned him; and the witnesses laid down their clothes at a young man's feet, whose name was Saul. (Acts 7:58) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2948 | Stephen and Saul
 
 > And cast him out of the city, and stoned him; and the witnesses laid down their clothes at a young man's feet, whose name was Saul.  

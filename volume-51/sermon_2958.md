@@ -1,3 +1,10 @@
+---
+title: "Sermon 2958 — The Saints' Love to God"
+linkTitle: "Sermon 2958"
+description: "Oh love the Lord, all you His saints. (Psalm 31:23) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2958 | The Saints' Love to God
 
 > Oh love the Lord, all you His saints.  

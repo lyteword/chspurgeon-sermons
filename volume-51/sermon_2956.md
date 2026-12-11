@@ -1,3 +1,10 @@
+---
+title: "Sermon 2956 — A Handkerchief"
+linkTitle: "Sermon 2956"
+description: "Jesus said to her, Woman, why are you weeping? Whom are you seeking? (John 20:15) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2956 | A Handkerchief
 
 > Jesus said to her, Woman, why are you weeping? Whom are you seeking?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2941 — Mary's Magnificat"
+linkTitle: "Sermon 2941"
+description: "And Mary said, My soul does magnify the Lord, and my spirit has rejoiced in God my Savor. (Luke 1:46, 47) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2941 | Mary's Magnificat
 
 > And Mary said, My soul does magnify the Lord, and my spirit has rejoiced in God my Savor.  

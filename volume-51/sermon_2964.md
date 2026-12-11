@@ -1,3 +1,10 @@
+---
+title: "Sermon 2964 — \"Trust in the Living God\""
+linkTitle: "Sermon 2964"
+description: "We trust in the living God. (1 Timothy 4:10) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2964 | "Trust in the Living God"
 
 > We trust in the living God.  

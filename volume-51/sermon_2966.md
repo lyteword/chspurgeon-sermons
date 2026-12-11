@@ -1,3 +1,10 @@
+---
+title: "Sermon 2966 — Resistance to Salvation"
+linkTitle: "Sermon 2966"
+description: "What have I to do with You, Jesus, You Son of the Most High God? (Mark 5:7) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2966 | Resistance to Salvation
 
 > What have I to do with You, Jesus, You Son of the Most High God?  

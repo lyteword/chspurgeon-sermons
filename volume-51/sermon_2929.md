@@ -1,3 +1,10 @@
+---
+title: "Sermon 2929 — A Challenge and War Cry"
+linkTitle: "Sermon 2929"
+description: "O Death, where is your sting? O Grave, where is your victory? The sting of death is sin, and the strength of sin is the law. But thanks be... (1 Corinthians 15:55-58) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2929 | A Challenge and War Cry
 
 > O Death, where is your sting? O Grave, where is your victory? The sting of death is sin, and the strength of sin is the law. But thanks be to God, who gives us the victory through our Lord Jesus Christ. Therefore, my Beloved brethren, be you steadfast, immovable, always abounding in the work of the Lord, for so much as you know that your labor is not in vain in the Lord.  

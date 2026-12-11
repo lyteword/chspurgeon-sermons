@@ -1,3 +1,10 @@
+---
+title: "Sermon 2923 — The Singing Army"
+linkTitle: "Sermon 2923"
+description: "And Judah gathered themselves together to ask help of the Lord. (2 Chronicles 20:4) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2923 | The Singing Army
 
 > And Judah gathered themselves together to ask help of the Lord.  

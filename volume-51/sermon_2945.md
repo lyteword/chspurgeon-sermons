@@ -1,3 +1,10 @@
+---
+title: "Sermon 2945 — Night, and Jesus Not There!"
+linkTitle: "Sermon 2945"
+description: "And it was now dark, and Jesus had not come to them. (John 6:17) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2945 | Night, and Jesus Not There!
 
 > And it was now dark, and Jesus had not come to them.  

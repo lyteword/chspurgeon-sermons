@@ -1,3 +1,10 @@
+---
+title: "Sermon 2951 — With or Without Shedding of Blood"
+linkTitle: "Sermon 2951"
+description: "Without shedding of blood is no remission. (Hebrews 9:22) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2951 | With or Without Shedding of Blood
 
 > Without shedding of blood is no remission.  

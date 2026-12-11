@@ -1,3 +1,10 @@
+---
+title: "Sermon 2953 — Spiritual Sight and Eternal Life"
+linkTitle: "Sermon 2953"
+description: "Yet a little while, and the world sees Me no more, but you see Me: because I live, you shall live also. (John 14:19) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 2953 | Spiritual Sight and Eternal Life
 
 > Yet a little while, and the world sees Me no more, but you see Me: because I live, you shall live also.  

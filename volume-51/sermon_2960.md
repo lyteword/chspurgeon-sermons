@@ -1,3 +1,10 @@
+---
+title: "Sermon 2960 — \"Where Are the Nine?\" Where?"
+linkTitle: "Sermon 2960"
+description: "And Jesus answering said, Were there not ten cleansed? But where are the nine? (Luke 17:17) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2960 | "Where Are the Nine?" Where?
 
 > And Jesus answering said, Were there not ten cleansed? But where are the nine?  

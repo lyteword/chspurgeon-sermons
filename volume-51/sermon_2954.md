@@ -1,3 +1,10 @@
+---
+title: "Sermon 2954 — The Big Gates Wide Open"
+linkTitle: "Sermon 2954"
+description: "All that the Father gives Me shall come to Me; and him that comes to Me I will in no wise cast out. (John 6:37) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2954 | The Big Gates Wide Open
 
 > All that the Father gives Me shall come to Me; and him that comes to Me I will in no wise cast out.  

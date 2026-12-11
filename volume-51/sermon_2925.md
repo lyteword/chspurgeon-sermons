@@ -1,3 +1,10 @@
+---
+title: "Sermon 2925 — Reasons For Doubting Christ"
+linkTitle: "Sermon 2925"
+description: "Why did you doubt? (Matthew 14:31) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2925 | Reasons For Doubting Christ
 
 > Why did you doubt?  

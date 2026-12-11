@@ -1,3 +1,10 @@
+---
+title: "Sermon 2938 — Jesus the Way"
+linkTitle: "Sermon 2938"
+description: "Jesus said unto him, I am the way. (John 14:6) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2938 | Jesus the Way
 
 > Jesus said unto him, I am the way.  

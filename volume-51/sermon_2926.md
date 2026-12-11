@@ -1,3 +1,10 @@
+---
+title: "Sermon 2926 — The Love of Our Espousals"
+linkTitle: "Sermon 2926"
+description: "Go and cry in the ears of Jerusalem, saying, Thus says the Lord: I remember you, the kindness of your youth, the love of your espousals, when you... (Jeremiah 2:2) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2926 | The Love of Our Espousals
 
 > Go and cry in the ears of Jerusalem, saying, Thus says the Lord: I remember you, the kindness of your youth, the love of your espousals, when you went after Me in the wilderness, in a land that was not sown.  

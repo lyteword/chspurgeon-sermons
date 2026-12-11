@@ -1,3 +1,10 @@
+---
+title: "Sermon 2952 — The Church, the World's Hope"
+linkTitle: "Sermon 2952"
+description: "Lo, God has given you all them that sail with you. (Acts 27:24) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2952 | The Church, the World's Hope
 
 > Lo, God has given you all them that sail with you.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2946 — A Procession of Cross-bearers"
+linkTitle: "Sermon 2946"
+description: "Take up the cross, and follow Me. (Mark 10:21) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2946 | A Procession of Cross-bearers
 
 > Take up the cross, and follow Me.  

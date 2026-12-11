@@ -1,3 +1,10 @@
+---
+title: "Sermon 2916 — A Memorable Milestone"
+linkTitle: "Sermon 2916"
+description: "I have preached righteousness in the great congregation: lo, I have not refrained my lips, O Lord, You know. I have not hid Your righteousness... (Psalm 40:9-11) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2916 | A Memorable Milestone
 
 > I have preached righteousness in the great congregation: lo, I have not refrained my lips, O Lord, You know. I have not hid Your righteousness within my heart; I have declared Your faithfulness and Your salvation: I have not concealed Your loving-kindness and Your truth from the great congregation. Withhold not Your tender mercies from me, O Lord: let Your loving-kindness and Your truth continually preserve me.  

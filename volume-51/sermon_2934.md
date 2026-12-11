@@ -1,3 +1,10 @@
+---
+title: "Sermon 2934 — Great Changes"
+linkTitle: "Sermon 2934"
+description: "And, behold, there are last which shall be first, and there are first which shall be last (Luke 13:30) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2934 | Great Changes
 
 > And, behold, there are last which shall be first, and there are first which shall be last  

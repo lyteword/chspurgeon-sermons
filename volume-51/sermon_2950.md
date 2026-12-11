@@ -1,3 +1,10 @@
+---
+title: "Sermon 2950 — True and Not True"
+linkTitle: "Sermon 2950"
+description: "Now we know that God hears not sinners. (John 9:31) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2950 | True and Not True
 
 > Now we know that God hears not sinners.  

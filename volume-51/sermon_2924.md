@@ -1,3 +1,10 @@
+---
+title: "Sermon 2924 — Preventing Grace"
+linkTitle: "Sermon 2924"
+description: "And David said to Abigail, Blessed is the Lord God of Israel, who sent you this day to meet me, and blessed is your advice, and blessed are you... (1 Samuel 25:32,33) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2924 | Preventing Grace
 
 > And David said to Abigail, Blessed is the Lord God of Israel, who sent you this day to meet me, and blessed is your advice, and blessed are you, because you have kept me this day from coming to bloodshed, and from avenging myself with my own hand.  

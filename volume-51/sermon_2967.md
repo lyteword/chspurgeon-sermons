@@ -1,3 +1,10 @@
+---
+title: "Sermon 2967 — The Church's Probation"
+linkTitle: "Sermon 2967"
+description: "You, O God, have tested us. (Psalm 66:10) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2967 | The Church's Probation
 
 > You, O God, have tested us.  

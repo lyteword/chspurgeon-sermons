@@ -1,3 +1,10 @@
+---
+title: "Sermon 2962 — Diamond Hinges, \"as\" and \"so\""
+linkTitle: "Sermon 2962"
+description: "For this is as the waters of Noah unto Me; for as I have sworn that the waters of Noah should no more go over the earth; so have I sworn that I would... (Isaiah 54:9) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2962 | Diamond Hinges, "as" and "so"
 
 > For this is as the waters of Noah unto Me; for as I have sworn that the waters of Noah should no more go over the earth; so have I sworn that I would not be angry with you, nor rebuke you.  
