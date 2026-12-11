@@ -1,3 +1,10 @@
+---
+title: "Sermon 606 — Mary's Song"
+linkTitle: "Sermon 606"
+description: "And Mary said, My soul does magnify the Lord, and my spirit has rejoiced in God my Savior. (Luke 1:46, 47) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 606 | Mary's Song
 
 > And Mary said, My soul does magnify the Lord, and my spirit has rejoiced in God my Savior.  

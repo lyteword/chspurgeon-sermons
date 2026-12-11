@@ -1,3 +1,10 @@
+---
+title: "Sermon 583 — The Lamb: The Light"
+linkTitle: "Sermon 583"
+description: "And the city had no need of the sun, neither of the moon, to shine in it: for the Glory of God did lighten it and the Lamb is its light. (Revelation 21:23) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 583 | The Lamb: The Light
 
 > And the city had no need of the sun, neither of the moon, to shine in it: for the Glory of God did lighten it and the Lamb is its light.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 559 — The Cripple at Lystra"
+linkTitle: "Sermon 559"
+description: "The same heard Paul speak: who stedfastly beholding him, and perceiving that he had faith to be healed, said with a loud voice, Stand upright on thy... (Acts 14:9-10) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 559 | The Cripple at Lystra
 
 > The same heard Paul speak: who stedfastly beholding him, and perceiving that he had faith to be healed, said with a loud voice, Stand upright on thy feet. And he leaped and walked.  

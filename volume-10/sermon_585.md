@@ -1,3 +1,10 @@
+---
+title: "Sermon 585 — A Mystery! Saints Sorrowing and Jesus Glad!"
+linkTitle: "Sermon 585"
+description: "Then said Jesus unto them plainly, Lazarus is dead. And I am glad for your sakes that I was not there, to the intent ye may believe; nevertheless... (John 11:14-15) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 585 | A Mystery! Saints Sorrowing and Jesus Glad!
 
 > Then said Jesus unto them plainly, Lazarus is dead. And I am glad for your sakes that I was not there, to the intent ye may believe; nevertheless let us go unto him  

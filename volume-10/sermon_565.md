@@ -1,3 +1,10 @@
+---
+title: "Sermon 565 — The Great Liberator"
+linkTitle: "Sermon 565"
+description: "If the Son therefore shall make you free, you shall be free, indeed. (John 8:36) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 565 | The Great Liberator
 
 > If the Son therefore shall make you free, you shall be free, indeed.  

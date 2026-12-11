@@ -1,3 +1,10 @@
+---
+title: "Sermon 574 — The Superlative Excellence Of The Holy Spirit"
+linkTitle: "Sermon 574"
+description: "Nevertheless I tell you the truth. It is expedient for you that I go away: for if I go not away, the Comforter will not come unto you; but if I depart... (John 16:7) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 574 | The Superlative Excellence Of The Holy Spirit
 
 > Nevertheless I tell you the truth. It is expedient for you that I go away: for if I go not away, the Comforter will not come unto you; but if I depart, I will send Him unto you.  

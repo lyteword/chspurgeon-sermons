@@ -1,3 +1,10 @@
+---
+title: "Sermon 584 — A Hearer In Disguise"
+linkTitle: "Sermon 584"
+description: "And it was so, when Ahijah heard the sound of her feet, as she came in at the door, that he said, Come in, you wife of Jeroboam; why do you pretend... (1 Kings 14:6) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 584 | A Hearer In Disguise
 
 > And it was so, when Ahijah heard the sound of her feet, as she came in at the door, that he said, Come in, you wife of Jeroboam; why do you pretend to be another? For I am sent to you with heavy tidings.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 580 — God Is With Us"
+linkTitle: "Sermon 580"
+description: "If God is for us, who can be against us? (Romans 8:31) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 580 | God Is With Us
 
 > If God is for us, who can be against us?  

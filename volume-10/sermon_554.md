@@ -1,3 +1,10 @@
+---
+title: "Sermon 554 — Enduring to the End"
+linkTitle: "Sermon 554"
+description: "He that endureth to the end shall be saved. (Matthew 10:22) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 554 | Enduring to the End
 
 > He that endureth to the end shall be saved.  

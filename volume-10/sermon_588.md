@@ -1,3 +1,10 @@
+---
+title: "Sermon 588 — The Prodigal's Reception"
+linkTitle: "Sermon 588"
+description: "And he arose and came to his father. But when he was yet a great way off, his father saw him and had compassion, and ran and fell on his neck and... (Luke 15:20) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 588 | The Prodigal's Reception
 
 > And he arose and came to his father. But when he was yet a great way off, his father saw him and had compassion, and ran and fell on his neck and kissed him.  

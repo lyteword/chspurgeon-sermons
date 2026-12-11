@@ -1,3 +1,10 @@
+---
+title: "Sermon 568 — What God Cannot Do!"
+linkTitle: "Sermon 568"
+description: "God, that cannot lie. (Titus 1:2) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 568 | What God Cannot Do!
 
 > God, that cannot lie.  

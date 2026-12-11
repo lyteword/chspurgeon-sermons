@@ -1,3 +1,10 @@
+---
+title: "Sermon 576 — Quiet Musing!"
+linkTitle: "Sermon 576"
+description: "While I was musing the fire burned. (Psalm 39:3) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 576 | Quiet Musing!
 
 > While I was musing the fire burned.  

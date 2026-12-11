@@ -1,3 +1,10 @@
+---
+title: "Sermon 579 — God Pleading For Saints, And Saints Pleading For God"
+linkTitle: "Sermon 579"
+description: "O Lord, You have pleaded the causes of my soul; You have redeemed my life. (Lamentations 3:58) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 579 | God Pleading For Saints, And Saints Pleading For God
 
 > O Lord, You have pleaded the causes of my soul; You have redeemed my life.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 592 — The True Position Of Assurance"
+linkTitle: "Sermon 592"
+description: "In whom you also trusted, after that you heard the Word of Truth, the Gospel of your salvation: in whom also after that you believed, you were... (Ephesians 1:13) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 592 | The True Position Of Assurance
 
 > In whom you also trusted, after that you heard the Word of Truth, the Gospel of your salvation: in whom also after that you believed, you were sealed with the Holy Spirit of promise.  

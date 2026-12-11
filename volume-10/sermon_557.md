@@ -1,3 +1,10 @@
+---
+title: "Sermon 557 — Where to Find Fruit"
+linkTitle: "Sermon 557"
+description: "From me is thy fruit found. (Hosea 14:8) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 557 | Where to Find Fruit
 
 > From me is thy fruit found.  

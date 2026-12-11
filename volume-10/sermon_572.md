@@ -1,3 +1,10 @@
+---
+title: "Sermon 572 — Laus Deo"
+linkTitle: "Sermon 572"
+description: "For of Him and through Him and to Him, are all things: to whom be glory forever. Amen. (Romans 11:36) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 572 | Laus Deo
 
 > For of Him and through Him and to Him, are all things: to whom be glory forever. Amen.  

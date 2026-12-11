@@ -1,3 +1,10 @@
+---
+title: "Sermon 547 — Suffering And Reigning With Jesus"
+linkTitle: "Sermon 547"
+description: "If we suffer, we shall also reign with Him: if we deny Him, He also will deny us. (2 Timothy 2:12) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 547 | Suffering And Reigning With Jesus
 
 > If we suffer, we shall also reign with Him: if we deny Him, He also will deny us.  

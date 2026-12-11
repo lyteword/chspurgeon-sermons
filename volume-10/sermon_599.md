@@ -1,3 +1,10 @@
+---
+title: "Sermon 599 — The Certainty And Freeness Of Divine Grace"
+linkTitle: "Sermon 599"
+description: "All that the Father gives Me shall come to Me; and him that comes to Me I will in no wise cast out. (John 6:37) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 599 | The Certainty And Freeness Of Divine Grace
 
 > All that the Father gives Me shall come to Me; and him that comes to Me I will in no wise cast out.  

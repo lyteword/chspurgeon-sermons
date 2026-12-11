@@ -1,3 +1,10 @@
+---
+title: "Sermon 596 — Praying And Waiting"
+linkTitle: "Sermon 596"
+description: "These things have I written unto you that believe on the name of the Son of God; that you may know that you have eternal life and that you may... (1 John 5:13-15) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 596 | Praying And Waiting
 
 > These things have I written unto you that believe on the name of the Son of God; that you may know that you have eternal life and that you may believe on the name of the Son of God. And this is the confidence that we have in Him, that, if we ask anything according to His will, He hears us: and if we know that He hears us, whatever we ask, we know that we have the petitions that we desired of Him.  
