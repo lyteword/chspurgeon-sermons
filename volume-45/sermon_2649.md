@@ -1,3 +1,10 @@
+---
+title: "Sermon 2649 — Girded for the Work"
+linkTitle: "Sermon 2649"
+description: "Therefore gird up the loins of your mind. (1 Peter 1:13) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2649 | Girded for the Work
 
 > Therefore gird up the loins of your mind.  

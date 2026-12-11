@@ -1,3 +1,10 @@
+---
+title: "Sermon 2622 — Watching to See"
+linkTitle: "Sermon 2622"
+description: "I will stand my watch, and set myself on the tower, and will watch to see what He will say unto me, and what I shall answer when I am reproved. And... (Habakkuk 2:1-4) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2622 | Watching to See
 
 > I will stand my watch, and set myself on the tower, and will watch to see what He will say unto me, and what I shall answer when I am reproved. And the Lord answered me, and said, Write the vision, and make it plain on tablets, that he may run that reads it For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry. Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.  

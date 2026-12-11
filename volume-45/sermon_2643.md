@@ -1,3 +1,10 @@
+---
+title: "Sermon 2643 — The Honored Servant"
+linkTitle: "Sermon 2643"
+description: "Whoever keeps the fig tree shall eat the fruit thereof: so he that waits on his master shall be honored. (Proverbs 27:18) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2643 | The Honored Servant
 
 > Whoever keeps the fig tree shall eat the fruit thereof: so he that waits on his master shall be honored.  

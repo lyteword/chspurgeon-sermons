@@ -1,3 +1,10 @@
+---
+title: "Sermon 2608 — \"There Is No Difference\""
+linkTitle: "Sermon 2608"
+description: "The righteousness of God through faith in Jesus Christ unto ail and upon all them that believe: for there is no difference: for all have sinned... (Romans 3:22,23) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2608 | "There Is No Difference"
 
 > The righteousness of God through faith in Jesus Christ unto ail and upon all them that believe: for there is no difference: for all have sinned, and come short of the glory of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2645 — \"The Time of Jacob's Trouble\""
+linkTitle: "Sermon 2645"
+description: "It is even the time of Jacob's trouble; but he shall be saved out of it. (Jeremiah 30:7) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2645 | "The Time of Jacob's Trouble"
 
 > It is even the time of Jacob's trouble; but he shall be saved out of it.  

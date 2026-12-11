@@ -1,3 +1,10 @@
+---
+title: "Sermon 2609 — Our Thoughts About God's Thoughts"
+linkTitle: "Sermon 2609"
+description: "How precious also are Your thoughts unto me, O God! How great is the sum of them! If I should count them, they are more in number than the sand... (Psalm 139:17,18) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2609 | Our Thoughts About God's Thoughts
 
 > How precious also are Your thoughts unto me, O God! How great is the sum of them! If I should count them, they are more in number than the sand: when I awake, I am still with You.  

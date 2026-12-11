@@ -1,3 +1,10 @@
+---
+title: "Sermon 2635 — Depths and Heights"
+linkTitle: "Sermon 2635"
+description: "His Son, whom He has appointed Heir of all things, by whom also He made the worlds; who being the brightness of His Glory, and the express image of... (Hebrews 1:2) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2635 | Depths and Heights
 
 > His Son, whom He has appointed Heir of all things, by whom also He made the worlds; who being the brightness of His Glory, and the express image of His Person and upholding all things by the word of His power, when He had, by Himself, purged our sins, sat down at the right hand of the Majesty on high.  

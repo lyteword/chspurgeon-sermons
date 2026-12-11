@@ -1,3 +1,10 @@
+---
+title: "Sermon 2646 — The Baptist's Message"
+linkTitle: "Sermon 2646"
+description: "The next day John saw Jesus coming toward him and said, Behold the Lamb of God, who takes away the sin of the world! (John 1:29) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2646 | The Baptist's Message
 
 > The next day John saw Jesus coming toward him and said, Behold the Lamb of God, who takes away the sin of the world!  

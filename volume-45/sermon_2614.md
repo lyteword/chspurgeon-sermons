@@ -1,3 +1,10 @@
+---
+title: "Sermon 2614 — Strange Things"
+linkTitle: "Sermon 2614"
+description: "We have seen strange things today. (Luke 5:26) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2614 | Strange Things
 
 > We have seen strange things today.  

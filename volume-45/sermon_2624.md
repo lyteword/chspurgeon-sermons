@@ -1,3 +1,10 @@
+---
+title: "Sermon 2624 — Secondhand"
+linkTitle: "Sermon 2624"
+description: "Are you speaking for yourself about this, or did others tell you this concerning Me? (John 18:34) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2624 | Secondhand
 
 > Are you speaking for yourself about this, or did others tell you this concerning Me?  

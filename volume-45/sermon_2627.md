@@ -1,3 +1,10 @@
+---
+title: "Sermon 2627 — The Best Friend"
+linkTitle: "Sermon 2627"
+description: "Your own friend, and your father's friend, forsake not. (Proverbs 27:10) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2627 | The Best Friend
 
 > Your own friend, and your father's friend, forsake not.  

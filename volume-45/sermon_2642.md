@@ -1,3 +1,10 @@
+---
+title: "Sermon 2642 — The Flight to Zoar"
+linkTitle: "Sermon 2642"
+description: "The sun was risen upon the earth when Lot entered into Zoar. (Genesis 19:23) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2642 | The Flight to Zoar
 
 > The sun was risen upon the earth when Lot entered into Zoar.  

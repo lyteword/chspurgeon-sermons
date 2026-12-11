@@ -1,3 +1,10 @@
+---
+title: "Sermon 2625 — The Dumb Singing"
+linkTitle: "Sermon 2625"
+description: "Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped. Then shall the lame man leap as an hart, and the tongue of... (Isaiah 35:5) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 2625 | The Dumb Singing
 
 > Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped. Then shall the lame man leap as an hart, and the tongue of the dumb sing: for in the wilderness shall waters break out, and streams in the desert.  

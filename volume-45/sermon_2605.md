@@ -1,3 +1,10 @@
+---
+title: "Sermon 2605 — Death and Its Sentence Abolished"
+linkTitle: "Sermon 2605"
+description: "And you, being dead in your sins and the uncircumcision of your flesh, has He quickened together with Him, having forgiven you all trespasses... (Colossians 2:13,14) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2605 | Death and Its Sentence Abolished
 
 > And you, being dead in your sins and the uncircumcision of your flesh, has He quickened together with Him, having forgiven you all trespasses; blotting out the handwriting of ordinances that was against us, which was contrary to us, and took it out of the way, nailing it to His Cross.  

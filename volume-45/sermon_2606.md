@@ -1,3 +1,10 @@
+---
+title: "Sermon 2606 — Choice Teaching for the Chosen"
+linkTitle: "Sermon 2606"
+description: "It is written in the Prophets, 'And they shall be all taught of God.' Every man, therefore, that has heard and has learned of the Father, comes unto Me. (John 6:45) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2606 | Choice Teaching for the Chosen
 
 > It is written in the Prophets, 'And they shall be all taught of God.' Every man, therefore, that has heard and has learned of the Father, comes unto Me.  

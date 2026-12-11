@@ -1,3 +1,10 @@
+---
+title: "Sermon 2612 — Questions and Answers Concerning Zion"
+linkTitle: "Sermon 2612"
+description: "What will they answer the messengers of the nation? That the Lord has founded Zion, and the poor of His people shall trust in it. (Isaiah 14:32) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2612 | Questions and Answers Concerning Zion
 
 > What will they answer the messengers of the nation? That the Lord has founded Zion, and the poor of His people shall trust in it.  

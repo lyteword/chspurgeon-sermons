@@ -1,3 +1,10 @@
+---
+title: "Sermon 2621 — The Sinner's Refuge"
+linkTitle: "Sermon 2621"
+description: "Then you shall appoint you cities to be cities of refuge for you; that the slayer may flee there, who kills any person at unawares. (Numbers 35:11) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 2621 | The Sinner's Refuge
 
 > Then you shall appoint you cities to be cities of refuge for you; that the slayer may flee there, who kills any person at unawares.  

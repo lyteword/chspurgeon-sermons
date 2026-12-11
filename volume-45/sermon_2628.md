@@ -1,3 +1,10 @@
+---
+title: "Sermon 2628 — \"All Hail!\""
+linkTitle: "Sermon 2628"
+description: "And as they went to tell His disciples, behold, Jesus met them, saying, All hail! So they came and held Him by the feet and worshipped Him. Then... (Matthew 28:9,10) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2628 | "All Hail!"
 
 > And as they went to tell His disciples, behold, Jesus met them, saying, All hail! So they came and held Him by the feet and worshipped Him. Then said Jesus to them, Be not afraid. Go and tell My brethren to go into Galilee, and there will they see Me.  

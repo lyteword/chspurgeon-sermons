@@ -1,3 +1,10 @@
+---
+title: "Sermon 2633 — The Two Pivots"
+linkTitle: "Sermon 2633"
+description: "I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob. (Exodus 3:6) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2633 | The Two Pivots
 
 > I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.  

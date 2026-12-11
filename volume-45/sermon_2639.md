@@ -1,3 +1,10 @@
+---
+title: "Sermon 2639 — Our Heavenly Father's Pity"
+linkTitle: "Sermon 2639"
+description: "Like as a father pities his children, so the Lord pities them that fear Him. (Psalm 103:13) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2639 | Our Heavenly Father's Pity
 
 > Like as a father pities his children, so the Lord pities them that fear Him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2626 — \"Peace in Believing\""
+linkTitle: "Sermon 2626"
+description: "Peace in believing. (Romans 15:13) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2626 | "Peace in Believing"
 
 > Peace in believing.  

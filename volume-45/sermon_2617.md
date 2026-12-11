@@ -1,3 +1,10 @@
+---
+title: "Sermon 2617 — Shining Christians"
+linkTitle: "Sermon 2617"
+description: "Arise, shine; for your light is come, and the Glory of the Lord is risen upon you. (Isaiah 60:1) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2617 | Shining Christians
 
 > Arise, shine; for your light is come, and the Glory of the Lord is risen upon you.  

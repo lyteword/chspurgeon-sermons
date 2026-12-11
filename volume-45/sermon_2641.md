@@ -1,3 +1,10 @@
+---
+title: "Sermon 2641 — God's Heart the Source of All Blessing"
+linkTitle: "Sermon 2641"
+description: "According to Your own heart, have You done all these great things. (2 Samuel 7:21) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2641 | God's Heart the Source of All Blessing
 
 > According to Your own heart, have You done all these great things.  
