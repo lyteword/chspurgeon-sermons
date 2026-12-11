@@ -1,3 +1,10 @@
+---
+title: "Sermon 2068 — Nathanael: the Man Needed for the Day"
+linkTitle: "Sermon 2068"
+description: "Behold an Israelite indeed, in whom is no deceit! (John 1:47) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2068 | Nathanael: the Man Needed for the Day
 
 > Behold an Israelite indeed, in whom is no deceit!  

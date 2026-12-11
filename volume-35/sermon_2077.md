@@ -1,3 +1,10 @@
+---
+title: "Sermon 2077 — The Gospel of the Glory of Christ"
+linkTitle: "Sermon 2077"
+description: "The light of the glorious Gospel of Christ. (2 Corinthians 4:4) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 2077 | The Gospel of the Glory of Christ
 
 > The light of the glorious Gospel of Christ.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2085 — A Dirge for the Down-grade and a Song For Faith"
+linkTitle: "Sermon 2085"
+description: "Rejoice for joy with her, all you that mourn for her. (Isaiah 66:10) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2085 | A Dirge for the Down-grade and a Song For Faith
 
 > Rejoice for joy with her, all you that mourn for her.  

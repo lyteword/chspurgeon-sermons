@@ -1,3 +1,10 @@
+---
+title: "Sermon 2110 — The Mustard Seed: A Sermon for the Sabbath-School Teacher"
+linkTitle: "Sermon 2110"
+description: "Then said he, Unto what is the kingdom of God like? and whereunto shall I resemble it? It is like a grain of mustard seed, which a man took, and... (Luke 13:18-19) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2110 | The Mustard Seed: A Sermon for the Sabbath-School Teacher
 
 > Then said he, Unto what is the kingdom of God like? and whereunto shall I resemble it? It is like a grain of mustard seed, which a man took, and cast into his garden; and it grew, and waxed a great tree; and the fowls of the air lodged in the branches of it.  

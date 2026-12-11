@@ -1,3 +1,10 @@
+---
+title: "Sermon 2074 — Intimate Knowledge of the Holy Spirit"
+linkTitle: "Sermon 2074"
+description: "The Spirit of Truth, whom the world cannot receive, because it sees Him not, neither knows Him; but you know Him, for He dwells with you and shall be... (John 14:17) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 2074 | Intimate Knowledge of the Holy Spirit
 
 > The Spirit of Truth, whom the world cannot receive, because it sees Him not, neither knows Him; but you know Him, for He dwells with you and shall be in you.  

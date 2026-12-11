@@ -1,3 +1,10 @@
+---
+title: "Sermon 2094 — Foundation Work"
+linkTitle: "Sermon 2094"
+description: "And the king commanded and they brought great stones, costly stones and hewed stones, to lay the foundation of the house. (1 Kings 5:17) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2094 | Foundation Work
 
 > And the king commanded and they brought great stones, costly stones and hewed stones, to lay the foundation of the house.  

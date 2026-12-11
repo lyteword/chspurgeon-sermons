@@ -1,3 +1,10 @@
+---
+title: "Sermon 2111 — Filling With the Spirit and Drunkenness With Wine"
+linkTitle: "Sermon 2111"
+description: "And be not drunk with wine, wherein is excess. But be filled with the Spirit. (Ephesians 5:18) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2111 | Filling With the Spirit and Drunkenness With Wine
 
 > And be not drunk with wine, wherein is excess. But be filled with the Spirit.  

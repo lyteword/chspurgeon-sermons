@@ -1,3 +1,10 @@
+---
+title: "Sermon 2071 — Trembling at the Word of the Lord"
+linkTitle: "Sermon 2071"
+description: "To this man will I look, even to him that is poor and of a contrite spirit and trembles at My Word. (Isaiah 66:2) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2071 | Trembling at the Word of the Lord
 
 > To this man will I look, even to him that is poor and of a contrite spirit and trembles at My Word.  

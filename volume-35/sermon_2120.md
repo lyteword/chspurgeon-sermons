@@ -1,3 +1,10 @@
+---
+title: "Sermon 2120 — The Security of Believers: Or, Sheep Who Shall Never Perish"
+linkTitle: "Sermon 2120"
+description: "My sheep hear My voice and I know them and they follow Me: and I give unto them eternal life. And they shall never perish, neither shall any man... (John 10:27-30) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 2120 | The Security of Believers: Or, Sheep Who Shall Never Perish
 
 > My sheep hear My voice and I know them and they follow Me: and I give unto them eternal life. And they shall never perish, neither shall any man pluck them out of My hand. My Father, which gave them Me is greater than all. And no man is able to pluck them out of My Father's hand. I and my Father are one.  

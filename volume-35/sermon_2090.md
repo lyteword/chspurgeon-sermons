@@ -1,3 +1,10 @@
+---
+title: "Sermon 2090 — A Delicious Experience"
+linkTitle: "Sermon 2090"
+description: "For we which have believed do enter into rest, as He said, As I have sworn in My wrath, if they shall enter into My rest. (Hebrews 4:3) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2090 | A Delicious Experience
 
 > For we which have believed do enter into rest, as He said, As I have sworn in My wrath, if they shall enter into My rest.  

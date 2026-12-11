@@ -1,3 +1,10 @@
+---
+title: "Sermon 2086 — Taking Possession Of Our Inheritance"
+linkTitle: "Sermon 2086"
+description: "Moses My servant is dead. Now therefore arise, go over this Jordan, you and all this people, unto the land which I do give to them, even to the... (Joshua 1:2,3) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2086 | Taking Possession Of Our Inheritance
 
 > Moses My servant is dead. Now therefore arise, go over this Jordan, you and all this people, unto the land which I do give to them, even to the children of Israel. Every place that the sole of your foot shall tread upon, that have I given unto you, as I said unto Moses.  

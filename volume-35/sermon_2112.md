@@ -1,3 +1,10 @@
+---
+title: "Sermon 2112 — Peace: How Gained, How Broken"
+linkTitle: "Sermon 2112"
+description: "I will hear what God the Lord will speak: for He will speak peace unto His people and to His saints: but let them not turn again to folly. (Psalm 85:8) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2112 | Peace: How Gained, How Broken
 
 > I will hear what God the Lord will speak: for He will speak peace unto His people and to His saints: but let them not turn again to folly.  

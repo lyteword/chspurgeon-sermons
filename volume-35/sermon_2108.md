@@ -1,3 +1,10 @@
+---
+title: "Sermon 2108 — Perseverance in Holiness"
+linkTitle: "Sermon 2108"
+description: "And I will make an everlasting covenant with them, that I will not turn away from them, to do them good; but I will put my fear in their hearts... (Jeremiah 32:40) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2108 | Perseverance in Holiness
 
 > And I will make an everlasting covenant with them, that I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me.  

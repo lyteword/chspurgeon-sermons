@@ -1,3 +1,10 @@
+---
+title: "Sermon 2069 — My Own Personal Holdfast"
+linkTitle: "Sermon 2069"
+description: "My God will hear me. (Micah 7:7) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2069 | My Own Personal Holdfast
 
 > My God will hear me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2076 — Sounding Out the Word of the Lord"
+linkTitle: "Sermon 2076"
+description: "For from you sounded out the Word of the Lord not only in Macedonia and Achaia but also in every place your faith to God-ward is spread... (1 Thessalonians 1:8) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2076 | Sounding Out the Word of the Lord
 
 > For from you sounded out the Word of the Lord not only in Macedonia and Achaia but also in every place your faith to God-ward is spread abroad; so that we need not to speak anything.  

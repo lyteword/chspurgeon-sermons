@@ -1,3 +1,10 @@
+---
+title: "Sermon 2075 — Our Lord's Entrance Within the Veil"
+linkTitle: "Sermon 2075"
+description: "Not with the blood of goats and calves, but with His own blood He entered the Most Holy Place once and for all, having obtained eternal redemption... (Hebrews 9:12) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2075 | Our Lord's Entrance Within the Veil
 
 > Not with the blood of goats and calves, but with His own blood He entered the Most Holy Place once and for all, having obtained eternal redemption for us.  

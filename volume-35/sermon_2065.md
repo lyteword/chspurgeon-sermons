@@ -1,3 +1,10 @@
+---
+title: "Sermon 2065 — Our Great Shepherd Finding the Sheep"
+linkTitle: "Sermon 2065"
+description: "Until he finds it. And when he has found it. And when he comes home. (Luke 15:4,5, 6) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2065 | Our Great Shepherd Finding the Sheep
 
 > Until he finds it. And when he has found it. And when he comes home.  

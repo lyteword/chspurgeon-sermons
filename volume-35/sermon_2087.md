@@ -1,3 +1,10 @@
+---
+title: "Sermon 2087 — Grace For Grace"
+linkTitle: "Sermon 2087"
+description: "Now we have received, not the spirit of the world but the spirit which is of God, that we might know the things that are freely given to us of... (1 Corinthians 2:12) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2087 | Grace For Grace
 
 > Now we have received, not the spirit of the world but the spirit which is of God, that we might know the things that are freely given to us of God.  

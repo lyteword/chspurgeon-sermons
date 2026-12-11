@@ -1,3 +1,10 @@
+---
+title: "Sermon 2113 — By The Fountain"
+linkTitle: "Sermon 2113"
+description: "Joseph is a fruitful bough, even a fruitful bough by a well; whose branches run over the wall. (Genesis 49:22) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2113 | By The Fountain
 
 > Joseph is a fruitful bough, even a fruitful bough by a well; whose branches run over the wall.  

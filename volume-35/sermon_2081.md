@@ -1,3 +1,10 @@
+---
+title: "Sermon 2081 — Truth Stranger Than Fiction"
+linkTitle: "Sermon 2081"
+description: "And I will restore to you the years that the locust has eaten. (Joel 2:25) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2081 | Truth Stranger Than Fiction
 
 > And I will restore to you the years that the locust has eaten.  

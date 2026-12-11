@@ -1,3 +1,10 @@
+---
+title: "Sermon 2067 — The Spirit and the Wind"
+linkTitle: "Sermon 2067"
+description: "The wind blows where it wishes and you hear the sound of it but cannot tell from where it comes and where it goes. So is everyone that is born of the... (John 3:8) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2067 | The Spirit and the Wind
 
 > The wind blows where it wishes and you hear the sound of it but cannot tell from where it comes and where it goes. So is everyone that is born of the Spirit.  

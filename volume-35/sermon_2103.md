@@ -1,3 +1,10 @@
+---
+title: "Sermon 2103 — The Hunger and Thirst Which Are Blessed"
+linkTitle: "Sermon 2103"
+description: "Blessed are they which do hunger and thirst after righteousness: for they shall be filled. (Matthew 5:6) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2103 | The Hunger and Thirst Which Are Blessed
 
 > Blessed are they which do hunger and thirst after righteousness: for they shall be filled.  
