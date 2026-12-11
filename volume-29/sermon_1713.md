@@ -1,3 +1,10 @@
+---
+title: "Sermon 1713 — Other Sheep and One Flock"
+linkTitle: "Sermon 1713"
+description: "And other sheep I have which are not of this fold; them also I must bring, and they shall hear My voice and they shall be one fold and one shepherd (or... (John 10:16) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1713 | Other Sheep and One Flock
 
 > And other sheep I have which are not of this fold; them also I must bring, and they shall hear My voice and they shall be one fold and one shepherd (or more correctly one flock; one shepherd).  

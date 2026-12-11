@@ -1,3 +1,10 @@
+---
+title: "Sermon 1710 — Incense and Light"
+linkTitle: "Sermon 1710"
+description: "And Aaron shall burn thereon sweet incense every morning: when he dresses the lamps, he shall burn incense upon it. And when Aaron lights the lamps... (Exodus 30:7,8) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1710 | Incense and Light
 
 > And Aaron shall burn thereon sweet incense every morning: when he dresses the lamps, he shall burn incense upon it. And when Aaron lights the lamps at twilight, he shall burn incense upon it, a perpetual incense before the Lord throughout your generations.  

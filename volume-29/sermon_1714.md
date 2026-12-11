@@ -1,3 +1,10 @@
+---
+title: "Sermon 1714 — Earnest Expostulation"
+linkTitle: "Sermon 1714"
+description: "Or despisest thou the riches of his goodness and forbearance and longsuffering; not knowing that the goodness of God leadeth thee to repentance? (Romans 2:4) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1714 | Earnest Expostulation
 
 > Or despisest thou the riches of his goodness and forbearance and longsuffering; not knowing that the goodness of God leadeth thee to repentance?  

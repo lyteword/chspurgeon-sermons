@@ -1,3 +1,10 @@
+---
+title: "Sermon 1699 — Supposing Him to be the Gardener"
+linkTitle: "Sermon 1699"
+description: "Supposing him to be the gardener. (John 20:15) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1699 | Supposing Him to be the Gardener
 
 > Supposing him to be the gardener.  

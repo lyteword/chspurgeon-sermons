@@ -1,3 +1,10 @@
+---
+title: "Sermon 1733 — On Humbling Ourselves before God"
+linkTitle: "Sermon 1733"
+description: "Humble yourselves therefore under the mighty hand of God, that He may exalt you in due time. (1 Peter 5:6) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1733 | On Humbling Ourselves before God
 
 > Humble yourselves therefore under the mighty hand of God, that He may exalt you in due time.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1711 — A Sermon to the Lord's Little Children"
+linkTitle: "Sermon 1711"
+description: "I write unto you, little children, because your sins are forgiven you for His name's sake. (1 John 2:12) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1711 | A Sermon to the Lord's Little Children
 
 > I write unto you, little children, because your sins are forgiven you for His name's sake.  

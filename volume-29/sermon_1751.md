@@ -1,3 +1,10 @@
+---
+title: "Sermon 1751 — Fathers In Christ"
+linkTitle: "Sermon 1751"
+description: "I write unto you, fathers, because you have known Him that is from the beginning. I have written unto you, fathers, because you have known Him that... (1 John 2:13,14) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1751 | Fathers In Christ
 
 > I write unto you, fathers, because you have known Him that is from the beginning. I have written unto you, fathers, because you have known Him that is from the beginning.  

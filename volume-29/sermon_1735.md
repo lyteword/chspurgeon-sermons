@@ -1,3 +1,10 @@
+---
+title: "Sermon 1735 — The Doctrines of Grace Do Not Lead to Sin"
+linkTitle: "Sermon 1735"
+description: "For sin shall not have dominion over you: for ye are not under the law, but under grace. What then? shall we sin, because we are not under the... (Romans 6:14, 15) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1735 | The Doctrines of Grace Do Not Lead to Sin
 
 > For sin shall not have dominion over you: for ye are not under the law, but under grace. What then? shall we sin, because we are not under the law, but under grace? God forbid.  

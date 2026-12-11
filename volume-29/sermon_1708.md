@@ -1,3 +1,10 @@
+---
+title: "Sermon 1708 — The Holy Spirit's Threefold Conviction of Men"
+linkTitle: "Sermon 1708"
+description: "And when He is come, He will reprove the world of sin, and of righteousness, and of judgment: of sin, because they believe not on Me; of... (John 16:8-11) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1708 | The Holy Spirit's Threefold Conviction of Men
 
 > And when He is come, He will reprove the world of sin, and of righteousness, and of judgment: of sin, because they believe not on Me; of righteousness, because I go to My Father, and you see Me no more; of judgment, because the prince of this world is judged.  

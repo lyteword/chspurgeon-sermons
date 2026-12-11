@@ -1,3 +1,10 @@
+---
+title: "Sermon 1752 — Mourners, Inquirers, Covenanters"
+linkTitle: "Sermon 1752"
+description: "In those days and in that time, says the Lord, the children of Israel shall come, they and the children of Judah together, going and weeping: they... (Jeremiah 50:4) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1752 | Mourners, Inquirers, Covenanters
 
 > In those days and in that time, says the Lord, the children of Israel shall come, they and the children of Judah together, going and weeping: they shall go and seek the Lord their God. They shall ask the way to Zion with their faces toward it, saying, Come, and let us join ourselves to the Lord in a perpetual covenant that shall not be forgotten.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1744 — Where The \"If\" Lies"
+linkTitle: "Sermon 1744"
+description: "Jesus said unto him, If thou canst believe, all things are possible to him that believeth. (Mark 9:23) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1744 | Where The "If" Lies
 
 > Jesus said unto him, If thou canst believe, all things are possible to him that believeth.  

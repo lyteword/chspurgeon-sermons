@@ -1,3 +1,10 @@
+---
+title: "Sermon 1728 — The Works of the Devil Destroyed"
+linkTitle: "Sermon 1728"
+description: "For this purpose the Son of God was manifested, that He might destroy the works of the devil. (1 John 3:8) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1728 | The Works of the Devil Destroyed
 
 > For this purpose the Son of God was manifested, that He might destroy the works of the devil.  

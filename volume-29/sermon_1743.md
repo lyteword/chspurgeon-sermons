@@ -1,3 +1,10 @@
+---
+title: "Sermon 1743 — A Loving Entreaty"
+linkTitle: "Sermon 1743"
+description: "Put Me in remembrance: let us plead together: declare you, that you may be justified. (Isaiah 43:26) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 1743 | A Loving Entreaty
 
 > Put Me in remembrance: let us plead together: declare you, that you may be justified.  

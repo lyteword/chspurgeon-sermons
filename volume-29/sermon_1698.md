@@ -1,3 +1,10 @@
+---
+title: "Sermon 1698 — The Star and the Wise Men"
+linkTitle: "Sermon 1698"
+description: "Now when Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, there came wise men from the east to Jerusalem, saying... (Matthew 2:1-2, 9-10) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1698 | The Star and the Wise Men
 
 > Now when Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, there came wise men from the east to Jerusalem, saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship Him. When they had heard the king, they departed; and, lo, the star, which they saw in the east, went before them, till it came and stood over where the young child was. When they saw the star, they rejoiced with exceeding great joy.  

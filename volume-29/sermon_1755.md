@@ -1,3 +1,10 @@
+---
+title: "Sermon 1755 — The Top of the Ladder"
+linkTitle: "Sermon 1755"
+description: "And to know the love of Christ, which passes knowledge, that you might be filled with all the fullness of God. (Ephesians 3:19) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1755 | The Top of the Ladder
 
 > And to know the love of Christ, which passes knowledge, that you might be filled with all the fullness of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1704 — All Joy in All Trials"
+linkTitle: "Sermon 1704"
+description: "My brethren, count it all joy when ye fall into divers temptations; knowing this, that the trying of your faith worketh patience. But let patience... (James 1:2-4) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1704 | All Joy in All Trials
 
 > My brethren, count it all joy when ye fall into divers temptations; knowing this, that the trying of your faith worketh patience. But let patience have her perfect work, that ye may be perfect and entire, wanting nothing.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1700 — A Monument for the Dead, and a Voice to the Living"
+linkTitle: "Sermon 1700"
+description: "For Moses describeth the righteousness which is of the law, That the man which doeth those things shall live by them. But the righteousness which is... (Romans 10:5-9) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1700 | A Monument for the Dead, and a Voice to the Living
 
 > For Moses describeth the righteousness which is of the law, That the man which doeth those things shall live by them. But the righteousness which is of faith speaketh on this wise, Say not in thine heart, Who shall ascend into heaven? (that is, to bring Christ down from above:) Or, Who shall descend into the deep? (that is, to bring up Christ again from the dead.) But what saith it? The word is nigh thee, even in thy mouth, and in thy heart: that is, the word of faith, which we preach; that if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1729 — Beginning at Jerusalem"
+linkTitle: "Sermon 1729"
+description: "And that repentance and remission of sins should be preached in his name among all nations, beginning at Jerusalem. (Luke 24:47) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1729 | Beginning at Jerusalem
 
 > And that repentance and remission of sins should be preached in his name among all nations, beginning at Jerusalem.  

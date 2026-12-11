@@ -1,3 +1,10 @@
+---
+title: "Sermon 1747 — Marvelous! Marvelous!"
+linkTitle: "Sermon 1747"
+description: "Thus says the Lord of Hosts: If it is marvelous in the eyes of the remnant of this people in these days, will it also be marvelous in My eyes? says... (Zechariah 8:6) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 1747 | Marvelous! Marvelous!
 
 > Thus says the Lord of Hosts: If it is marvelous in the eyes of the remnant of this people in these days, will it also be marvelous in My eyes? says the Lord of Hosts.  

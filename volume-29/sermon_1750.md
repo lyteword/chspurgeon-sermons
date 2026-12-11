@@ -1,3 +1,10 @@
+---
+title: "Sermon 1750 — The Luther Sermon at Exeter Hall"
+linkTitle: "Sermon 1750"
+description: "For in Jesus Christ neither circumcision avails anything, nor uncircumcision; but faith which works by love. (Galatians 5:6) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1750 | The Luther Sermon at Exeter Hall
 
 > For in Jesus Christ neither circumcision avails anything, nor uncircumcision; but faith which works by love.  

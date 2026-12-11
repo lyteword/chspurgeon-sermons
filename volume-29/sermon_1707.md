@@ -1,3 +1,10 @@
+---
+title: "Sermon 1707 — \"Herein Is Love\""
+linkTitle: "Sermon 1707"
+description: "Herein is love, not that we loved God, but that He loved us, and sent His Son to be the propitiation for our sins. Beloved, if God so loved us, we... (1 John 4:10,11) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1707 | "Herein Is Love"
 
 > Herein is love, not that we loved God, but that He loved us, and sent His Son to be the propitiation for our sins. Beloved, if God so loved us, we ought, also, to love one another.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1732 — In Him: Like Him"
+linkTitle: "Sermon 1732"
+description: "He that saith he abideth in him ought himself also so to walk, even as he walked. (1 John 2:6) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 1732 | In Him: Like Him
 
 > He that saith he abideth in him ought himself also so to walk, even as he walked.  

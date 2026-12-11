@@ -1,3 +1,10 @@
+---
+title: "Sermon 1734 — A Gospel Worth Dying For"
+linkTitle: "Sermon 1734"
+description: "To testify the Gospel of the Grace of God. (Acts 20:24) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1734 | A Gospel Worth Dying For
 
 > To testify the Gospel of the Grace of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1745 — Abijah, or Some Good Thing Towards the Lord"
+linkTitle: "Sermon 1745"
+description: "And all Israel shall mourn for him, and bury him: for he only of Jeroboam shall come to the grave, because in him there is found some good thing... (1 Kings 14:13) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1745 | Abijah, or Some Good Thing Towards the Lord
 
 > And all Israel shall mourn for him, and bury him: for he only of Jeroboam shall come to the grave, because in him there is found some good thing toward the LORD God of Israel in the house of Jeroboam.  
