@@ -1,3 +1,10 @@
+---
+title: "Sermon 1409 — The Shortest of the Seven Cries"
+linkTitle: "Sermon 1409"
+description: "After this, Jesus knowing that all things were now accomplished, that the scripture might be fulfilled, saith, I thirst. (John 19:28) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 1409 | The Shortest of the Seven Cries
 
 > After this, Jesus knowing that all things were now accomplished, that the scripture might be fulfilled, saith, I thirst.  

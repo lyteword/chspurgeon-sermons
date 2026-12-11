@@ -1,3 +1,10 @@
+---
+title: "Sermon 1432 — Divine Interpositions"
+linkTitle: "Sermon 1432"
+description: "He sent from above, he took me, he drew me out of many waters. (Psalm 18:16) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1432 | Divine Interpositions
 
 > He sent from above, he took me, he drew me out of many waters.  

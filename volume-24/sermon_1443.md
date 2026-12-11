@@ -1,3 +1,10 @@
+---
+title: "Sermon 1443 — A Clear Conscience"
+linkTitle: "Sermon 1443"
+description: "Then shall I not be ashamed, when I have respect unto all Your commandments. (Psalm 119:6) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1443 | A Clear Conscience
 
 > Then shall I not be ashamed, when I have respect unto all Your commandments.  

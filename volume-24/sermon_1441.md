@@ -1,3 +1,10 @@
+---
+title: "Sermon 1441 — The Prosperous Man's Reminder"
+linkTitle: "Sermon 1441"
+description: "I knew you in the wilderness, in the land of great drought. According to their pasture, so were they filled; they were filled, and their heart was... (Hosea 13:5-8) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 1441 | The Prosperous Man's Reminder
 
 > I knew you in the wilderness, in the land of great drought. According to their pasture, so were they filled; they were filled, and their heart was exalted; therefore have they forgotten Me. Therefore I will be unto them as a lion: as a leopard by the way will I observe them: I will meet them as a bear that is bereaved of her whelps, and will rend the cage of their heart, and there will I devour them like a lion: the wild beast shall tear them.  

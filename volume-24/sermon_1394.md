@@ -1,3 +1,10 @@
+---
+title: "Sermon 1394 — The Day of Salvation"
+linkTitle: "Sermon 1394"
+description: "Behold, now is the day of salvation. (2 Corinthians 6:2) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1394 | The Day of Salvation
 
 > Behold, now is the day of salvation.  

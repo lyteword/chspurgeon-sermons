@@ -1,3 +1,10 @@
+---
+title: "Sermon 1420 — The Headstone of the Corner"
+linkTitle: "Sermon 1420"
+description: "The stone which the builders refused is become the headstone of the corner. This is the Lord's doing; it is marvelous in our eyes. This is the day... (Psalm 118:22-25) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 1420 | The Headstone of the Corner
 
 > The stone which the builders refused is become the headstone of the corner. This is the Lord's doing; it is marvelous in our eyes. This is the day which the Lord has made; we will rejoice and be glad in it. Save now, I beseech You, O Lord: O Lord, I beseech You, send now prosperity.  

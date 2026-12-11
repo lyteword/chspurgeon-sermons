@@ -1,3 +1,10 @@
+---
+title: "Sermon 1423 — A Sacred Solo"
+linkTitle: "Sermon 1423"
+description: "The Lord is my strength and my shield; my heart trusted in Him, and I am helped, therefore my heart greatly rejoices and with my song will I praise Him. (Psalm 28:7) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1423 | A Sacred Solo
 
 > The Lord is my strength and my shield; my heart trusted in Him, and I am helped, therefore my heart greatly rejoices and with my song will I praise Him.  

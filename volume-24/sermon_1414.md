@@ -1,3 +1,10 @@
+---
+title: "Sermon 1414 — No Difference"
+linkTitle: "Sermon 1414"
+description: "He makes His sun to rise on the evil and on the good and sends rain on the just and on the unjust. (Matthew 5:45) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1414 | No Difference
 
 > He makes His sun to rise on the evil and on the good and sends rain on the just and on the unjust.  

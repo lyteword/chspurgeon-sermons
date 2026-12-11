@@ -1,3 +1,10 @@
+---
+title: "Sermon 1403 — God's Advocates Breaking Silence"
+linkTitle: "Sermon 1403"
+description: "Suffer me a little and I will show you that I have yet to speak on God's behalf. (Job 36:2) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1403 | God's Advocates Breaking Silence
 
 > Suffer me a little and I will show you that I have yet to speak on God's behalf.  

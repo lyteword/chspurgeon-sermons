@@ -1,3 +1,10 @@
+---
+title: "Sermon 1424 — A Great Bargain"
+linkTitle: "Sermon 1424"
+description: "Again, the kingdom of heaven is like unto a merchant, seeking good pearls: Who, when he had found one pearl of great price, went and sold all... (Matthew 13:45, 46) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1424 | A Great Bargain
 
 > Again, the kingdom of heaven is like unto a merchant, seeking good pearls: Who, when he had found one pearl of great price, went and sold all that he had, and bought it.  

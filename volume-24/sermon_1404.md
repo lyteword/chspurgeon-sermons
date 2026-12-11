@@ -1,3 +1,10 @@
+---
+title: "Sermon 1404 — Over Against the Sepulcher"
+linkTitle: "Sermon 1404"
+description: "Sitting over against the sepulcher. (Matthew 27:61) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1404 | Over Against the Sepulcher
 
 > Sitting over against the sepulcher.  

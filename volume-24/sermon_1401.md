@@ -1,3 +1,10 @@
+---
+title: "Sermon 1401 — Jacob Worshipping on His Staff"
+linkTitle: "Sermon 1401"
+description: "By faith Jacob, when he was dying, blessed both the sons of Joseph, and worshiped, leaning on the top of his staff. (Hebrews 11:21) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1401 | Jacob Worshipping on His Staff
 
 > By faith Jacob, when he was dying, blessed both the sons of Joseph, and worshiped, leaning on the top of his staff.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1444 — The Moral of a Miracle"
+linkTitle: "Sermon 1444"
+description: "Jesus answering said unto them, Have faith in God. (Mark 11:22) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1444 | The Moral of a Miracle
 
 > Jesus answering said unto them, Have faith in God.  

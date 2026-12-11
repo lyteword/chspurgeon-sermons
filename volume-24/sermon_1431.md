@@ -1,3 +1,10 @@
+---
+title: "Sermon 1431 — The Message from the Lord's Mouth"
+linkTitle: "Sermon 1431"
+description: "Son of man I have made you a watchman for the house of Israel: therefore hear the word from My mouth, and give them warning from Me. (Ezekiel 3:17) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1431 | The Message from the Lord's Mouth
 
 > Son of man I have made you a watchman for the house of Israel: therefore hear the word from My mouth, and give them warning from Me.  

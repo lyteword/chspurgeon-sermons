@@ -1,3 +1,10 @@
+---
+title: "Sermon 1421 — The Hiding of Moses by Faith"
+linkTitle: "Sermon 1421"
+description: "By faith Moses, when he was born, was hid three months by his parents, because they saw he was a proper child; and they were not afraid of the... (Hebrews 11:23) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1421 | The Hiding of Moses by Faith
 
 > By faith Moses, when he was born, was hid three months by his parents, because they saw he was a proper child; and they were not afraid of the king's commandment.  

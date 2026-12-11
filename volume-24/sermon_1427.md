@@ -1,3 +1,10 @@
+---
+title: "Sermon 1427 — A Wilderness Cry"
+linkTitle: "Sermon 1427"
+description: "O God, You are my God; early will I seek You: my soul thirsts for You, my flesh longs for You in a dry and thirsty land, where there is no water; to... (Psalm 63:1,2) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1427 | A Wilderness Cry
 
 > O God, You are my God; early will I seek You: my soul thirsts for You, my flesh longs for You in a dry and thirsty land, where there is no water; to see Your power and Your glory, so as I have seen You in the sanctuary.  

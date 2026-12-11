@@ -1,3 +1,10 @@
+---
+title: "Sermon 1447 — Three Crosses"
+linkTitle: "Sermon 1447"
+description: "But God forbid that I should glory, save in the Cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world. (Galatians 6:14) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1447 | Three Crosses
 
 > But God forbid that I should glory, save in the Cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1439 — Receiving the Kingdom of God as a Little Child"
+linkTitle: "Sermon 1439"
+description: "Verily I say unto you, Whoever shall not receive the kingdom of God as a little child shall by no means enter it. (Luke 18:17) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1439 | Receiving the Kingdom of God as a Little Child
 
 > Verily I say unto you, Whoever shall not receive the kingdom of God as a little child shall by no means enter it.  

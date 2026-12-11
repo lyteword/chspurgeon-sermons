@@ -1,3 +1,10 @@
+---
+title: "Sermon 1397 — The Peace of God"
+linkTitle: "Sermon 1397"
+description: "And the peace of God, which passes all understanding, shall keep your hearts and minds through Christ Jesus. (Philippians 4:7) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1397 | The Peace of God
 
 > And the peace of God, which passes all understanding, shall keep your hearts and minds through Christ Jesus.  

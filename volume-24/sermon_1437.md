@@ -1,3 +1,10 @@
+---
+title: "Sermon 1437 — Others To Be Gathered In"
+linkTitle: "Sermon 1437"
+description: "The Lord God which gathers the outcasts of Israel says, Yet will I gather others to him, beside those that are gathered unto him. (Isaiah 56:8) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1437 | Others To Be Gathered In
 
 > The Lord God which gathers the outcasts of Israel says, Yet will I gather others to him, beside those that are gathered unto him.  

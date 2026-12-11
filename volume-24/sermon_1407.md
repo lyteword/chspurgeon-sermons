@@ -1,3 +1,10 @@
+---
+title: "Sermon 1407 — Compassion on the Ignorant"
+linkTitle: "Sermon 1407"
+description: "Who can have compassion on the ignorant, and on them that are out of the way; for that he himself also is compassed with infirmity. (Hebrews 5:2) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1407 | Compassion on the Ignorant
 
 > Who can have compassion on the ignorant, and on them that are out of the way; for that he himself also is compassed with infirmity.  

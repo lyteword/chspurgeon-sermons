@@ -1,3 +1,10 @@
+---
+title: "Sermon 1415 — Great Difference"
+linkTitle: "Sermon 1415"
+description: "Where is the God of Judgment? (Malachi 2:17) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 1415 | Great Difference
 
 > Where is the God of Judgment?  

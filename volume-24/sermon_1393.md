@@ -1,3 +1,10 @@
+---
+title: "Sermon 1393 — Speak For Yourself. A Challenge!"
+linkTitle: "Sermon 1393"
+description: "He is of age; ask him: he shall speak for himself. (John 9:21) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1393 | Speak For Yourself. A Challenge!
 
 > He is of age; ask him: he shall speak for himself.  

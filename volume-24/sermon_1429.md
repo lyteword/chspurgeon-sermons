@@ -1,3 +1,10 @@
+---
+title: "Sermon 1429 — Faith's Sure Foundation"
+linkTitle: "Sermon 1429"
+description: "He that believes on Him shall not be confounded. (1 Peter 2:6) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1429 | Faith's Sure Foundation
 
 > He that believes on Him shall not be confounded.  

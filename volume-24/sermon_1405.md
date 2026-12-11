@@ -1,3 +1,10 @@
+---
+title: "Sermon 1405 — A Distinction with a Difference"
+linkTitle: "Sermon 1405"
+description: "And Zacharias said unto the angel, How shall I know this? (Luke 1:18) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 1405 | A Distinction with a Difference
 
 > And Zacharias said unto the angel, How shall I know this?  

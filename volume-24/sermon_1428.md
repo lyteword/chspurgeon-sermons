@@ -1,3 +1,10 @@
+---
+title: "Sermon 1428 — The True Position of the Witness Within"
+linkTitle: "Sermon 1428"
+description: "He that believes on the Son of God has the witness in himself. (1 John 5:10) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 1428 | The True Position of the Witness Within
 
 > He that believes on the Son of God has the witness in himself.  

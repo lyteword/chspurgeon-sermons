@@ -1,3 +1,10 @@
+---
+title: "Sermon 1398 — Offended Because of Christ?"
+linkTitle: "Sermon 1398"
+description: "And blessed is he who is not offended because of Me. (Matthew 11:6) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1398 | Offended Because of Christ?
 
 > And blessed is he who is not offended because of Me.  
