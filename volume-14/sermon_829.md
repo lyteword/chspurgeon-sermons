@@ -1,3 +1,10 @@
+---
+title: "Sermon 829 — The Perfuming of the Heart"
+linkTitle: "Sermon 829"
+description: "And hope makes not ashamed; because the love of God is shed abroad in our hearts by the Holy Spirit which is given unto us. (Romans 5:5) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 829 | The Perfuming of the Heart
 
 > And hope makes not ashamed; because the love of God is shed abroad in our hearts by the Holy Spirit which is given unto us.  

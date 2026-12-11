@@ -1,3 +1,10 @@
+---
+title: "Sermon 815 — Daniel's Undaunted Courage"
+linkTitle: "Sermon 815"
+description: "Now when Daniel knew that the writing was signed, he went into his house; and his windows being open in his chamber towards Jerusalem, he kneeled upon... (Daniel 6:10) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 815 | Daniel's Undaunted Courage
 
 > Now when Daniel knew that the writing was signed, he went into his house; and his windows being open in his chamber towards Jerusalem, he kneeled upon his knees three times a day, and prayed, and gave thanks before his God, as he did before.  

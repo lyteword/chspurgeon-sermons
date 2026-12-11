@@ -1,3 +1,10 @@
+---
+title: "Sermon 814 — Life by Faith"
+linkTitle: "Sermon 814"
+description: "The just shall live by faith. (Galatians 3:11) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 814 | Life by Faith
 
 > The just shall live by faith.  

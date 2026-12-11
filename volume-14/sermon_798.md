@@ -1,3 +1,10 @@
+---
+title: "Sermon 798 — Special Protracted Prayer"
+linkTitle: "Sermon 798"
+description: "And it came to pass in those days, that He went out into a mountain to pray, and continued all night in prayer to God. (Luke 6:12) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 798 | Special Protracted Prayer
 
 > And it came to pass in those days, that He went out into a mountain to pray, and continued all night in prayer to God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 824 — The Heavan of Heavan"
+linkTitle: "Sermon 824"
+description: "And they shall see His face. (Revelation 22:4) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 824 | The Heavan of Heavan
 
 > And they shall see His face.  

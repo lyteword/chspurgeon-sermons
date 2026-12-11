@@ -1,3 +1,10 @@
+---
+title: "Sermon 808 — Bringing the King Back"
+linkTitle: "Sermon 808"
+description: "Now therefore why speak you not a word of bringing the king back? (2 Samuel 19:10) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 808 | Bringing the King Back
 
 > Now therefore why speak you not a word of bringing the king back?  

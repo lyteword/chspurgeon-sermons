@@ -1,3 +1,10 @@
+---
+title: "Sermon 837 — \"All These Things\": A Sermon with Three Texts"
+linkTitle: "Sermon 837"
+description: "And Jacob their father said unto them, You have bereaved me of my children: Joseph is not, and Simeon is not, and you will take Benjamin away: all... (Genesis 42:36) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 837 | "All These Things": A Sermon with Three Texts
 
 > And Jacob their father said unto them, You have bereaved me of my children: Joseph is not, and Simeon is not, and you will take Benjamin away: all these things are against me.  

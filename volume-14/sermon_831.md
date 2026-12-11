@@ -1,3 +1,10 @@
+---
+title: "Sermon 831 — The Alter"
+linkTitle: "Sermon 831"
+description: "The altar that sanctifies the gift. (Matthew 23:19) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 831 | The Alter
 
 > The altar that sanctifies the gift.  

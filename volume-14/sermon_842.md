@@ -1,3 +1,10 @@
+---
+title: "Sermon 842 — The Angelic Life"
+linkTitle: "Sermon 842"
+description: "For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in Heaven. (Matthew 22:30) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 842 | The Angelic Life
 
 > For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in Heaven.  

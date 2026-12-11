@@ -1,3 +1,10 @@
+---
+title: "Sermon 820 — Working Out What is Worked In"
+linkTitle: "Sermon 820"
+description: "Work out your own salvation with fear and trembling. For it is God which works in you both to will and to do of His good pleasure. (Philippians 2:12,13) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 820 | Working Out What is Worked In
 
 > Work out your own salvation with fear and trembling. For it is God which works in you both to will and to do of His good pleasure.  

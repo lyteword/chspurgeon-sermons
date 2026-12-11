@@ -1,3 +1,10 @@
+---
+title: "Sermon 843 — Effectual Calling: Illustrated by the Call of Abram"
+linkTitle: "Sermon 843"
+description: "They went forth to go into the land of Canaan; and into the land of Canaan they came. (Genesis 12:5) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 843 | Effectual Calling: Illustrated by the Call of Abram
 
 > They went forth to go into the land of Canaan; and into the land of Canaan they came.  

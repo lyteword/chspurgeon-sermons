@@ -1,3 +1,10 @@
+---
+title: "Sermon 790 — King's Gardens"
+linkTitle: "Sermon 790"
+description: "The king's garden. (Nehemiah 3:15) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 790 | King's Gardens
 
 > The king's garden.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 796 — Joshua's Obedience"
+linkTitle: "Sermon 796"
+description: "Only be you strong and very courageous, that you may observe to do according to all the Law which Moses, My servant commanded you: turn not from it to... (Joshua 1:7) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 796 | Joshua's Obedience
 
 > Only be you strong and very courageous, that you may observe to do according to all the Law which Moses, My servant commanded you: turn not from it to the right hand or to the left, that you may prosper where ever you go.  

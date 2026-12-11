@@ -1,3 +1,10 @@
+---
+title: "Sermon 847 — Joyful Transformations"
+linkTitle: "Sermon 847"
+description: "I will make darkness light before them, and crooked things straight. (Isaiah 42:16) — A sermon by Charles H. Spurgeon."
+weight: 60
+---
+
 # Sermon 847 | Joyful Transformations
 
 > I will make darkness light before them, and crooked things straight.  

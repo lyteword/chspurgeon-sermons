@@ -1,3 +1,10 @@
+---
+title: "Sermon 846 — Good Cheer for Christians"
+linkTitle: "Sermon 846"
+description: "And in this mountain shall the Lord of hosts make unto all people a feast of fat things, a feast of wines on the lees, of fat things full of marrow... (Isaiah 25:6) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 846 | Good Cheer for Christians
 
 > And in this mountain shall the Lord of hosts make unto all people a feast of fat things, a feast of wines on the lees, of fat things full of marrow, of wines on the lees well-refined.  

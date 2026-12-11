@@ -1,3 +1,10 @@
+---
+title: "Sermon 834 — The Universal Remedy"
+linkTitle: "Sermon 834"
+description: "With His stripes we are healed. (Isaiah 53:5) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 834 | The Universal Remedy
 
 > With His stripes we are healed.  

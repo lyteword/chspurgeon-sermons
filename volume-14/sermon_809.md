@@ -1,3 +1,10 @@
+---
+title: "Sermon 809 — The Approachableness of Jesus"
+linkTitle: "Sermon 809"
+description: "Then drew near unto him all the publicans and sinners for to hear him. (Luke 15:1) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 809 | The Approachableness of Jesus
 
 > Then drew near unto him all the publicans and sinners for to hear him.  

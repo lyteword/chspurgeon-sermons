@@ -1,3 +1,10 @@
+---
+title: "Sermon 835 — A Cheerful Giver is Beloved of God"
+linkTitle: "Sermon 835"
+description: "God loves a cheerful giver. (2 Corinthians 9:7) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 835 | A Cheerful Giver is Beloved of God
 
 > God loves a cheerful giver.  

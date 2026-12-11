@@ -1,3 +1,10 @@
+---
+title: "Sermon 839 — The Head of the Church"
+linkTitle: "Sermon 839"
+description: "He is the head of the body, the church. (Colossians 1:18) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 839 | The Head of the Church
 
 > He is the head of the body, the church.  

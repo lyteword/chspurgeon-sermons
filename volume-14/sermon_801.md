@@ -1,3 +1,10 @@
+---
+title: "Sermon 801 — The Woman Which Was a Sinner"
+linkTitle: "Sermon 801"
+description: "And, behold, a woman in the city, which was a sinner, when she knew that Jesus sat at meat in the Pharisee's house, brought an alabaster box of... (Luke 7:37-38) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 801 | The Woman Which Was a Sinner
 
 > And, behold, a woman in the city, which was a sinner, when she knew that Jesus sat at meat in the Pharisee's house, brought an alabaster box of ointment, and stood at His feet behind Him weeping, and began to wash His feet with tears, and did wipe them with the hairs of her head, and kissed His feet, and anointed them with the ointment.  

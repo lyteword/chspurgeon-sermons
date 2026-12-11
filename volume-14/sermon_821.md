@@ -1,3 +1,10 @@
+---
+title: "Sermon 821 — Hope in Hopeless Cases"
+linkTitle: "Sermon 821"
+description: "Bring him here to Me. (Matthew 17:17) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 821 | Hope in Hopeless Cases
 
 > Bring him here to Me.  

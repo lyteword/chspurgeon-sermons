@@ -1,3 +1,10 @@
+---
+title: "Sermon 836 — Sown Light"
+linkTitle: "Sermon 836"
+description: "Light is sown for the righteous, and gladness for the upright in heart. (Psalm 97:11) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 836 | Sown Light
 
 > Light is sown for the righteous, and gladness for the upright in heart.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 832 — The Best Cloak"
+linkTitle: "Sermon 832"
+description: "And was clad with zeal as a cloak. (Isaiah 59:17) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 832 | The Best Cloak
 
 > And was clad with zeal as a cloak.  

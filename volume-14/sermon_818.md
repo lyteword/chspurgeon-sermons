@@ -1,3 +1,10 @@
+---
+title: "Sermon 818 — The Pleiades and Orion"
+linkTitle: "Sermon 818"
+description: "Can you bind the sweet influences of Pleiades, or loose the bands of Orion? (Job 38:31) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 818 | The Pleiades and Orion
 
 > Can you bind the sweet influences of Pleiades, or loose the bands of Orion?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 840 — Do Not Sin Against the Child"
+linkTitle: "Sermon 840"
+description: "Spoke I not unto you, saying, Do not sin against the child? (Genesis 42:22) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 840 | Do Not Sin Against the Child
 
 > Spoke I not unto you, saying, Do not sin against the child?  
