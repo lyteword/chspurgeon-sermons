@@ -1,3 +1,10 @@
+---
+title: "Sermon 2571 — The Climax of God's Love"
+linkTitle: "Sermon 2571"
+description: "And it shall be at that day, says the Lord, that you shall call Me, Ishi; and shall call Me no more, Baali. For I will take away the names of Baalim... (Hosea 2:16,17) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2571 | The Climax of God's Love
 
 > And it shall be at that day, says the Lord, that you shall call Me, Ishi; and shall call Me no more, Baali. For I will take away the names of Baalim out of her mouth, and they shall no more be remembered by their name.  

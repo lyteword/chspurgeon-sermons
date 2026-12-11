@@ -1,3 +1,10 @@
+---
+title: "Sermon 2551 — God's Knowledge of Sin"
+linkTitle: "Sermon 2551"
+description: "O God, You know my foolishness; and my sins are not hid from You (Psalm 69:5) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2551 | God's Knowledge of Sin
 
 > O God, You know my foolishness; and my sins are not hid from You  

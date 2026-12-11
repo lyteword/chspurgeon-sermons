@@ -1,3 +1,10 @@
+---
+title: "Sermon 2569 — The Backslider's Door of Hope"
+linkTitle: "Sermon 2569"
+description: "And I will give her her vineyards from there, and the Valley of Achor for a door of hope; she shall sing there, as in the days of her youth, and as in... (Hosea 2:15) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 2569 | The Backslider's Door of Hope
 
 > And I will give her her vineyards from there, and the Valley of Achor for a door of hope; she shall sing there, as in the days of her youth, and as in the day when she came up from the land of Egypt.  

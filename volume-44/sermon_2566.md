@@ -1,3 +1,10 @@
+---
+title: "Sermon 2566 — A Test for True Seekers"
+linkTitle: "Sermon 2566"
+description: "They shall ask the way to Zion with their faces toward it. (Jeremiah 50:5) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2566 | A Test for True Seekers
 
 > They shall ask the way to Zion with their faces toward it.  

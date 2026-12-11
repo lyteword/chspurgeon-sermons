@@ -1,3 +1,10 @@
+---
+title: "Sermon 2554 — The Spiritual Resurrection"
+linkTitle: "Sermon 2554"
+description: "And when He thus had spoken, He cried with a loud voice, Lazarus, come forth. And he that was dead came forth, bound hand and foot with grave... (John 11:43, 44) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2554 | The Spiritual Resurrection
 
 > And when He thus had spoken, He cried with a loud voice, Lazarus, come forth. And he that was dead came forth, bound hand and foot with grave clothes: and his face was bound about with a napkin. Jesus said unto them, Loose him, and let him go.  

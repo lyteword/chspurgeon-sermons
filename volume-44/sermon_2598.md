@@ -1,3 +1,10 @@
+---
+title: "Sermon 2598 — Spiritual Revival, the Need of the Church"
+linkTitle: "Sermon 2598"
+description: "O Lord, revive Your work. (Habakkuk 3:2) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2598 | Spiritual Revival, the Need of the Church
 
 > O Lord, revive Your work.  

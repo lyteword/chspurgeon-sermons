@@ -1,3 +1,10 @@
+---
+title: "Sermon 2553 — The Enemies of the Cross of Christ"
+linkTitle: "Sermon 2553"
+description: "For many walk, of whom I have told you often, and now tell you even weeping, that they are the enemies of the Cross of Christ: whose end is... (Philippians 3:18,19) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2553 | The Enemies of the Cross of Christ
 
 > For many walk, of whom I have told you often, and now tell you even weeping, that they are the enemies of the Cross of Christ: whose end is destruction, whose God is their belly, and whose glory is in their shame, who mind earthly things.  

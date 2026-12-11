@@ -1,3 +1,10 @@
+---
+title: "Sermon 2560 — Universal Fatherhood, a Lie!"
+linkTitle: "Sermon 2560"
+description: "I speak that which I have seen with My Father: and you do that which you have seen with your father. (John 8:38) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2560 | Universal Fatherhood, a Lie!
 
 > I speak that which I have seen with My Father: and you do that which you have seen with your father.  

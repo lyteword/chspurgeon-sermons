@@ -1,3 +1,10 @@
+---
+title: "Sermon 2573 — Unparalleled Suffering"
+linkTitle: "Sermon 2573"
+description: "Christ also has once suffered. (1 Peter 3:18) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2573 | Unparalleled Suffering
 
 > Christ also has once suffered.  

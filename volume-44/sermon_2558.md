@@ -1,3 +1,10 @@
+---
+title: "Sermon 2558 — Songs in the Night"
+linkTitle: "Sermon 2558"
+description: "But none says, Where is God my Maker, who gives songs in the night? (Job 35:10) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 2558 | Songs in the Night
 
 > But none says, Where is God my Maker, who gives songs in the night?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2559 — Co-workers With God"
+linkTitle: "Sermon 2559"
+description: "Unless the Lord builds the house, they labor in vain who build it: unless the Lord guards the city, the watchman stays awake in vain. It is vain for... (Psalm 127:1,2) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2559 | Co-workers With God
 
 > Unless the Lord builds the house, they labor in vain who build it: unless the Lord guards the city, the watchman stays awake in vain. It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so He gives His Beloved sleep.  

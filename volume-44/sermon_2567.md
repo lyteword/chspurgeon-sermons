@@ -1,3 +1,10 @@
+---
+title: "Sermon 2567 — The Single-handed Conquest"
+linkTitle: "Sermon 2567"
+description: "I have trodden the winepress alone; and of the people there was none with Me. (Isaiah 63:3) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2567 | The Single-handed Conquest
 
 > I have trodden the winepress alone; and of the people there was none with Me.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2577 — Living on the Word"
+linkTitle: "Sermon 2577"
+description: "Man does not live by bread only, but by every word that proceeds out of the mouth of the Lord does man live. (Deuteronomy 8:3) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 2577 | Living on the Word
 
 > Man does not live by bread only, but by every word that proceeds out of the mouth of the Lord does man live.  

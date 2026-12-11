@@ -1,3 +1,10 @@
+---
+title: "Sermon 2579 — Waiting, Hoping, Watching"
+linkTitle: "Sermon 2579"
+description: "I wait for the Lord, my soul does wait, and in His Word do I hope, My soul waits for the Lord more than they who watch for the morning, yes, more... (Psalm 130:5, 6) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2579 | Waiting, Hoping, Watching
 
 > I wait for the Lord, my soul does wait, and in His Word do I hope, My soul waits for the Lord more than they who watch for the morning, yes, more than they who watch for the morning.  

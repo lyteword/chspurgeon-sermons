@@ -1,3 +1,10 @@
+---
+title: "Sermon 2550 — Joy in God"
+linkTitle: "Sermon 2550"
+description: "And not only so, but we also joy in God through our Lord Jesus Christ, by whom we have now received the atonement (or, as it should be, \"the... (Romans 5:11) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2550 | Joy in God
 
 > And not only so, but we also joy in God through our Lord Jesus Christ, by whom we have now received the atonement (or, as it should be, "the reconciliation").  

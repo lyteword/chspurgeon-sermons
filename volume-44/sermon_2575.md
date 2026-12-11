@@ -1,3 +1,10 @@
+---
+title: "Sermon 2575 — A Sermon of Personal Testimony"
+linkTitle: "Sermon 2575"
+description: "For it is not a vain thing for you; because it is your life. (Deuteronomy 32:47) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2575 | A Sermon of Personal Testimony
 
 > For it is not a vain thing for you; because it is your life.  

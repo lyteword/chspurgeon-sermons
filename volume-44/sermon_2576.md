@@ -1,3 +1,10 @@
+---
+title: "Sermon 2576 — Zion's Prosperity"
+linkTitle: "Sermon 2576"
+description: "You shall arise, and have mercy upon Zion: for the time to favor her, yes, the set time, is come. For Your servants take pleasure in her stones... (Psalm 102:13,14) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2576 | Zion's Prosperity
 
 > You shall arise, and have mercy upon Zion: for the time to favor her, yes, the set time, is come. For Your servants take pleasure in her stones, and favor the dust thereof.  

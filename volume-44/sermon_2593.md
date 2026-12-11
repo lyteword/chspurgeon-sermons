@@ -1,3 +1,10 @@
+---
+title: "Sermon 2593 — A Welcome for Jesus"
+linkTitle: "Sermon 2593"
+description: "And it came to pass, that when Jesus was returned, the people gladly received Him, for they were all waiting for Him. (Luke 8:40) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2593 | A Welcome for Jesus
 
 > And it came to pass, that when Jesus was returned, the people gladly received Him, for they were all waiting for Him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2555 — The Stronghold"
+linkTitle: "Sermon 2555"
+description: "The Lord is good, a stronghold in the day of trouble, and He knows them that trust in Him. (Nahum 1:7) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2555 | The Stronghold
 
 > The Lord is good, a stronghold in the day of trouble, and He knows them that trust in Him.  

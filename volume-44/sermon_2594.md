@@ -1,3 +1,10 @@
+---
+title: "Sermon 2594 — \"The Offense of the Cross\""
+linkTitle: "Sermon 2594"
+description: "And I, brethren, if I still preach circumcision, why do I still suffer persecution? Then is the offense of the Cross ceased. (Galatians 5:11) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 2594 | "The Offense of the Cross"
 
 > And I, brethren, if I still preach circumcision, why do I still suffer persecution? Then is the offense of the Cross ceased.  

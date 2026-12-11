@@ -1,3 +1,10 @@
+---
+title: "Sermon 2602 — Good News for the Aged"
+linkTitle: "Sermon 2602"
+description: "And about the eleventh home he went out and found others standing idle. (Matthew 20:6) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 2602 | Good News for the Aged
 
 > And about the eleventh home he went out and found others standing idle.  

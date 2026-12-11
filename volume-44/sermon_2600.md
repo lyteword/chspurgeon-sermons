@@ -1,3 +1,10 @@
+---
+title: "Sermon 2600 — A Strange Yet Gracious Choice"
+linkTitle: "Sermon 2600"
+description: "For the Lord has chosen Jacob unto Himself, and Israel for His peculiar treasure. (Psalm 135:4) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2600 | A Strange Yet Gracious Choice
 
 > For the Lord has chosen Jacob unto Himself, and Israel for His peculiar treasure.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2578 — Refusing to Be Comforted"
+linkTitle: "Sermon 2578"
+description: "My soul refused to be comforted. (Psalm 77:2) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2578 | Refusing to Be Comforted
 
 > My soul refused to be comforted.  

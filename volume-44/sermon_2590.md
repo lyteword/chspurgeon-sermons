@@ -1,3 +1,10 @@
+---
+title: "Sermon 2590 — Hearing, Seeking, Finding"
+linkTitle: "Sermon 2590"
+description: "Lo, we heard of it at Ephratah: we found it in the fields of the woods. We will go into His tabernacles: we will worship at His footstool. (Psalm 132:6, 7) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2590 | Hearing, Seeking, Finding
 
 > Lo, we heard of it at Ephratah: we found it in the fields of the woods. We will go into His tabernacles: we will worship at His footstool.  

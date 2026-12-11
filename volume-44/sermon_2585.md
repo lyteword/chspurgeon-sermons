@@ -1,3 +1,10 @@
+---
+title: "Sermon 2585 — Spiritual Gleaning"
+linkTitle: "Sermon 2585"
+description: "Let her gleam even among the sheaves, and reproach her not. (Ruth 2:15) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2585 | Spiritual Gleaning
 
 > Let her gleam even among the sheaves, and reproach her not.  

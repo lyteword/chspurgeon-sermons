@@ -1,3 +1,10 @@
+---
+title: "Sermon 2564 — Strange Ways of Love"
+linkTitle: "Sermon 2564"
+description: "Therefore, behold, I will allure her, and bring her into the wilderness, and speak comfortably unto her. (Hosea 2:14) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2564 | Strange Ways of Love
 
 > Therefore, behold, I will allure her, and bring her into the wilderness, and speak comfortably unto her.  
