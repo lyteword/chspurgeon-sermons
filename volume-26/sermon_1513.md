@@ -1,3 +1,10 @@
+---
+title: "Sermon 1513 — Cheer Up, My Comrades!"
+linkTitle: "Sermon 1513"
+description: "And Josiah set the priests in their charges, and encouraged them to the service of the house of the Lord. (2 Chronicles 35:2) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 1513 | Cheer Up, My Comrades!
 
 > And Josiah set the priests in their charges, and encouraged them to the service of the house of the Lord.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1522 — Expected Proof of Professed Love"
+linkTitle: "Sermon 1522"
+description: "Show you the proof of your love. (2 Corinthians 8:24) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1522 | Expected Proof of Professed Love
 
 > Show you the proof of your love.  

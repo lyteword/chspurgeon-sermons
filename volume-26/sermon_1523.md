@@ -1,3 +1,10 @@
+---
+title: "Sermon 1523 — The Royal Prerogative"
+linkTitle: "Sermon 1523"
+description: "He that is our God is the God of salvation; and unto God the Lord belong the issues from death. But God shall wound the head of His enemies and the... (Psalm 68:20,21) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 1523 | The Royal Prerogative
 
 > He that is our God is the God of salvation; and unto God the Lord belong the issues from death. But God shall wound the head of His enemies and the hairy scalp of such an one as goes on still in his trespasses.  

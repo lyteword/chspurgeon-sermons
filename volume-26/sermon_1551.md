@@ -1,3 +1,10 @@
+---
+title: "Sermon 1551 — Today! Today! Today!"
+linkTitle: "Sermon 1551"
+description: "Today if you will hear His voice, harden not your heart. (Psalm 95:7,8) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1551 | Today! Today! Today!
 
 > Today if you will hear His voice, harden not your heart.  

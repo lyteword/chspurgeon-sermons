@@ -1,3 +1,10 @@
+---
+title: "Sermon 1515 — A Woman of a Sorrowful Spirit"
+linkTitle: "Sermon 1515"
+description: "Hannah answered and said, No, my lord, I am a woman of a sorrowful spirit. (1 Samuel 1:15) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1515 | A Woman of a Sorrowful Spirit
 
 > Hannah answered and said, No, my lord, I am a woman of a sorrowful spirit.  

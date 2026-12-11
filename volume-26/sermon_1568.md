@@ -1,3 +1,10 @@
+---
+title: "Sermon 1568 — The Believer Catechized"
+linkTitle: "Sermon 1568"
+description: "Do you believe this? (John 11:26) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1568 | The Believer Catechized
 
 > Do you believe this?  

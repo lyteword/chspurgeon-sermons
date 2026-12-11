@@ -1,3 +1,10 @@
+---
+title: "Sermon 1555 — The Glories of Forgiving Grace"
+linkTitle: "Sermon 1555"
+description: "In whom we have redemption through His blood, the forgiveness of sins, according to the riches of His grace. (Ephesians 1:7) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1555 | The Glories of Forgiving Grace
 
 > In whom we have redemption through His blood, the forgiveness of sins, according to the riches of His grace.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1544 — Mahanaim, or, Hosts Of Angels"
+linkTitle: "Sermon 1544"
+description: "And Jacob went on his way and the angels of God met him. And when Jacob saw them, he said, This is God's host: and he called the name of that place... (Genesis 32:1,2) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1544 | Mahanaim, or, Hosts Of Angels
 
 > And Jacob went on his way and the angels of God met him. And when Jacob saw them, he said, This is God's host: and he called the name of that place Mahanaim.  

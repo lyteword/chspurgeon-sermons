@@ -1,3 +1,10 @@
+---
+title: "Sermon 1564 — Desires Towards God: a Sermon for the Weak"
+linkTitle: "Sermon 1564"
+description: "Lord, all my desire is before You; and my groaning is not hid from You. (Psalm 38:9) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 1564 | Desires Towards God: a Sermon for the Weak
 
 > Lord, all my desire is before You; and my groaning is not hid from You.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1547 — Samuel and the Young Man Saul"
+linkTitle: "Sermon 1547"
+description: "And as they were going down to the end of the city, Samuel said to Saul, Bid the servant pass on before us, (and he passed on), but stand still... (1 Samuel 9:27) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 1547 | Samuel and the Young Man Saul
 
 > And as they were going down to the end of the city, Samuel said to Saul, Bid the servant pass on before us, (and he passed on), but stand still awhile, that I may announce to you the Word of God.  

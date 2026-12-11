@@ -1,3 +1,10 @@
+---
+title: "Sermon 1517 — For the Candid and Thoughtful"
+linkTitle: "Sermon 1517"
+description: "And when Jesus saw, that he answered discreetly, he said unto him, Thou art not far from the kingdom of God. (Mark 12:34) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 1517 | For the Candid and Thoughtful
 
 > And when Jesus saw, that he answered discreetly, he said unto him, Thou art not far from the kingdom of God.  

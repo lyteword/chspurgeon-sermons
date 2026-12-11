@@ -1,3 +1,10 @@
+---
+title: "Sermon 1511 — Questions Which Ought To Be Asked"
+linkTitle: "Sermon 1511"
+description: "But none saith, Where is God my Maker, who giveth songs in the night; who teacheth us more than the beasts of the earth, and maketh us wiser than the... (Job 35:10-11) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1511 | Questions Which Ought To Be Asked
 
 > But none saith, Where is God my Maker, who giveth songs in the night; who teacheth us more than the beasts of the earth, and maketh us wiser than the fowls of heaven?  

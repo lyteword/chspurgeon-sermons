@@ -1,3 +1,10 @@
+---
+title: "Sermon 1574 — I Was Before"
+linkTitle: "Sermon 1574"
+description: "Who was before a blasphemer and a persecutor and injurious. (1 Timothy 1:13) — A sermon by Charles H. Spurgeon."
+weight: 63
+---
+
 # Sermon 1574 | I Was Before
 
 > Who was before a blasphemer and a persecutor and injurious.  

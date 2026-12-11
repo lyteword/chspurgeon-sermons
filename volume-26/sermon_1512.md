@@ -1,3 +1,10 @@
+---
+title: "Sermon 1512 — Loyal to the Core"
+linkTitle: "Sermon 1512"
+description: "And Ittai answered the king, and said, As the Lord liveth, and as my lord the king liveth, surely in what place my lord the king shall be, whether... (2 Samuel 15:21) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1512 | Loyal to the Core
 
 > And Ittai answered the king, and said, As the Lord liveth, and as my lord the king liveth, surely in what place my lord the king shall be, whether in death or life, even there also will thy servant be.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1521 — A Plain Answer to an Important Enquiry"
+linkTitle: "Sermon 1521"
+description: "Jesus answered and said unto them, This is the work of God, that you believe on Him whom He has sent. (John 6:29) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1521 | A Plain Answer to an Important Enquiry
 
 > Jesus answered and said unto them, This is the work of God, that you believe on Him whom He has sent.  

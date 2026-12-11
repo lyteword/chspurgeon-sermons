@@ -1,3 +1,10 @@
+---
+title: "Sermon 1552 — The Friends Of Jesus"
+linkTitle: "Sermon 1552"
+description: "You are My friends if you do whatever I command you. (John 15:14) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1552 | The Friends Of Jesus
 
 > You are My friends if you do whatever I command you.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1560 — The Plain Man's Pathway To Peace"
+linkTitle: "Sermon 1560"
+description: "And when Jesus departed from there, two blind men followed Him, crying and saying, You son of David, have mercy on us! And when He was come into... (Matthew 9:27-30) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1560 | The Plain Man's Pathway To Peace
 
 > And when Jesus departed from there, two blind men followed Him, crying and saying, You son of David, have mercy on us! And when He was come into the house, the blind men came to Him: and Jesus said unto them, Do you believe that I am able to do this? They said unto Him, Yes, Lord. Then He touched their eyes, saying, According to your faith be it unto you. And their eyes were opened; and Jesus straitly charged them, saying, See that no one knows it.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1563 — The Duty of the Present Hour"
+linkTitle: "Sermon 1563"
+description: "Break up your fallow ground: for it is time to seek the Lord, till He comes and rains righteousness upon you. (Hosea 10:12) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1563 | The Duty of the Present Hour
 
 > Break up your fallow ground: for it is time to seek the Lord, till He comes and rains righteousness upon you.  

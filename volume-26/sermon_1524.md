@@ -1,3 +1,10 @@
+---
+title: "Sermon 1524 — Your Personal Salvation"
+linkTitle: "Sermon 1524"
+description: "Receiving the end of your faith; the salvation of your souls. Of this salvation the prophets have inquired and searched diligently, who prophesied... (1 Peter 1:9-12) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1524 | Your Personal Salvation
 
 > Receiving the end of your faith; the salvation of your souls. Of this salvation the prophets have inquired and searched diligently, who prophesied of the grace that would come to you, searching what, or what manner of time the Spirit of Christ which was in them did indicating, when He testified beforehand the sufferings of Christ and the glories that would follow. To whom it was revealed, that not to themselves, but to us they did minister the things which are now reported to you by them that have preached the gospel to you by the Holy Spirit sent down from heaven, which things angels desire to look into.  

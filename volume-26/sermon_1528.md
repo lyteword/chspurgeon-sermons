@@ -1,3 +1,10 @@
+---
+title: "Sermon 1528 — \"They Were Tempted\""
+linkTitle: "Sermon 1528"
+description: "They were tempted. (Hebrews 11:37) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1528 | "They Were Tempted"
 
 > They were tempted.  

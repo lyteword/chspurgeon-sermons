@@ -1,3 +1,10 @@
+---
+title: "Sermon 1541 — Unprofitable Servants"
+linkTitle: "Sermon 1541"
+description: "And cast you the unprofitable servant into outer darkness: there shall be weeping and gnashing of teeth. (Matthew 25:30) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 1541 | Unprofitable Servants
 
 > And cast you the unprofitable servant into outer darkness: there shall be weeping and gnashing of teeth.  

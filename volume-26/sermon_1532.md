@@ -1,3 +1,10 @@
+---
+title: "Sermon 1532 — The Holy Spirit's Intercession"
+linkTitle: "Sermon 1532"
+description: "Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession... (Romans 8:26-27) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1532 | The Holy Spirit's Intercession
 
 > Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered. And he that searcheth the hearts knoweth what is the mind of the Spirit, because he maketh intercession for the saints according to the will of God.  

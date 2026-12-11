@@ -1,3 +1,10 @@
+---
+title: "Sermon 1566 — Cheer for the Worker and Hope for London"
+linkTitle: "Sermon 1566"
+description: "Then spoke the Lord to Paul in the night by a vision, Be not afraid, but speak and hold not your peace: for I am with you and no man shall set on you... (Acts 18:9,10) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1566 | Cheer for the Worker and Hope for London
 
 > Then spoke the Lord to Paul in the night by a vision, Be not afraid, but speak and hold not your peace: for I am with you and no man shall set on you to hurt you: for I have much people in this city.  

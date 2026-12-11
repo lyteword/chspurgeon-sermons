@@ -1,3 +1,10 @@
+---
+title: "Sermon 1567 — The Blood of the Covenant"
+linkTitle: "Sermon 1567"
+description: "This is the blood of the Testament which God has enjoined unto you. (Hebrews 9:20) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1567 | The Blood of the Covenant
 
 > This is the blood of the Testament which God has enjoined unto you.  
