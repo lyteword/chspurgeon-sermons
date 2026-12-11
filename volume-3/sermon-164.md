@@ -1,3 +1,10 @@
+---
+title: "Sermon 164 — The Loved Ones Chastened"
+linkTitle: "Sermon 164"
+description: "As many as I love, I rebuke and chasten: be zealous therefore, and repent. (Revelation 3:19) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 164 | The Loved Ones Chastened
 
 > As many as I love, I rebuke and chasten: be zealous therefore, and repent.  

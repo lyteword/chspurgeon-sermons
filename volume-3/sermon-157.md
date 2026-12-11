@@ -1,3 +1,10 @@
+---
+title: "Sermon 157 — Thy Redeemer"
+linkTitle: "Sermon 157"
+description: "And thy redeemer, the Holy One of Israel. (Isaiah 41:14) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 157 | Thy Redeemer
 
 > And thy redeemer, the Holy One of Israel.  

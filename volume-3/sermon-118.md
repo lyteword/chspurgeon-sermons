@@ -1,3 +1,10 @@
+---
+title: "Sermon 118 — The Blood-Shedding"
+linkTitle: "Sermon 118"
+description: "Without shedding of blood is no remission. (Hebrews 9:22) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 118 | The Blood-Shedding
 
 > Without shedding of blood is no remission.  

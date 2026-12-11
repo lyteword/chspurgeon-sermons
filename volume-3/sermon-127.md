@@ -1,3 +1,10 @@
+---
+title: "Sermon 127 — Spiritual Resurrection"
+linkTitle: "Sermon 127"
+description: "And you hath he quickened, who were dead in trespasses and sins. (Ephesians 2:1) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 127 | Spiritual Resurrection
 
 > And you hath he quickened, who were dead in trespasses and sins.  

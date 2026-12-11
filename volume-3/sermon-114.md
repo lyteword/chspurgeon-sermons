@@ -1,3 +1,10 @@
+---
+title: "Sermon 114 — Preaching for the Poor"
+linkTitle: "Sermon 114"
+description: "The poor have the gospel preached to them. (Matthew 11:5) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 114 | Preaching for the Poor
 
 > The poor have the gospel preached to them.  

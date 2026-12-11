@@ -1,3 +1,10 @@
+---
+title: "Sermon 149 — Independence of Christianity"
+linkTitle: "Sermon 149"
+description: "Not by might, nor by power, but by my Spirit, saith the Lord of Hosts. (Zechariah 4:6) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 149 | Independence of Christianity
 
 > Not by might, nor by power, but by my Spirit, saith the Lord of Hosts.  

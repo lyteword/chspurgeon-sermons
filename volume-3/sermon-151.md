@@ -1,3 +1,10 @@
+---
+title: "Sermon 151 — The Condescension of Christ"
+linkTitle: "Sermon 151"
+description: "For ye know the grace of our Lord Jesus Christ, that, though he was rich, yet for your sakes he became poor, that ye through his poverty might... (2 Corinthians 8:9) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 151 | The Condescension of Christ
 
 > For ye know the grace of our Lord Jesus Christ, that, though he was rich, yet for your sakes he became poor, that ye through his poverty might be rich  

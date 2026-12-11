@@ -1,3 +1,10 @@
+---
+title: "Sermon 122 — Christ About His Father's Business"
+linkTitle: "Sermon 122"
+description: "Wist ye not that I must be about my Father's business? (Luke 2:49) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 122 | Christ About His Father's Business
 
 > Wist ye not that I must be about my Father's business?  

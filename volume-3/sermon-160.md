@@ -1,3 +1,10 @@
+---
+title: "Sermon 160 — Light at Evening Time"
+linkTitle: "Sermon 160"
+description: "It shall come to pass that at evening time it shall be light. (Zechariah 14:7) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 160 | Light at Evening Time
 
 > It shall come to pass that at evening time it shall be light.  

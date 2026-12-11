@@ -1,3 +1,10 @@
+---
+title: "Sermon 130 — Regeneration"
+linkTitle: "Sermon 130"
+description: "Except a man be born again, he can not see the kingdom of God. (John 3:3) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 130 | Regeneration
 
 > Except a man be born again, he can not see the kingdom of God.  

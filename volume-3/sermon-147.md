@@ -1,3 +1,10 @@
+---
+title: "Sermon 147 — The Sound in the Mulberry Trees"
+linkTitle: "Sermon 147"
+description: "When thou hearest the sound of a going in the tops of the mulberry trees, that then thou shall bestir thyself: for then shall the Lord go out before... (2 Samuel 5:24) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 147 | The Sound in the Mulberry Trees
 
 > When thou hearest the sound of a going in the tops of the mulberry trees, that then thou shall bestir thyself: for then shall the Lord go out before thee, to smite the host of the Philistines.  

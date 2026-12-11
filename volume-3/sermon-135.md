@@ -1,3 +1,10 @@
+---
+title: "Sermon 135 — Presumptuous Sins"
+linkTitle: "Sermon 135"
+description: "Keep back thy servant also from presumptuous sins. (Psalm 19:13) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 135 | Presumptuous Sins
 
 > Keep back thy servant also from presumptuous sins.  

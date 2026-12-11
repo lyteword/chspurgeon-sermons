@@ -1,3 +1,10 @@
+---
+title: "Sermon 145 — Love Thy Neighbour"
+linkTitle: "Sermon 145"
+description: "Thou shalt love thy neighbour as thyself (Matthew 19:19) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 145 | Love Thy Neighbour
 
 > Thou shalt love thy neighbour as thyself  

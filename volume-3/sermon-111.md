@@ -1,3 +1,10 @@
+---
+title: "Sermon 111 — A Mighty Saviour"
+linkTitle: "Sermon 111"
+description: "Mighty to save. (Isaiah 63:1) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 111 | A Mighty Saviour
 
 > Mighty to save.  

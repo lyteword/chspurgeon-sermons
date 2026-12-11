@@ -1,3 +1,10 @@
+---
+title: "Sermon 120 — A Faithful Friend"
+linkTitle: "Sermon 120"
+description: "There is a friend that sticketh closer than a brother. (Proverbs 18:24) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 120 | A Faithful Friend
 
 > There is a friend that sticketh closer than a brother.  

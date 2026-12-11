@@ -1,3 +1,10 @@
+---
+title: "Sermon 140 — A Simple Sermon for Seeking Souls"
+linkTitle: "Sermon 140"
+description: "Whosoever shall call upon the name of the Lord shall be saved. (Romans 10:13) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 140 | A Simple Sermon for Seeking Souls
 
 > Whosoever shall call upon the name of the Lord shall be saved.  

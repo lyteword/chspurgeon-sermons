@@ -1,3 +1,10 @@
+---
+title: "Sermon 137 — Mercy, Omnipotence, and Justice"
+linkTitle: "Sermon 137"
+description: "The Lord is slow to anger and great in power, and will not at all acquit the wicked. (Nahum 1:3) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 137 | Mercy, Omnipotence, and Justice
 
 > The Lord is slow to anger and great in power, and will not at all acquit the wicked.  

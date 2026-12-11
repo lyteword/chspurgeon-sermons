@@ -1,3 +1,10 @@
+---
+title: "Sermon 139 — Christ Lifted Up"
+linkTitle: "Sermon 139"
+description: "And I, if I be lifted up, will draw all men unto me. (John 12:32) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 139 | Christ Lifted Up
 
 > And I, if I be lifted up, will draw all men unto me.  

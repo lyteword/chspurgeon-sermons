@@ -1,3 +1,10 @@
+---
+title: "Sermon 148 — Five Fears"
+linkTitle: "Sermon 148"
+description: "Yet surely I know that it shall be well with them that fear God, which fear before him. (Ecclesiastes 8:12) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 148 | Five Fears
 
 > Yet surely I know that it shall be well with them that fear God, which fear before him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 121 — The Leafless Tree"
+linkTitle: "Sermon 121"
+description: "But yet in it shall be a tenth, and it shall return, and it shall be eaten as a teil tree, and as an oak, whose substance is in them, when they cast... (Isaiah 6:13) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 121 | The Leafless Tree
 
 > But yet in it shall be a tenth, and it shall return, and it shall be eaten as a teil tree, and as an oak, whose substance is in them, when they cast their leaves; so the holy seed shall be the substance thereof.  

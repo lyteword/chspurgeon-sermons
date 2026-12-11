@@ -1,3 +1,10 @@
+---
+title: "Sermon 150 — India's Ills and England's Sorrows"
+linkTitle: "Sermon 150"
+description: "Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people. (Jeremiah 9:1) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 150 | India's Ills and England's Sorrows
 
 > Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people.  

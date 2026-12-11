@@ -1,3 +1,10 @@
+---
+title: "Sermon 138 — Prayer: the Forerunner of Mercy"
+linkTitle: "Sermon 138"
+description: "Thus saith the Lord God; I will yet for this be enquired of by the house of Israel to do it for them; I will increase them with men like a flock. (Ezekiel 36:37) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 138 | Prayer: the Forerunner of Mercy
 
 > Thus saith the Lord God; I will yet for this be enquired of by the house of Israel to do it for them; I will increase them with men like a flock.  

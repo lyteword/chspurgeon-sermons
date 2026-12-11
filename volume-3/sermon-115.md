@@ -1,3 +1,10 @@
+---
+title: "Sermon 115 — Why Are Men Saved?"
+linkTitle: "Sermon 115"
+description: "Nevertheless he saved them for his name's sake. (Psalm 106:8) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 115 | Why Are Men Saved?
 
 > Nevertheless he saved them for his name's sake.  

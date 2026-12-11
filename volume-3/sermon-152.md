@@ -1,3 +1,10 @@
+---
+title: "Sermon 152 — Things That Accompany Salvation"
+linkTitle: "Sermon 152"
+description: "Things that accompany Salvation. (Hebrews 6:9) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 152 | Things That Accompany Salvation
 
 > Things that accompany Salvation.  
