@@ -1,3 +1,10 @@
+---
+title: "Sermon 848 — Jesus Christ Immutable"
+linkTitle: "Sermon 848"
+description: "Jesus Christ the same yesterday and today and forever. (Hebrews 13:8) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 848 | Jesus Christ Immutable
 
 > Jesus Christ the same yesterday and today and forever.  

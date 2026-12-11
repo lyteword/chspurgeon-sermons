@@ -1,3 +1,10 @@
+---
+title: "Sermon 851 — Nearness To God"
+linkTitle: "Sermon 851"
+description: "But now in Christ Jesus you who once were far off are made near by the blood of Christ. (Ephesians 2:13) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 851 | Nearness To God
 
 > But now in Christ Jesus you who once were far off are made near by the blood of Christ.  

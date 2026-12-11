@@ -1,3 +1,10 @@
+---
+title: "Sermon 873 — Christ Made a Curse for Us"
+linkTitle: "Sermon 873"
+description: "Christ has redeemed us from the curse of the Law, being made a curse for us: for it is written, Cursed is everyone that hangs on a tree. (Galatians 3:13) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 873 | Christ Made a Curse for Us
 
 > Christ has redeemed us from the curse of the Law, being made a curse for us: for it is written, Cursed is everyone that hangs on a tree.  

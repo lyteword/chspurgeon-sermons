@@ -1,3 +1,10 @@
+---
+title: "Sermon 900 — Preach, Preach, Preach Everywhere!"
+linkTitle: "Sermon 900"
+description: "And He said unto them, Go you into all the world and preach the Gospel to every creature. He that believes and is baptized shall be saved; but he... (Mark 16:15,16) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 900 | Preach, Preach, Preach Everywhere!
 
 > And He said unto them, Go you into all the world and preach the Gospel to every creature. He that believes and is baptized shall be saved; but he that believes not shall be damned.  

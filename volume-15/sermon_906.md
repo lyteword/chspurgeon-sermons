@@ -1,3 +1,10 @@
+---
+title: "Sermon 906 — The Soul's Crisis"
+linkTitle: "Sermon 906"
+description: "Jesus of Nazareth passes by. (Luke 18:37) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 906 | The Soul's Crisis
 
 > Jesus of Nazareth passes by.  

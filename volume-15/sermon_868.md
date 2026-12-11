@@ -1,3 +1,10 @@
+---
+title: "Sermon 868 — Mature Faith: Illustrated By Abraham's Offering Up Isaac"
+linkTitle: "Sermon 868"
+description: "And He said, Take now your son, your only son Isaac, whom you love, and get you into the land of Moriah; and offer him there for a burnt offering... (Genesis 22:2) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 868 | Mature Faith: Illustrated By Abraham's Offering Up Isaac
 
 > And He said, Take now your son, your only son Isaac, whom you love, and get you into the land of Moriah; and offer him there for a burnt offering upon one of the mountains which I will tell you of.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 860 — Mourning at the Sight of the Crucified"
+linkTitle: "Sermon 860"
+description: "And all the people that came together to that sight, beholding the things which were done, smote their breasts and returned. (Luke 23:48) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 860 | Mourning at the Sight of the Crucified
 
 > And all the people that came together to that sight, beholding the things which were done, smote their breasts and returned.  

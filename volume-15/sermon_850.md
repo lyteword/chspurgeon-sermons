@@ -1,3 +1,10 @@
+---
+title: "Sermon 850 — Soul-winning"
+linkTitle: "Sermon 850"
+description: "He that wins souls is wise. (Proverbs 11:30) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 850 | Soul-winning
 
 > He that wins souls is wise.  

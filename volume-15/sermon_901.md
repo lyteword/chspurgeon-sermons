@@ -1,3 +1,10 @@
+---
+title: "Sermon 901 — The Upper Hand"
+linkTitle: "Sermon 901"
+description: "For sin shall not have dominion over you: for you are not under Law, but under Grace. (Romans 6:14) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 901 | The Upper Hand
 
 > For sin shall not have dominion over you: for you are not under Law, but under Grace.  

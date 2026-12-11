@@ -1,3 +1,10 @@
+---
+title: "Sermon 849 — Unsound Spiritual Trading"
+linkTitle: "Sermon 849"
+description: "All the ways of a man are clean in his own eyes; but the Lord weigheth the spirits. (Proverbs 16:2) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 849 | Unsound Spiritual Trading
 
 > All the ways of a man are clean in his own eyes; but the Lord weigheth the spirits.  

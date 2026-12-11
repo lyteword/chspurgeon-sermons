@@ -1,3 +1,10 @@
+---
+title: "Sermon 869 — The Gospel of Abraham's Sacrifice of Isaac"
+linkTitle: "Sermon 869"
+description: "He that spared not His own Son, but delivered Him up for us all. (Romans 8:32) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 869 | The Gospel of Abraham's Sacrifice of Isaac
 
 > He that spared not His own Son, but delivered Him up for us all.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 864 — Life's Ever-Springing Well"
+linkTitle: "Sermon 864"
+description: "The water that I shall give him shall be in him a well of water springing up into everlasting life. (John 4:14) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 864 | Life's Ever-Springing Well
 
 > The water that I shall give him shall be in him a well of water springing up into everlasting life.  

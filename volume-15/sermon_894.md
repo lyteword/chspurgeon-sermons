@@ -1,3 +1,10 @@
+---
+title: "Sermon 894 — Christ with the Keys of Death and Hell"
+linkTitle: "Sermon 894"
+description: "I have the keys of Hell and of Death. (Revelation 1:18) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 894 | Christ with the Keys of Death and Hell
 
 > I have the keys of Hell and of Death.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 865 — Deep Calls Unto Deep"
+linkTitle: "Sermon 865"
+description: "Deep calls unto deep. (Psalm 42:7) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 865 | Deep Calls Unto Deep
 
 > Deep calls unto deep.  

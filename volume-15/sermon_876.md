@@ -1,3 +1,10 @@
+---
+title: "Sermon 876 — The Unwearied Runner"
+linkTitle: "Sermon 876"
+description: "They shall run and not be weary. (Isaiah 40:31) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 876 | The Unwearied Runner
 
 > They shall run and not be weary.  

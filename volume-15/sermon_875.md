@@ -1,3 +1,10 @@
+---
+title: "Sermon 875 — \"Things To Come\""
+linkTitle: "Sermon 875"
+description: "Things to come, all are yours. (1 Corinthians 3:22) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 875 | "Things To Come"
 
 > Things to come, all are yours.  

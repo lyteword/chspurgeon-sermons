@@ -1,3 +1,10 @@
+---
+title: "Sermon 902 — Safe Shelter"
+linkTitle: "Sermon 902"
+description: "He shall cover you with His feathers, and under His wings shall you trust. (Psalm 91:4) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 902 | Safe Shelter
 
 > He shall cover you with His feathers, and under His wings shall you trust.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 853 — A Sermon for the Most Miserable of Men"
+linkTitle: "Sermon 853"
+description: "My soul refused to be comforted. (Psalm 77:2) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 853 | A Sermon for the Most Miserable of Men
 
 > My soul refused to be comforted.  

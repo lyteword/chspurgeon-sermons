@@ -1,3 +1,10 @@
+---
+title: "Sermon 905 — Footsteps Of Mercy"
+linkTitle: "Sermon 905"
+description: "If there is a messenger with him, an interpreter, one among a thousand, to show unto men His uprightness: Then He is gracious unto him and says... (Job 33:23,24) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 905 | Footsteps Of Mercy
 
 > If there is a messenger with him, an interpreter, one among a thousand, to show unto men His uprightness: Then He is gracious unto him and says, Deliver him from going down to the Pit: I have found a ransom.  

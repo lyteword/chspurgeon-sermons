@@ -1,3 +1,10 @@
+---
+title: "Sermon 874 — The Overflowing Cup"
+linkTitle: "Sermon 874"
+description: "My cup runs over. (Psalm 23:5) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 874 | The Overflowing Cup
 
 > My cup runs over.  

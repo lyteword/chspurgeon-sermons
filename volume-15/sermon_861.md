@@ -1,3 +1,10 @@
+---
+title: "Sermon 861 — Broken Bones"
+linkTitle: "Sermon 861"
+description: "Make me to hear joy and gladness, that the bones which You have broken may rejoice. (Psalm 51:8) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 861 | Broken Bones
 
 > Make me to hear joy and gladness, that the bones which You have broken may rejoice.  

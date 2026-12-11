@@ -1,3 +1,10 @@
+---
+title: "Sermon 893 — Strong Consolation"
+linkTitle: "Sermon 893"
+description: "Wherein God, willing more abundantly to show unto the heirs of promise the immutability of His counsel, confirmed it by an oath; that by two... (Hebrews 6:17,18) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 893 | Strong Consolation
 
 > Wherein God, willing more abundantly to show unto the heirs of promise the immutability of His counsel, confirmed it by an oath; that by two immutable things, in which it was impossible for God to lie, we might have a strong consolation, who have fled for refuge to lay hold upon the hope set before us.  

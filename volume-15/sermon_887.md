@@ -1,3 +1,10 @@
+---
+title: "Sermon 887 — A Door Opened In Heaven"
+linkTitle: "Sermon 887"
+description: "After this I looked and, behold, a door was opened in Heaven. (Revelation 4:1) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 887 | A Door Opened In Heaven
 
 > After this I looked and, behold, a door was opened in Heaven.  

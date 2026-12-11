@@ -1,3 +1,10 @@
+---
+title: "Sermon 862 — Winnowing Time"
+linkTitle: "Sermon 862"
+description: "What is the chaff to the wheat? says the Lord. (Jeremiah 23:28) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 862 | Winnowing Time
 
 > What is the chaff to the wheat? says the Lord.  

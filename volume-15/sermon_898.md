@@ -1,3 +1,10 @@
+---
+title: "Sermon 898 — A Word with those who Wait for Signs and Wonders"
+linkTitle: "Sermon 898"
+description: "This is an evil generation: they seek a sign. (Luke 11:29) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 898 | A Word with those who Wait for Signs and Wonders
 
 > This is an evil generation: they seek a sign.  

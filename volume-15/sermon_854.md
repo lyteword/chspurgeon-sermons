@@ -1,3 +1,10 @@
+---
+title: "Sermon 854 — Fire: The Need of the Times"
+linkTitle: "Sermon 854"
+description: "I came to send fire on the earth, and how I wish it were already kindled! (Luke 12:49) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 854 | Fire: The Need of the Times
 
 > I came to send fire on the earth, and how I wish it were already kindled!  
