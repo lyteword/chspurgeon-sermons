@@ -1,3 +1,10 @@
+---
+title: "Sermon 2162 — And Why Not Me?"
+linkTitle: "Sermon 2162"
+description: "Behold, there came a leper and worshipped Him, saying, Lord, if You will, You can make me clean. And Jesus put forth His hand and touched him... (Matthew 8:2,3) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2162 | And Why Not Me?
 
 > Behold, there came a leper and worshipped Him, saying, Lord, if You will, You can make me clean. And Jesus put forth His hand and touched him, saying, I will, be you clean. And immediately his leprosy was cleansed.  

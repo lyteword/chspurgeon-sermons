@@ -1,3 +1,10 @@
+---
+title: "Sermon 2121 — The Keynote of the Year"
+linkTitle: "Sermon 2121"
+description: "Bless the Lord, O my Soul: and all that is within me, bless His holy name. (Psalm 103:1) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2121 | The Keynote of the Year
 
 > Bless the Lord, O my Soul: and all that is within me, bless His holy name.  

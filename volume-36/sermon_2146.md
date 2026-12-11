@@ -1,3 +1,10 @@
+---
+title: "Sermon 2146 — Joy, Joy Forever"
+linkTitle: "Sermon 2146"
+description: "But let all those that put their trust in You rejoice: let them always shout for joy, because You defend them: let those also that love Your name be... (Psalm 5:11) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2146 | Joy, Joy Forever
 
 > But let all those that put their trust in You rejoice: let them always shout for joy, because You defend them: let those also that love Your name be joyful in You.  

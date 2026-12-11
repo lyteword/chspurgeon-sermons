@@ -1,3 +1,10 @@
+---
+title: "Sermon 2154 — The Pastor's Joy and Confidence"
+linkTitle: "Sermon 2154"
+description: "I thank my God upon every remembrance of you, always in every prayer of mine for you all making request with joy, for your fellowship in the... (Philippians 1:3-7) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2154 | The Pastor's Joy and Confidence
 
 > I thank my God upon every remembrance of you, always in every prayer of mine for you all making request with joy, for your fellowship in the Gospel from the first day until now being confident of this very thing that He which has begun a good work in you will perform it until the day of Jesus Christ: even as it is meet for me to think this of you all, because I have you in my heart; inasmuch as both in my bonds and in the defense and confirmation of the Gospel, you all are partakers of my grace.  

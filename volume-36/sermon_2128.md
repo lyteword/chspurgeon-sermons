@@ -1,3 +1,10 @@
+---
+title: "Sermon 2128 — Heaven Above and Heaven Below"
+linkTitle: "Sermon 2128"
+description: "They shall hunger no more, neither thirst any more; neither shall the sun light on them, nor any heat. For the Lamb which is in the midst of... (Revelation 7:16,17) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2128 | Heaven Above and Heaven Below
 
 > They shall hunger no more, neither thirst any more; neither shall the sun light on them, nor any heat. For the Lamb which is in the midst of the throne shall feed them and shall lead them unto living fountains of waters.  

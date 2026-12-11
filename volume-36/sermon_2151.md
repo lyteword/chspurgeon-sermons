@@ -1,3 +1,10 @@
+---
+title: "Sermon 2151 — Holy Longings"
+linkTitle: "Sermon 2151"
+description: "I opened my mouth, and panted: for I longed for Your commandments. Look You upon me, and be merciful unto me, as You used to do unto those... (Psalm 119:131,132,133) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 2151 | Holy Longings
 
 > I opened my mouth, and panted: for I longed for Your commandments. Look You upon me, and be merciful unto me, as You used to do unto those that love Your name. Order my steps in Your Word: and let not any iniquity have dominion over me.  

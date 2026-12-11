@@ -1,3 +1,10 @@
+---
+title: "Sermon 2148 — The Tenderness of Jesus"
+linkTitle: "Sermon 2148"
+description: "We have not a High Priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin. (Hebrews 4:15) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2148 | The Tenderness of Jesus
 
 > We have not a High Priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin.  

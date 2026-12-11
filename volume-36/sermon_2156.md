@@ -1,3 +1,10 @@
+---
+title: "Sermon 2156 — Robbers of God"
+linkTitle: "Sermon 2156"
+description: "Will a man rob God? Yet you have robbed Me! (Malachi 3:8) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2156 | Robbers of God
 
 > Will a man rob God? Yet you have robbed Me!  

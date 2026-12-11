@@ -1,3 +1,10 @@
+---
+title: "Sermon 2164 — Faith's Firm Resolve"
+linkTitle: "Sermon 2164"
+description: "I will go in the strength of the Lord God: I will make mention of Your righteousness, even of Yours only. (Psalm 71:16) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2164 | Faith's Firm Resolve
 
 > I will go in the strength of the Lord God: I will make mention of Your righteousness, even of Yours only.  

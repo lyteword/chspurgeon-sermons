@@ -1,3 +1,10 @@
+---
+title: "Sermon 2155 — The Beginning of Miracles Which Jesus Did"
+linkTitle: "Sermon 2155"
+description: "This beginning of miracles did Jesus in Cana of Galilee, and manifested forth His Glory; and His disciples believed on Him. (John 2:11) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2155 | The Beginning of Miracles Which Jesus Did
 
 > This beginning of miracles did Jesus in Cana of Galilee, and manifested forth His Glory; and His disciples believed on Him.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2127 — Love's Competition"
+linkTitle: "Sermon 2127"
+description: "Tell Me therefore, which of them will love him most? Simon answered and said, I suppose that he, to whom he forgave most. And He said unto him, You... (Luke 7:42, 43) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2127 | Love's Competition
 
 > Tell Me therefore, which of them will love him most? Simon answered and said, I suppose that he, to whom he forgave most. And He said unto him, You have rightly judged.  

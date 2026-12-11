@@ -1,3 +1,10 @@
+---
+title: "Sermon 2168 — The Test of Taste"
+linkTitle: "Sermon 2168"
+description: "If so be you have tasted that the Lord is gracious. (1 Peter 2:3) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2168 | The Test of Taste
 
 > If so be you have tasted that the Lord is gracious.  
