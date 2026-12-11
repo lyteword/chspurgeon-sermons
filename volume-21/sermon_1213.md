@@ -1,3 +1,10 @@
+---
+title: "Sermon 1213 — Faith, And The Witness Upon Which It Is Founded"
+linkTitle: "Sermon 1213"
+description: "If we receive the witness of men, the witness of God is greater: for this is the witness of God which He has witnessed of His Son. He that believes... (1 John 5:9,10) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 1213 | Faith, And The Witness Upon Which It Is Founded
 
 > If we receive the witness of men, the witness of God is greater: for this is the witness of God which He has witnessed of His Son. He that believes in the Son of God has the witness in himself: he that believes not God, has made Him a liar; because he believes not the witness that God witnessed of His Son.  

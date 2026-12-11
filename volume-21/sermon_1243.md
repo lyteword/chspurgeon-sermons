@@ -1,3 +1,10 @@
+---
+title: "Sermon 1243 — Rivers Of Water In a Dry Place"
+linkTitle: "Sermon 1243"
+description: "As rivers of water in a dry place. (Isaiah 32:2) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 1243 | Rivers Of Water In a Dry Place
 
 > As rivers of water in a dry place.  

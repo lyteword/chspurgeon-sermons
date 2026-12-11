@@ -1,3 +1,10 @@
+---
+title: "Sermon 1250 — The Priest Dispensed With"
+linkTitle: "Sermon 1250"
+description: "He that believes on the Son of God has the witness in himself. (1 John 5:10) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1250 | The Priest Dispensed With
 
 > He that believes on the Son of God has the witness in himself.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1256 — The Old Man's Sermon"
+linkTitle: "Sermon 1256"
+description: "O God, You have taught me from my youth: and until this time have I declared Your wondrous works. Now, also, when I am old and gray-headed, O God... (Psalm 71:17,18) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1256 | The Old Man's Sermon
 
 > O God, You have taught me from my youth: and until this time have I declared Your wondrous works. Now, also, when I am old and gray-headed, O God, forsake me not, until I have showed Your strength unto this generation, and Your power to everyone that is to come.  

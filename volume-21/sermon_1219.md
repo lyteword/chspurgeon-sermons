@@ -1,3 +1,10 @@
+---
+title: "Sermon 1219 — A Voice From Heaven"
+linkTitle: "Sermon 1219"
+description: "Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus. And I heard a voice from heaven... (Revelation 14:12,13) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1219 | A Voice From Heaven
 
 > Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus. And I heard a voice from heaven saying unto me, Write, blessed are the dead which die in the Lord from now on: Yes, says the Spirit, that they may rest from their labors, and their works follow them.  

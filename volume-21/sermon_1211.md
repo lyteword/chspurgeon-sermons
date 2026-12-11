@@ -1,3 +1,10 @@
+---
+title: "Sermon 1211 — The Hospital of Waiters Visited with the Gospel"
+linkTitle: "Sermon 1211"
+description: "Jesus said unto him, Rise, take up your bed, and walk. (John 5:8) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1211 | The Hospital of Waiters Visited with the Gospel
 
 > Jesus said unto him, Rise, take up your bed, and walk.  

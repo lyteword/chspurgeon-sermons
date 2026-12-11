@@ -1,3 +1,10 @@
+---
+title: "Sermon 1268 — The Story of a Runaway Slave"
+linkTitle: "Sermon 1268"
+description: "Perhaps he therefore departed for a season, that you should receive him forever. (Philemon 1:15) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1268 | The Story of a Runaway Slave
 
 > Perhaps he therefore departed for a season, that you should receive him forever.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1232 — Solomon's Plea"
+linkTitle: "Sermon 1232"
+description: "For You did separate them from among all the people of the earth, to be Your inheritance (1 Kings 8:53) — A sermon by Charles H. Spurgeon."
+weight: 23
+---
+
 # Sermon 1232 | Solomon's Plea
 
 > For You did separate them from among all the people of the earth, to be Your inheritance  

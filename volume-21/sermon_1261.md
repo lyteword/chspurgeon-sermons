@@ -1,3 +1,10 @@
+---
+title: "Sermon 1261 — Sow To Yourselves"
+linkTitle: "Sermon 1261"
+description: "Sow to yourselves in righteousness, reap in mercy. (Hosea 10:12) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1261 | Sow To Yourselves
 
 > Sow to yourselves in righteousness, reap in mercy.  

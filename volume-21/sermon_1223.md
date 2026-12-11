@@ -1,3 +1,10 @@
+---
+title: "Sermon 1223 — Jesus, The Substitute For His People"
+linkTitle: "Sermon 1223"
+description: "Who is he that condemns? It is Christ that died, yes rather, that is risen again, who is even at the right hand of God, who also makes intercession... (Romans 8:34) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1223 | Jesus, The Substitute For His People
 
 > Who is he that condemns? It is Christ that died, yes rather, that is risen again, who is even at the right hand of God, who also makes intercession for us.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1258 — The Hand of God in the History of a Man"
+linkTitle: "Sermon 1258"
+description: "Is there not an appointed time to man upon earth? Are not his days also like the days of an hireling? (Job 7:1) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1258 | The Hand of God in the History of a Man
 
 > Is there not an appointed time to man upon earth? Are not his days also like the days of an hireling?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1210 — The Weaned Child"
+linkTitle: "Sermon 1210"
+description: "My soul is even as a weaned child. (Psalm 131:2) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1210 | The Weaned Child
 
 > My soul is even as a weaned child.  

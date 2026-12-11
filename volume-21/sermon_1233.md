@@ -1,3 +1,10 @@
+---
+title: "Sermon 1233 — Healing Leaves"
+linkTitle: "Sermon 1233"
+description: "The leaves of the tree were for the healing of the nations. (Revelation 22:2) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 1233 | Healing Leaves
 
 > The leaves of the tree were for the healing of the nations.  

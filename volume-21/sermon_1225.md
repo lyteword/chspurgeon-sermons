@@ -1,3 +1,10 @@
+---
+title: "Sermon 1225 — Jesus, The Delight of Heaven"
+linkTitle: "Sermon 1225"
+description: "And they sung a new song, saying, You are worthy to take the book, and to open the seals thereof: for You were slain, and have redeemed us to... (Revelation 5:9,10) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1225 | Jesus, The Delight of Heaven
 
 > And they sung a new song, saying, You are worthy to take the book, and to open the seals thereof: for You were slain, and have redeemed us to God by Your blood out of every kindred, and tongue, and people, and nation; and have made us unto our God kings and priests: and we shall reign on the earth.  

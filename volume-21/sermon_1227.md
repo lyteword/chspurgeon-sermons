@@ -1,3 +1,10 @@
+---
+title: "Sermon 1227 — Spiritual Appetite"
+linkTitle: "Sermon 1227"
+description: "The full soul loathes the honeycomb; but to the hungry soul every bitter thing is sweet. (Proverbs 27:7) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1227 | Spiritual Appetite
 
 > The full soul loathes the honeycomb; but to the hungry soul every bitter thing is sweet.  

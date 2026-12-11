@@ -1,3 +1,10 @@
+---
+title: "Sermon 1217 — Rightly Dividing the Word of Truth"
+linkTitle: "Sermon 1217"
+description: "Rightly dividing the word of truth. (2 Timothy 2:15) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 1217 | Rightly Dividing the Word of Truth
 
 > Rightly dividing the word of truth.  

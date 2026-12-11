@@ -1,3 +1,10 @@
+---
+title: "Sermon 1257 — Love to Jesus the Great Test"
+linkTitle: "Sermon 1257"
+description: "Jesus said unto them, If God were your Father, you would love Me: for I proceeded forth and came from God; neither came I of Myself, but He sent Me. (John 8:42) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 1257 | Love to Jesus the Great Test
 
 > Jesus said unto them, If God were your Father, you would love Me: for I proceeded forth and came from God; neither came I of Myself, but He sent Me.  

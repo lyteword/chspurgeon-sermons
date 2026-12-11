@@ -1,3 +1,10 @@
+---
+title: "Sermon 1265 — The Eternal Truth of God"
+linkTitle: "Sermon 1265"
+description: "The truth endures to all generations. (Psalm 100:5) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1265 | The Eternal Truth of God
 
 > The truth endures to all generations.  

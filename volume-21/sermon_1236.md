@@ -1,3 +1,10 @@
+---
+title: "Sermon 1236 — The Best House-visitation"
+linkTitle: "Sermon 1236"
+description: "And forthwith, when they were come out of the synagogue, they entered into the house of Simon and Andrew, with James and John. But Simon's wife's... (Mark 1:29-33) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 1236 | The Best House-visitation
 
 > And forthwith, when they were come out of the synagogue, they entered into the house of Simon and Andrew, with James and John. But Simon's wife's mother lay sick of a fever, and anon they tell him of her. And he came and took her by the hand, and lifted her up; and immediately the fever left her, and she ministered unto them. And at even, when the sun did set, they brought unto him all that were diseased, and them that were possessed with devils. And all the city was gathered together at the door.  

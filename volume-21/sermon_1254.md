@@ -1,3 +1,10 @@
+---
+title: "Sermon 1254 — Jesus In Our Midst"
+linkTitle: "Sermon 1254"
+description: "Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, Jesus... (John 20:19) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 1254 | Jesus In Our Midst
 
 > Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, Jesus came and stood in their midst, and said unto them, peace be with you.  

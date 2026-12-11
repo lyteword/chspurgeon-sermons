@@ -1,3 +1,10 @@
+---
+title: "Sermon 1215 — Solemn Pleadings for Revival"
+linkTitle: "Sermon 1215"
+description: "Keep silence before Me, O islands; and let the people renew their strength: let them come near; then let them speak: let us come near together to... (Isaiah 41:1) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 1215 | Solemn Pleadings for Revival
 
 > Keep silence before Me, O islands; and let the people renew their strength: let them come near; then let them speak: let us come near together to judgment.  

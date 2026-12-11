@@ -1,3 +1,10 @@
+---
+title: "Sermon 1267 — The God of Bethel"
+linkTitle: "Sermon 1267"
+description: "I am the God of Bethel. (Genesis 31:13) — A sermon by Charles H. Spurgeon."
+weight: 58
+---
+
 # Sermon 1267 | The God of Bethel
 
 > I am the God of Bethel.  

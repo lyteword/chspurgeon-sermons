@@ -1,3 +1,10 @@
+---
+title: "Sermon 1249 — Saints In Heaven And Earth One Family"
+linkTitle: "Sermon 1249"
+description: "The whole family in heaven and earth. (Ephesians 3:15) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 1249 | Saints In Heaven And Earth One Family
 
 > The whole family in heaven and earth.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1231 — The Sure Triumph Of The Crucified One"
+linkTitle: "Sermon 1231"
+description: "Behold, My Servant shall deal prudently, He shall be exalted and extolled, and be very high. As many were astonished at you, His visage was so... (Isaiah 52:13-15) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 1231 | The Sure Triumph Of The Crucified One
 
 > Behold, My Servant shall deal prudently, He shall be exalted and extolled, and be very high. As many were astonished at you, His visage was so marred more than any man, and His form more than the sons of men: So shall He sprinkle many nations; the kings shall shut their mouths at Him: for that which had not been told them shall they see; and that which they had not heard shall they consider.  

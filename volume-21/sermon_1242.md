@@ -1,3 +1,10 @@
+---
+title: "Sermon 1242 — Abraham's Prompt Obedience to the Call of God"
+linkTitle: "Sermon 1242"
+description: "By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing... (Hebrews 11:8) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 1242 | Abraham's Prompt Obedience to the Call of God
 
 > By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing whither he went.  

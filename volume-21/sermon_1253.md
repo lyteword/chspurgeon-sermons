@@ -1,3 +1,10 @@
+---
+title: "Sermon 1253 — The Lion-slayer: the Giant-killer"
+linkTitle: "Sermon 1253"
+description: "Your servant slew both the lion and the bear: and this uncircumcised Philistine shall be as one of them, seeing he has defied the armies of the... (1 Samuel 17:36,37) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 1253 | The Lion-slayer: the Giant-killer
 
 > Your servant slew both the lion and the bear: and this uncircumcised Philistine shall be as one of them, seeing he has defied the armies of the living God. David said moreover, the Lord that delivered me out of the paw of the lion and out of the paw of the bear, He will deliver me out of the hand of this Philistine.  

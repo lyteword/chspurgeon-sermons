@@ -1,3 +1,10 @@
+---
+title: "Sermon 1220 — The Leading of the Spirit, The Secret Token of the Sons of God"
+linkTitle: "Sermon 1220"
+description: "As many as are led by the Spirit of God, they are the sons of God. (Romans 8:14) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 1220 | The Leading of the Spirit, The Secret Token of the Sons of God
 
 > As many as are led by the Spirit of God, they are the sons of God.  
