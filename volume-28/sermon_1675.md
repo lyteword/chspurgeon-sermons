@@ -1,3 +1,10 @@
+---
+title: "Sermon 1675 — Out Of Egypt"
+linkTitle: "Sermon 1675"
+description: "When he arose, he took the young Child and His mother by night, and departed into Egypt: and was there until the death of Herod: that it might be... (Matthew 2:14,15) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 1675 | Out Of Egypt
 
 > When he arose, he took the young Child and His mother by night, and departed into Egypt: and was there until the death of Herod: that it might be fulfilled which was spoken of the Lord by the Prophet, saying, Out of Egypt have I called My Son.  

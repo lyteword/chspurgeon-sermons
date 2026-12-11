@@ -1,3 +1,10 @@
+---
+title: "Sermon 1641 — Great Spoil"
+linkTitle: "Sermon 1641"
+description: "I rejoice at Your Word, as one that finds great spoil. (Psalm 119:162) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 1641 | Great Spoil
 
 > I rejoice at Your Word, as one that finds great spoil.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1637 — The Beginning of Months"
+linkTitle: "Sermon 1637"
+description: "And the Lord spoke unto Moses and Aaron in the land of Egypt, saying, this month shall be unto you the beginning of months: it shall be the first... (Exodus 12:1,2) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 1637 | The Beginning of Months
 
 > And the Lord spoke unto Moses and Aaron in the land of Egypt, saying, this month shall be unto you the beginning of months: it shall be the first month of the year to you.  

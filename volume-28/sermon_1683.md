@@ -1,3 +1,10 @@
+---
+title: "Sermon 1683 — The Great Cross-bearer and His Followers"
+linkTitle: "Sermon 1683"
+description: "And when they had mocked Him, they took off the purple from Him, and put His own clothes on Him, and led Him out to crucify Him. (Mark 15:20) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 1683 | The Great Cross-bearer and His Followers
 
 > And when they had mocked Him, they took off the purple from Him, and put His own clothes on Him, and led Him out to crucify Him.  

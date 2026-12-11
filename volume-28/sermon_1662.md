@@ -1,3 +1,10 @@
+---
+title: "Sermon 1662 — The Indwelling and Outflowing of the Holy Spirit"
+linkTitle: "Sermon 1662"
+description: "He that believes on Me, as the Scripture has said, out of his belly shall flow rivers of living water. (But this spoke He of the Spirit, which they... (John 7:38,39) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 1662 | The Indwelling and Outflowing of the Holy Spirit
 
 > He that believes on Me, as the Scripture has said, out of his belly shall flow rivers of living water. (But this spoke He of the Spirit, which they that believe on Him should receive: for the Holy Spirit was not yet given; because that Jesus was not yet glorified).  

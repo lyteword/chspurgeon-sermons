@@ -1,3 +1,10 @@
+---
+title: "Sermon 1665 — The Exceeding Riches of Grace"
+linkTitle: "Sermon 1665"
+description: "That in the ages to come He might show the exceeding riches of His Grace in His kindness toward us through Christ Jesus. (Ephesians 2:7) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 1665 | The Exceeding Riches of Grace
 
 > That in the ages to come He might show the exceeding riches of His Grace in His kindness toward us through Christ Jesus.  

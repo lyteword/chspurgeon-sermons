@@ -1,3 +1,10 @@
+---
+title: "Sermon 1688 — Stand Fast"
+linkTitle: "Sermon 1688"
+description: "Be not moved away from the hope of the Gospel. (Colossians 1:23) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 1688 | Stand Fast
 
 > Be not moved away from the hope of the Gospel.  

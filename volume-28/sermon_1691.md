@@ -1,3 +1,10 @@
+---
+title: "Sermon 1691 — Christ's Word with You"
+linkTitle: "Sermon 1691"
+description: "Come unto Me, all you that labor and are heavy laden, and I will give you rest. (Matthew 11:28) — A sermon by Charles H. Spurgeon."
+weight: 55
+---
+
 # Sermon 1691 | Christ's Word with You
 
 > Come unto Me, all you that labor and are heavy laden, and I will give you rest.  

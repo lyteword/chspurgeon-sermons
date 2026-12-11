@@ -1,3 +1,10 @@
+---
+title: "Sermon 1645 — Our Lord before Herod"
+linkTitle: "Sermon 1645"
+description: "And when Herod saw Jesus, he was exceedingly glad: for he was desirous to see Him for a long season, because he had heard many things of Him; and he... (Luke 23:8-9) — A sermon by Charles H. Spurgeon."
+weight: 9
+---
+
 # Sermon 1645 | Our Lord before Herod
 
 > And when Herod saw Jesus, he was exceedingly glad: for he was desirous to see Him for a long season, because he had heard many things of Him; and he hoped to have seen some miracle done by Him. Then he questioned Him in many words; but He answered him nothing.  

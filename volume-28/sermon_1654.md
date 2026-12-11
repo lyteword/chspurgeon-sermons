@@ -1,3 +1,10 @@
+---
+title: "Sermon 1654 — \"At Your Word\""
+linkTitle: "Sermon 1654"
+description: "And Simon answering said unto Him, Master, we have toiled all the night, and have taken nothing: nevertheless at Your word I will let down the net. (Luke 5:5) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 1654 | "At Your Word"
 
 > And Simon answering said unto Him, Master, we have toiled all the night, and have taken nothing: nevertheless at Your word I will let down the net.  

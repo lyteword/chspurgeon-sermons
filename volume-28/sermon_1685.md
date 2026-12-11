@@ -1,3 +1,10 @@
+---
+title: "Sermon 1685 — God's Non-Remembrance of Sin"
+linkTitle: "Sermon 1685"
+description: "I, even I, am He that blots out your transgressions for My own sake, and will not remember your sins. (Isaiah 43:25) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 1685 | God's Non-Remembrance of Sin
 
 > I, even I, am He that blots out your transgressions for My own sake, and will not remember your sins.  

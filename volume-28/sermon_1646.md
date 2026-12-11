@@ -1,3 +1,10 @@
+---
+title: "Sermon 1646 — A Home Question and a Right Answer"
+linkTitle: "Sermon 1646"
+description: "From that time many of His disciples went back and walked no more with Him. Then said Jesus unto the twelve, Will you, also, go away? Then Simon... (John 6:66-69) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 1646 | A Home Question and a Right Answer
 
 > From that time many of His disciples went back and walked no more with Him. Then said Jesus unto the twelve, Will you, also, go away? Then Simon Peter answered Him, Lord, to whom shall we go? You have the words of eternal life. And we believe and are sure that You are the Christ, the Son of the living God.  

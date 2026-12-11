@@ -1,3 +1,10 @@
+---
+title: "Sermon 1677 — A Great Mistake and the Way to Rectify It"
+linkTitle: "Sermon 1677"
+description: "Because you say, I am rich, and increased with goods, and have need of nothing; and know not that you are wretched, and miserable, and poor... (Revelation 3:17,18) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 1677 | A Great Mistake and the Way to Rectify It
 
 > Because you say, I am rich, and increased with goods, and have need of nothing; and know not that you are wretched, and miserable, and poor, and blind, and naked: I counsel you to buy of Me gold tried in the fire, that you may be rich; and white raiment, that you may be clothed, and that the shame of your nakedness does not appear; and anoint your eyes with eye salve, that you may see.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 1678 — The Samaritan Woman and Her Mission"
+linkTitle: "Sermon 1678"
+description: "And upon this came His disciples, and marveled that He talked with the woman, yet no man said, What do You seek? or, Why are You talking with her?... (John 4:27-30) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 1678 | The Samaritan Woman and Her Mission
 
 > And upon this came His disciples, and marveled that He talked with the woman, yet no man said, What do You seek? or, Why are You talking with her? The woman then left her waterpot, and went her way into the city, and said to the men, Come, see a Man which told me all things that ever I did: is not this the Christ? Then they went out of the city, and came unto Him.  

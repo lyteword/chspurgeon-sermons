@@ -1,3 +1,10 @@
+---
+title: "Sermon 1653 — The Resurrection of Our Lord Jesus"
+linkTitle: "Sermon 1653"
+description: "Remember that Jesus Christ of the seed of David was raised from the dead according to my Gospel. (2 Timothy 2:8) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 1653 | The Resurrection of Our Lord Jesus
 
 > Remember that Jesus Christ of the seed of David was raised from the dead according to my Gospel.  

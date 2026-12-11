@@ -1,3 +1,10 @@
+---
+title: "Sermon 1650 — God's Fatherly Pity"
+linkTitle: "Sermon 1650"
+description: "As a father pities his children, so the Lord pities them that fear Him. (Psalm 103:13) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 1650 | God's Fatherly Pity
 
 > As a father pities his children, so the Lord pities them that fear Him.  

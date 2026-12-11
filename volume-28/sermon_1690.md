@@ -1,3 +1,10 @@
+---
+title: "Sermon 1690 — Chariots of Iron"
+linkTitle: "Sermon 1690"
+description: "And the Lord was with Judah; and he drove out the inhabitants of the mountain; but could not drive out the inhabitants of the valley, because they... (Judges 1:19,20) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 1690 | Chariots of Iron
 
 > And the Lord was with Judah; and he drove out the inhabitants of the mountain; but could not drive out the inhabitants of the valley, because they had chariots of iron. And they gave Hebron unto Caleb, as Moses said: and he expelled from there the three sons of Anak.  

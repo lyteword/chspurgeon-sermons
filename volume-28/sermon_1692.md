@@ -1,3 +1,10 @@
+---
+title: "Sermon 1692 — \"Without Carefulness\""
+linkTitle: "Sermon 1692"
+description: "I would have you without carefulness. (1 Corinthians 7:32) — A sermon by Charles H. Spurgeon."
+weight: 56
+---
+
 # Sermon 1692 | "Without Carefulness"
 
 > I would have you without carefulness.  

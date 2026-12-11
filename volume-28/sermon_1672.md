@@ -1,3 +1,10 @@
+---
+title: "Sermon 1672 — The Voice Behind Thee"
+linkTitle: "Sermon 1672"
+description: "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left. (Isaiah 30:21) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 1672 | The Voice Behind Thee
 
 > And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.  

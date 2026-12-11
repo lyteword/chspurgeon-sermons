@@ -1,3 +1,10 @@
+---
+title: "Sermon 1668 — The Still Small Voice"
+linkTitle: "Sermon 1668"
+description: "And after the earthquake a fire; but the Lord was not in the fire: and after the fire a still small voice. So it was when Elijah heard it, that... (1 Kings 19:12,13) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 1668 | The Still Small Voice
 
 > And after the earthquake a fire; but the Lord was not in the fire: and after the fire a still small voice. So it was when Elijah heard it, that he wrapped his face in his mantle, and went out, and stood in the entrance of the cave. And, behold, there came a voice unto him, and said, What are you doing here, Elijah?  

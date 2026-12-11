@@ -1,3 +1,10 @@
+---
+title: "Sermon 1693 — That Horrible East Wind!"
+linkTitle: "Sermon 1693"
+description: "And let the peace of God rule in your hearts, to which you are also called in one body; and be you thankful. (Colossians 3:15) — A sermon by Charles H. Spurgeon."
+weight: 57
+---
+
 # Sermon 1693 | That Horrible East Wind!
 
 > And let the peace of God rule in your hearts, to which you are also called in one body; and be you thankful.  

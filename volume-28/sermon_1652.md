@@ -1,3 +1,10 @@
+---
+title: "Sermon 1652 — The Singing Pilgrim"
+linkTitle: "Sermon 1652"
+description: "Your statutes have been my songs in the house of my pilgrimage. (Psalm 119:54) — A sermon by Charles H. Spurgeon."
+weight: 16
+---
+
 # Sermon 1652 | The Singing Pilgrim
 
 > Your statutes have been my songs in the house of my pilgrimage.  

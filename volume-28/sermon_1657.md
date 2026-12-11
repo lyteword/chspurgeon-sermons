@@ -1,3 +1,10 @@
+---
+title: "Sermon 1657 — My Hourly Prayer"
+linkTitle: "Sermon 1657"
+description: "Hold You me up, and I shall be safe: and I will have respect unto Your statutes continually. (Psalm 119:117) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 1657 | My Hourly Prayer
 
 > Hold You me up, and I shall be safe: and I will have respect unto Your statutes continually.  

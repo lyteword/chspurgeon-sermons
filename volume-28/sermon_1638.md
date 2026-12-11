@@ -1,3 +1,10 @@
+---
+title: "Sermon 1638 — Men Without Heart, Sight, or Hearing"
+linkTitle: "Sermon 1638"
+description: "Yet the Lord has not given you a heart to perceive and eyes to see and ears to hear, to this day. (Deuteronomy 29:4) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 1638 | Men Without Heart, Sight, or Hearing
 
 > Yet the Lord has not given you a heart to perceive and eyes to see and ears to hear, to this day.  

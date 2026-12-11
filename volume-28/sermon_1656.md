@@ -1,3 +1,10 @@
+---
+title: "Sermon 1656 — My Solace in My Affliction"
+linkTitle: "Sermon 1656"
+description: "Forever, O Lord, Your Word is settled in Heaven. Your faithfulness is unto all generations: You have established the earth and it abides. They... (Psalm 119:89-92) — A sermon by Charles H. Spurgeon."
+weight: 20
+---
+
 # Sermon 1656 | My Solace in My Affliction
 
 > Forever, O Lord, Your Word is settled in Heaven. Your faithfulness is unto all generations: You have established the earth and it abides. They continue this day according to Your ordinances: for all are Your servants. Unless Your Law had been my delights, I should then have perished in my affliction.  

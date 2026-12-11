@@ -1,3 +1,10 @@
+---
+title: "Sermon 1664 — \"Jehovah-Rophi\""
+linkTitle: "Sermon 1664"
+description: "I am the Lord who heals you. (Exodus 15:26) — A sermon by Charles H. Spurgeon."
+weight: 28
+---
+
 # Sermon 1664 | "Jehovah-Rophi"
 
 > I am the Lord who heals you.  

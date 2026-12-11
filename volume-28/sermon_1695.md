@@ -1,3 +1,10 @@
+---
+title: "Sermon 1695 — The Orphan's Father"
+linkTitle: "Sermon 1695"
+description: "For in You the fatherless finds mercy. (Hosea 14:3) — A sermon by Charles H. Spurgeon."
+weight: 59
+---
+
 # Sermon 1695 | The Orphan's Father
 
 > For in You the fatherless finds mercy.  

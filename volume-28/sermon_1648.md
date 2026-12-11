@@ -1,3 +1,10 @@
+---
+title: "Sermon 1648 — Pilate and Ourselves Guilty of the Savior's Death"
+linkTitle: "Sermon 1648"
+description: "When Pilate saw that he could prevail nothing, but that rather a tumult was made, he took water, and washed his hands before the multitude... (Matthew 27:24,25) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 1648 | Pilate and Ourselves Guilty of the Savior's Death
 
 > When Pilate saw that he could prevail nothing, but that rather a tumult was made, he took water, and washed his hands before the multitude, saying, I am innocent of the blood of this just Person: see you to it. Then answered all the people, and said, His blood be on us, and on our children.  
