@@ -1,3 +1,10 @@
+---
+title: "Sermon 2821 — \"Until He Finds It\""
+linkTitle: "Sermon 2821"
+description: "Until he finds it. (Luke 15:4) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 2821 | "Until He Finds It"
 
 > Until he finds it.  

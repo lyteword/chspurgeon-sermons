@@ -1,3 +1,10 @@
+---
+title: "Sermon 2832 — Christ's Yoke and Burden"
+linkTitle: "Sermon 2832"
+description: "My yoke is easy and My burden is light. (Matthew 11:30) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2832 | Christ's Yoke and Burden
 
 > My yoke is easy and My burden is light.  

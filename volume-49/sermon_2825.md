@@ -1,3 +1,10 @@
+---
+title: "Sermon 2825 — Majesty in Misery"
+linkTitle: "Sermon 2825"
+description: "And the men that held Jesus mocked Him and struck Him. And when they had blindfolded Him, they struck Him on the face and asked Him saying... (Luke 22:63-65) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2825 | Majesty in Misery
 
 > And the men that held Jesus mocked Him and struck Him. And when they had blindfolded Him, they struck Him on the face and asked Him saying, Prophesy, who is it that struck You? And many other things they blasphemously spoke against Him.  

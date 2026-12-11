@@ -1,3 +1,10 @@
+---
+title: "Sermon 2845 — Lacking Moisture"
+linkTitle: "Sermon 2845"
+description: "And some fell upon a rock, and as soon as it was sprung up, it withered away because it lacked moisture. (Luke 8:6) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 2845 | Lacking Moisture
 
 > And some fell upon a rock, and as soon as it was sprung up, it withered away because it lacked moisture.  

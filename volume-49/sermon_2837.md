@@ -1,3 +1,10 @@
+---
+title: "Sermon 2837 — \"The Ministry of Reconciliation\""
+linkTitle: "Sermon 2837"
+description: "And hath given to us the ministry of reconciliation. (2 Corinthians 5:18) — A sermon by Charles H. Spurgeon."
+weight: 26
+---
+
 # Sermon 2837 | "The Ministry of Reconciliation"
 
 > And hath given to us the ministry of reconciliation.  

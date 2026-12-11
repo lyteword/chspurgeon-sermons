@@ -1,3 +1,10 @@
+---
+title: "Sermon 2813 — Life, and the Path to It"
+linkTitle: "Sermon 2813"
+description: "You will show me the path of life: in Your Presence is fullness of joy; at Your right hand there are pleasures forevermore. (Psalm 16:11) — A sermon by Charles H. Spurgeon."
+weight: 2
+---
+
 # Sermon 2813 | Life, and the Path to It
 
 > You will show me the path of life: in Your Presence is fullness of joy; at Your right hand there are pleasures forevermore.  

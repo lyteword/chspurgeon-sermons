@@ -1,3 +1,10 @@
+---
+title: "Sermon 2860 — Owl or Eagle?"
+linkTitle: "Sermon 2860"
+description: "I am like an owl of the desert. (Psalm 102:6) — A sermon by Charles H. Spurgeon."
+weight: 49
+---
+
 # Sermon 2860 | Owl or Eagle?
 
 > I am like an owl of the desert.  

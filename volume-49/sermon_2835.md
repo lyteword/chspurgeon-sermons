@@ -1,3 +1,10 @@
+---
+title: "Sermon 2835 — Patients for the Great Physician"
+linkTitle: "Sermon 2835"
+description: "And Jesus answering said unto them, They that are whole need not a physician; but they that are sick. (Luke 5:31) — A sermon by Charles H. Spurgeon."
+weight: 24
+---
+
 # Sermon 2835 | Patients for the Great Physician
 
 > And Jesus answering said unto them, They that are whole need not a physician; but they that are sick.  

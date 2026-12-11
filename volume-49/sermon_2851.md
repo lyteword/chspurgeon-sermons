@@ -1,3 +1,10 @@
+---
+title: "Sermon 2851 — Unseasonable Prayer"
+linkTitle: "Sermon 2851"
+description: "Why do you cry unto Me? (Exodus 14:15) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 2851 | Unseasonable Prayer
 
 > Why do you cry unto Me?  

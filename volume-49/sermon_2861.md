@@ -1,3 +1,10 @@
+---
+title: "Sermon 2861 — \"The Time Is Short\""
+linkTitle: "Sermon 2861"
+description: "The time is short. (1 Corinthians 7:29) — A sermon by Charles H. Spurgeon."
+weight: 50
+---
+
 # Sermon 2861 | "The Time Is Short"
 
 > The time is short.  

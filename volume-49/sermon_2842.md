@@ -1,3 +1,10 @@
+---
+title: "Sermon 2842 — The Sower"
+linkTitle: "Sermon 2842"
+description: "Behold, a sower went forth to sow. (Matthew 13:3) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 2842 | The Sower
 
 > Behold, a sower went forth to sow.  

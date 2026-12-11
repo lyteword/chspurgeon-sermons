@@ -1,3 +1,10 @@
+---
+title: "Sermon 2838 — God's Glory in Hiding Sin"
+linkTitle: "Sermon 2838"
+description: "It is the glory of God to conceal a thing, but the honor of kings is to search out a matter. (Proverbs 25:2) — A sermon by Charles H. Spurgeon."
+weight: 27
+---
+
 # Sermon 2838 | God's Glory in Hiding Sin
 
 > It is the glory of God to conceal a thing, but the honor of kings is to search out a matter.  

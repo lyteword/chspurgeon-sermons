@@ -1,3 +1,10 @@
+---
+title: "Sermon 2828 — Startling!"
+linkTitle: "Sermon 2828"
+description: "And Hazael said, Why does my lord weep? And he answered, Because I know the evil that you will do unto the children of Israel...And Hazael said... (2 Kings 8:12,13) — A sermon by Charles H. Spurgeon."
+weight: 17
+---
+
 # Sermon 2828 | Startling!
 
 > And Hazael said, Why does my lord weep? And he answered, Because I know the evil that you will do unto the children of Israel...And Hazael said, But what, is your servant a dog, that he should do this great thing?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2862 — The Way of Wisdom"
+linkTitle: "Sermon 2862"
+description: "There is a path which no fowl knows, and which the vulture's eyes have not seen; the lion's whelps have not trodden it, nor the fierce lion passed by... (Job 28:7,8) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2862 | The Way of Wisdom
 
 > There is a path which no fowl knows, and which the vulture's eyes have not seen; the lion's whelps have not trodden it, nor the fierce lion passed by it.  

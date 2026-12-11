@@ -1,3 +1,10 @@
+---
+title: "Sermon 2847 — Barriers Obliterated"
+linkTitle: "Sermon 2847"
+description: "I have blotted out, as a thick cloud, your transgressions, and, as a cloud, your sins; return unto Me; for I have redeemed you. (Isaiah 44:22) — A sermon by Charles H. Spurgeon."
+weight: 36
+---
+
 # Sermon 2847 | Barriers Obliterated
 
 > I have blotted out, as a thick cloud, your transgressions, and, as a cloud, your sins; return unto Me; for I have redeemed you.  

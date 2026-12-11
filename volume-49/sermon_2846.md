@@ -1,3 +1,10 @@
+---
+title: "Sermon 2846 — \"No Root in Themselves\""
+linkTitle: "Sermon 2846"
+description: "And have no root in themselves. (Mark 4:17) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2846 | "No Root in Themselves"
 
 > And have no root in themselves.  

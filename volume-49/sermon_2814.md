@@ -1,3 +1,10 @@
+---
+title: "Sermon 2814 — Abraham's Great Reward"
+linkTitle: "Sermon 2814"
+description: "Fear not, Abram: I am your shield, and your exceeding great reward. (Genesis 15:1) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2814 | Abraham's Great Reward
 
 > Fear not, Abram: I am your shield, and your exceeding great reward.  

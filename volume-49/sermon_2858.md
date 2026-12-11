@@ -1,3 +1,10 @@
+---
+title: "Sermon 2858 — Migratory Birds"
+linkTitle: "Sermon 2858"
+description: "Yes, the stork in the heavens knows her appointed times, and the turtledove and crane and the swallow observe the time of their coming, but My people... (Jeremiah 8:7) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2858 | Migratory Birds
 
 > Yes, the stork in the heavens knows her appointed times, and the turtledove and crane and the swallow observe the time of their coming, but My people know not the judgment of the Lord.  

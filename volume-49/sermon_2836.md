@@ -1,3 +1,10 @@
+---
+title: "Sermon 2836 — Prayerful Importunity"
+linkTitle: "Sermon 2836"
+description: "And shall not God avenge His own elect, who cry day and night unto Him, though He bears long with them? (Luke 18:7) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 2836 | Prayerful Importunity
 
 > And shall not God avenge His own elect, who cry day and night unto Him, though He bears long with them?  

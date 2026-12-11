@@ -1,3 +1,10 @@
+---
+title: "Sermon 2848 — Theocracy"
+linkTitle: "Sermon 2848"
+description: "I will be your King. (Psalm 44:4) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2848 | Theocracy
 
 > I will be your King.  

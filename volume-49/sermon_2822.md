@@ -1,3 +1,10 @@
+---
+title: "Sermon 2822 — Christ in Bonds"
+linkTitle: "Sermon 2822"
+description: "Now Annas had sent Him bound unto Caiaphas the high priest. (The Revised Version says, \"Annas therefore sent Him bound unto Caiaphas the high priest\") (John 18:24) — A sermon by Charles H. Spurgeon."
+weight: 11
+---
+
 # Sermon 2822 | Christ in Bonds
 
 > Now Annas had sent Him bound unto Caiaphas the high priest. (The Revised Version says, "Annas therefore sent Him bound unto Caiaphas the high priest")  

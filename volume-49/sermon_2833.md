@@ -1,3 +1,10 @@
+---
+title: "Sermon 2833 — Lessons on Divine Grace"
+linkTitle: "Sermon 2833"
+description: "But by the Grace of God I am what I am. (1 Corinthians 15:10) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2833 | Lessons on Divine Grace
 
 > But by the Grace of God I am what I am.  

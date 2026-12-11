@@ -1,3 +1,10 @@
+---
+title: "Sermon 2853 — Observing the King's Word"
+linkTitle: "Sermon 2853"
+description: "Now the men did diligently observe whether anything would come from him, and did hastily catch it. (1 Kings 20:33) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2853 | Observing the King's Word
 
 > Now the men did diligently observe whether anything would come from him, and did hastily catch it.  

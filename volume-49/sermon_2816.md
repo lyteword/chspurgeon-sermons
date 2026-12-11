@@ -1,3 +1,10 @@
+---
+title: "Sermon 2816 — Invitation to a Conference"
+linkTitle: "Sermon 2816"
+description: "Come now, and let us reason together, says the Lord: though your sins are as scarlet, they shall be as white as snow; though they are red like... (Isaiah 1:18) — A sermon by Charles H. Spurgeon."
+weight: 5
+---
+
 # Sermon 2816 | Invitation to a Conference
 
 > Come now, and let us reason together, says the Lord: though your sins are as scarlet, they shall be as white as snow; though they are red like crimson, they shall be as wool.  

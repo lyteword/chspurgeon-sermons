@@ -1,3 +1,10 @@
+---
+title: "Sermon 2854 — Lame Sheep"
+linkTitle: "Sermon 2854"
+description: "Make straight paths for your feet, so that what is lame may not be dislocated, but rather be healed. (Hebrews 12:13) — A sermon by Charles H. Spurgeon."
+weight: 43
+---
+
 # Sermon 2854 | Lame Sheep
 
 > Make straight paths for your feet, so that what is lame may not be dislocated, but rather be healed.  

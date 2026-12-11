@@ -1,3 +1,10 @@
+---
+title: "Sermon 2812 — Causes and Cure of Fainting"
+linkTitle: "Sermon 2812"
+description: "He gives power to the faint. (Isaiah 40:29) — A sermon by Charles H. Spurgeon."
+weight: 1
+---
+
 # Sermon 2812 | Causes and Cure of Fainting
 
 > He gives power to the faint.  
