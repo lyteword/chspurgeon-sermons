@@ -1,3 +1,10 @@
+---
+title: "Sermon 462 — Creation: An Argument For Faith"
+linkTitle: "Sermon 462"
+description: "Ah Lord God, behold, You have made the Heaven and the earth by Your great power and stretched out arm, and there is nothing too hard for You. (Jeremiah 32:17) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 462 | Creation: An Argument For Faith
 
 > Ah Lord God, behold, You have made the Heaven and the earth by Your great power and stretched out arm, and there is nothing too hard for You.  

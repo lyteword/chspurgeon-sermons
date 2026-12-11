@@ -1,3 +1,10 @@
+---
+title: "Sermon 440 — Cheer For The Faint-Hearted"
+linkTitle: "Sermon 440"
+description: "But his wife said unto him, If the Lord were pleased to kill us, He would not have received a burnt offering and a meat offering at our hands... (Judges 13:23) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 440 | Cheer For The Faint-Hearted
 
 > But his wife said unto him, If the Lord were pleased to kill us, He would not have received a burnt offering and a meat offering at our hands, neither would He have showed us all these things, nor would as at this time have told us such things as these.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 483 — Life And Walk Of Faith"
+linkTitle: "Sermon 483"
+description: "As you have therefore received Christ Jesus the Lord, so walk you in Him. (Colossians 2:6) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 483 | Life And Walk Of Faith
 
 > As you have therefore received Christ Jesus the Lord, so walk you in Him.  

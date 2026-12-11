@@ -1,3 +1,10 @@
+---
+title: "Sermon 451 — Choice Portions"
+linkTitle: "Sermon 451"
+description: "For the Lord's portion is His people. (Deuteronomy 32:9) — A sermon by Charles H. Spurgeon."
+weight: 25
+---
+
 # Sermon 451 | Choice Portions
 
 > For the Lord's portion is His people.  

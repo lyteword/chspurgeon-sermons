@@ -1,3 +1,10 @@
+---
+title: "Sermon 474 — Faith Omnipotent"
+linkTitle: "Sermon 474"
+description: "Jesus said unto him, If you can believe, all things are possible to him that believes. (Mark 9:23) — A sermon by Charles H. Spurgeon."
+weight: 45
+---
+
 # Sermon 474 | Faith Omnipotent
 
 > Jesus said unto him, If you can believe, all things are possible to him that believes.  

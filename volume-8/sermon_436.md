@@ -1,3 +1,10 @@
+---
+title: "Sermon 436 — A Sermon For Spring"
+linkTitle: "Sermon 436"
+description: "My Beloved spoke and said unto me, Rise up, my love, my fair one and come away. For, lo, the winter is past, the rain is over and gone... (Song of Solomon 2:10-13) — A sermon by Charles H. Spurgeon."
+weight: 10
+---
+
 # Sermon 436 | A Sermon For Spring
 
 > My Beloved spoke and said unto me, Rise up, my love, my fair one and come away. For, lo, the winter is past, the rain is over and gone, the flowers appear on the earth, the time of the singing of birds is come and the voice of the turtle is heard in our land. The fig tree puts forth her green figs and the vines with the tender grape give a good smell. Arise, my love, my fair one and come away.  

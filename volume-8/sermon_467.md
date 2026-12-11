@@ -1,3 +1,10 @@
+---
+title: "Sermon 467 — Flesh And Spirit: A Riddle"
+linkTitle: "Sermon 467"
+description: "So foolish was I and ignorant: I was as a beast before You. Nevertheless I am continually with You: You have held me by my right hand. You shall... (Psalm 73:22-25) — A sermon by Charles H. Spurgeon."
+weight: 40
+---
+
 # Sermon 467 | Flesh And Spirit: A Riddle
 
 > So foolish was I and ignorant: I was as a beast before You. Nevertheless I am continually with You: You have held me by my right hand. You shall guide me with Your counsel and afterward receive me to glory. Whom have I in Heaven but You? And there is none upon earth that I desire besides You.  

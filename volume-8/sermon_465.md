@@ -1,3 +1,10 @@
+---
+title: "Sermon 465 — The Holy Spirit Glorifying Christ"
+linkTitle: "Sermon 465"
+description: "He shall glorify Me: for He shall take of Mine, and shall show it unto you. (John 16:14) — A sermon by Charles H. Spurgeon."
+weight: 38
+---
+
 # Sermon 465 | The Holy Spirit Glorifying Christ
 
 > He shall glorify Me: for He shall take of Mine, and shall show it unto you.  

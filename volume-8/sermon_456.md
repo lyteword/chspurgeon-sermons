@@ -1,3 +1,10 @@
+---
+title: "Sermon 456 — The Stony Heart Removed"
+linkTitle: "Sermon 456"
+description: "I will take away the stony heart out of your flesh, and I will give you an heart of flesh. (Ezekiel 36:26) — A sermon by Charles H. Spurgeon."
+weight: 29
+---
+
 # Sermon 456 | The Stony Heart Removed
 
 > I will take away the stony heart out of your flesh, and I will give you an heart of flesh.  

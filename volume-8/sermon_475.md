@@ -1,3 +1,10 @@
+---
+title: "Sermon 475 — Self-Delusion"
+linkTitle: "Sermon 475"
+description: "Many, I say unto you, will seek to enter in and shall not be able. (Luke 13:24) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 475 | Self-Delusion
 
 > Many, I say unto you, will seek to enter in and shall not be able.  

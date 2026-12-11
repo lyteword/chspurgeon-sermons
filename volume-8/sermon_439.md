@@ -1,3 +1,10 @@
+---
+title: "Sermon 439 — The Danger Of Doubting"
+linkTitle: "Sermon 439"
+description: "And David said in his heart, I shall now perish one day by the hand of Saul. (1 Samuel 27:1) — A sermon by Charles H. Spurgeon."
+weight: 13
+---
+
 # Sermon 439 | The Danger Of Doubting
 
 > And David said in his heart, I shall now perish one day by the hand of Saul.  

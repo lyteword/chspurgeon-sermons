@@ -1,3 +1,10 @@
+---
+title: "Sermon 461 — Am I Clear Of His Blood?"
+linkTitle: "Sermon 461"
+description: "The voice of your brother's blood cries out to Me from the ground. (Genesis 4:10) — A sermon by Charles H. Spurgeon."
+weight: 34
+---
+
 # Sermon 461 | Am I Clear Of His Blood?
 
 > The voice of your brother's blood cries out to Me from the ground.  

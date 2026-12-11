@@ -1,3 +1,10 @@
+---
+title: "Sermon 445 — Resurrection: Christ The First Fruits"
+linkTitle: "Sermon 445"
+description: "But now is Christ risen from the dead and become the first fruits of them that slept. (1 Corinthians 15:20) — A sermon by Charles H. Spurgeon."
+weight: 19
+---
+
 # Sermon 445 | Resurrection: Christ The First Fruits
 
 > But now is Christ risen from the dead and become the first fruits of them that slept.  

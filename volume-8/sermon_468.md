@@ -1,3 +1,10 @@
+---
+title: "Sermon 468 — Ezekiel's Deserted Infant"
+linkTitle: "Sermon 468"
+description: "None eye pitied you, to do any of these unto you, to have compassion upon you. But you were cast out into the open field to the loathing of your... (Ezekiel 16:5, 6) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 468 | Ezekiel's Deserted Infant
 
 > None eye pitied you, to do any of these unto you, to have compassion upon you. But you were cast out into the open field to the loathing of your person, in the day that you were born. And when I passed by you and saw you polluted in your own blood, I said unto you when you were in your blood, Live; yes, I said unto you when you were in your blood, Live.  

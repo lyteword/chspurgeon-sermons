@@ -1,3 +1,10 @@
+---
+title: "Sermon 458 — The Friend of Sinners"
+linkTitle: "Sermon 458"
+description: "He was numbered with the transgressors; and he bare the sin of many, and made intercession for the transgressors. (Isaiah 53:12) — A sermon by Charles H. Spurgeon."
+weight: 31
+---
+
 # Sermon 458 | The Friend of Sinners
 
 > He was numbered with the transgressors; and he bare the sin of many, and made intercession for the transgressors.  
