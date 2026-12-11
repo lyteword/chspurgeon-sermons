@@ -1,3 +1,10 @@
+---
+title: "Sermon 2188 — Entangled in the Land"
+linkTitle: "Sermon 2188"
+description: "For Pharaoh will say of the children of Israel, They are entangled in the land, the wilderness has shut them in. (Exodus 14:3) — A sermon by Charles H. Spurgeon."
+weight: 7
+---
+
 # Sermon 2188 | Entangled in the Land
 
 > For Pharaoh will say of the children of Israel, They are entangled in the land, the wilderness has shut them in.  

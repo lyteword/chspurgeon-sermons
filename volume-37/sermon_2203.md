@@ -1,3 +1,10 @@
+---
+title: "Sermon 2203 — \"Lo, I Come\": Application"
+linkTitle: "Sermon 2203"
+description: "Then said I, Lo, I come. (Psalm 40:7) — A sermon by Charles H. Spurgeon."
+weight: 22
+---
+
 # Sermon 2203 | "Lo, I Come": Application
 
 > Then said I, Lo, I come.  

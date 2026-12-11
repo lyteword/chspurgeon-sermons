@@ -1,3 +1,10 @@
+---
+title: "Sermon 2196 — Hosanna!"
+linkTitle: "Sermon 2196"
+description: "And the multitudes that went before, and that followed, cried saying, Hosanna to the son of David: Blessed is He that comes in the name of the Lord... (Matthew 21:9) — A sermon by Charles H. Spurgeon."
+weight: 15
+---
+
 # Sermon 2196 | Hosanna!
 
 > And the multitudes that went before, and that followed, cried saying, Hosanna to the son of David: Blessed is He that comes in the name of the Lord; Hosanna in the highest  

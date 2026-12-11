@@ -1,3 +1,10 @@
+---
+title: "Sermon 2211 — God Rejoicing in the New Creation"
+linkTitle: "Sermon 2211"
+description: "Behold, I create new heavens and a new earth: and the former shall not be remembered, nor come into mind. But be you glad and rejoice forever in... (Isaiah 65:17-19) — A sermon by Charles H. Spurgeon."
+weight: 30
+---
+
 # Sermon 2211 | God Rejoicing in the New Creation
 
 > Behold, I create new heavens and a new earth: and the former shall not be remembered, nor come into mind. But be you glad and rejoice forever in that which I create: for, behold, I create Jerusalem a rejoicing, and her people a joy. And I will rejoice in Jerusalem, and joy in My people.  

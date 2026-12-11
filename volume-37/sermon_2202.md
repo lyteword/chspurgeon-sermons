@@ -1,3 +1,10 @@
+---
+title: "Sermon 2202 — \"Lo, I Come\": Exposition"
+linkTitle: "Sermon 2202"
+description: "Sacrifice and offering You did not desire, My ears have You opened: burnt offering and sin offering have You not required. Then said I, Lo, I have... (Psalm 40:6-8) — A sermon by Charles H. Spurgeon."
+weight: 21
+---
+
 # Sermon 2202 | "Lo, I Come": Exposition
 
 > Sacrifice and offering You did not desire, My ears have You opened: burnt offering and sin offering have You not required. Then said I, Lo, I have come, in the volume of the Book it is written of Me, I delight to do Your will, O My God: yes, Your Law is within My heart.  

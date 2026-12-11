@@ -1,3 +1,10 @@
+---
+title: "Sermon 2229 — God's Glorious and Everlasting Name"
+linkTitle: "Sermon 2229"
+description: "To make Himself an everlasting name... To make Yourself a glorious name. (Isaiah 63:12,14) — A sermon by Charles H. Spurgeon."
+weight: 48
+---
+
 # Sermon 2229 | God's Glorious and Everlasting Name
 
 > To make Himself an everlasting name... To make Yourself a glorious name.  

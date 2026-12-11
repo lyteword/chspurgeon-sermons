@@ -1,3 +1,10 @@
+---
+title: "Sermon 2233 — Both Sides of the Shield"
+linkTitle: "Sermon 2233"
+description: "Then came Amalek, and fought with Israel in Rephidim. And Moses said unto Joshua, Choose us out men, and go out, fight with Amalek: tomorrow I will... (Exodus 17:8,9) — A sermon by Charles H. Spurgeon."
+weight: 52
+---
+
 # Sermon 2233 | Both Sides of the Shield
 
 > Then came Amalek, and fought with Israel in Rephidim. And Moses said unto Joshua, Choose us out men, and go out, fight with Amalek: tomorrow I will stand on the top of the hill with the rod of God in my hand.  

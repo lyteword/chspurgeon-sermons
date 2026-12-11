@@ -1,3 +1,10 @@
+---
+title: "Sermon 2234 — The Best Donation"
+linkTitle: "Sermon 2234"
+description: "And this they did, not as we hoped, but first gave themselves to the Lord, and unto us by the will of God. (2 Corinthians 8:5) — A sermon by Charles H. Spurgeon."
+weight: 53
+---
+
 # Sermon 2234 | The Best Donation
 
 > And this they did, not as we hoped, but first gave themselves to the Lord, and unto us by the will of God.  

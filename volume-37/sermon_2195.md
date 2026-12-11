@@ -1,3 +1,10 @@
+---
+title: "Sermon 2195 — The Obedience of Faith"
+linkTitle: "Sermon 2195"
+description: "By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing... (Hebrews 11:8) — A sermon by Charles H. Spurgeon."
+weight: 14
+---
+
 # Sermon 2195 | The Obedience of Faith
 
 > By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing where he went.  

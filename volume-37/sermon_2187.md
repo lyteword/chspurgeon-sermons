@@ -1,3 +1,10 @@
+---
+title: "Sermon 2187 — Jesus: \"All Blessing and All Blessed\""
+linkTitle: "Sermon 2187"
+description: "Men shall be blessed in Him: all nations shall call Him blessed. (Psalm 72:17) — A sermon by Charles H. Spurgeon."
+weight: 6
+---
+
 # Sermon 2187 | Jesus: "All Blessing and All Blessed"
 
 > Men shall be blessed in Him: all nations shall call Him blessed.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 2235 — A Warrant for Your Apprehension"
+linkTitle: "Sermon 2235"
+description: "The word of the Lord is against you. (Zephaniah 2:5) — A sermon by Charles H. Spurgeon."
+weight: 54
+---
+
 # Sermon 2235 | A Warrant for Your Apprehension
 
 > The word of the Lord is against you.  

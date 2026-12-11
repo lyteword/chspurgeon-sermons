@@ -1,3 +1,10 @@
+---
+title: "Sermon 2214 — Barriers Broken Down"
+linkTitle: "Sermon 2214"
+description: "For they, being ignorant of God's righteousness, and going about to establish their own righteousness, have not submitted themselves unto the... (Romans 10:3) — A sermon by Charles H. Spurgeon."
+weight: 33
+---
+
 # Sermon 2214 | Barriers Broken Down
 
 > For they, being ignorant of God's righteousness, and going about to establish their own righteousness, have not submitted themselves unto the righteousness of God.  

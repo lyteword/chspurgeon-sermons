@@ -1,3 +1,10 @@
+---
+title: "Sermon 2232 — Christ's Motive and Ours"
+linkTitle: "Sermon 2232"
+description: "For your sakes. (2 Corinthians 8:9) — A sermon by Charles H. Spurgeon."
+weight: 51
+---
+
 # Sermon 2232 | Christ's Motive and Ours
 
 > For your sakes.  

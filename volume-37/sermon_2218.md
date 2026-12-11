@@ -1,3 +1,10 @@
+---
+title: "Sermon 2218 — \"Is the Spirit of the Lord Straitened?\""
+linkTitle: "Sermon 2218"
+description: "O you that are named the house of Jacob, is the Spirit of the Lord straitened? (Micah 2:7) — A sermon by Charles H. Spurgeon."
+weight: 37
+---
+
 # Sermon 2218 | "Is the Spirit of the Lord Straitened?"
 
 > O you that are named the house of Jacob, is the Spirit of the Lord straitened?  

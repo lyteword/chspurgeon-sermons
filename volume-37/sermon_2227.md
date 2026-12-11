@@ -1,3 +1,10 @@
+---
+title: "Sermon 2227 — Wanted! Volunteers"
+linkTitle: "Sermon 2227"
+description: "And next to him was Amasiah the Son of Zichri, who willingly offered himself to the Lord; and with him two hundred thousand mighty men of valor. (2 Chronicles 17:16) — A sermon by Charles H. Spurgeon."
+weight: 46
+---
+
 # Sermon 2227 | Wanted! Volunteers
 
 > And next to him was Amasiah the Son of Zichri, who willingly offered himself to the Lord; and with him two hundred thousand mighty men of valor.  

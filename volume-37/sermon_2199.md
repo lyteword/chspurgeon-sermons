@@ -1,3 +1,10 @@
+---
+title: "Sermon 2199 — Israel's Hope, or, The Center of the Target"
+linkTitle: "Sermon 2199"
+description: "Let Israel hope in the Lord: for with the Lord there is mercy, and with Him is plenteous redemption. (Psalm 130:7) — A sermon by Charles H. Spurgeon."
+weight: 18
+---
+
 # Sermon 2199 | Israel's Hope, or, The Center of the Target
 
 > Let Israel hope in the Lord: for with the Lord there is mercy, and with Him is plenteous redemption.  

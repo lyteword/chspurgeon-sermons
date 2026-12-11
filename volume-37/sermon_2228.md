@@ -1,3 +1,10 @@
+---
+title: "Sermon 2228 — The Law's Failure and Fulfillment"
+linkTitle: "Sermon 2228"
+description: "For what the Law could not do, in that it was weak through the flesh, God, sending His own Son in the likeness of sinful flesh and for sin, condemned... (Romans 8:3,4) — A sermon by Charles H. Spurgeon."
+weight: 47
+---
+
 # Sermon 2228 | The Law's Failure and Fulfillment
 
 > For what the Law could not do, in that it was weak through the flesh, God, sending His own Son in the likeness of sinful flesh and for sin, condemned in the flesh. That the righteousness of the Law might be fulfilled in us, who walk not after the flesh, but after the Spirit.  

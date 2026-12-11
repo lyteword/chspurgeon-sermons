@@ -1,3 +1,10 @@
+---
+title: "Sermon 2225 — A Clarion Call to Saints and Sinners"
+linkTitle: "Sermon 2225"
+description: "Arise you, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction. (Micah 2:10) — A sermon by Charles H. Spurgeon."
+weight: 44
+---
+
 # Sermon 2225 | A Clarion Call to Saints and Sinners
 
 > Arise you, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.  

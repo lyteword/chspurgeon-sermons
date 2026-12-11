@@ -1,3 +1,10 @@
+---
+title: "Sermon 2220 — Three Decisive Steps"
+linkTitle: "Sermon 2220"
+description: "Audit came to pass, while the ark abode in Kirjath Jearim, that the time was long; for it was twenty years. And all the house of Israel lamented... (1 Samuel 7:2-5) — A sermon by Charles H. Spurgeon."
+weight: 39
+---
+
 # Sermon 2220 | Three Decisive Steps
 
 > Audit came to pass, while the ark abode in Kirjath Jearim, that the time was long; for it was twenty years. And all the house of Israel lamented after the Lord. And Samuel spoke to all the house of Israel, saying, If you return to the Lord with all your hearts, then put away the strange gods and Ashtaroth from among you, and prepare your hearts for the Lord, and serve Him only: and He will deliver you out of the hands of the Philistines. Then the children of Israel put away Baalim and Ashtaroth, and served the Lord only. And Samuel said, Gather all Israel to Mizpeh, and I will pray to the Lord for you.  

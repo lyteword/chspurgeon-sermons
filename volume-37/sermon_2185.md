@@ -1,3 +1,10 @@
+---
+title: "Sermon 2185 — Our Manifesto"
+linkTitle: "Sermon 2185"
+description: "But I make known to you, Brethren, that the Gospel which was preached of me is not after man. (Galatians 1:11) — A sermon by Charles H. Spurgeon."
+weight: 4
+---
+
 # Sermon 2185 | Our Manifesto
 
 > But I make known to you, Brethren, that the Gospel which was preached of me is not after man.  

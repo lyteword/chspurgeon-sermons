@@ -1,3 +1,10 @@
+---
+title: "Sermon 2222 — Lydia, the First European Convert"
+linkTitle: "Sermon 2222"
+description: "Now a certain woman named Lydia heard us. She was a seller of purple, from the city of Thyatira, who worshipped God, whose heart the Lord opened, that... (Acts 16:14) — A sermon by Charles H. Spurgeon."
+weight: 41
+---
+
 # Sermon 2222 | Lydia, the First European Convert
 
 > Now a certain woman named Lydia heard us. She was a seller of purple, from the city of Thyatira, who worshipped God, whose heart the Lord opened, that she attended unto the things which were spoken of Paul.  

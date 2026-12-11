@@ -1,3 +1,10 @@
+---
+title: "Sermon 2213 — \"Honey In The Mouth!\""
+linkTitle: "Sermon 2213"
+description: "He shall glorify Me: for He shall receive of Mine, and shall show it unto you. All things that the Father has are Mine: therefore said I, that He... (John 16:14,15) — A sermon by Charles H. Spurgeon."
+weight: 32
+---
+
 # Sermon 2213 | "Honey In The Mouth!"
 
 > He shall glorify Me: for He shall receive of Mine, and shall show it unto you. All things that the Father has are Mine: therefore said I, that He shall take of Mine and shall show it unto you.  

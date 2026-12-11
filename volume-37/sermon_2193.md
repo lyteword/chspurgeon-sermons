@@ -1,3 +1,10 @@
+---
+title: "Sermon 2193 — A Poor Man's Cry, and What Came Of It"
+linkTitle: "Sermon 2193"
+description: "This poor man cried, and the Lord heard him, and saved him out of all his troubles. (Psalm 34:6) — A sermon by Charles H. Spurgeon."
+weight: 12
+---
+
 # Sermon 2193 | A Poor Man's Cry, and What Came Of It
 
 > This poor man cried, and the Lord heard him, and saved him out of all his troubles.  

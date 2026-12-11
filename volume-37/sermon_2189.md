@@ -1,3 +1,10 @@
+---
+title: "Sermon 2189 — A Call To Prayer and Testimony"
+linkTitle: "Sermon 2189"
+description: "I have set watchmen upon your walls, O Jerusalem, which shall never hold their peace day nor night: you that make mention of the Lord, keep not... (Isaiah 62:6, 7) — A sermon by Charles H. Spurgeon."
+weight: 8
+---
+
 # Sermon 2189 | A Call To Prayer and Testimony
 
 > I have set watchmen upon your walls, O Jerusalem, which shall never hold their peace day nor night: you that make mention of the Lord, keep not silent, and give Him no rest, till He establishes, and till he makes Jerusalem a praise in the earth.  

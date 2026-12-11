@@ -1,3 +1,10 @@
+---
+title: "Sermon 2184 — A Private Enquiry"
+linkTitle: "Sermon 2184"
+description: "What is the thing that the Lord has said unto you? (1 Samuel 3:17) — A sermon by Charles H. Spurgeon."
+weight: 3
+---
+
 # Sermon 2184 | A Private Enquiry
 
 > What is the thing that the Lord has said unto you?  

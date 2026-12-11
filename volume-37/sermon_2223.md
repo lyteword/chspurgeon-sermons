@@ -1,3 +1,10 @@
+---
+title: "Sermon 2223 — Abraham's Trial, a Lesson for Believers"
+linkTitle: "Sermon 2223"
+description: "And it came to pass after these things, that God did tempt Abraham, and said unto him, Abraham: and he said, Behold, here I am. (Genesis 22:1) — A sermon by Charles H. Spurgeon."
+weight: 42
+---
+
 # Sermon 2223 | Abraham's Trial, a Lesson for Believers
 
 > And it came to pass after these things, that God did tempt Abraham, and said unto him, Abraham: and he said, Behold, here I am.  

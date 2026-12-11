@@ -1,3 +1,10 @@
+---
+title: "Sermon 2216 — The Lad's Loaves in the Lord's Hands"
+linkTitle: "Sermon 2216"
+description: "Jesus took the loaves. (John 6:11) — A sermon by Charles H. Spurgeon."
+weight: 35
+---
+
 # Sermon 2216 | The Lad's Loaves in the Lord's Hands
 
 > Jesus took the loaves.  
