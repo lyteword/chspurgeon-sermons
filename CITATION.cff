@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "Sermons of Charles H. Spurgeon (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/chspurgeon-sermons"
+url: "https://github.com/lyteword/chspurgeon-sermons"
+license: CC0-1.0
+keywords:
+  - sermons
+  - charles-spurgeon
+  - new-park-street-pulpit
+  - metropolitan-tabernacle-pulpit
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "The New Park Street Pulpit (Vols. 1-6) and The Metropolitan Tabernacle Pulpit (Vols. 7-63)"
+    authors:
+      - family-names: "Spurgeon"
+        given-names: "Charles Haddon"
+    year: 1855
+    number-volumes: 63
+    publisher:
+      name: "Passmore & Alabaster"
+      city: "London"
+    notes: "Originally published weekly in 63 annual volumes from 1855 to 1917 (Vols. 1-6, New Park Street Pulpit, 1855-1860; Vols. 7-63, Metropolitan Tabernacle Pulpit, 1861-1917, with concluding volumes issued by Marshall Brothers, London). CCEL LCCN BV42."
+  - type: data
+    title: "Spurgeon's Sermons, Volumes 01-63"
+    authors:
+      - family-names: "Spurgeon"
+        given-names: "Charles Haddon"
+    publisher:
+      name: "Christian Classics Ethereal Library"
+      city: "Grand Rapids"
+    url: "https://ccel.org/ccel/spurgeon/sermons01/sermons01"
